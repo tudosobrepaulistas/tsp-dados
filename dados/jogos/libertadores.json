@@ -2353,23 +2353,32 @@
    "data": "2026-11-28T17:00:00-03:00",
    "casa": "palmeiras",
    "fora": "estudiantes",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "",
    "fase": "Final",
    "grupo": "",
    "estadio": "Estádio Centenário",
    "cidade": "Montevidéu (URU)",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 1,
+   "gols_fora": 0,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Ramón Sosa",
+     "minuto": "51",
+     "tipo": "normal"
+    }
+   ],
    "obs": "Final em jogo único em Montevidéu. Horário de 17h (Brasília) confirmado pela Conmebol em 31/10.",
    "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/final-libertadores-2026-palmeiras-estudiantes-data-local/",
-    "https://www.dgabc.com.br/Noticia/4366193/palmeiras-x-estudiantes-conmebol-define-horario-da-final-da-libertadores-veja-detalhes"
+    "https://www.dgabc.com.br/Noticia/4366193/palmeiras-x-estudiantes-conmebol-define-horario-da-final-da-libertadores-veja-detalhes",
+    "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/",
+    "https://www.terra.com.br/esportes/palmeiras/palmeiras-bate-o-estudiantes-com-gol-de-sosa-e-conquista-libertadores-pela-quarta-vez,e279e8fcfbbd5f1fee686d3379f18f51latop5pd.html"
    ],
-   "atualizado": "2026-11-20T01:53:00-03:00",
+   "atualizado": "2026-11-28T19:43:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
