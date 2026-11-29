@@ -256,6 +256,15 @@
      ],
      "jogos": [
       {
+       "quando": "Ter. 24/11, 19h",
+       "casa": "Flamengo",
+       "fora": "Vasco",
+       "placar": [
+        2,
+        1
+       ]
+      },
+      {
        "quando": "Ter. 24/11, 21h30",
        "casa": "Palmeiras",
        "fora": "Tarumã",
@@ -265,19 +274,22 @@
        ]
       },
       {
-       "quando": "Ter. 24/11",
-       "casa": "Flamengo",
-       "fora": "Vasco"
-      },
-      {
        "quando": "Sex. 27/11, 18h",
        "casa": "Palmeiras",
-       "fora": "Vasco"
+       "fora": "Vasco",
+       "placar": [
+        2,
+        2
+       ]
       },
       {
        "quando": "Sex. 27/11, 21h",
        "casa": "Tarumã",
-       "fora": "Flamengo"
+       "fora": "Flamengo",
+       "placar": [
+        0,
+        5
+       ]
       },
       {
        "quando": "Seg. 30/11, 18h",
@@ -304,17 +316,48 @@
       {
        "quando": "Qua. 25/11, 11h",
        "casa": "Red Bull Bragantino",
-       "fora": "Atlético-MG"
+       "fora": "Atlético-MG",
+       "placar": [
+        2,
+        1
+       ]
       },
       {
        "quando": "Qua. 25/11, 15h",
        "casa": "Corinthians",
-       "fora": "Ação"
+       "fora": "Ação",
+       "placar": [
+        6,
+        0
+       ]
+      },
+      {
+       "quando": "Sáb. 28/11, 11h",
+       "casa": "Red Bull Bragantino",
+       "fora": "Ação",
+       "placar": [
+        2,
+        0
+       ]
       },
       {
        "quando": "Sáb. 28/11, 15h",
        "casa": "Corinthians",
-       "fora": "Atlético-MG"
+       "fora": "Atlético-MG",
+       "placar": [
+        3,
+        2
+       ]
+      },
+      {
+       "quando": "Ter. 01/12, 11h",
+       "casa": "Atlético-MG",
+       "fora": "Ação"
+      },
+      {
+       "quando": "Ter. 01/12, 15h",
+       "casa": "Corinthians",
+       "fora": "Red Bull Bragantino"
       }
      ]
     },
@@ -329,9 +372,13 @@
      ],
      "jogos": [
       {
-       "quando": "Ter. 24/11, 16h",
+       "quando": "Ter. 24/11",
        "casa": "Centro Olímpico",
-       "fora": "Grêmio"
+       "fora": "Grêmio",
+       "placar": [
+        0,
+        0
+       ]
       },
       {
        "quando": "Ter. 24/11, 20h",
@@ -345,12 +392,25 @@
       {
        "quando": "Sex. 27/11, 16h",
        "casa": "Aliança",
-       "fora": "Centro Olímpico"
+       "fora": "Centro Olímpico",
+       "placar": [
+        1,
+        1
+       ]
       },
       {
        "quando": "Sex. 27/11, 20h",
        "casa": "Ferroviária",
-       "fora": "Grêmio"
+       "fora": "Grêmio",
+       "placar": [
+        2,
+        0
+       ]
+      },
+      {
+       "quando": "Seg. 30/11, 16h",
+       "casa": "Grêmio",
+       "fora": "Aliança"
       },
       {
        "quando": "Seg. 30/11, 20h",
@@ -399,12 +459,21 @@
       {
        "quando": "Sex. 27/11, 15h",
        "casa": "São Paulo",
-       "fora": "Vitória"
+       "fora": "Vitória",
+       "placar": [
+        2,
+        0
+       ]
       },
       {
        "quando": "Seg. 30/11, 11h",
        "casa": "Vitória",
        "fora": "Criciúma"
+      },
+      {
+       "quando": "Seg. 30/11, 15h",
+       "casa": "São Paulo",
+       "fora": "Fluminense"
       }
      ]
     },
@@ -421,11 +490,47 @@
       {
        "quando": "Qua. 25/11, 18h",
        "casa": "Santos",
-       "fora": "Sport"
+       "fora": "Sport",
+       "placar": [
+        1,
+        0
+       ]
       },
       {
        "quando": "Qua. 25/11, 21h",
        "casa": "Internacional",
+       "fora": "Botafogo",
+       "placar": [
+        2,
+        0
+       ]
+      },
+      {
+       "quando": "Sáb. 28/11, 11h",
+       "casa": "Santos",
+       "fora": "Internacional",
+       "placar": [
+        2,
+        4
+       ]
+      },
+      {
+       "quando": "Sáb. 28/11, 15h",
+       "casa": "Sport",
+       "fora": "Botafogo",
+       "placar": [
+        1,
+        1
+       ]
+      },
+      {
+       "quando": "Ter. 01/12, 17h",
+       "casa": "Internacional",
+       "fora": "Sport"
+      },
+      {
+       "quando": "Ter. 01/12, 21h",
+       "casa": "Santos",
        "fora": "Botafogo"
       }
      ]
@@ -450,7 +555,23 @@
     "https://www.flamengo.com.br/noticias/futebol-feminino/flamengo-goleia-o-taruma-am-por-5-a-0-fica-perto-de-se-garantir-nas-quartas-de-final-da-copinha-feminina",
     "https://esportegoiano.com.br/alianca-derrotado-ferroviaria-estreia-copinha-feminina",
     "https://portalmorada.com.br/ferroviaria-estreia-com-vitoria-na-copinha-feminina-2026",
-    "https://www.dgabc.com.br/Noticia/4370492/copinha-feminina-comeca-nesta-terca-feira-com-20-equipes"
+    "https://www.dgabc.com.br/Noticia/4370492/copinha-feminina-comeca-nesta-terca-feira-com-20-equipes",
+    "https://www.gazetaesportiva.com/times/flamengo/com-gol-no-fim-flamengo-vira-sobre-o-vasco-e-estreia-com-vitoria-na-copinha-feminina/",
+    "https://www.flamengo.com.br/noticias/futebol-feminino/flamengo-vira-pra-cima-do-vasco-vence-por-2-a-1-e-estreia-com-pe-direito-na-copinha-feminina",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-leva-virada-mas-busca-empate-com-o-vasco-e-segue-invicto-na-copinha-f/",
+    "https://www.olimpiadatododia.com.br/futebol/775511-copinha-feminina-flamengo-ferroviaria-resultados",
+    "https://www.olimpiadatododia.com.br/futebol/775141-copinha-feminina-2026-resultados-25-novembro",
+    "https://www.olimpiadatododia.com.br/futebol/775625-corinthians-vira-com-uma-a-menos-copinha-feminina-2026",
+    "https://www.futebolinterior.com.br/jogos-da-copinha-f-deste-sabado/",
+    "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/corinthians-atletico-mg-onde-assistir-copinha-feminina/",
+    "https://www.gazetaesportiva.com/times/corinthians/corinthians-supera-expulsao-vira-sobre-o-atletico-mg-e-reassume-lideranca-na-copinha-f/",
+    "https://www.correiodeatibaia.com.br/2026/11/28/com-dois-de-rafa-rodrigues-red-bull-bragantino-vence-o-acao-mt-e-mantem-100-na-copinha-feminina/",
+    "https://portal.gremio.net/noticias/gremio-empata-na-estreia-da-copinha-feminina-2026-24-11-2026",
+    "https://esportegoiano.com.br/alianca-sofre-empate-ultimo-minuto-mas-segue-vivo-copinha-feminina/",
+    "https://www.sultv.com.br/post/gremio-perde-de-2-a-0-para-a-ferroviaria-na-copinha/",
+    "https://www.gazetaesportiva.com/times/santos/santos-x-internacional-saiba-onde-assistir-ao-duelo-pela-copinha-feminina/",
+    "https://www.gazetaesportiva.com/times/santos/internacional-goleia-o-santos-e-se-isola-na-lideranca-do-grupo-na-copinha-feminina/",
+    "https://internacional.com.br/noticias/feminino/gurias-coloradas-vencem-o-santos-na-copinha-feminina"
    ]
   }
  ],
