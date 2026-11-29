@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T19:43:00-03:00",
+ "gerado": "2026-11-28T23:10:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -89,13 +89,13 @@
     {
      "id": 900007,
      "nome": "Bahia",
-     "pts": 54,
-     "j": 36,
-     "v": 14,
+     "pts": 57,
+     "j": 37,
+     "v": 15,
      "e": 12,
      "d": 10,
-     "gp": 50,
-     "gc": 46
+     "gp": 52,
+     "gc": 47
     },
     {
      "id": 900006,
@@ -178,12 +178,12 @@
      "id": 900011,
      "nome": "Botafogo",
      "pts": 43,
-     "j": 36,
+     "j": 37,
      "v": 11,
      "e": 10,
-     "d": 15,
-     "gp": 47,
-     "gc": 58
+     "d": 16,
+     "gp": 48,
+     "gc": 60
     },
     {
      "id": 900018,
@@ -253,14 +253,6 @@
     }
    ],
    "jogos": [
-    {
-     "id": 91000429,
-     "rodada": "37",
-     "data": "2026-11-28T21:00",
-     "casa": 900011,
-     "fora": 900007,
-     "a_confirmar": false
-    },
     {
      "id": 91000430,
      "rodada": "37",
@@ -1896,6 +1888,12 @@
      900003,
      0,
      1
+    ],
+    [
+     900011,
+     900007,
+     1,
+     2
     ]
    ]
   }
@@ -26292,14 +26290,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/botafogo/bahia-vence-botafogo-garante-libertadores-brasileirao-2026/",
+    "https://www.bahianoticias.com.br/esportes/bahia/34331-bahia-leva-susto-mas-vence-o-botafogo-e-garante-vaga-na-libertadores-de-2027"
    ],
    "fixture": {
     "id": 91000429,
     "timestamp": 1795910400,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Nilton Santos",
@@ -26321,8 +26321,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -26393,21 +26393,57 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 44,
-    "empate": 25,
-    "fora": 31,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.58,
-     1.27
-    ],
-    "base": [
-     40,
-     30
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900007,
+      "name": "Bahia"
+     },
+     "player": {
+      "name": "Rodrigo Nestor"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900011,
+      "name": "Botafogo"
+     },
+     "player": {
+      "name": "Alex Telles"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900007,
+      "name": "Bahia"
+     },
+     "player": {
+      "name": "Michel Araújo"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -26538,7 +26574,7 @@
     "fora": 56,
     "placar": "0x1",
     "gols_esperados": [
-     0.9,
+     0.89,
      1.7
     ],
     "base": [
@@ -26681,7 +26717,7 @@
     "fora": 42,
     "placar": "1x1",
     "gols_esperados": [
-     1.46,
+     1.45,
      1.63
     ],
     "base": [
@@ -27084,7 +27120,7 @@
     "fora": 33,
     "placar": "1x1",
     "gols_esperados": [
-     1.63,
+     1.62,
      1.39
     ],
     "base": [
@@ -27394,17 +27430,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 56,
+    "casa": 57,
     "empate": 22,
     "fora": 21,
     "placar": "1x1",
     "gols_esperados": [
-     1.9,
+     1.92,
      1.08
     ],
     "base": [
      35,
-     40
+     41
     ]
    },
    "events": []
@@ -27455,7 +27491,7 @@
     "fora": 10,
     "placar": "2x0",
     "gols_esperados": [
-     2.16,
+     2.15,
      0.67
     ],
     "base": [
@@ -27735,11 +27771,11 @@
     "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.6,
-     1.06
+     1.62,
+     1.05
     ],
     "base": [
-     30,
+     31,
      33
     ]
    },
@@ -55448,15 +55484,15 @@
       6,
       900007,
       "Bahia",
-      54,
-      36,
-      14,
+      57,
+      37,
+      15,
       12,
       10,
-      4,
+      5,
       "",
-      50,
-      46
+      52,
+      47
      ],
      [
       7,
@@ -55561,14 +55597,14 @@
       900011,
       "Botafogo",
       43,
-      36,
+      37,
       11,
       10,
-      15,
-      -11,
+      16,
+      -12,
       "",
-      47,
-      58
+      48,
+      60
      ],
      [
       15,
@@ -56211,6 +56247,12 @@
     "gols": 3
    },
    {
+    "jogador": "Rodrigo Nestor",
+    "time": "Bahia",
+    "time_id": 900007,
+    "gols": 3
+   },
+   {
     "jogador": "Vitinho",
     "time": "Internacional",
     "time_id": 900016,
@@ -56463,12 +56505,6 @@
     "gols": 2
    },
    {
-    "jogador": "Rodrigo Nestor",
-    "time": "Bahia",
-    "time_id": 900007,
-    "gols": 2
-   },
-   {
     "jogador": "Santi Rodríguez",
     "time": "Botafogo",
     "time_id": 900011,
@@ -56520,6 +56556,12 @@
     "jogador": "Agustín Canobbio",
     "time": "Fluminense",
     "time_id": 900005,
+    "gols": 1
+   },
+   {
+    "jogador": "Alex Telles",
+    "time": "Botafogo",
+    "time_id": 900011,
     "gols": 1
    },
    {
@@ -57060,6 +57102,12 @@
     "jogador": "Mendoza",
     "time": "Athletico-PR",
     "time_id": 900004,
+    "gols": 1
+   },
+   {
+    "jogador": "Michel Araújo",
+    "time": "Bahia",
+    "time_id": 900007,
     "gols": 1
    },
    {

@@ -18957,22 +18957,43 @@
    "data": "2026-11-28T21:00:00-03:00",
    "casa": "botafogo",
    "fora": "bahia",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "37",
    "fase": "",
    "grupo": "",
    "estadio": "Nilton Santos",
    "cidade": "Rio de Janeiro",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 1,
+   "gols_fora": 2,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "fora",
+     "jogador": "Rodrigo Nestor",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Alex Telles",
+     "minuto": "",
+     "tipo": "penalti"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Michel Araújo",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/botafogo/bahia-vence-botafogo-garante-libertadores-brasileirao-2026/",
+    "https://www.bahianoticias.com.br/esportes/bahia/34331-bahia-leva-susto-mas-vence-o-botafogo-e-garante-vaga-na-libertadores-de-2027"
    ],
-   "atualizado": "2026-11-21T01:59:00-03:00",
+   "atualizado": "2026-11-28T23:10:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
