@@ -19432,22 +19432,55 @@
    "data": "2026-11-29T16:00:00-03:00",
    "casa": "vitoria",
    "fora": "santos",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "37",
    "fase": "",
    "grupo": "",
    "estadio": "Barradão",
    "cidade": "Salvador",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 2,
+   "gols_fora": 3,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "fora",
+     "jogador": "Willian Arão",
+     "minuto": "25",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Baralhas",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Neymar",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Neymar",
+     "minuto": "",
+     "tipo": "penalti"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Renê",
+     "minuto": "90+3",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/santos/neymar-decide-santos-bate-vitoria-e-pode-terminar-rodada-no-g7/",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-faz-dois-santos-bate-vitoria-e-sonha-com-libertadores/"
    ],
-   "atualizado": "2026-11-21T01:59:00-03:00",
+   "atualizado": "2026-11-29T18:11:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -19553,6 +19586,69 @@
      ],
      "atualizado": "2026-11-29T10:27:00-03:00"
     }
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "João Antônio (auxiliar)",
+     "time": "Lucas Arcanjo; Jamerson, Cacá, Brítez, Ramon; Caíque, Baralhas, Matheuzinho; Erick, Renê, Diego Tarzia",
+     "entraram": [
+      {
+       "jogador": "Zé Vitor",
+       "saiu": "Caíque",
+       "minuto": ""
+      },
+      {
+       "jogador": "Marinho",
+       "saiu": "Matheuzinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Osvaldo",
+       "saiu": "Erick",
+       "minuto": ""
+      },
+      {
+       "jogador": "Renato Kayzer",
+       "saiu": "Diego Tarzia",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Cuca",
+     "time": "Diógenes; Rodinei, João Alencar, Willian Arão, Luan Peres; Gustavo Henrique, Arthur, Gabriel Bontempo; Neymar, Everton Cebolinha, Gabigol",
+     "entraram": [
+      {
+       "jogador": "Igor Vinícius",
+       "saiu": "Rodinei",
+       "minuto": ""
+      },
+      {
+       "jogador": "Escobar",
+       "saiu": "João Alencar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Oliva",
+       "saiu": "Arthur",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rollheiser",
+       "saiu": "Neymar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Coutinho",
+       "saiu": "Gabigol",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/santos/neymar-decide-santos-bate-vitoria-e-pode-terminar-rodada-no-g7/"
+    ],
+    "atualizado": "2026-11-29T18:11:00-03:00"
    }
   },
   {

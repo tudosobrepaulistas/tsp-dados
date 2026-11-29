@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T15:29:00-03:00",
+ "gerado": "2026-11-29T18:11:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -98,6 +98,17 @@
      "gc": 47
     },
     {
+     "id": 900008,
+     "nome": "Santos",
+     "pts": 53,
+     "j": 37,
+     "v": 14,
+     "e": 11,
+     "d": 12,
+     "gp": 54,
+     "gc": 53
+    },
+    {
      "id": 900006,
      "nome": "Atlético-MG",
      "pts": 52,
@@ -118,17 +129,6 @@
      "d": 14,
      "gp": 46,
      "gc": 41
-    },
-    {
-     "id": 900008,
-     "nome": "Santos",
-     "pts": 50,
-     "j": 36,
-     "v": 13,
-     "e": 11,
-     "d": 12,
-     "gp": 51,
-     "gc": 51
     },
     {
      "id": 900009,
@@ -167,12 +167,12 @@
      "id": 900014,
      "nome": "Vitória",
      "pts": 44,
-     "j": 36,
+     "j": 37,
      "v": 12,
      "e": 8,
-     "d": 16,
-     "gp": 42,
-     "gc": 54
+     "d": 17,
+     "gp": 44,
+     "gc": 57
     },
     {
      "id": 900011,
@@ -259,14 +259,6 @@
      "data": "2026-11-29T16:00",
      "casa": 900012,
      "fora": 900001,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000431,
-     "rodada": "37",
-     "data": "2026-11-29T16:00",
-     "casa": 900014,
-     "fora": 900008,
      "a_confirmar": false
     },
     {
@@ -1942,6 +1934,12 @@
      900007,
      1,
      2
+    ],
+    [
+     900014,
+     900008,
+     2,
+     3
     ]
    ]
   }
@@ -27199,14 +27197,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/santos/neymar-decide-santos-bate-vitoria-e-pode-terminar-rodada-no-g7/",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-faz-dois-santos-bate-vitoria-e-sonha-com-libertadores/"
    ],
    "fixture": {
     "id": 91000431,
     "timestamp": 1795978800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Barradão",
@@ -27228,8 +27228,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 3
    },
    "penaltis": "",
    "prejogo": {
@@ -27338,22 +27338,152 @@
      "atualizado": "2026-11-29T10:27:00-03:00"
     }
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 35,
-    "empate": 24,
-    "fora": 41,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.45,
-     1.58
+   "escalacoes": {
+    "casa": {
+     "tecnico": "João Antônio (auxiliar)",
+     "time": "Lucas Arcanjo; Jamerson, Cacá, Brítez, Ramon; Caíque, Baralhas, Matheuzinho; Erick, Renê, Diego Tarzia",
+     "entraram": [
+      {
+       "jogador": "Zé Vitor",
+       "saiu": "Caíque",
+       "minuto": ""
+      },
+      {
+       "jogador": "Marinho",
+       "saiu": "Matheuzinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Osvaldo",
+       "saiu": "Erick",
+       "minuto": ""
+      },
+      {
+       "jogador": "Renato Kayzer",
+       "saiu": "Diego Tarzia",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Cuca",
+     "time": "Diógenes; Rodinei, João Alencar, Willian Arão, Luan Peres; Gustavo Henrique, Arthur, Gabriel Bontempo; Neymar, Everton Cebolinha, Gabigol",
+     "entraram": [
+      {
+       "jogador": "Igor Vinícius",
+       "saiu": "Rodinei",
+       "minuto": ""
+      },
+      {
+       "jogador": "Escobar",
+       "saiu": "João Alencar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Oliva",
+       "saiu": "Arthur",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rollheiser",
+       "saiu": "Neymar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Coutinho",
+       "saiu": "Gabigol",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/santos/neymar-decide-santos-bate-vitoria-e-pode-terminar-rodada-no-g7/"
     ],
-    "base": [
-     28,
-     36
-    ]
+    "atualizado": "2026-11-29T18:11:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 25,
+      "extra": null,
+      "texto": "25"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Willian Arão"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900014,
+      "name": "Vitória"
+     },
+     "player": {
+      "name": "Baralhas"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Neymar"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Neymar"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 90,
+      "extra": null,
+      "texto": "90+3"
+     },
+     "team": {
+      "id": 900014,
+      "name": "Vitória"
+     },
+     "player": {
+      "name": "Renê"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -27493,7 +27623,7 @@
     "fora": 31,
     "placar": "1x1",
     "gols_esperados": [
-     1.45,
+     1.44,
      1.2
     ],
     "base": [
@@ -27767,7 +27897,7 @@
     "fora": 34,
     "placar": "1x1",
     "gols_esperados": [
-     1.59,
+     1.58,
      1.42
     ],
     "base": [
@@ -28028,7 +28158,7 @@
     "fora": 3,
     "placar": "3x0",
     "gols_esperados": [
-     3.54,
+     3.53,
      0.59
     ],
     "base": [
@@ -28156,12 +28286,12 @@
     "fora": 22,
     "placar": "1x1",
     "gols_esperados": [
-     1.81,
-     1.07
+     1.86,
+     1.09
     ],
     "base": [
      27,
-     28
+     29
     ]
    },
    "events": []
@@ -28258,15 +28388,15 @@
    "escalacoes": {},
    "previsao": {
     "casa": 55,
-    "empate": 23,
-    "fora": 23,
+    "empate": 22,
+    "fora": 22,
     "placar": "1x1",
     "gols_esperados": [
-     1.86,
-     1.12
+     1.91,
+     1.14
     ],
     "base": [
-     36,
+     37,
      42
     ]
    },
@@ -28394,7 +28524,7 @@
     "fora": 10,
     "placar": "2x0",
     "gols_esperados": [
-     2.26,
+     2.25,
      0.68
     ],
     "base": [
@@ -28492,7 +28622,7 @@
     "fora": 27,
     "placar": "1x1",
     "gols_esperados": [
-     1.55,
+     1.54,
      1.11
     ],
     "base": [
@@ -28883,7 +29013,7 @@
     "fora": 22,
     "placar": "1x0",
     "gols_esperados": [
-     1.64,
+     1.63,
      0.94
     ],
     "base": [
@@ -29150,7 +29280,7 @@
     "fora": 33,
     "placar": "1x1",
     "gols_esperados": [
-     1.58,
+     1.57,
      1.37
     ],
     "base": [
@@ -48737,7 +48867,7 @@
     "fora": 48,
     "placar": "1x1",
     "gols_esperados": [
-     1.03,
+     1.02,
      1.5
     ],
     "base": [
@@ -58051,6 +58181,20 @@
      ],
      [
       7,
+      900008,
+      "Santos",
+      53,
+      37,
+      14,
+      11,
+      12,
+      1,
+      "",
+      54,
+      53
+     ],
+     [
+      8,
       900006,
       "Atlético-MG",
       52,
@@ -58064,7 +58208,7 @@
       41
      ],
      [
-      8,
+      9,
       900010,
       "Red Bull Bragantino",
       50,
@@ -58076,20 +58220,6 @@
       "",
       46,
       41
-     ],
-     [
-      9,
-      900008,
-      "Santos",
-      50,
-      36,
-      13,
-      11,
-      12,
-      0,
-      "",
-      51,
-      51
      ],
      [
       10,
@@ -58138,14 +58268,14 @@
       900014,
       "Vitória",
       44,
-      36,
+      37,
       12,
       8,
-      16,
-      -12,
+      17,
+      -13,
       "",
-      42,
-      54
+      44,
+      57
      ],
      [
       14,
@@ -58580,6 +58710,12 @@
     "gols": 7
    },
    {
+    "jogador": "Renê",
+    "time": "Vitória",
+    "time_id": 900014,
+    "gols": 7
+   },
+   {
     "jogador": "Viveros",
     "time": "Athletico-PR",
     "time_id": 900004,
@@ -58604,9 +58740,9 @@
     "gols": 6
    },
    {
-    "jogador": "Renê",
-    "time": "Vitória",
-    "time_id": 900014,
+    "jogador": "Neymar",
+    "time": "Santos",
+    "time_id": 900008,
     "gols": 6
    },
    {
@@ -58685,12 +58821,6 @@
     "jogador": "Matheus Bidu",
     "time": "Corinthians",
     "time_id": 900018,
-    "gols": 4
-   },
-   {
-    "jogador": "Neymar",
-    "time": "Santos",
-    "time_id": 900008,
     "gols": 4
    },
    {
@@ -58859,6 +58989,12 @@
     "jogador": "Arroyo",
     "time": "Cruzeiro",
     "time_id": 900003,
+    "gols": 2
+   },
+   {
+    "jogador": "Baralhas",
+    "time": "Vitória",
+    "time_id": 900014,
     "gols": 2
    },
    {
@@ -59171,12 +59307,6 @@
     "jogador": "Balbuena",
     "time": "Grêmio",
     "time_id": 900017,
-    "gols": 1
-   },
-   {
-    "jogador": "Baralhas",
-    "time": "Vitória",
-    "time_id": 900014,
     "gols": 1
    },
    {
@@ -59909,6 +60039,12 @@
     "jogador": "Wesley",
     "time": "Cruzeiro",
     "time_id": 900003,
+    "gols": 1
+   },
+   {
+    "jogador": "Willian Arão",
+    "time": "Santos",
+    "time_id": 900008,
     "gols": 1
    },
    {
