@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T00:04:00-03:00",
+ "gerado": "2026-11-29T01:53:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -46508,6 +46508,62 @@
    ]
   },
   {
+   "liga": "copa_do_brasil",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
+   ],
+   "fixture": {
+    "id": 91000602,
+    "timestamp": 1796583600,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Mané Garrincha",
+     "city": "Brasília"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Final"
+   },
+   "teams": {
+    "home": {
+     "id": 900017,
+     "name": "Grêmio"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": {
+    "casa": 28,
+    "empate": 27,
+    "fora": 46,
+    "placar": "1x1",
+    "gols_esperados": [
+     1.04,
+     1.42
+    ],
+    "base": [
+     31,
+     31
+    ]
+   },
+   "events": []
+  },
+  {
    "liga": "libertadores",
    "temporada": 2026,
    "obs": "",
@@ -60588,33 +60644,33 @@
     },
     {
      "nome": "Final",
-     "prevista": true,
-     "info": {
-      "fase": "Final",
-      "jogo_unico": true,
-      "data": "2026-12-06",
-      "estadio": "Mané Garrincha",
-      "cidade": "Brasília",
-      "obs": "Horário a definir pela CBF.",
-      "fontes": [
-       "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-cbf-define-datas-das-semifinais-de-2026/",
-       "https://revistaoeste.com/esporte/final-copa-do-brasil-2026-data-local-ingressos/"
-      ]
-     },
      "confrontos": [
       {
        "times": [
-        900002,
-        900017
+        900017,
+        900002
        ],
        "nomes": [
-        "Palmeiras",
-        "Grêmio"
+        "Grêmio",
+        "Palmeiras"
        ],
        "agregado": null,
        "penaltis": null,
        "vencedor": null,
-       "jogos": []
+       "jogos": [
+        {
+         "id": 91000602,
+         "data": "2026-12-06T16:00",
+         "casa": 900017,
+         "fora": 900002,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Mané Garrincha",
+         "cidade": "Brasília"
+        }
+       ]
       }
      ]
     }
