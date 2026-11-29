@@ -152,3 +152,6 @@ Jogo transmitido pela FPF (canal Paulistão no YouTube): coloque o link do víde
 Ache o link com `python3 ferramentas/youtube_fpf.py achar "Clube A" "Clube B"` (canal @paulistao, ao vivo/programados); confira o título pelo
 oEmbed (https://www.youtube.com/oembed?url=<link>&format=json) antes de publicar. Os outros canais vão só pelo nome, sem link.
 
+
+## Banco de fotos de atletas (29/11/2026, pedido do Thiago)
+Antes de usar foto de uma pessoa, procure em `dados/banco_fotos.json`. Toda foto conferida de atleta, técnico ou dirigente (mostra a pessoa certa, com crédito) entra lá. Nunca use foto de outra pessoa: sem foto da pessoa certa, use foto_pendente.
