@@ -1,12 +1,13 @@
 {
- "_leia": "Cobertura especial da home (tema 1.13.5). Entre 'de' e 'ate' abre a home com 6 notícias alternando clube e rival (2 grandes + 4) e o jogo da fase em andamento da 'liga'. O resto do clube segue no bloco normal. Para desligar: 'ate' no passado.",
+ "_leia": "Cobertura especial da home (tema 1.13.5). Entre 'de' e 'ate' abre a home com 6 notícias alternando clube e rival (2 grandes + 4) e o jogo da fase em andamento da 'liga'. O resto do clube segue no bloco normal. Para desligar: 'ate' no passado. 29/11: layout igual ao da Série A (1 grande + 2 + 5), 'rival_max' = quantas do rival no máximo (vão no fim).",
  "de": "2026-11-28T00:00:00-03:00",
- "ate": "2026-11-29T06:00:00-03:00",
+ "ate": "2026-11-29T12:00:00-03:00",
  "titulo": "Final da Libertadores · Palmeiras x Estudiantes",
  "sub": "Cobertura especial do TSP",
  "clube": "palmeiras",
  "rival": "Estudiantes",
  "rival_slug": "estudiantes",
  "liga": "libertadores",
- "n": 6
+ "n": 8,
+ "rival_max": 2
 }
