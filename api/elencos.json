@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T13:29:00-03:00",
+ "gerado": "2026-11-29T06:57:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -2194,7 +2194,7 @@
      "posicao": "Lateral",
      "numeros": {
       "jogos": 3,
-      "gols": 0,
+      "gols": 1,
       "minutos": 202,
       "minutos_estimados": true,
       "clube": "Novorizontino",
@@ -2337,7 +2337,7 @@
      "posicao": "Meia",
      "numeros": {
       "jogos": 3,
-      "gols": 1,
+      "gols": 2,
       "minutos": 204,
       "minutos_estimados": false,
       "clube": "Novorizontino",
@@ -2390,7 +2390,7 @@
      "posicao": "Meia",
      "numeros": {
       "jogos": 4,
-      "gols": 0,
+      "gols": 2,
       "minutos": 226,
       "minutos_estimados": true,
       "clube": "Novorizontino",
@@ -2473,7 +2473,7 @@
      "posicao": "Atacante",
      "numeros": {
       "jogos": 6,
-      "gols": 2,
+      "gols": 3,
       "minutos": 474,
       "minutos_estimados": false,
       "clube": "Novorizontino",
@@ -2882,7 +2882,7 @@
      "numero": 19,
      "numeros": {
       "jogos": 8,
-      "gols": 3,
+      "gols": 4,
       "minutos": 322,
       "minutos_estimados": true,
       "clube": "Palmeiras",
@@ -6467,7 +6467,7 @@
      "numeros": {},
      "selos": [],
      "nascimento": "",
-     "de": "",
+     "de": "Caxias",
      "ficha": {},
      "comissao": false
     },
@@ -6517,7 +6517,7 @@
      "numeros": {},
      "selos": [],
      "nascimento": "",
-     "de": "",
+     "de": "Chapecoense",
      "ficha": {},
      "comissao": false
     },
@@ -6561,7 +6561,7 @@
      "numeros": {},
      "selos": [],
      "nascimento": "",
-     "de": "",
+     "de": "Csíkszereda (Romênia)",
      "ficha": {},
      "comissao": false
     },
@@ -6579,7 +6579,7 @@
      "numeros": {},
      "selos": [],
      "nascimento": "",
-     "de": "",
+     "de": "ABECAT Ouvidorense",
      "ficha": {},
      "comissao": false
     },
@@ -6786,7 +6786,7 @@
     },
     {
      "nome": "Marcelo",
-     "de": "",
+     "de": "Caxias",
      "tipo": "Contratação",
      "data": "2026-11-03"
     },
@@ -6798,19 +6798,19 @@
     },
     {
      "nome": "Gustavo Talles",
-     "de": "",
+     "de": "Chapecoense",
      "tipo": "Contratação",
      "data": "2026-11-03"
     },
     {
      "nome": "Gustavo Cabral",
-     "de": "",
+     "de": "Csíkszereda (Romênia)",
      "tipo": "Contratação",
      "data": "2026-11-03"
     },
     {
      "nome": "Douglas Carvalho",
-     "de": "",
+     "de": "ABECAT Ouvidorense",
      "tipo": "Contratação",
      "data": "2026-11-03"
     },
@@ -15213,6 +15213,63 @@
     {
      "nome": "Lucas Macorin",
      "de": "Palmeiras",
+     "tipo": "Contratação",
+     "data": "2026-11-26"
+    }
+   ],
+   "sairam": []
+  },
+  "linense": {
+   "atualizado": "2026-11-26",
+   "fonte": "",
+   "em_montagem": true,
+   "jogadores": [
+    {
+     "nome": "Balardin",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "clubes": [
+       "XV de Piracicaba",
+       "Goiatuba-GO"
+      ],
+      "obs": "só os clubes; números não informados pela fonte",
+      "fonte": "https://www.futebolinterior.com.br/linense-anuncia-zagueiro-balardin-xv/",
+      "escudos": {}
+     },
+     "selos": [
+      {
+       "texto": "Acesso à Série C 2026 com o Goiatuba-GO",
+       "fonte": "https://www.futebolinterior.com.br/linense-anuncia-zagueiro-balardin-xv/"
+      }
+     ],
+     "nascimento": "",
+     "de": "Goiatuba-GO",
+     "ficha": {
+      "natural": "São Paulo (SP)",
+      "nascimento": "1995-03-03",
+      "idade": 31,
+      "idade_em": "2026-11-26",
+      "clubes_anteriores": [
+       "Velo Clube",
+       "Inter de Limeira",
+       "Portuguesa Santista",
+       "Aparecidense",
+       "Athletic-MG",
+       "Noroeste",
+       "Botafogo-PB",
+       "XV de Piracicaba",
+       "Goiatuba-GO"
+      ]
+     },
+     "comissao": false
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Balardin",
+     "de": "Goiatuba-GO",
      "tipo": "Contratação",
      "data": "2026-11-26"
     }
