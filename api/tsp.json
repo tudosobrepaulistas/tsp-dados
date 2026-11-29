@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T20:34:00-03:00",
+ "gerado": "2026-11-29T20:36:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -123,12 +123,12 @@
      "id": 900010,
      "nome": "Red Bull Bragantino",
      "pts": 50,
-     "j": 36,
+     "j": 37,
      "v": 14,
      "e": 8,
-     "d": 14,
+     "d": 15,
      "gp": 46,
-     "gc": 41
+     "gc": 42
     },
     {
      "id": 900009,
@@ -208,6 +208,17 @@
      "gc": 43
     },
     {
+     "id": 900016,
+     "nome": "Internacional",
+     "pts": 41,
+     "j": 37,
+     "v": 10,
+     "e": 11,
+     "d": 16,
+     "gp": 42,
+     "gc": 49
+    },
+    {
      "id": 900017,
      "nome": "Grêmio",
      "pts": 41,
@@ -217,17 +228,6 @@
      "d": 15,
      "gp": 40,
      "gc": 47
-    },
-    {
-     "id": 900016,
-     "nome": "Internacional",
-     "pts": 38,
-     "j": 36,
-     "v": 9,
-     "e": 11,
-     "d": 16,
-     "gp": 41,
-     "gc": 49
     },
     {
      "id": 900019,
@@ -259,14 +259,6 @@
      "data": "2026-11-29T18:30",
      "casa": 900018,
      "fora": 900017,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000434,
-     "rodada": "37",
-     "data": "2026-11-29T18:30",
-     "casa": 900016,
-     "fora": 900010,
      "a_confirmar": false
     },
     {
@@ -1935,6 +1927,12 @@
      900015,
      900004,
      3,
+     0
+    ],
+    [
+     900016,
+     900010,
+     1,
      0
     ]
    ]
@@ -27690,7 +27688,8 @@
    "fontes": [
     "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
     "https://www.terra.com.br/esportes/futebol/mirassol-vence-o-athletico-pr-e-respira-na-luta-contra-o-rebaixamento,969fa3a21a0d693f59bf49db3aa542cfv3yzlpry.html",
-    "https://placar.com.br/brasileirao/mirassol-domina-o-athletico-pr-e-vence-pelo-brasileirao/"
+    "https://placar.com.br/brasileirao/mirassol-domina-o-athletico-pr-e-vence-pelo-brasileirao/",
+    "https://www.gazetaesportiva.com/times/mirassol/mirassol-vence-o-athletico-pr-e-fica-a-um-empate-da-permanencia-na-serie-a/"
    ],
    "fixture": {
     "id": 91000433,
@@ -27808,25 +27807,25 @@
    "events": [
     {
      "time": {
-      "elapsed": 15,
+      "elapsed": 0,
       "extra": null,
-      "texto": "15"
+      "texto": ""
      },
      "team": {
       "id": 900015,
       "name": "Mirassol"
      },
      "player": {
-      "name": "Carlos Eduardo"
+      "name": "Eduardo"
      },
      "type": "Goal",
      "detail": "Normal Goal"
     },
     {
      "time": {
-      "elapsed": 23,
+      "elapsed": 0,
       "extra": null,
-      "texto": "23"
+      "texto": ""
      },
      "team": {
       "id": 900015,
@@ -27840,9 +27839,9 @@
     },
     {
      "time": {
-      "elapsed": 63,
+      "elapsed": 0,
       "extra": null,
-      "texto": "63"
+      "texto": ""
      },
      "team": {
       "id": 900015,
@@ -27861,14 +27860,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/internacional/inter-vence-bragantino-e-mantem-esperanca-de-evitar-queda-no-brasileiro/",
+    "https://jovempan.com.br/esportes/futebol/internacional-vence-o-red-bull-bragantino-com-gol-de-matheus-bahia-29-11-2026/"
    ],
    "fixture": {
     "id": 91000434,
     "timestamp": 1795987800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Beira-Rio",
@@ -27890,8 +27891,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -27979,21 +27980,25 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 41,
-    "empate": 24,
-    "fora": 34,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.58,
-     1.42
-    ],
-    "base": [
-     40,
-     26
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 9,
+      "extra": null,
+      "texto": "9"
+     },
+     "team": {
+      "id": 900016,
+      "name": "Internacional"
+     },
+     "player": {
+      "name": "Matheus Bahia"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -28705,16 +28710,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 47,
-    "empate": 25,
-    "fora": 27,
+    "casa": 46,
+    "empate": 26,
+    "fora": 28,
     "placar": "1x1",
     "gols_esperados": [
-     1.54,
+     1.49,
      1.11
     ],
     "base": [
-     26,
+     27,
      31
     ]
    },
@@ -28841,15 +28846,15 @@
    "previsao": {
     "casa": 55,
     "empate": 23,
-    "fora": 22,
+    "fora": 23,
     "placar": "1x1",
     "gols_esperados": [
-     1.87,
-     1.1
+     1.83,
+     1.09
     ],
     "base": [
      43,
-     40
+     41
     ]
    },
    "events": []
@@ -48955,8 +48960,8 @@
     "fora": 48,
     "placar": "1x1",
     "gols_esperados": [
-     1.02,
-     1.49
+     1.03,
+     1.5
     ],
     "base": [
      32,
@@ -58300,14 +58305,14 @@
       900010,
       "Red Bull Bragantino",
       50,
-      36,
+      37,
       14,
       8,
-      14,
-      5,
+      15,
+      4,
       "",
       46,
-      41
+      42
      ],
      [
       10,
@@ -58409,6 +58414,20 @@
      ],
      [
       17,
+      900016,
+      "Internacional",
+      41,
+      37,
+      10,
+      11,
+      16,
+      -7,
+      "",
+      42,
+      49
+     ],
+     [
+      18,
       900017,
       "Grêmio",
       41,
@@ -58420,20 +58439,6 @@
       "",
       40,
       47
-     ],
-     [
-      18,
-      900016,
-      "Internacional",
-      38,
-      36,
-      9,
-      11,
-      16,
-      -8,
-      "",
-      41,
-      49
      ],
      [
       19,
@@ -59146,6 +59151,12 @@
     "gols": 2
    },
    {
+    "jogador": "Eduardo",
+    "time": "Mirassol",
+    "time_id": 900015,
+    "gols": 2
+   },
+   {
     "jogador": "Eduardo Sasha",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
@@ -59239,6 +59250,12 @@
     "jogador": "Marino Hinestroza",
     "time": "Vasco",
     "time_id": 900013,
+    "gols": 2
+   },
+   {
+    "jogador": "Matheus Bahia",
+    "time": "Internacional",
+    "time_id": 900016,
     "gols": 2
    },
    {
@@ -59452,12 +59469,6 @@
     "gols": 1
    },
    {
-    "jogador": "Carlos Eduardo",
-    "time": "Mirassol",
-    "time_id": 900015,
-    "gols": 1
-   },
-   {
     "jogador": "Castillo",
     "time": "Fluminense",
     "time_id": 900005,
@@ -59545,12 +59556,6 @@
     "jogador": "Edenílson",
     "time": "Botafogo",
     "time_id": 900011,
-    "gols": 1
-   },
-   {
-    "jogador": "Eduardo",
-    "time": "Mirassol",
-    "time_id": 900015,
     "gols": 1
    },
    {
@@ -59887,12 +59892,6 @@
     "jogador": "Marlon",
     "time": "Grêmio",
     "time_id": 900017,
-    "gols": 1
-   },
-   {
-    "jogador": "Matheus Bahia",
-    "time": "Internacional",
-    "time_id": 900016,
     "gols": 1
    },
    {
