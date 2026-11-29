@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T18:11:00-03:00",
+ "gerado": "2026-11-29T18:15:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -34,13 +34,13 @@
     {
      "id": 900001,
      "nome": "Flamengo",
-     "pts": 80,
-     "j": 36,
+     "pts": 81,
+     "j": 37,
      "v": 24,
-     "e": 8,
+     "e": 9,
      "d": 4,
-     "gp": 74,
-     "gc": 31
+     "gp": 76,
+     "gc": 33
     },
     {
      "id": 900002,
@@ -155,13 +155,13 @@
     {
      "id": 900012,
      "nome": "Coritiba",
-     "pts": 45,
-     "j": 36,
+     "pts": 46,
+     "j": 37,
      "v": 12,
-     "e": 9,
+     "e": 10,
      "d": 15,
-     "gp": 41,
-     "gc": 52
+     "gp": 43,
+     "gc": 54
     },
     {
      "id": 900014,
@@ -253,14 +253,6 @@
     }
    ],
    "jogos": [
-    {
-     "id": 91000430,
-     "rodada": "37",
-     "data": "2026-11-29T16:00",
-     "casa": 900012,
-     "fora": 900001,
-     "a_confirmar": false
-    },
     {
      "id": 91000432,
      "rodada": "37",
@@ -1933,6 +1925,12 @@
      900011,
      900007,
      1,
+     2
+    ],
+    [
+     900012,
+     900001,
+     2,
      2
     ],
     [
@@ -27040,14 +27038,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/",
+    "https://placar.com.br/brasileirao/coritiba-e-campeao-flamengo-empatam-em-jogo-de-quatro-gols-pelo-brasileirao/"
    ],
    "fixture": {
     "id": 91000430,
     "timestamp": 1795978800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Couto Pereira",
@@ -27069,8 +27069,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -27176,21 +27176,73 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 17,
-    "empate": 22,
-    "fora": 61,
-    "placar": "0x1",
-    "gols_esperados": [
-     0.85,
-     1.85
-    ],
-    "base": [
-     34,
-     29
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900012,
+      "name": "Coritiba"
+     },
+     "player": {
+      "name": "Josué"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900001,
+      "name": "Flamengo"
+     },
+     "player": {
+      "name": "Pedro"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900001,
+      "name": "Flamengo"
+     },
+     "player": {
+      "name": "Samuel Lino"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900012,
+      "name": "Coritiba"
+     },
+     "player": {
+      "name": "Tinga"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -27758,7 +27810,7 @@
     "fora": 33,
     "placar": "1x1",
     "gols_esperados": [
-     1.43,
+     1.42,
      1.24
     ],
     "base": [
@@ -28154,15 +28206,15 @@
    "escalacoes": {},
    "previsao": {
     "casa": 89,
-    "empate": 7,
+    "empate": 8,
     "fora": 3,
     "placar": "3x0",
     "gols_esperados": [
-     3.53,
-     0.59
+     3.52,
+     0.62
     ],
     "base": [
-     29,
+     30,
      28
     ]
    },
@@ -28524,12 +28576,12 @@
     "fora": 10,
     "placar": "2x0",
     "gols_esperados": [
-     2.25,
-     0.68
+     2.28,
+     0.69
     ],
     "base": [
      32,
-     34
+     35
     ]
    },
    "events": []
@@ -58099,15 +58151,15 @@
       1,
       900001,
       "Flamengo",
-      80,
-      36,
+      81,
+      37,
       24,
-      8,
+      9,
       4,
       43,
       "",
-      74,
-      31
+      76,
+      33
      ],
      [
       2,
@@ -58253,15 +58305,15 @@
       12,
       900012,
       "Coritiba",
-      45,
-      36,
+      46,
+      37,
       12,
-      9,
+      10,
       15,
       -11,
       "",
-      41,
-      52
+      43,
+      54
      ],
      [
       13,
@@ -58671,12 +58723,18 @@
     "jogador": "Samuel Lino",
     "time": "Flamengo",
     "time_id": 900001,
-    "gols": 12
+    "gols": 13
    },
    {
     "jogador": "Jajá",
     "time": "Remo",
     "time_id": 900019,
+    "gols": 9
+   },
+   {
+    "jogador": "Pedro",
+    "time": "Flamengo",
+    "time_id": 900001,
     "gols": 9
    },
    {
@@ -58689,12 +58747,6 @@
     "jogador": "Matheus Pereira",
     "time": "Cruzeiro",
     "time_id": 900003,
-    "gols": 8
-   },
-   {
-    "jogador": "Pedro",
-    "time": "Flamengo",
-    "time_id": 900001,
     "gols": 8
    },
    {
@@ -59238,6 +59290,12 @@
     "gols": 2
    },
    {
+    "jogador": "Tinga",
+    "time": "Coritiba",
+    "time_id": 900012,
+    "gols": 2
+   },
+   {
     "jogador": "Wanderson",
     "time": "Cruzeiro",
     "time_id": 900003,
@@ -59640,6 +59698,12 @@
     "gols": 1
    },
    {
+    "jogador": "Josué",
+    "time": "Coritiba",
+    "time_id": 900012,
+    "gols": 1
+   },
+   {
     "jogador": "João Pedro",
     "time": "Remo",
     "time_id": 900019,
@@ -59985,12 +60049,6 @@
     "jogador": "Thiago Mendes",
     "time": "Vasco",
     "time_id": 900013,
-    "gols": 1
-   },
-   {
-    "jogador": "Tinga",
-    "time": "Coritiba",
-    "time_id": 900012,
     "gols": 1
    },
    {

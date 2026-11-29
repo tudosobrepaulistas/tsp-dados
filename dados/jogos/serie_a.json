@@ -19308,22 +19308,49 @@
    "data": "2026-11-29T16:00:00-03:00",
    "casa": "coritiba",
    "fora": "flamengo",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "37",
    "fase": "",
    "grupo": "",
    "estadio": "Couto Pereira",
    "cidade": "Curitiba",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 2,
+   "gols_fora": 2,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Josué",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Pedro",
+     "minuto": "",
+     "tipo": "penalti"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Samuel Lino",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Tinga",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/",
+    "https://placar.com.br/brasileirao/coritiba-e-campeao-flamengo-empatam-em-jogo-de-quatro-gols-pelo-brasileirao/"
    ],
-   "atualizado": "2026-11-21T01:59:00-03:00",
+   "atualizado": "2026-11-29T18:15:00-03:00",
    "prejogo": {
     "confronto": {
      "times": [
