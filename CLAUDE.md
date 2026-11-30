@@ -74,3 +74,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Achar o link: `python3 ferramentas/youtube_fpf.py achar "Clube A" "Clube B"` (lê a página de transmissões do
     canal @paulistao; jogo já disputado = vídeo "JOGO COMPLETO").
 
+19. **Feminino (29/11/2026, regra do Thiago):** todo jogo de time feminino paulista tem resultado na base, painel e pós-jogo no mesmo
+    dia, e o feminino profissional tem no mínimo 8 matérias por dia. **Base feminina (Copinha F, Sub-20 F) é base:** vai para
+    "Categorias de base", nunca para o bloco do feminino profissional (`diretrizes/cotas.md`).
+20. **Foto de história de clube (29/11/2026):** escudo, mascote, estádio, sede, taça ou torcida; nunca um jogador qualquer (`diretrizes/maquina.md`).
+21. **Paulistão A3 e A4 (29/11/2026):** no mínimo 8 notícias por bloco por dia (pode agendar), com veículos locais. Catálogo de fontes: `diretrizes/fontes-a3-a4.md`.

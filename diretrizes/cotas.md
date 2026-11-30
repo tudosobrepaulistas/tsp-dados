@@ -47,10 +47,15 @@ Se a redação não fez, a Máquina faz. A Máquina nunca passa da conta: só co
 
 ## Regras de 22/11/2026 (Thiago)
 - **Paulistão A1 (10 clubes de férias): no mínimo 2 matérias de cada clube por dia.**
-- **Futebol feminino: no mínimo 8 matérias por dia.** Dia de jogo: pós-jogo e tabela do painel (`dados/painel_feminino.json`) atualizados no mesmo dia.
+- **Futebol feminino: no mínimo 8 matérias por dia (profissional).** REGRA FIXA (29/11/2026): todo jogo de time feminino paulista
+  tem resultado na base (`tsp.py jogo-passado`), painel (`dados/painel_feminino.json`) e pós-jogo no MESMO dia, até 2h depois do fim.
+  Se só uma fonte aceita confirmar o placar, nova conferência a cada 30 min (ge, Gazeta, Lance!, Terra, UOL, FPF, site/redes do clube,
+  Futebol Interior); depois de 3 tentativas, avise no resumo. Nunca deixar o jogo sem resultado de um dia para o outro sem aviso.
 
 ## Regras de 24/11/2026 (Thiago)
-- **Base feminina não é mais coberta.** O bloco "Futebol feminino de base" saiu da home (tema 1.8.8) e o `adicionar` recusa matéria de base do feminino. A cota de base (4 por dia) é só do masculino.
+- **Base feminina é BASE, nunca feminino profissional (29/11/2026, regra do Thiago).** Copinha Feminina, Sub-20, Sub-17... do feminino
+  vão para o bloco "Categorias de base" (tema 1.15.7): o título leva "Copinha Feminina" ou "Sub-20" (o `adicionar` recusa sem isso) e a
+  matéria conta na cota da base. Nunca entra no bloco "Futebol Feminino", que é só do time profissional.
 - **Clubes sem divisão: 6 textos atemporais por dia** pelas buscas mais feitas de cada clube (`dados/pautas_evergreen.json`, comando `maquina.py evergreen`). Ver `diretrizes/evergreen.md`.
 
 ## Regras de 24/11/2026, à tarde (Thiago: "a máquina não entrou em ação")

@@ -516,6 +516,12 @@ def adicionar_versao(it):
         erros.append("o nome do clube da versão precisa estar no título")
     if not any(f"tudosobrepaulista.com.br" in str(f.get("url", "")) for f in it.get("fontes", [])):
         erros.append("a 1ª fonte é a matéria original do redator (link do TSP)")
+    # 29/11/2026 (Thiago): matéria sobre a história do CLUBE (fundação, títulos, campanhas, como nasceu) leva escudo,
+    # mascote, estádio, sede, taça ou torcida na foto. Nunca o retrato de um jogador qualquer.
+    if it.get("tipo") == "historia" and foto and re.search(r"hist[óo]ria|funda[çc][ãa]o|t[íi]tulos|campanhas|como nasceu|quem criou", it.get("titulo", ""), re.I) \
+            and not re.search(r"escudo|mascote|est[áa]dio|arquibancada|sede|ta[çc]a|trof[ée]u|torcida|bandeira|time posado|elenco campe[ãa]o", foto.get("mostra", ""), re.I):
+        erros.append("história de clube: a foto tem que ser o escudo, o mascote, o estádio, a sede, a taça ou a torcida (diga isso em foto.mostra), "
+                     "nunca um jogador qualquer (regra do Thiago, 29/11/2026). Escudo: página do clube na Wikipédia/Commons ou site oficial")
     if PROIBIDO.search(json.dumps(it, ensure_ascii=False)):
         erros.append("conteúdo de aposta não pode")
     h = historico()["itens"]
@@ -657,8 +663,13 @@ def cmd_adicionar(a):
             erros.append("falta a revisão do Chefe de Redação: campo 'revisao' com veredito 'aprovado' e pelo menos 3 fatos conferidos (diretrizes/chefe-de-redacao.md)")
     texto_todo = " ".join([it.get("titulo", ""), it.get("subtitulo", ""), " ".join(str(x) for x in (it.get("resumo") or []))] + [str(list(b.values())[0]) if isinstance(b, dict) and b else "" for b in corpo])
     # 24/11/2026 (Thiago): base feminina não é mais coberta (o bloco saiu da home)
-    if BASE_RE.search(it.get("titulo", "")) and (re.search(r"feminin", texto_todo, re.I) or str(it.get("clube", "")).endswith("-feminino")):
-        erros.append("base feminina (Sub-20, Sub-17... do feminino) não é mais coberta pelo TSP (pedido do Thiago, 24/11/2026)")
+    # 29/11/2026 (Thiago): base feminina NUNCA se mistura com o feminino profissional. Copinha Feminina, Sub-20, Sub-17...
+    # do feminino vão para "Categorias de base": título com "Copinha Feminina" ou "Sub-XX", e conta na cota da base.
+    if re.search(r"copinha feminina|\bsub[- ]?(11|13|14|15|17|20)\b|categorias? de base", texto_todo, re.I) and (
+            re.search(r"feminin|bragantinas|sereias|brabas|meninas", texto_todo, re.I) or str(it.get("clube", "")).endswith("-feminino")) \
+            and not re.search(r"copinha feminina|\bsub[- ]?\d{2}\b", it.get("titulo", ""), re.I):
+        erros.append("base feminina (Copinha Feminina, Sub-20, Sub-17...): ponha 'Copinha Feminina' ou 'Sub-20' no TÍTULO para a matéria ir para "
+                     "Categorias de base e nunca para o bloco do feminino profissional (regra do Thiago, 29/11/2026)")
     if re.search(r"\bbezinha\b", texto_todo, re.I):
         erros.append("não use o apelido 'Bezinha': escreva 'Segunda Divisão' (5º nível, Sub-23). A Série A4 é outra divisão")
     for num in re.findall(r"\b(\d+) d[oa]s (\d+)\b", it.get("titulo", "")):
@@ -1163,7 +1174,7 @@ def cmd_cotas(a):
     alvo_b = math.ceil(4 * frac)
     nb = max(0, alvo_b - base)
     falta_total += nb
-    print(f"\n## Base masculina: {base}/4 hoje · regra: 4 por dia, categoria no título (Sub-20, Sub-17...). Base FEMININA não entra mais (24/11/2026)" + (f" → FALTAM {nb} AGORA" if nb else " → em dia"))
+    print(f"\n## Base masculina: {base}/4 hoje · regra: 4 por dia, categoria no título (Sub-20, Sub-17...). base feminina (Copinha F, Sub-20 F) entra aqui, nunca no feminino profissional (29/11/2026)" + (f" → FALTAM {nb} AGORA" if nb else " → em dia"))
     print(f"\nTOTAL QUE FALTA AGORA: {falta_total}" + ("  → tudo em dia, pode terminar" if not falta_total else ""))
 
 

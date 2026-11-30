@@ -155,3 +155,10 @@ oEmbed (https://www.youtube.com/oembed?url=<link>&format=json) antes de publicar
 
 ## Banco de fotos de atletas (29/11/2026, pedido do Thiago)
 Antes de usar foto de uma pessoa, procure em `dados/banco_fotos.json`. Toda foto conferida de atleta, técnico ou dirigente (mostra a pessoa certa, com crédito) entra lá. Nunca use foto de outra pessoa: sem foto da pessoa certa, use foto_pendente.
+
+
+## Foto da história de clube (29/11/2026, regra do Thiago)
+Matéria sobre a história do clube (fundação, títulos, campanhas, como nasceu, quem criou) leva como foto o **escudo**, o **mascote**,
+o **estádio**, a sede, a taça ou a torcida. Nunca o retrato de um jogador qualquer. Escudo: página do clube na Wikipédia
+(Wikimedia Commons) ou site oficial. Diga em `foto.mostra` o que aparece ("escudo do Flamengo de Guarulhos"). O `adicionar` recusa
+história de clube sem isso. Matéria sobre um jogador (ex.: "Tchê Tchê saiu do Audax...") continua com a foto do jogador certo.
