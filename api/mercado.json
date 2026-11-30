@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T06:57:00-03:00",
+ "gerado": "2026-11-30T06:59:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -11,6 +11,100 @@
   "promovido": "Subiu da base"
  },
  "itens": [
+  {
+   "id": "2026-11-28-ivan-alvarino-botafogo-sp",
+   "data": "2026-11-28",
+   "jogador": "Iván Alvariño",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Pré-contrato assinado; o contrato com o Novorizontino vai até 31/12/2026. Joga de zagueiro e volante.",
+   "de": {
+    "nome": "Novorizontino",
+    "slug": "novorizontino",
+    "id": 900021,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Botafogo-SP",
+    "slug": "botafogosp",
+    "id": 900032,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://wmais.com.br/wsports/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b-pelo-novorizontino/",
+    "https://jornalopiniao.net/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 29,
+    "clubes": [
+     "Novorizontino"
+    ],
+    "obs": "recorte: jogos pelo Novorizontino citados pela matéria",
+    "fonte": "https://wmais.com.br/wsports/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b-pelo-novorizontino/",
+    "escudos": {}
+   },
+   "selos": [
+    {
+     "texto": "Campeão da Série B 2026",
+     "fonte": "https://jornalopiniao.net/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b/"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 25,
+    "idade_em": "2026-11-28"
+   },
+   "comissao": false,
+   "dono": "botafogosp"
+  },
+  {
+   "id": "2026-11-27-victor-hugo-primavera",
+   "data": "2026-11-27",
+   "jogador": "Victor Hugo",
+   "posicao": "Goleiro",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta ao Primavera para 2027",
+   "de": {
+    "nome": "Anápolis",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Primavera",
+    "slug": "primavera",
+    "id": 900067,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/primavera-anuncia-retorno-de-trio/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "primavera"
+  },
   {
    "id": "2026-11-27-rafael-pavani-inter-de-bebedouro",
    "data": "2026-11-27",
@@ -352,6 +446,55 @@
    },
    "comissao": false,
    "dono": "ituano"
+  },
+  {
+   "id": "2026-11-27-joao-victor-primavera",
+   "data": "2026-11-27",
+   "jogador": "João Victor",
+   "posicao": "Lateral",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Lateral-esquerdo; volta após empréstimo à Inter de Limeira em 2026",
+   "de": {
+    "nome": "Inter de Limeira",
+    "slug": "interdelimeira",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Primavera",
+    "slug": "primavera",
+    "id": 900067,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/primavera-anuncia-retorno-de-trio/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 1,
+    "gols": 0,
+    "minutos": 90,
+    "minutos_estimados": false,
+    "clube": "Primavera",
+    "clubes": [
+     "Primavera"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "primavera"
   },
   {
    "id": "2026-11-27-danilo-medrado-uniao-sao-joao",
@@ -1925,6 +2068,44 @@
    "dono": "votuporanguense"
   },
   {
+   "id": "2026-11-24-paulinho",
+   "data": "2026-11-24",
+   "jogador": "Paulinho",
+   "posicao": "Atacante",
+   "tipo": "saida",
+   "tipo_nome": "Saída",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Saída divulgada pelo clube; destino não informado",
+   "de": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/juventus-adianta-planejamento-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
    "id": "2026-11-24-gabriel-santos-votuporanguense",
    "data": "2026-11-24",
    "jogador": "Gabriel Santos",
@@ -2024,6 +2205,44 @@
    },
    "comissao": false,
    "dono": "xvdepiracicaba"
+  },
+  {
+   "id": "2026-11-24-andrew",
+   "data": "2026-11-24",
+   "jogador": "Andrew",
+   "posicao": "Meia",
+   "tipo": "saida",
+   "tipo_nome": "Saída",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Saída divulgada pelo clube; destino não informado",
+   "de": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/juventus-adianta-planejamento-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
   },
   {
    "id": "2026-11-23-reverson-botafogo-sp",
@@ -3035,6 +3254,44 @@
    },
    "comissao": false,
    "dono": "tanabi"
+  },
+  {
+   "id": "2026-11-23-fabio-zoccolo-ecus",
+   "data": "2026-11-23",
+   "jogador": "Fábio Zoccolo",
+   "posicao": "Auxiliar técnico",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias Sub-15 e Sub-17 do clube para a comissão técnica do profissional",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-comissao-tecnica-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "ecus"
   },
   {
    "id": "2026-11-23-fabio-souza-tanabi",
@@ -6396,6 +6653,44 @@
    },
    "comissao": false,
    "dono": "paulista-jundiai"
+  },
+  {
+   "id": "2026-11-19-rui-sacramento-ec-sao-bernardo",
+   "data": "2026-11-19",
+   "jogador": "Rui Sacramento",
+   "posicao": "Treinador",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para o Paulistão A3 e a Copa Paulista de 2027",
+   "de": {
+    "nome": "EC São Bernardo",
+    "slug": "ec-sao-bernardo",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "EC São Bernardo",
+    "slug": "ec-sao-bernardo",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.dgabc.com.br/Noticia/4369814/ec-sao-bernardo-segue-com-rui-sacramento-para-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "ec-sao-bernardo"
   },
   {
    "id": "2026-11-19-reginaldo-votuporanguense",

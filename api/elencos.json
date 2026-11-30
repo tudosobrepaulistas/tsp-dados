@@ -1,9 +1,9 @@
 {
- "gerado": "2026-11-29T06:57:00-03:00",
+ "gerado": "2026-11-30T06:59:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
-   "atualizado": "2026-11-23",
+   "atualizado": "2026-11-28",
    "fonte": "https://botafogofutebolsa.com.br/elenco-2023/",
    "jogadores": [
     {
@@ -500,6 +500,34 @@
      "comissao": false
     },
     {
+     "nome": "Iván Alvariño",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 29,
+      "clubes": [
+       "Novorizontino"
+      ],
+      "obs": "recorte: jogos pelo Novorizontino citados pela matéria",
+      "fonte": "https://wmais.com.br/wsports/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b-pelo-novorizontino/",
+      "escudos": {}
+     },
+     "selos": [
+      {
+       "texto": "Campeão da Série B 2026",
+       "fonte": "https://jornalopiniao.net/botafogo-sp-assina-pre-contrato-com-ivan-alvarino-campeao-da-serie-b/"
+      }
+     ],
+     "nascimento": "",
+     "de": "Novorizontino",
+     "ficha": {
+      "idade": 25,
+      "idade_em": "2026-11-28"
+     },
+     "comissao": false
+    },
+    {
      "nome": "Cláudio Tencati",
      "posicao": "Treinador",
      "foto": null,
@@ -528,6 +556,12 @@
      "de": "CRB",
      "tipo": "Contratação",
      "data": "2026-11-23"
+    },
+    {
+     "nome": "Iván Alvariño",
+     "de": "Novorizontino",
+     "tipo": "Contratação",
+     "data": "2026-11-28"
     }
    ],
    "sairam": [
@@ -600,9 +634,9 @@
      "posicao": "Goleiro",
      "numero": 18,
      "numeros": {
-      "jogos": 7,
+      "jogos": 8,
       "gols": 0,
-      "minutos": 630,
+      "minutos": 720,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -663,9 +697,9 @@
      "posicao": "Zagueiro",
      "numero": 4,
      "numeros": {
-      "jogos": 9,
+      "jogos": 10,
       "gols": 0,
-      "minutos": 742,
+      "minutos": 832,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -695,9 +729,9 @@
      "posicao": "Zagueiro",
      "numero": 16,
      "numeros": {
-      "jogos": 9,
+      "jogos": 10,
       "gols": 2,
-      "minutos": 810,
+      "minutos": 900,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -741,16 +775,27 @@
     {
      "nome": "Vanderlan",
      "posicao": "Lateral",
-     "numero": 12
+     "numero": 12,
+     "numeros": {
+      "jogos": 1,
+      "gols": 0,
+      "minutos": 44,
+      "minutos_estimados": false,
+      "clube": "Red Bull Bragantino",
+      "clubes": [
+       "Red Bull Bragantino"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
     },
     {
      "nome": "Juninho Capixaba",
      "posicao": "Lateral",
      "numero": 29,
      "numeros": {
-      "jogos": 12,
+      "jogos": 13,
       "gols": 2,
-      "minutos": 1080,
+      "minutos": 1126,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -769,9 +814,9 @@
      "posicao": "Volante",
      "numero": 5,
      "numeros": {
-      "jogos": 6,
+      "jogos": 7,
       "gols": 0,
-      "minutos": 452,
+      "minutos": 519,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -801,9 +846,9 @@
      "posicao": "Meia",
      "numero": 7,
      "numeros": {
-      "jogos": 8,
+      "jogos": 9,
       "gols": 0,
-      "minutos": 529,
+      "minutos": 619,
       "minutos_estimados": true,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -833,9 +878,9 @@
      "posicao": "Meia",
      "numero": 20,
      "numeros": {
-      "jogos": 1,
+      "jogos": 2,
       "gols": 0,
-      "minutos": 90,
+      "minutos": 113,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -849,9 +894,9 @@
      "posicao": "Meia",
      "numero": 22,
      "numeros": {
-      "jogos": 1,
+      "jogos": 2,
       "gols": 1,
-      "minutos": 68,
+      "minutos": 114,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -897,9 +942,9 @@
      "posicao": "Atacante",
      "numero": 9,
      "numeros": {
-      "jogos": 5,
+      "jogos": 6,
       "gols": 3,
-      "minutos": 311,
+      "minutos": 378,
       "minutos_estimados": true,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -913,9 +958,9 @@
      "posicao": "Atacante",
      "numero": 11,
      "numeros": {
-      "jogos": 9,
+      "jogos": 10,
       "gols": 1,
-      "minutos": 477,
+      "minutos": 558,
       "minutos_estimados": true,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -934,9 +979,9 @@
      "posicao": "Atacante",
      "numero": 21,
      "numeros": {
-      "jogos": 11,
+      "jogos": 12,
       "gols": 1,
-      "minutos": 968,
+      "minutos": 1058,
       "minutos_estimados": false,
       "clube": "Red Bull Bragantino",
       "clubes": [
@@ -1016,9 +1061,9 @@
      "nome": "Hugo Souza",
      "posicao": "Goleiro",
      "numeros": {
-      "jogos": 14,
+      "jogos": 15,
       "gols": 0,
-      "minutos": 1260,
+      "minutos": 1350,
       "minutos_estimados": false,
       "clube": "Corinthians",
       "clubes": [
@@ -1046,9 +1091,9 @@
      "nome": "André Ramalho",
      "posicao": "Zagueiro",
      "numeros": {
-      "jogos": 4,
+      "jogos": 5,
       "gols": 0,
-      "minutos": 292,
+      "minutos": 382,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1076,9 +1121,9 @@
      "nome": "Gustavo Henrique",
      "posicao": "Zagueiro",
      "numeros": {
-      "jogos": 16,
+      "jogos": 17,
       "gols": 3,
-      "minutos": 1440,
+      "minutos": 1530,
       "minutos_estimados": false,
       "clube": "Corinthians",
       "clubes": [
@@ -1155,9 +1200,9 @@
      "nome": "Matheuzinho",
      "posicao": "Lateral",
      "numeros": {
-      "jogos": 15,
+      "jogos": 16,
       "gols": 0,
-      "minutos": 1260,
+      "minutos": 1350,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1185,9 +1230,9 @@
      "nome": "Matheus Bidu",
      "posicao": "Lateral",
      "numeros": {
-      "jogos": 15,
+      "jogos": 16,
       "gols": 4,
-      "minutos": 1183,
+      "minutos": 1273,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1245,9 +1290,9 @@
      "nome": "André Carrillo",
      "posicao": "Meia",
      "numeros": {
-      "jogos": 4,
+      "jogos": 5,
       "gols": 0,
-      "minutos": 202,
+      "minutos": 248,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1260,9 +1305,9 @@
      "nome": "Breno Bidon",
      "posicao": "Meia",
      "numeros": {
-      "jogos": 15,
+      "jogos": 16,
       "gols": 0,
-      "minutos": 1080,
+      "minutos": 1170,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1339,9 +1384,9 @@
      "nome": "Raniele",
      "posicao": "Meia",
      "numeros": {
-      "jogos": 9,
+      "jogos": 10,
       "gols": 1,
-      "minutos": 654,
+      "minutos": 698,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1354,9 +1399,9 @@
      "nome": "Rodrigo Garro",
      "posicao": "Meia",
      "numeros": {
-      "jogos": 9,
+      "jogos": 10,
       "gols": 1,
-      "minutos": 580,
+      "minutos": 626,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1384,9 +1429,9 @@
      "nome": "Kaio César",
      "posicao": "Atacante",
      "numeros": {
-      "jogos": 13,
-      "gols": 3,
-      "minutos": 995,
+      "jogos": 14,
+      "gols": 4,
+      "minutos": 1085,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1478,9 +1523,9 @@
      "nome": "Yuri Alberto",
      "posicao": "Atacante",
      "numeros": {
-      "jogos": 9,
-      "gols": 3,
-      "minutos": 632,
+      "jogos": 10,
+      "gols": 4,
+      "minutos": 722,
       "minutos_estimados": true,
       "clube": "Corinthians",
       "clubes": [
@@ -1520,9 +1565,9 @@
      "posicao": "Goleiro",
      "numero": 22,
      "numeros": {
-      "jogos": 14,
+      "jogos": 15,
       "gols": 0,
-      "minutos": 1260,
+      "minutos": 1350,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -1578,9 +1623,9 @@
      "posicao": "Lateral",
      "numero": 12,
      "numeros": {
-      "jogos": 3,
+      "jogos": 4,
       "gols": 0,
-      "minutos": 248,
+      "minutos": 255,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -1594,9 +1639,9 @@
      "posicao": "Lateral",
      "numero": 32,
      "numeros": {
-      "jogos": 13,
+      "jogos": 14,
       "gols": 3,
-      "minutos": 1148,
+      "minutos": 1238,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -1626,9 +1671,9 @@
      "posicao": "Lateral",
      "numero": 6,
      "numeros": {
-      "jogos": 16,
+      "jogos": 17,
       "gols": 2,
-      "minutos": 1418,
+      "minutos": 1501,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -1694,9 +1739,9 @@
      "posicao": "Zagueiro",
      "numero": 2,
      "numeros": {
-      "jogos": 7,
+      "jogos": 8,
       "gols": 1,
-      "minutos": 540,
+      "minutos": 630,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1710,9 +1755,9 @@
      "posicao": "Zagueiro",
      "numero": 34,
      "numeros": {
-      "jogos": 18,
+      "jogos": 19,
       "gols": 3,
-      "minutos": 1604,
+      "minutos": 1694,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -1757,9 +1802,9 @@
      "posicao": "Meia",
      "numero": 5,
      "numeros": {
-      "jogos": 2,
+      "jogos": 3,
       "gols": 0,
-      "minutos": 107,
+      "minutos": 128,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1789,9 +1834,9 @@
      "posicao": "Meia",
      "numero": 25,
      "numeros": {
-      "jogos": 13,
+      "jogos": 14,
       "gols": 0,
-      "minutos": 926,
+      "minutos": 1016,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1821,9 +1866,9 @@
      "posicao": "Meia",
      "numero": 33,
      "numeros": {
-      "jogos": 16,
-      "gols": 4,
-      "minutos": 1025,
+      "jogos": 17,
+      "gols": 5,
+      "minutos": 1094,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1837,9 +1882,9 @@
      "posicao": "Meia",
      "numero": 8,
      "numeros": {
-      "jogos": 13,
+      "jogos": 14,
       "gols": 1,
-      "minutos": 744,
+      "minutos": 834,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1885,9 +1930,9 @@
      "posicao": "Atacante",
      "numero": 99,
      "numeros": {
-      "jogos": 1,
+      "jogos": 2,
       "gols": 0,
-      "minutos": 22,
+      "minutos": 83,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -1917,9 +1962,9 @@
      "posicao": "Atacante",
      "numero": 30,
      "numeros": {
-      "jogos": 8,
+      "jogos": 9,
       "gols": 2,
-      "minutos": 632,
+      "minutos": 661,
       "minutos_estimados": false,
       "clube": "Mirassol",
       "clubes": [
@@ -2018,9 +2063,9 @@
      "posicao": "Atacante",
      "numero": 95,
      "numeros": {
-      "jogos": 8,
-      "gols": 1,
-      "minutos": 377,
+      "jogos": 9,
+      "gols": 2,
+      "minutos": 438,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -2034,9 +2079,9 @@
      "posicao": "Atacante",
      "numero": 96,
      "numeros": {
-      "jogos": 13,
+      "jogos": 14,
       "gols": 0,
-      "minutos": 451,
+      "minutos": 472,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -2066,9 +2111,9 @@
      "posicao": "Atacante",
      "numero": 77,
      "numeros": {
-      "jogos": 17,
+      "jogos": 18,
       "gols": 1,
-      "minutos": 1062,
+      "minutos": 1131,
       "minutos_estimados": true,
       "clube": "Mirassol",
       "clubes": [
@@ -2562,9 +2607,9 @@
      "posicao": "Goleiro",
      "numero": 1,
      "numeros": {
-      "jogos": 14,
+      "jogos": 15,
       "gols": 0,
-      "minutos": 1290,
+      "minutos": 1380,
       "minutos_estimados": false,
       "clube": "Palmeiras",
       "clubes": [
@@ -2642,9 +2687,9 @@
      "posicao": "Zagueiro",
      "numero": 15,
      "numeros": {
-      "jogos": 12,
+      "jogos": 13,
       "gols": 3,
-      "minutos": 1044,
+      "minutos": 1134,
       "minutos_estimados": false,
       "clube": "Palmeiras",
       "clubes": [
@@ -2658,9 +2703,9 @@
      "posicao": "Zagueiro",
      "numero": 26,
      "numeros": {
-      "jogos": 11,
+      "jogos": 12,
       "gols": 2,
-      "minutos": 922,
+      "minutos": 1012,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2695,9 +2740,9 @@
      "posicao": "Lateral",
      "numero": 56,
      "numeros": {
-      "jogos": 8,
+      "jogos": 9,
       "gols": 0,
-      "minutos": 502,
+      "minutos": 546,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2732,9 +2777,9 @@
      "posicao": "Meia",
      "numero": 8,
      "numeros": {
-      "jogos": 12,
+      "jogos": 13,
       "gols": 1,
-      "minutos": 776,
+      "minutos": 798,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2796,9 +2841,9 @@
      "posicao": "Meia",
      "numero": 30,
      "numeros": {
-      "jogos": 11,
+      "jogos": 12,
       "gols": 0,
-      "minutos": 682,
+      "minutos": 772,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2812,9 +2857,9 @@
      "posicao": "Meia",
      "numero": 17,
      "numeros": {
-      "jogos": 12,
+      "jogos": 13,
       "gols": 0,
-      "minutos": 1022,
+      "minutos": 1112,
       "minutos_estimados": false,
       "clube": "Palmeiras",
       "clubes": [
@@ -2828,9 +2873,9 @@
      "posicao": "Meia",
      "numero": 18,
      "numeros": {
-      "jogos": 12,
-      "gols": 7,
-      "minutos": 606,
+      "jogos": 13,
+      "gols": 9,
+      "minutos": 620,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2844,9 +2889,9 @@
      "posicao": "Atacante",
      "numero": 11,
      "numeros": {
-      "jogos": 10,
+      "jogos": 11,
       "gols": 4,
-      "minutos": 654,
+      "minutos": 722,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2881,9 +2926,9 @@
      "posicao": "Atacante",
      "numero": 19,
      "numeros": {
-      "jogos": 8,
-      "gols": 4,
-      "minutos": 322,
+      "jogos": 9,
+      "gols": 5,
+      "minutos": 398,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -2897,9 +2942,9 @@
      "posicao": "Atacante",
      "numero": 9,
      "numeros": {
-      "jogos": 11,
+      "jogos": 12,
       "gols": 4,
-      "minutos": 594,
+      "minutos": 608,
       "minutos_estimados": true,
       "clube": "Palmeiras",
       "clubes": [
@@ -6099,7 +6144,7 @@
    "sairam": []
   },
   "primavera": {
-   "atualizado": "2026-11-23",
+   "atualizado": "2026-11-27",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -6247,6 +6292,41 @@
       }
      },
      "comissao": false
+    },
+    {
+     "nome": "Victor Hugo",
+     "posicao": "Goleiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Anápolis",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "João Victor",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 1,
+      "gols": 0,
+      "minutos": 90,
+      "minutos_estimados": false,
+      "clube": "Primavera",
+      "clubes": [
+       "Primavera"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Inter de Limeira",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -6261,6 +6341,18 @@
      "de": "Caxias",
      "tipo": "Contratação",
      "data": "2026-11-23"
+    },
+    {
+     "nome": "Victor Hugo",
+     "de": "Anápolis",
+     "tipo": "Volta de empréstimo",
+     "data": "2026-11-27"
+    },
+    {
+     "nome": "João Victor",
+     "de": "Inter de Limeira",
+     "tipo": "Volta de empréstimo",
+     "data": "2026-11-27"
     }
    ],
    "sairam": []
@@ -15062,6 +15154,25 @@
    ],
    "sairam": []
   },
+  "ec-sao-bernardo": {
+   "atualizado": "2026-11-19",
+   "fonte": "",
+   "em_montagem": true,
+   "jogadores": [
+    {
+     "nome": "Rui Sacramento",
+     "posicao": "Treinador",
+     "renovou": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": true
+    }
+   ],
+   "chegaram": [],
+   "sairam": []
+  },
   "ecus": {
    "atualizado": "2026-11-25",
    "fonte": "",
@@ -15113,6 +15224,18 @@
      "foto": null,
      "numeros": null,
      "selos": [],
+     "ficha": {},
+     "comissao": true
+    },
+    {
+     "nome": "Fábio Zoccolo",
+     "posicao": "Auxiliar técnico",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
      "ficha": {},
      "comissao": true
     },
@@ -15174,6 +15297,12 @@
      "nome": "Renato Oliveira",
      "de": "",
      "tipo": "Contratação",
+     "data": "2026-11-23"
+    },
+    {
+     "nome": "Fábio Zoccolo",
+     "de": "",
+     "tipo": "Subiu da base",
      "data": "2026-11-23"
     },
     {
