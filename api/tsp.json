@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T03:49:00-03:00",
+ "gerado": "2026-11-30T06:53:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -59104,14 +59104,15 @@
    "obs": "Gazeta Esportiva publicou 9x0 (29/11 18h44); 4ª conferência em 30/11 sem 2ª fonte aceita (ge, Lance, Terra, FPF e site do Corinthians sem matéria do resultado; só sites de torcida e agregadores). Precisa de conferência manual",
    "fontes": [
     "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641",
-    "https://www.gazetaesportiva.com/times/corinthians/corinthians-goleia-sao-bento-e-avanca-a-semifinal-da-copa-paulista-feminina/"
+    "https://www.gazetaesportiva.com/times/corinthians/corinthians-goleia-sao-bento-e-avanca-a-semifinal-da-copa-paulista-feminina/",
+    "https://www.youtube.com/watch?v=aDT9LUXulLU"
    ],
    "fixture": {
     "id": 91000617,
     "timestamp": 1795978800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Fazendinha",
@@ -59133,8 +59134,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 9,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -65593,19 +65594,22 @@
         "Corinthians",
         "São Bento"
        ],
-       "agregado": null,
+       "agregado": [
+        9,
+        0
+       ],
        "penaltis": null,
-       "vencedor": null,
+       "vencedor": 900018,
        "jogos": [
         {
          "id": 91000617,
          "data": "2026-11-29T16:00",
          "casa": 900018,
          "fora": 900095,
-         "gc": null,
-         "gf": null,
+         "gc": 9,
+         "gf": 0,
          "pen": "",
-         "status": "atrasado",
+         "status": "encerrado",
          "estadio": "Fazendinha",
          "cidade": "São Paulo"
         }
@@ -65630,13 +65634,13 @@
         900091,
         900008,
         900093,
-        null
+        900018
        ],
        "nomes": [
         "Realidade Jovem",
         "Santos",
         "Taubaté",
-        "Vencedor de Corinthians x São Bento"
+        "Corinthians"
        ],
        "agregado": null,
        "penaltis": null,
