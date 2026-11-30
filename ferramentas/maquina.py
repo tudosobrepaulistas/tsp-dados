@@ -358,7 +358,8 @@ def cmd_publicar_rascunhos(a):
             continue
         nome_c = (achar_clube(cl) or {}).get("nome", cl) if cl else cl
         foto = dict(fa, mostra=f"Foto de arquivo do {nome_c}, usada em outra matéria do TSP ({fa['credito']})")
-        slot = agora().strftime("%Y-%m-%d %H:%M")
+        # 29/11/2026: matéria agendada (plantão) não pode sair antes da hora: a troca com publicação vai no horário dela
+        slot = max(agora().strftime("%Y-%m-%d %H:%M"), i.get("publish_at", ""))
         it = {"id": "f" + hashlib.md5((i["id"] + foto["url"]).encode()).hexdigest()[:12], "tipo": "troca_foto", "alvo": i["id"], "foto": foto, "publicar": True}
         z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
         nome = f"{slot.replace('-', '').replace(' ', '-').replace(':', '')}-foto-{i['id']}.json"
