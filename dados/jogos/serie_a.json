@@ -19683,22 +19683,49 @@
    "data": "2026-11-29T18:30:00-03:00",
    "casa": "corinthians",
    "fora": "gremio",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "37",
    "fase": "",
    "grupo": "",
    "estadio": "Neo Química Arena",
    "cidade": "São Paulo",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 3,
+   "gols_fora": 1,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Yuri Alberto",
+     "minuto": "8",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Kaio César",
+     "minuto": "13",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Balbuena",
+     "minuto": "16",
+     "tipo": "contra"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Amuzu",
+     "minuto": "45+2",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-gremio-encaminha-permanencia-serie-a/",
+    "https://www.cnnbrasil.com.br/esportes/futebol/corinthians-vence-e-complica-o-gremio-inter-ganha-folego-no-brasileirao/"
    ],
-   "atualizado": "2026-11-21T01:59:00-03:00",
+   "atualizado": "2026-11-29T22:16:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -19791,6 +19818,60 @@
      "https://www.lance.com.br/futebol-nacional/gremio-vence-o-santos-e-sai-do-z-4.html"
     ],
     "atualizado": "2026-11-28T15:24:00-03:00"
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Clarence Seedorf",
+     "time": "Hugo Souza; Matheuzinho, André Ramalho, Gustavo Henrique, Angileri; André Carrillo, Breno Bidon; Kaio César, Memphis Depay, Matheus Bidu; Yuri Alberto",
+     "entraram": [
+      {
+       "jogador": "Rodrigo Garro",
+       "saiu": "Memphis Depay",
+       "minuto": "44"
+      },
+      {
+       "jogador": "Raniele",
+       "saiu": "André Carrillo",
+       "minuto": "46"
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Renato Gaúcho",
+     "time": "Weverton; Gustavo Martins, Wallace, Balbuena; João Pedro, Villasanti, Dodi, Marlon; Pavón, Amuzu, Carlos Vinícius",
+     "entraram": [
+      {
+       "jogador": "Danilo Barbosa",
+       "saiu": "Balbuena",
+       "minuto": "27"
+      },
+      {
+       "jogador": "Krovinovic",
+       "saiu": "Carlos Vinícius",
+       "minuto": "61"
+      },
+      {
+       "jogador": "Diego Caito",
+       "saiu": "Pavón",
+       "minuto": "74"
+      },
+      {
+       "jogador": "Caio Paulista",
+       "saiu": "Amuzu",
+       "minuto": "74"
+      },
+      {
+       "jogador": "Kannemann",
+       "saiu": "Danilo Barbosa",
+       "minuto": "75"
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-gremio-encaminha-permanencia-serie-a/",
+     "https://www.terra.com.br/esportes/corinthians/com-inicio-avassalador-corinthians-vence-gremio-em-confronto-direto,3871abc0bc1513c73a558ae786076754t70k5h97.html"
+    ],
+    "atualizado": "2026-11-29T22:16:00-03:00"
    }
   },
   {
@@ -20037,22 +20118,37 @@
    "data": "2026-11-29T19:30:00-03:00",
    "casa": "atletico-mg",
    "fora": "vasco",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "37",
    "fase": "",
    "grupo": "",
    "estadio": "Arena MRV",
    "cidade": "Belo Horizonte",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 0,
+   "gols_fora": 2,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "fora",
+     "jogador": "Bruno Duarte",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Lescano",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+    "https://www.terra.com.br/esportes/atletico-mg/vasco-segura-pressao-do-atletico-mg-e-vence-pelo-brasileirao,0e4142e988747be469dc1f592302a9cdb1gfmr06.html"
    ],
-   "atualizado": "2026-11-21T01:59:00-03:00",
+   "atualizado": "2026-11-29T22:16:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -20144,6 +20240,55 @@
      "https://www.terra.com.br/esportes/atletico-mg/corinthians-cede-empate-no-fim-mas-deixa-a-zona-de-rebaixamento,35ff0656bb5140c23a6bbc725d94e3f736imviuq.html"
     ],
     "atualizado": "2026-11-26T15:35:00-03:00"
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Eduardo Domínguez",
+     "time": "Everson; Natanael, Vitão, Ruan Tressoldi, Renan Lodi; Alan Franco, Kevin Castaño, Fred; Cuello, Victor Hugo, Bernard",
+     "entraram": [
+      {
+       "jogador": "Cauã Soares",
+       "saiu": "Natanael",
+       "minuto": "46"
+      },
+      {
+       "jogador": "Alexander",
+       "saiu": "Kevin Castaño",
+       "minuto": "46"
+      },
+      {
+       "jogador": "Gustavo Scarpa",
+       "saiu": "Bernard",
+       "minuto": "71"
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Pedro Emanuel",
+     "time": "Léo Jardim; Puma Rodríguez, Gabriel Pereira, Lucas Freitas, Cuiabano; Sosa, Thiago Mendes, Lescano; Andrés Gómez, Brenner, Bruno Duarte",
+     "entraram": [
+      {
+       "jogador": "Jair",
+       "saiu": "Brenner",
+       "minuto": "61"
+      },
+      {
+       "jogador": "Loide Augusto",
+       "saiu": "Bruno Duarte",
+       "minuto": "71"
+      },
+      {
+       "jogador": "Lucas Piton",
+       "saiu": "Lucas Freitas",
+       "minuto": "79"
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+     "https://www.terra.com.br/esportes/atletico-mg/vasco-segura-pressao-do-atletico-mg-e-vence-pelo-brasileirao,0e4142e988747be469dc1f592302a9cdb1gfmr06.html"
+    ],
+    "atualizado": "2026-11-29T22:16:00-03:00"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T20:36:00-03:00",
+ "gerado": "2026-11-29T22:16:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -112,12 +112,12 @@
      "id": 900006,
      "nome": "Atlético-MG",
      "pts": 52,
-     "j": 36,
+     "j": 37,
      "v": 14,
      "e": 10,
-     "d": 12,
+     "d": 13,
      "gp": 45,
-     "gc": 41
+     "gc": 43
     },
     {
      "id": 900010,
@@ -131,6 +131,17 @@
      "gc": 42
     },
     {
+     "id": 900013,
+     "nome": "Vasco",
+     "pts": 50,
+     "j": 37,
+     "v": 14,
+     "e": 8,
+     "d": 15,
+     "gp": 49,
+     "gc": 52
+    },
+    {
      "id": 900009,
      "nome": "São Paulo",
      "pts": 48,
@@ -140,17 +151,6 @@
      "d": 15,
      "gp": 43,
      "gc": 42
-    },
-    {
-     "id": 900013,
-     "nome": "Vasco",
-     "pts": 47,
-     "j": 36,
-     "v": 13,
-     "e": 8,
-     "d": 15,
-     "gp": 47,
-     "gc": 52
     },
     {
      "id": 900012,
@@ -175,6 +175,17 @@
      "gc": 57
     },
     {
+     "id": 900018,
+     "nome": "Corinthians",
+     "pts": 44,
+     "j": 37,
+     "v": 11,
+     "e": 11,
+     "d": 15,
+     "gp": 44,
+     "gc": 44
+    },
+    {
      "id": 900015,
      "nome": "Mirassol",
      "pts": 44,
@@ -197,17 +208,6 @@
      "gc": 60
     },
     {
-     "id": 900018,
-     "nome": "Corinthians",
-     "pts": 41,
-     "j": 36,
-     "v": 10,
-     "e": 11,
-     "d": 15,
-     "gp": 41,
-     "gc": 43
-    },
-    {
      "id": 900016,
      "nome": "Internacional",
      "pts": 41,
@@ -222,12 +222,12 @@
      "id": 900017,
      "nome": "Grêmio",
      "pts": 41,
-     "j": 36,
+     "j": 37,
      "v": 10,
      "e": 11,
-     "d": 15,
-     "gp": 40,
-     "gc": 47
+     "d": 16,
+     "gp": 41,
+     "gc": 50
     },
     {
      "id": 900019,
@@ -253,22 +253,6 @@
     }
    ],
    "jogos": [
-    {
-     "id": 91000432,
-     "rodada": "37",
-     "data": "2026-11-29T18:30",
-     "casa": 900018,
-     "fora": 900017,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000435,
-     "rodada": "37",
-     "data": "2026-11-29T19:30",
-     "casa": 900006,
-     "fora": 900013,
-     "a_confirmar": false
-    },
     {
      "id": 91000560,
      "rodada": "38",
@@ -1924,6 +1908,12 @@
      3
     ],
     [
+     900018,
+     900017,
+     3,
+     1
+    ],
+    [
      900015,
      900004,
      3,
@@ -1934,6 +1924,12 @@
      900010,
      1,
      0
+    ],
+    [
+     900006,
+     900013,
+     0,
+     2
     ]
    ]
   }
@@ -27538,14 +27534,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-gremio-encaminha-permanencia-serie-a/",
+    "https://www.cnnbrasil.com.br/esportes/futebol/corinthians-vence-e-complica-o-gremio-inter-ganha-folego-no-brasileirao/"
    ],
    "fixture": {
     "id": 91000432,
     "timestamp": 1795987800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Neo Química Arena",
@@ -27567,8 +27565,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {
@@ -27664,22 +27662,127 @@
     ],
     "atualizado": "2026-11-28T15:24:00-03:00"
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 43,
-    "empate": 26,
-    "fora": 31,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.44,
-     1.2
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Clarence Seedorf",
+     "time": "Hugo Souza; Matheuzinho, André Ramalho, Gustavo Henrique, Angileri; André Carrillo, Breno Bidon; Kaio César, Memphis Depay, Matheus Bidu; Yuri Alberto",
+     "entraram": [
+      {
+       "jogador": "Rodrigo Garro",
+       "saiu": "Memphis Depay",
+       "minuto": "44"
+      },
+      {
+       "jogador": "Raniele",
+       "saiu": "André Carrillo",
+       "minuto": "46"
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Renato Gaúcho",
+     "time": "Weverton; Gustavo Martins, Wallace, Balbuena; João Pedro, Villasanti, Dodi, Marlon; Pavón, Amuzu, Carlos Vinícius",
+     "entraram": [
+      {
+       "jogador": "Danilo Barbosa",
+       "saiu": "Balbuena",
+       "minuto": "27"
+      },
+      {
+       "jogador": "Krovinovic",
+       "saiu": "Carlos Vinícius",
+       "minuto": "61"
+      },
+      {
+       "jogador": "Diego Caito",
+       "saiu": "Pavón",
+       "minuto": "74"
+      },
+      {
+       "jogador": "Caio Paulista",
+       "saiu": "Amuzu",
+       "minuto": "74"
+      },
+      {
+       "jogador": "Kannemann",
+       "saiu": "Danilo Barbosa",
+       "minuto": "75"
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-gremio-encaminha-permanencia-serie-a/",
+     "https://www.terra.com.br/esportes/corinthians/com-inicio-avassalador-corinthians-vence-gremio-em-confronto-direto,3871abc0bc1513c73a558ae786076754t70k5h97.html"
     ],
-    "base": [
-     32,
-     32
-    ]
+    "atualizado": "2026-11-29T22:16:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 8,
+      "extra": null,
+      "texto": "8"
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Yuri Alberto"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 13,
+      "extra": null,
+      "texto": "13"
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Kaio César"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 16,
+      "extra": null,
+      "texto": "16"
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Balbuena"
+     },
+     "type": "Goal",
+     "detail": "Own Goal"
+    },
+    {
+     "time": {
+      "elapsed": 45,
+      "extra": null,
+      "texto": "45+2"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Amuzu"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -28005,14 +28108,16 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+    "https://www.terra.com.br/esportes/atletico-mg/vasco-segura-pressao-do-atletico-mg-e-vence-pelo-brasileirao,0e4142e988747be469dc1f592302a9cdb1gfmr06.html"
    ],
    "fixture": {
     "id": 91000435,
     "timestamp": 1795991400,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Arena MRV",
@@ -28034,8 +28139,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -28130,22 +28235,90 @@
     ],
     "atualizado": "2026-11-26T15:35:00-03:00"
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 51,
-    "empate": 26,
-    "fora": 23,
-    "placar": "1x0",
-    "gols_esperados": [
-     1.53,
-     0.95
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Eduardo Domínguez",
+     "time": "Everson; Natanael, Vitão, Ruan Tressoldi, Renan Lodi; Alan Franco, Kevin Castaño, Fred; Cuello, Victor Hugo, Bernard",
+     "entraram": [
+      {
+       "jogador": "Cauã Soares",
+       "saiu": "Natanael",
+       "minuto": "46"
+      },
+      {
+       "jogador": "Alexander",
+       "saiu": "Kevin Castaño",
+       "minuto": "46"
+      },
+      {
+       "jogador": "Gustavo Scarpa",
+       "saiu": "Bernard",
+       "minuto": "71"
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Pedro Emanuel",
+     "time": "Léo Jardim; Puma Rodríguez, Gabriel Pereira, Lucas Freitas, Cuiabano; Sosa, Thiago Mendes, Lescano; Andrés Gómez, Brenner, Bruno Duarte",
+     "entraram": [
+      {
+       "jogador": "Jair",
+       "saiu": "Brenner",
+       "minuto": "61"
+      },
+      {
+       "jogador": "Loide Augusto",
+       "saiu": "Bruno Duarte",
+       "minuto": "71"
+      },
+      {
+       "jogador": "Lucas Piton",
+       "saiu": "Lucas Freitas",
+       "minuto": "79"
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+     "https://www.terra.com.br/esportes/atletico-mg/vasco-segura-pressao-do-atletico-mg-e-vence-pelo-brasileirao,0e4142e988747be469dc1f592302a9cdb1gfmr06.html"
     ],
-    "base": [
-     34,
-     27
-    ]
+    "atualizado": "2026-11-29T22:16:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Bruno Duarte"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Lescano"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -28374,16 +28547,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 55,
-    "empate": 23,
-    "fora": 22,
+    "casa": 57,
+    "empate": 22,
+    "fora": 21,
     "placar": "1x1",
     "gols_esperados": [
-     1.86,
-     1.09
+     1.9,
+     1.05
     ],
     "base": [
-     27,
+     28,
      29
     ]
    },
@@ -28844,12 +29017,12 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 55,
+    "casa": 54,
     "empate": 23,
     "fora": 23,
     "placar": "1x1",
     "gols_esperados": [
-     1.83,
+     1.82,
      1.09
     ],
     "base": [
@@ -28980,16 +29153,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
+    "casa": 41,
     "empate": 27,
-    "fora": 31,
+    "fora": 32,
     "placar": "1x1",
     "gols_esperados": [
-     1.34,
-     1.1
+     1.33,
+     1.14
     ],
     "base": [
-     32,
+     33,
      38
     ]
    },
@@ -29246,17 +29419,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 49,
+    "casa": 51,
     "empate": 25,
-    "fora": 25,
+    "fora": 24,
     "placar": "1x1",
     "gols_esperados": [
-     1.57,
-     1.05
+     1.6,
+     1.02
     ],
     "base": [
      32,
-     34
+     35
     ]
    },
    "events": []
@@ -29368,17 +29541,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
+    "casa": 41,
     "empate": 24,
-    "fora": 33,
+    "fora": 35,
     "placar": "1x1",
     "gols_esperados": [
-     1.57,
-     1.36
+     1.56,
+     1.43
     ],
     "base": [
      39,
-     32
+     33
     ]
    },
    "events": []
@@ -48955,16 +49128,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 26,
-    "empate": 26,
-    "fora": 48,
+    "casa": 25,
+    "empate": 25,
+    "fora": 50,
     "placar": "1x1",
     "gols_esperados": [
-     1.03,
-     1.5
+     1.02,
+     1.56
     ],
     "base": [
-     32,
+     33,
      32
     ]
    },
@@ -58291,14 +58464,14 @@
       900006,
       "Atlético-MG",
       52,
-      36,
+      37,
       14,
       10,
-      12,
-      4,
+      13,
+      2,
       "",
       45,
-      41
+      43
      ],
      [
       9,
@@ -58316,6 +58489,20 @@
      ],
      [
       10,
+      900013,
+      "Vasco",
+      50,
+      37,
+      14,
+      8,
+      15,
+      -3,
+      "",
+      49,
+      52
+     ],
+     [
+      11,
       900009,
       "São Paulo",
       48,
@@ -58327,20 +58514,6 @@
       "",
       43,
       42
-     ],
-     [
-      11,
-      900013,
-      "Vasco",
-      47,
-      36,
-      13,
-      8,
-      15,
-      -5,
-      "",
-      47,
-      52
      ],
      [
       12,
@@ -58372,6 +58545,20 @@
      ],
      [
       14,
+      900018,
+      "Corinthians",
+      44,
+      37,
+      11,
+      11,
+      15,
+      0,
+      "",
+      44,
+      44
+     ],
+     [
+      15,
       900015,
       "Mirassol",
       44,
@@ -58385,7 +58572,7 @@
       49
      ],
      [
-      15,
+      16,
       900011,
       "Botafogo",
       43,
@@ -58397,20 +58584,6 @@
       "",
       48,
       60
-     ],
-     [
-      16,
-      900018,
-      "Corinthians",
-      41,
-      36,
-      10,
-      11,
-      15,
-      -2,
-      "",
-      41,
-      43
      ],
      [
       17,
@@ -58431,14 +58604,14 @@
       900017,
       "Grêmio",
       41,
-      36,
+      37,
       10,
       11,
-      15,
-      -7,
+      16,
+      -9,
       "",
-      40,
-      47
+      41,
+      50
      ],
      [
       19,
@@ -58875,6 +59048,12 @@
     "gols": 4
    },
    {
+    "jogador": "Bruno Duarte",
+    "time": "Vasco",
+    "time_id": 900013,
+    "gols": 4
+   },
+   {
     "jogador": "Carbonero",
     "time": "Internacional",
     "time_id": 900016,
@@ -58890,6 +59069,12 @@
     "jogador": "Jhon Arias",
     "time": "Palmeiras",
     "time_id": 900002,
+    "gols": 4
+   },
+   {
+    "jogador": "Kaio César",
+    "time": "Corinthians",
+    "time_id": 900018,
     "gols": 4
    },
    {
@@ -58947,9 +59132,9 @@
     "gols": 3
    },
    {
-    "jogador": "Bruno Duarte",
-    "time": "Vasco",
-    "time_id": 900013,
+    "jogador": "Amuzu",
+    "time": "Grêmio",
+    "time_id": 900017,
     "gols": 3
    },
    {
@@ -58992,12 +59177,6 @@
     "jogador": "Isidro Pitta",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
-    "gols": 3
-   },
-   {
-    "jogador": "Kaio César",
-    "time": "Corinthians",
-    "time_id": 900018,
     "gols": 3
    },
    {
@@ -59055,15 +59234,15 @@
     "gols": 3
    },
    {
+    "jogador": "Yuri Alberto",
+    "time": "Corinthians",
+    "time_id": 900018,
+    "gols": 3
+   },
+   {
     "jogador": "Allan",
     "time": "Palmeiras",
     "time_id": 900002,
-    "gols": 2
-   },
-   {
-    "jogador": "Amuzu",
-    "time": "Grêmio",
-    "time_id": 900017,
     "gols": 2
    },
    {
@@ -59235,6 +59414,12 @@
     "gols": 2
    },
    {
+    "jogador": "Lescano",
+    "time": "Vasco",
+    "time_id": 900013,
+    "gols": 2
+   },
+   {
     "jogador": "Luiz Araújo",
     "time": "Flamengo",
     "time_id": 900001,
@@ -59358,12 +59543,6 @@
     "jogador": "Wanderson",
     "time": "Cruzeiro",
     "time_id": 900003,
-    "gols": 2
-   },
-   {
-    "jogador": "Yuri Alberto",
-    "time": "Corinthians",
-    "time_id": 900018,
     "gols": 2
    },
    {
@@ -59790,12 +59969,6 @@
     "jogador": "Labyad",
     "time": "Corinthians",
     "time_id": 900018,
-    "gols": 1
-   },
-   {
-    "jogador": "Lescano",
-    "time": "Vasco",
-    "time_id": 900013,
     "gols": 1
    },
    {
