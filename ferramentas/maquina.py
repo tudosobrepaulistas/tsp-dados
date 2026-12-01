@@ -661,6 +661,14 @@ def cmd_adicionar(a):
     if posjogo:
         c, erro_pj = checar_posjogo(it)
         erros += erro_pj
+    elif it.get("agenda_mundo"):
+        # 01/12/2026 (Thiago): matéria "AGENDA DE JOGOS PELO MUNDO - <DIA> - <DD MMM AAAA>", publicada à 0h04
+        c = {"slug": "mundo", "nome": "Jogos pelo mundo", "grupo": "internacional"}
+        if not it.get("titulo", "").startswith("AGENDA DE JOGOS PELO MUNDO"):
+            erros.append("título: 'AGENDA DE JOGOS PELO MUNDO - <DIA> - <DD MMM AAAA>' (use `pelo_mundo.py agenda-materia`)")
+        if any(i.get("agenda_mundo") == it["agenda_mundo"] for i in historico()["itens"]):
+            erros.append(f"já existe a agenda de {it['agenda_mundo']}")
+        it["campeonatos"] = sorted(set((it.get("campeonatos") or []) + ["futebol-internacional"]))
     elif it.get("jogo_mundo"):
         # 01/12/2026 (Thiago): pré e pós-jogo dos 10 a 20 jogos do dia em destaque na página Futebol internacional
         c, erro_jm = checar_jogo_mundo(it)
@@ -688,7 +696,7 @@ def cmd_adicionar(a):
             erros.append("foto de vídeo: miniatura do próprio vídeo (i.ytimg.com/vi/ID/maxresdefault.jpg), crédito 'Foto: Reprodução/YouTube Canal'")
     if len(it.get("titulo", "")) > 100 or len(it.get("meta_title", "")) > 65 or len(it.get("meta_desc", "")) > 160:
         erros.append("titulo (100), meta_title (65) ou meta_desc (160) longos demais")
-    if not posjogo and not it.get("jogo_mundo") and c["nome"].split()[0].lower() not in norm(it.get("titulo", "")) and norm(c["nome"]).split()[0] not in norm(it.get("titulo", "")):
+    if not posjogo and not it.get("jogo_mundo") and not it.get("agenda_mundo") and c["nome"].split()[0].lower() not in norm(it.get("titulo", "")) and norm(c["nome"]).split()[0] not in norm(it.get("titulo", "")):
         erros.append("o nome do clube precisa estar no título")
     corpo = it.get("corpo", [])
     # 21/11/2026: Chefe de Redação (subagente que não escreveu o texto) confere cada fato antes de publicar
@@ -852,7 +860,7 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo")})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo")})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):

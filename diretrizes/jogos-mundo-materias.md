@@ -1,10 +1,11 @@
 # Jogos do mundo: destaques, pré-jogo e pós-jogo (01/12/2026, regra do Thiago)
 
-- Página /campeonato/futebol-internacional/ mostra **só os 10 a 20 jogos em destaque** do dia. Os demais jogos ficam
+- Home: os **12 mais badalados** (os 12 primeiros da lista do `destacar`), com escudo clicável (página do time/seleção).
+- Página /campeonato/futebol-internacional/ mostra **só os 12 a 20 jogos em destaque** do dia. Os demais jogos ficam
   nas páginas dos campeonatos (/campeonato/<liga>/, bloco "Jogos de hoje"), e a página internacional lista
   "Outros jogos por campeonato" com link para cada liga.
 - Escolha dos destaques (todo dia, depois de gravar a agenda com `pelo_mundo.py jogos`):
-  `python3 ferramentas/pelo_mundo.py destacar --data AAAA-MM-DD --jogos "Casa x Fora" ...` (de 10 a 20 jogos).
+  `python3 ferramentas/pelo_mundo.py destacar --data AAAA-MM-DD --jogos "Casa x Fora" ...` (de 12 a 20 jogos; os 12 PRIMEIROS são os mais badalados e vão para a home).
   Prioridade: jogo com paulista do Radar, grandes da Europa (Real, Barça, City, Liverpool, Bayern, PSG, Inter, Milan,
   Juventus...), Libertadores/Sul-Americana, mata-mata de copa, clássicos, seleções. Horários espalhados no dia.
 - O que falta escrever: `python3 ferramentas/pelo_mundo.py materias`.
@@ -19,3 +20,12 @@
   Não precisa de "clube". A liga e "futebol-internacional" entram sozinhas; a matéria NÃO vai para a home.
   No site, o card do jogo mostra o link do pré-jogo e, depois do jogo, o do pós-jogo (plugin TSP Máquina 1.9.1, tema 1.16.8).
 - Fontes: as de sempre (CLAUDE.md, regra 2 e 3) e as estrangeiras de diretrizes/internacional.md. Sem fonte, não escreve.
+
+## Agenda do dia (0h04) e horários (01/12/2026, regra do Thiago)
+- Toda noite (22h47) a tarefa monta a agenda de AMANHÃ, escolhe os destaques e escreve a matéria
+  **"AGENDA DE JOGOS PELO MUNDO - QUARTA - 02 DEZ 2026"**, agendada para **0h04**: `pelo_mundo.py agenda-materia --data D`
+  gera o rascunho só com os dados da agenda (hora, competição, jogo, onde assistir); falta foto de jogo e Chefe.
+  Item da Máquina com `"agenda_mundo": "AAAA-MM-DD"`. O bloco da home ganha o link "Agenda completa do dia".
+- **Pré-jogo** de cada destaque (onde assistir, escalações e momento das equipes) antes do início: tarefa de hora em hora.
+- **Pós-jogo 45 min depois do fim** (início + 2h40): a tarefa da noite cria uma tarefa única para cada horário de término
+  (o card troca o link para "Veja como foi"). A tarefa de hora em hora pega o que sobrar.

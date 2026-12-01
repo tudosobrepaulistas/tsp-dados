@@ -241,16 +241,19 @@ def chave_jm(dia, j):
 
 
 def cmd_destacar(a):
-    """destacar --data D --jogos "Casa x Fora" "Casa2 x Fora2" ... (10 a 20 jogos: os da página Futebol internacional).
+    """destacar --data D --jogos "Casa x Fora" "Casa2 x Fora2" ... (12 a 20 jogos: os da página Futebol internacional).
+    Ordem importa: os 12 PRIMEIROS são os mais badalados do dia e vão para a home.
     Os outros jogos do dia ficam só nas páginas dos campeonatos."""
     d = base_jogos()
     lista = d["dias"].get(a.data) or sys.exit(f"sem jogos em {a.data}: rode `jogos` antes")
     quer = [tuple(x.strip() for x in re.split(r"\s+x\s+", s, maxsplit=1)) for s in a.jogos]
-    if not 10 <= len(quer) <= 20:
-        sys.exit(f"escolha de 10 a 20 jogos (veio {len(quer)})")
+    if not 12 <= len(quer) <= 20:
+        sys.exit(f"escolha de 12 a 20 jogos (veio {len(quer)})")
     achados = 0
     for j in lista:
         j["destaque"] = (j["casa"], j["fora"]) in quer
+        # 01/12/2026 (Thiago): os 12 primeiros da lista = os 12 mais badalados, que vão para a home
+        j["home"] = j["destaque"] and quer.index((j["casa"], j["fora"])) < 12
         achados += j["destaque"]
     if achados != len(quer):
         nomes = {(j["casa"], j["fora"]) for j in lista}
@@ -279,6 +282,53 @@ def cmd_materias(a=None):
                 print(f"PRÉ  | {ch} | {nome} | publicar entre agora e {ini - datetime.timedelta(minutes=60):%H:%M}")
             if (ch, "pos") not in feitos and agora_ >= ini + datetime.timedelta(hours=2, minutes=40):
                 print(f"PÓS  | {ch} | {nome} | placar: {j.get('placar') or 'conferir e gravar com `resultado`'}")
+
+
+DIAS_SEM = ["SEGUNDA", "TERÇA", "QUARTA", "QUINTA", "SEXTA", "SÁBADO", "DOMINGO"]
+MESES = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"]
+
+
+def cmd_agenda_materia(a):
+    """agenda-materia --data D: monta /tmp/agenda-mundo.json (rascunho da matéria AGENDA DE JOGOS PELO MUNDO das 0h04)
+    só com o que está em dados/jogos_mundo.json (hora, competição, times, onde assistir). Falta pôr foto e revisão."""
+    d = base_jogos()
+    lista = sorted(d["dias"].get(a.data) or sys.exit(f"sem jogos em {a.data}"), key=lambda j: j["hora"])
+    dt = datetime.date.fromisoformat(a.data)
+    rot = f"{DIAS_SEM[dt.weekday()]} - {dt.day:02d} {MESES[dt.month - 1]} {dt.year}"
+    dia_ext = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"][dt.weekday()]
+    top = [j for j in lista if j.get("home")] or lista[:3]
+    cab = ", ".join(f"{j['casa']} x {j['fora']}" for j in top[:3])
+    corpo = [{"p": f"A agenda do futebol pelo mundo nesta {dia_ext}, {dt.day:02d}/{dt.month:02d}, tem {len(lista)} jogos selecionados pelo TSP, com destaque para {cab}. "
+                   "Veja abaixo os horários (de Brasília), as competições e onde assistir a cada partida."}]
+    blocos = (("Quais são os jogos da manhã?", "00:00", "12:00"), ("Quais são os jogos da tarde?", "12:00", "18:00"), ("Quais são os jogos da noite?", "18:00", "24:00"))
+    for h2, ini, fim in blocos:
+        js = [j for j in lista if ini <= j["hora"] < fim]
+        if not js:
+            continue
+        corpo.append({"h2": h2})
+        linhas = [[j['hora'].replace(':', 'h'), j.get('liga_nome') or j['liga'], f"{j['casa']} x {j['fora']}", j.get('tv') or 'a confirmar'] for j in js]
+        corpo.append({"p": f"{len(js)} {'jogo' if len(js) == 1 else 'jogos'} neste período, em horário de Brasília."})
+        corpo.append({"tabela": {"cab": ["Hora", "Competição", "Jogo", "Onde assistir"], "linhas": linhas}})
+    corpo.append({"h2": "Onde ver o pré-jogo e o resultado de cada partida?"})
+    corpo.append({"p": "Na página Futebol internacional do TSP, cada jogo em destaque tem o pré-jogo com onde assistir, escalações e momento das equipes, "
+                       "e o resultado entra cerca de 45 minutos depois do apito final, com o link \"Veja como foi\"."})
+    fontes = []
+    for j in lista:
+        if j.get("fonte") and j["fonte"] not in [f["url"] for f in fontes]:
+            fontes.append({"nome": re.sub(r"^www\.", "", j["fonte"].split("/")[2]), "url": j["fonte"]})
+    it = {"tipo": "noticia", "agenda_mundo": a.data, "publish_at": f"{a.data} 00:04",
+          "titulo": f"AGENDA DE JOGOS PELO MUNDO - {rot}",
+          "subtitulo": f"Horários de Brasília, competições e onde assistir aos {len(lista)} principais jogos do futebol internacional nesta {dia_ext}",
+          "corpo": corpo,
+          "resumo": [f"{len(lista)} jogos do futebol internacional na agenda de {dt.day:02d}/{dt.month:02d}.", f"Destaques: {cab}.", "Horários de Brasília e onde assistir a cada jogo."],
+          "faq": [[f"Quais são os principais jogos de futebol de {dt.day:02d}/{dt.month:02d}?", f"Entre os destaques estão {cab}. A lista completa, com horários de Brasília e canais, está nesta matéria."],
+                  [f"Onde assistir aos jogos de hoje, {dt.day:02d}/{dt.month:02d}?", "Cada jogo da lista traz o canal ou a plataforma informada pelas agendas de transmissão; quando ainda não há confirmação, aparece \"a confirmar\"."]],
+          "foco": "jogos de hoje", "meta_title": f"Jogos de hoje {dt.day:02d}/{dt.month:02d}: agenda pelo mundo e onde assistir"[:65],
+          "meta_desc": f"Agenda de jogos de futebol pelo mundo de {dt.day:02d}/{dt.month:02d}: horários de Brasília, competições e onde assistir a {cab}."[:160],
+          "tags": ["jogos de hoje", "onde assistir", "futebol internacional"], "fontes": fontes[:6],
+          "campeonatos": ["futebol-internacional"]}
+    Path("/tmp/agenda-mundo.json").write_text(json.dumps(it, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("rascunho em /tmp/agenda-mundo.json:", it["titulo"], "| faltam: foto (de jogo de um dos destaques) e revisão do Chefe")
 
 
 def cmd_resultado(a):
@@ -478,6 +528,7 @@ def main():
     x = s.add_parser("jogos"); x.add_argument("--data", required=True); x.add_argument("--json", required=True); x.set_defaults(f=cmd_jogos)
     x = s.add_parser("destacar", help="marca os 10 a 20 jogos da página Futebol internacional"); x.add_argument("--data", required=True); x.add_argument("--jogos", nargs="+", required=True); x.set_defaults(f=cmd_destacar)
     s.add_parser("materias", help="pré e pós-jogo que faltam dos jogos em destaque").set_defaults(f=cmd_materias)
+    x = s.add_parser("agenda-materia", help="rascunho da matéria AGENDA DE JOGOS PELO MUNDO (0h04)"); x.add_argument("--data", required=True); x.set_defaults(f=cmd_agenda_materia)
     x = s.add_parser("resultado"); x.add_argument("--data", required=True); x.add_argument("--casa", required=True); x.add_argument("--fora", required=True); x.add_argument("--placar", required=True); x.add_argument("--fontes", nargs="+", required=True); x.add_argument("--oficial", action="store_true"); x.add_argument("--penaltis", default=""); x.set_defaults(f=cmd_resultado)
     x = s.add_parser("listar"); x.add_argument("--clube"); x.add_argument("--pais"); x.set_defaults(f=cmd_listar)
     x = s.add_parser("fila"); x.add_argument("--n", default="20"); x.set_defaults(f=cmd_fila)
