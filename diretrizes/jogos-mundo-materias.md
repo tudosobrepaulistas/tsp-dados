@@ -1,0 +1,21 @@
+# Jogos do mundo: destaques, pré-jogo e pós-jogo (01/12/2026, regra do Thiago)
+
+- Página /campeonato/futebol-internacional/ mostra **só os 10 a 20 jogos em destaque** do dia. Os demais jogos ficam
+  nas páginas dos campeonatos (/campeonato/<liga>/, bloco "Jogos de hoje"), e a página internacional lista
+  "Outros jogos por campeonato" com link para cada liga.
+- Escolha dos destaques (todo dia, depois de gravar a agenda com `pelo_mundo.py jogos`):
+  `python3 ferramentas/pelo_mundo.py destacar --data AAAA-MM-DD --jogos "Casa x Fora" ...` (de 10 a 20 jogos).
+  Prioridade: jogo com paulista do Radar, grandes da Europa (Real, Barça, City, Liverpool, Bayern, PSG, Inter, Milan,
+  Juventus...), Libertadores/Sul-Americana, mata-mata de copa, clássicos, seleções. Horários espalhados no dia.
+- O que falta escrever: `python3 ferramentas/pelo_mundo.py materias`.
+  - **PRÉ**: uma matéria por jogo em destaque, publicada até 1 hora antes do início (de preferência na manhã do jogo).
+    Conteúdo: data, hora de Brasília, onde assistir, momento dos times, desfalques e prováveis escalações (só com fonte),
+    gancho paulista se houver. Nada de apostas.
+  - **PÓS**: 45 minutos depois do fim (início + 2h40). Placar no título ou no subtítulo, autores dos gols só com fonte.
+    Grave antes o placar: `pelo_mundo.py resultado --data D --casa X --fora Y --placar 2x1 --fontes URL [URL2]`.
+- Item da Máquina (`maquina.py adicionar`): campos de sempre (tipo "noticia", revisão do Chefe de Redação, foto de jogo
+  conferida) e mais:
+  `"jogo_mundo": "AAAA-MM-DD|slug-casa|slug-fora"` (a chave que `materias` mostra) e `"jm_tipo": "pre"` ou `"pos"`.
+  Não precisa de "clube". A liga e "futebol-internacional" entram sozinhas; a matéria NÃO vai para a home.
+  No site, o card do jogo mostra o link do pré-jogo e, depois do jogo, o do pós-jogo (plugin TSP Máquina 1.9.1, tema 1.16.8).
+- Fontes: as de sempre (CLAUDE.md, regra 2 e 3) e as estrangeiras de diretrizes/internacional.md. Sem fonte, não escreve.

@@ -661,6 +661,10 @@ def cmd_adicionar(a):
     if posjogo:
         c, erro_pj = checar_posjogo(it)
         erros += erro_pj
+    elif it.get("jogo_mundo"):
+        # 01/12/2026 (Thiago): pré e pós-jogo dos 10 a 20 jogos do dia em destaque na página Futebol internacional
+        c, erro_jm = checar_jogo_mundo(it)
+        erros += erro_jm
     elif it.get("pedido") and not any(x["slug"] == it.get("clube") for x in clubes()["clubes"]):
         # Pedido do Thiago sobre clube fora da lista da Máquina (ex.: Palmeiras): vale com o endereço do clube no site
         slug = it.get("clube", "")
@@ -684,7 +688,7 @@ def cmd_adicionar(a):
             erros.append("foto de vídeo: miniatura do próprio vídeo (i.ytimg.com/vi/ID/maxresdefault.jpg), crédito 'Foto: Reprodução/YouTube Canal'")
     if len(it.get("titulo", "")) > 100 or len(it.get("meta_title", "")) > 65 or len(it.get("meta_desc", "")) > 160:
         erros.append("titulo (100), meta_title (65) ou meta_desc (160) longos demais")
-    if not posjogo and c["nome"].split()[0].lower() not in norm(it.get("titulo", "")) and norm(c["nome"]).split()[0] not in norm(it.get("titulo", "")):
+    if not posjogo and not it.get("jogo_mundo") and c["nome"].split()[0].lower() not in norm(it.get("titulo", "")) and norm(c["nome"]).split()[0] not in norm(it.get("titulo", "")):
         erros.append("o nome do clube precisa estar no título")
     corpo = it.get("corpo", [])
     # 21/11/2026: Chefe de Redação (subagente que não escreveu o texto) confere cada fato antes de publicar
@@ -778,8 +782,10 @@ def cmd_adicionar(a):
         erros.append("conteúdo de aposta não pode")
     h = historico()["itens"]
     nt = norm(it.get("titulo", ""))
+    if it.get("jogo_mundo") and any(i.get("jogo_mundo") == it["jogo_mundo"] and i.get("jm_tipo") == it.get("jm_tipo") for i in h):
+        erros.append(f"este jogo do mundo já tem matéria de {'pós' if it.get('jm_tipo') == 'pos' else 'pré'}-jogo")
     for i in h:
-        if i["clube"] == c["slug"] and (norm(i["titulo"]) == nt or norm(i["foco"]) == norm(it.get("foco", ""))):
+        if c["slug"] and i["clube"] == c["slug"] and (norm(i["titulo"]) == nt or norm(i["foco"]) == norm(it.get("foco", ""))):
             erros.append(f"repetido: já existe '{i['titulo']}' (foco '{i['foco']}')")
     efem = it.get("efemeride") or {}
     if efem:
@@ -846,7 +852,7 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo")})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo")})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):
@@ -854,6 +860,45 @@ def cmd_adicionar(a):
     print(f"OK: {nome} na fila para {slot} ({'com foto' if foto or it.get('foto_do_jogo') else 'SEM foto: vai como rascunho para um redator pôr a foto e publicar'})")
     if posjogo:
         print("Agora: commit + push e depois `python3 ferramentas/maquina.py avisar-site` (publica em ~1 minuto).")
+
+
+def checar_jogo_mundo(it):
+    """Jogo do mundo (dados/jogos_mundo.json): jogo_mundo = "AAAA-MM-DD|slug-casa|slug-fora", jm_tipo = "pre" ou "pos".
+    Pré: publica até o início do jogo. Pós: só depois do jogo (início + 2h, com placar no título)."""
+    erros = []
+    ch = str(it.get("jogo_mundo", ""))
+    p = ch.split("|")
+    if len(p) != 3:
+        return {"slug": "", "nome": "", "grupo": "internacional"}, ["jogo_mundo = 'AAAA-MM-DD|slug-casa|slug-fora' (veja `pelo_mundo.py destaques`)"]
+    jm = ler(RAIZ / "dados" / "jogos_mundo.json", {})
+    sys.path.insert(0, str(RAIZ / "ferramentas"))
+    from pelo_mundo import slug  # noqa: E402  (mesmo endereço das páginas /clube-mundo/)
+    jogo = None
+    for g in jm.get("dias", {}).get(p[0], []):
+        if slug(g["casa"]) == p[1] and slug(g["fora"]) == p[2]:
+            jogo = g
+    if not jogo:
+        return {"slug": "", "nome": "", "grupo": "internacional"}, [f"jogo {ch} não está em dados/jogos_mundo.json"]
+    c = {"slug": "mundo", "nome": f"{jogo['casa']} {jogo['fora']}", "grupo": "internacional"}
+    tipo = it.get("jm_tipo")
+    if tipo not in ("pre", "pos"):
+        erros.append("jm_tipo: 'pre' ou 'pos'")
+    tn = norm(it.get("titulo", ""))
+    if norm(jogo["casa"]).split()[0] not in tn and norm(jogo["fora"]).split()[0] not in tn:
+        erros.append("o título precisa citar os times do jogo")
+    ini = datetime.datetime.fromisoformat(f"{p[0]} {jogo.get('hora') or '00:00'}")
+    pub = it.get("publish_at") or agora().strftime("%Y-%m-%d %H:%M")
+    if tipo == "pre" and pub > ini.strftime("%Y-%m-%d %H:%M"):
+        erros.append(f"pré-jogo precisa sair antes do início ({ini:%d/%m %H:%M})")
+    if tipo == "pos":
+        if agora().replace(tzinfo=None) < ini + datetime.timedelta(hours=2):
+            erros.append("pós-jogo só depois do fim do jogo")
+        if not re.search(r"\d+ ?(x|a) ?\d+", it.get("titulo", "") + " " + it.get("subtitulo", "")):
+            erros.append("pós-jogo: placar no título ou no subtítulo (ex.: 2 a 1)")
+        it["publish_at"] = (agora() + datetime.timedelta(minutes=2)).strftime("%Y-%m-%d %H:%M")
+    liga = jogo.get("liga") or ""
+    it["campeonatos"] = sorted({x for x in (it.get("campeonatos") or []) + [liga, "futebol-internacional"] if x})
+    return c, erros
 
 
 def escrever_indice():

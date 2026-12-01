@@ -221,17 +221,64 @@ def cmd_jogos(a):
     for j in lista:
         if not (j.get("liga") and re.match(r"^\d{2}:\d{2}$", j.get("hora", "")) and j.get("casa") and j.get("fora") and str(j.get("fonte", "")).startswith("http")):
             sys.exit("jogo inválido (liga, hora HH:MM, casa, fora, fonte): %s" % j)
+    # 01/12/2026: guarda 60 dias (resultados e páginas dos clubes do mundo); placar e destaque já gravados são mantidos
+    antigos = {(x["casa"], x["fora"]): x for x in d["dias"].get(a.data, [])}
     d["dias"][a.data] = sorted(lista, key=lambda j: j["hora"])
-    # 01/12/2026: guarda 60 dias (resultados e páginas dos clubes do mundo); placar já gravado de um jogo é mantido
-    antigos = {(x["casa"], x["fora"]): x for x in d["dias"].get(a.data, []) if x.get("placar")}
     for j in d["dias"][a.data]:
-        v = antigos.get((j["casa"], j["fora"]))
-        if v:
+        v = antigos.get((j["casa"], j["fora"])) or {}
+        if v.get("placar"):
             j["placar"], j["fontes_resultado"] = v["placar"], v.get("fontes_resultado", [])
+        if v.get("destaque") and "destaque" not in j:
+            j["destaque"] = True
     corte = (hoje() - datetime.timedelta(days=60)).isoformat()
     d["dias"] = {k: v for k, v in sorted(d["dias"].items()) if k >= corte}
     salvar(ARQ_JOGOS, d)
     print(a.data, len(lista), "jogos")
+
+
+def chave_jm(dia, j):
+    return f"{dia}|{slug(j['casa'])}|{slug(j['fora'])}"
+
+
+def cmd_destacar(a):
+    """destacar --data D --jogos "Casa x Fora" "Casa2 x Fora2" ... (10 a 20 jogos: os da página Futebol internacional).
+    Os outros jogos do dia ficam só nas páginas dos campeonatos."""
+    d = base_jogos()
+    lista = d["dias"].get(a.data) or sys.exit(f"sem jogos em {a.data}: rode `jogos` antes")
+    quer = [tuple(x.strip() for x in re.split(r"\s+x\s+", s, maxsplit=1)) for s in a.jogos]
+    if not 10 <= len(quer) <= 20:
+        sys.exit(f"escolha de 10 a 20 jogos (veio {len(quer)})")
+    achados = 0
+    for j in lista:
+        j["destaque"] = (j["casa"], j["fora"]) in quer
+        achados += j["destaque"]
+    if achados != len(quer):
+        nomes = {(j["casa"], j["fora"]) for j in lista}
+        sys.exit("não achei: " + "; ".join(f"{c} x {f}" for c, f in quer if (c, f) not in nomes))
+    salvar(ARQ_JOGOS, d)
+    print(a.data, achados, "jogos em destaque")
+
+
+def cmd_materias(a=None):
+    """O que a Máquina deve escrever agora para os jogos em destaque de hoje (e de amanhã cedo):
+    pré-jogo (até o início) e pós-jogo (45 min depois do fim = início + 2h40)."""
+    hist = json.loads((DADOS.parent / "maquina" / "historico.json").read_text(encoding="utf-8")).get("itens", [])
+    feitos = {(i.get("jogo_mundo"), i.get("jm_tipo")) for i in hist if i.get("jogo_mundo")}
+    agora_ = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).replace(tzinfo=None)
+    d = base_jogos()
+    for dia in sorted(d["dias"]):
+        if dia < (agora_ - datetime.timedelta(days=1)).date().isoformat() or dia > (agora_ + datetime.timedelta(days=1)).date().isoformat():
+            continue
+        for j in d["dias"][dia]:
+            if not j.get("destaque"):
+                continue
+            ini = datetime.datetime.fromisoformat(f"{dia} {j['hora']}")
+            ch = chave_jm(dia, j)
+            nome = f"{j['casa']} x {j['fora']} ({j.get('liga_nome') or j['liga']}, {dia[8:10]}/{dia[5:7]} {j['hora']})"
+            if (ch, "pre") not in feitos and agora_ < ini and ini - agora_ < datetime.timedelta(hours=20):
+                print(f"PRÉ  | {ch} | {nome} | publicar entre agora e {ini - datetime.timedelta(minutes=60):%H:%M}")
+            if (ch, "pos") not in feitos and agora_ >= ini + datetime.timedelta(hours=2, minutes=40):
+                print(f"PÓS  | {ch} | {nome} | placar: {j.get('placar') or 'conferir e gravar com `resultado`'}")
 
 
 def cmd_resultado(a):
@@ -429,6 +476,8 @@ def main():
     x = s.add_parser("voltou"); x.add_argument("id"); x.add_argument("--obs"); x.set_defaults(f=cmd_voltou)
     x = s.add_parser("destaque"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_destaque)
     x = s.add_parser("jogos"); x.add_argument("--data", required=True); x.add_argument("--json", required=True); x.set_defaults(f=cmd_jogos)
+    x = s.add_parser("destacar", help="marca os 10 a 20 jogos da página Futebol internacional"); x.add_argument("--data", required=True); x.add_argument("--jogos", nargs="+", required=True); x.set_defaults(f=cmd_destacar)
+    s.add_parser("materias", help="pré e pós-jogo que faltam dos jogos em destaque").set_defaults(f=cmd_materias)
     x = s.add_parser("resultado"); x.add_argument("--data", required=True); x.add_argument("--casa", required=True); x.add_argument("--fora", required=True); x.add_argument("--placar", required=True); x.add_argument("--fontes", nargs="+", required=True); x.add_argument("--oficial", action="store_true"); x.add_argument("--penaltis", default=""); x.set_defaults(f=cmd_resultado)
     x = s.add_parser("listar"); x.add_argument("--clube"); x.add_argument("--pais"); x.set_defaults(f=cmd_listar)
     x = s.add_parser("fila"); x.add_argument("--n", default="20"); x.set_defaults(f=cmd_fila)

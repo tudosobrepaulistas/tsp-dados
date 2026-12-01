@@ -81,3 +81,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     "Categorias de base", nunca para o bloco do feminino profissional (`diretrizes/cotas.md`).
 20. **Foto de história de clube (29/11/2026):** escudo, mascote, estádio, sede, taça ou torcida; nunca um jogador qualquer (`diretrizes/maquina.md`).
 21. **Paulistão A3 e A4 (29/11/2026):** no mínimo 8 notícias por bloco por dia (pode agendar), com veículos locais. Catálogo de fontes: `diretrizes/fontes-a3-a4.md`.
+22. **Jogos do mundo (01/12/2026, regra do Thiago):** a página Futebol internacional mostra só os 10 a 20 jogos em destaque do dia, cada um
+    com o pré-jogo mais recente e, 45 min depois do fim, o pós-jogo, escritos pela Máquina todo dia. Os demais jogos ficam nas páginas dos
+    campeonatos. Como fazer: `diretrizes/jogos-mundo-materias.md`. Escudos que faltam: `pelo_mundo.py sem-escudo` e `dados/escudos_mundo.json`.
