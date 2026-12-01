@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T06:59:00-03:00",
+ "gerado": "2026-12-01T06:56:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -2140,7 +2140,7 @@
    "sairam": []
   },
   "novorizontino": {
-   "atualizado": "2026-11-10T03:51:00-03:00",
+   "atualizado": "2026-11-30",
    "fonte": "https://www.gremionovorizontino.com.br/elenco/",
    "jogadores": [
     {
@@ -2238,16 +2238,29 @@
      "nome": "Sander",
      "posicao": "Lateral",
      "numeros": {
-      "jogos": 3,
+      "jogos": 16,
       "gols": 1,
-      "minutos": 202,
-      "minutos_estimados": true,
-      "clube": "Novorizontino",
+      "assistencias": 1,
       "clubes": [
        "Novorizontino"
       ],
-      "fonte": "Base TSP (fichas técnicas conferidas)"
-     }
+      "obs": "recorte: Série B 2026, como titular, segundo a matéria",
+      "fonte": "https://www.nsctotal.com.br/esportes/novorizontino-anuncia-primeiro-reforco-para-a-disputa-da-serie-a-de-2027",
+      "escudos": {}
+     },
+     "renovou": true,
+     "foto": null,
+     "selos": [
+      {
+       "texto": "Campeão da Série B 2026",
+       "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-renova-enderson-moreira-temporada-2027"
+      }
+     ],
+     "ficha": {
+      "idade": 36,
+      "idade_em": "2026-11-23"
+     },
+     "comissao": false
     },
     {
      "nome": "Carlinhos",
@@ -2576,18 +2589,21 @@
     {
      "nome": "Enderson Moreira",
      "posicao": "Treinador",
+     "renovou": true,
      "foto": null,
-     "comissao": true,
-     "nascimento": "",
-     "ficha": {
-      "titulos": [
-       "Campeão da Série B 2026 com o Novorizontino",
-       "Vice-campeão paulista 2026",
-       "4 acessos à Série A na carreira"
-      ]
-     },
-     "selos": [],
-     "desde": ""
+     "numeros": null,
+     "selos": [
+      {
+       "texto": "Campeão da Série B 2026",
+       "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-renova-enderson-moreira-temporada-2027"
+      },
+      {
+       "texto": "Vice-campeão Paulista 2026",
+       "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-renova-enderson-moreira-temporada-2027"
+      }
+     ],
+     "ficha": {},
+     "comissao": true
     }
    ],
    "chegaram": [],
@@ -3044,7 +3060,7 @@
      "numero": 9,
      "numeros": {
       "jogos": 10,
-      "gols": 5,
+      "gols": 6,
       "minutos": 636,
       "minutos_estimados": true,
       "clube": "São Paulo",
@@ -3315,7 +3331,7 @@
      "numero": 35,
      "numeros": {
       "jogos": 7,
-      "gols": 0,
+      "gols": 1,
       "minutos": 518,
       "minutos_estimados": true,
       "clube": "São Paulo",
@@ -15349,7 +15365,7 @@
    "sairam": []
   },
   "linense": {
-   "atualizado": "2026-11-26",
+   "atualizado": "2026-11-30",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -15393,6 +15409,140 @@
       ]
      },
      "comissao": false
+    },
+    {
+     "nome": "Tico",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Manoel",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 9,
+      "gols": 2,
+      "clubes": [
+       "Marcílio Dias"
+      ],
+      "obs": "recorte: Série D 2026",
+      "fonte": "https://www.futebolinterior.com.br/linense-chegada-de-atacante-e-lateral/",
+      "escudos": {
+       "Marcílio Dias": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/marcilio-dias.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Marcílio Dias",
+     "ficha": {
+      "idade": 37,
+      "idade_em": "2026-11-30"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Léo Ceará",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Júlio Rusch",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Juan Pablo Maidana",
+     "posicao": "Goleiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "João Marcos",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Igor Ribeiro",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 15,
+      "minutos": 1082,
+      "clubes": [
+       "Grêmio Prudente"
+      ],
+      "obs": "recorte: Série A2 (11) e Copa Paulista (4) pelo Prudente",
+      "fonte": "https://www.futebolinterior.com.br/linense-chegada-de-atacante-e-lateral/",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Grêmio Prudente",
+     "ficha": {
+      "idade": 25,
+      "idade_em": "2026-11-30"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Danrley",
+     "posicao": "",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Andrey",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -15401,6 +15551,145 @@
      "de": "Goiatuba-GO",
      "tipo": "Contratação",
      "data": "2026-11-26"
+    },
+    {
+     "nome": "Tico",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Manoel",
+     "de": "Marcílio Dias",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Léo Ceará",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Júlio Rusch",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Juan Pablo Maidana",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "João Marcos",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Igor Ribeiro",
+     "de": "Grêmio Prudente",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Danrley",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    },
+    {
+     "nome": "Andrey",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
+    }
+   ],
+   "sairam": []
+  },
+  "ferroviaria": {
+   "atualizado": "2026-11-30",
+   "fonte": "",
+   "em_montagem": true,
+   "jogadores": [
+    {
+     "nome": "Zé Vitor",
+     "posicao": "",
+     "renovou": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Ricardinho",
+     "posicao": "",
+     "renovou": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Felipe Rodrigues",
+     "posicao": "Lateral",
+     "renovou": true,
+     "foto": null,
+     "numeros": {
+      "jogos": 34,
+      "gols": 1,
+      "assistencias": 3,
+      "clubes": [
+       "Ferroviária"
+      ],
+      "obs": "temporada 2026 pela Ferroviária, segundo a matéria",
+      "fonte": "https://jornalopiniao.net/ferroviaria-renova-com-lateral-direito-felipe-rodrigues/",
+      "escudos": {}
+     },
+     "selos": [
+      {
+       "texto": "Acesso à Série B 2026",
+       "fonte": "https://jornalopiniao.net/ferroviaria-renova-com-lateral-direito-felipe-rodrigues/"
+      }
+     ],
+     "ficha": {},
+     "comissao": false
+    }
+   ],
+   "chegaram": [],
+   "sairam": []
+  },
+  "prudente": {
+   "atualizado": "2026-11-30",
+   "fonte": "",
+   "em_montagem": true,
+   "jogadores": [
+    {
+     "nome": "Caio Vieira",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 30,
+      "idade_em": "2026-11-30"
+     },
+     "comissao": false
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Caio Vieira",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-30"
     }
    ],
    "sairam": []
