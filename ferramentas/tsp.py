@@ -242,7 +242,7 @@ CONFIAVEIS = ("ge.globo.com", "globo.com", "uol.com.br", "espn.com.br", "lance.c
               "terra.com.br", "estadao.com.br", "folha.uol.com.br", "oglobo.globo.com", "agenciabrasil.ebc.com.br", "cbf.com.br",
               "futebolpaulista.com.br", "conmebol.com", "diariodonordeste.verdesmares.com.br", "opovo.com.br", "opopular.com.br",
               "em.com.br", "gazetadopovo.com.br", "gauchazh.clicrbs.com.br", "correio24horas.com.br", "jc.uol.com.br",
-              "futebolinterior.com.br", "dgabc.com.br", "itatiaia.com.br")
+              "futebolinterior.com.br", "dgabc.com.br", "itatiaia.com.br", "cbnvale.com.br")
 
 
 def fontes_ok(fontes, oficial=False):
