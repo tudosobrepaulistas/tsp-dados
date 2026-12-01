@@ -61,7 +61,7 @@ Alguns sites tiveram a leitura bloqueada nesta sessão (indicado na coluna "o qu
 | XV de Jaú | JCNet / Sampi Bauru | https://sampi.net.br/bauru | jornal | Região de Bauru e Jaú | média |
 | XV de Jaú | Jaú Click | https://jauclick.com/esporte | portal | Esporte de Jaú, XV | média |
 | XV de Jaú | Jornal Opinião | https://jornalopiniao.net | jornal | Reforços do XV | média |
-| Vários (interior) | Futebol Interior | https://www.futebolinterior.com.br | portal | Cobre todos os clubes da A3 (reforços, técnicos). Fora da lista oficial de fontes do CLAUDE.md: usar só junto de outra fonte | boa |
+| Vários (interior) | Futebol Interior | https://www.futebolinterior.com.br | portal | Cobre todos os clubes da A3 (reforços, técnicos). Desde 30/11/2026 está na lista de veículos confiáveis da ferramenta (CONFIAVEIS em ferramentas/tsp.py): vale como fonte única quando não houver segunda fonte | boa |
 | Vários (interior) | Boa Informação | https://boainformacao.com.br | portal | Reforços de vários clubes da A3; parece repetir o Futebol Interior | fraca |
 | Vários (interior) | Band Multi (Rio Preto/Araçatuba, Bauru/Marília) | https://www.band.com.br/band-multi | portal (TV) | Interior paulista | média |
 
