@@ -626,6 +626,8 @@ def cmd_jogo_passado(a):
     for x in ("--gols", "--penaltis", "--obs"):
         if opc(a, x):
             resto += [x, opc(a, x)]
+    if "--oficial" in a:
+        resto.append("--oficial")
     cmd_resultado(resto)
     if opc(a, "--esc"):
         cmd_escalacao([jid, "--json", opc(a, "--esc")])
@@ -816,6 +818,8 @@ def cmd_rodada_passada(a):
             continue
         if existe:
             resto = [str(existe["id"]), "--placar", x["placar"], "--fontes"] + fontes
+            if x.get("oficial"):
+                resto.append("--oficial")
             if x.get("gols"):
                 resto += ["--gols", x["gols"]]
             cmd_resultado(resto)
@@ -826,6 +830,8 @@ def cmd_rodada_passada(a):
         for k in ("estadio", "cidade", "gols", "penaltis", "fase", "grupo"):
             if x.get(k):
                 args += ["--" + k, str(x[k])]
+        if x.get("oficial"):
+            args.append("--oficial")
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             cmd_jogo_passado(args)
