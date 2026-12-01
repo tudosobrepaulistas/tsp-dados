@@ -31,6 +31,8 @@ Faça **um commit e push depois de cada matéria** (se a execução cair no meio
    - FPF (calendário, tabela, súmulas e notas oficiais), ge, Gazeta Esportiva, UOL, Lance! e as demais de `CLAUDE.md`.
 5. Decida o tipo:
    - **noticia**: fato novo confirmado por **2 fontes independentes** (o site oficial do clube + um jornal conta como 2).
+     **Sem a segunda (30/11/2026, regra do Thiago):** 1 fonte confiável basta: veículo da lista do CLAUDE.md (regra 3) ou o
+     site/rede oficial do clube (marque `"fonte_oficial": true`). Agregador e site de torcida nunca valem.
    - **coletiva**: entrevista/pronunciamento publicado pelo próprio clube (vídeo ou texto). Use só falas que aparecem na fonte, entre aspas, com o nome de quem falou. Pode ser 1 fonte (o canal oficial), mas cite o link.
    - **historia** = conteúdo **evergreen** (sem notícia nova). Clubes **sem divisão** quase não têm notícia fora da temporada:
      **A cota de 8 por grupo é obrigatória** (pedido do Thiago, 08/11/2026: A4 e sem divisão estavam com 2 a 4 por dia).

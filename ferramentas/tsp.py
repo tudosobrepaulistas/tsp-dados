@@ -45,6 +45,7 @@ import datetime
 import sys as _sys
 _sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import json
+from urllib.parse import urlparse
 import re
 import sys
 import unicodedata
@@ -234,12 +235,33 @@ def cmd_remarcar(a):
     print(f"OK: jogo {j['id']} remarcado para {j['data'][:16]}")
 
 
+# 30/11/2026 (Thiago): "Quando não achar duas fontes porém a fonte que achou for confiável, siga em frente."
+# Uma fonte basta se for de veículo confiável (lista do CLAUDE.md) ou site/rede oficial (use --oficial).
+# Agregador, site de torcida e placar do Google continuam não valendo.
+CONFIAVEIS = ("ge.globo.com", "globo.com", "uol.com.br", "espn.com.br", "lance.com.br", "gazetaesportiva.com", "cnnbrasil.com.br",
+              "terra.com.br", "estadao.com.br", "folha.uol.com.br", "oglobo.globo.com", "agenciabrasil.ebc.com.br", "cbf.com.br",
+              "futebolpaulista.com.br", "conmebol.com", "diariodonordeste.verdesmares.com.br", "opovo.com.br", "opopular.com.br",
+              "em.com.br", "gazetadopovo.com.br", "gauchazh.clicrbs.com.br", "correio24horas.com.br", "jc.uol.com.br",
+              "futebolinterior.com.br", "dgabc.com.br", "itatiaia.com.br")
+
+
+def fontes_ok(fontes, oficial=False):
+    """2 fontes diferentes, ou 1 só se for confiável (ou oficial, com --oficial)."""
+    fs = list(dict.fromkeys(u for u in fontes if u))
+    if len(fs) >= 2:
+        return True
+    if len(fs) == 1:
+        h = urlparse(fs[0]).netloc.lower().replace("www.", "")
+        return oficial or any(h == c or h.endswith("." + c) for c in CONFIAVEIS)
+    return False
+
+
 def cmd_resultado(a):
     chave, d, j = achar(a[0])
     gc, gf = placar(opc(a, "--placar"))
     fontes = opc_lista(a, "--fontes")
-    if len(set(fontes)) < 2:
-        raise SystemExit("ERRO: resultado só entra com 2 fontes diferentes (--fontes URL1 URL2)")
+    if not fontes_ok(fontes, "--oficial" in a):
+        raise SystemExit("ERRO: resultado precisa de 2 fontes diferentes, ou 1 de veículo confiável/site oficial (--oficial)")
     gols = []
     for parte in [p for p in opc(a, "--gols").split(";") if p.strip()]:
         x = [s.strip() for s in parte.split("|")]
@@ -254,6 +276,8 @@ def cmd_resultado(a):
     j.update({"status": "encerrado", "gols_casa": gc, "gols_fora": gf, "gols": gols,
               "penaltis": opc(a, "--penaltis"), "minuto": 90,
               "fontes": list(dict.fromkeys(j.get("fontes", []) + fontes)), "atualizado": iso(agora())})
+    if len(set(j["fontes"])) < 2:
+        j["fonte_unica"] = True  # 30/11/2026: 1 fonte confiável/oficial (regra do Thiago)
     if opc(a, "--obs"):
         j["obs"] = opc(a, "--obs")
     salvar_comp(chave, d)
@@ -581,8 +605,8 @@ def cmd_jogo_passado(a):
     import contextlib
     if data(opc(a, "--data")) > agora():
         raise SystemExit("ERRO: jogo-passado é para jogo já disputado (use jogo-novo para os próximos)")
-    if len(set(opc_lista(a, "--fontes"))) < 2:
-        raise SystemExit("ERRO: resultado só entra com 2 fontes diferentes (--fontes URL1 URL2)")
+    if not fontes_ok(opc_lista(a, "--fontes"), "--oficial" in a):
+        raise SystemExit("ERRO: resultado precisa de 2 fontes diferentes, ou 1 de veículo confiável/site oficial (--oficial)")
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
         cmd_jogo_novo(a)
@@ -717,7 +741,7 @@ def cmd_validar(a):
             if j[lado] not in tm:
                 print(f"ERRO: jogo {j['id']}: time '{j[lado]}' não existe em times.json")
                 erros += 1
-        if j["status"] == "encerrado" and len(set(j.get("fontes", []))) < 2:
+        if j["status"] == "encerrado" and len(set(j.get("fontes", []))) < 2 and not j.get("fonte_unica"):
             print(f"ERRO: jogo {j['id']} encerrado com menos de 2 fontes")
             erros += 1
         if j["status"] in ABERTOS and data(j["data"]) + datetime.timedelta(hours=6) < agora():
@@ -774,8 +798,8 @@ def cmd_rodada_passada(a):
         if sem_hora and d0 > agora() - datetime.timedelta(days=75):
             erros.append(f"{rot}: jogo recente precisa da hora (o site ainda tem página dele)")
         fontes = list(dict.fromkeys(base_f + [u for u in x.get("fontes", []) if u]))
-        if len({urlparse(u).netloc.replace("www.", "") for u in fontes}) < 2:
-            erros.append(f"{rot}: precisa de 2 fontes de sites diferentes")
+        if len({urlparse(u).netloc.replace("www.", "") for u in fontes}) < 2 and not fontes_ok(fontes[:1], bool(x.get("oficial"))):
+            erros.append(f"{rot}: precisa de 2 fontes de sites diferentes (ou 1 de veículo confiável/site oficial)")
         prontos.append((x, casa, fora, d0, sem_hora, fontes))
     if erros:
         raise SystemExit("ERRO: nada foi gravado.\n- " + "\n- ".join(erros))

@@ -690,7 +690,12 @@ def cmd_adicionar(a):
         erros.append("faq: 3 a 5 perguntas")
     fontes = it.get("fontes", [])
     if it.get("tipo") in ("noticia", "posjogo") and len({f.get("url") for f in fontes}) < 2:
-        erros.append("notícia precisa de 2 fontes independentes")
+        # 30/11/2026 (Thiago): sem 2ª fonte, 1 de veículo confiável ou do site/rede oficial do clube basta
+        sys.path.insert(0, str(RAIZ / "ferramentas"))
+        from tsp import fontes_ok as _fok  # noqa: E402
+        if not _fok([f.get("url", "") for f in fontes], bool(it.get("fonte_oficial"))):
+            erros.append("notícia precisa de 2 fontes independentes, ou 1 de veículo confiável (lista do CLAUDE.md) "
+                         "ou do site/rede oficial do clube (marque \"fonte_oficial\": true)")
     if it.get("tipo") in ("historia", "coletiva", "video") and len(fontes) < 1:
         erros.append("precisa de fonte")
     for f in fontes:

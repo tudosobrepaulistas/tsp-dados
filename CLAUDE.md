@@ -15,7 +15,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 
 ## Regras do jornalista (valem sempre)
 1. **Nunca inventar** placar, gol, data, horário ou estádio. Não confirmou? Não registra.
-2. **Resultado só com 2 fontes independentes** que digam o mesmo placar (a ferramenta exige 2 URLs).
+2. **Resultado com 2 fontes independentes** que digam o mesmo placar. **Se não achar a segunda (30/11/2026, regra do Thiago):**
+   1 fonte confiável basta (veículo da lista da regra 3 ou site/rede oficial do clube; na ferramenta, `--oficial` para site
+   de clube). Agregador, site de torcida e placar de busca nunca valem, nem sozinhos. Fontes que DISCORDAM: regra 8.
    Autores e minutos dos gols: só os que as fontes confirmam; na dúvida, registre só o placar.
 3. **Fontes aceitas** (matérias jornalísticas e comunicados): ge, UOL Esporte, ESPN (notícias), Lance!, Gazeta Esportiva,
    CNN Brasil, Terra, Estadão, Folha, O Globo, Agência Brasil, sites e redes oficiais dos clubes,
@@ -28,7 +30,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 6. **Jogo atrasado ou ainda rolando:** `ocorrencia ID --status atrasado` (ou em_andamento) e nova conferência em 30 min.
 7. **Suspenso, adiado ou cancelado:** `ocorrencia` com `--obs` dizendo o que aconteceu (ex.: "Suspenso aos 30 do 2º tempo
    por falta de luz; CBF decide a continuação") e, se houver, `--parcial 1x0 --minuto 75`. Não conta na tabela.
-8. **Fontes discordam:** não registra; nova conferência em 30 min. Depois de 3 tentativas sem acordo, deixa como está e avisa no resumo.
+8. **Fontes discordam** (uma diz um placar, outra diz outro): não registra; nova conferência em 30 min. Depois de 3 tentativas sem acordo, deixa como está e avisa no resumo.
 9. **Temporada completa (09/11/2026):** além do que está abaixo, a base guarda TODOS os jogos oficiais da temporada dos
    times das Séries A e B (estaduais, Nordestão, Copa do Brasil, continentais), com escalações, para as páginas de time e
    jogador. Regras de fonte iguais (2 fontes no placar). Como fazer: `diretrizes/temporada.md`.

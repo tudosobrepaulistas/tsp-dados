@@ -40,3 +40,7 @@ O campo `revisao` é obrigatório: o `adicionar` recusa matéria sem ele, ou com
 
 ## Vale também para o editor-chefe e para quem revisar matérias publicadas
 A mesma lista é usada pelo editor-chefe (diretrizes/editor-chefe.md) ao conferir o que já está no ar.
+
+
+## Fonte única confiável (30/11/2026, regra do Thiago)
+Se só uma fonte confirma um fato e ela é confiável (lista da regra 3 do CLAUDE.md ou site/rede oficial do clube), **aprove**: não peça para tirar o fato só por falta de segunda fonte. Fato que só aparece em agregador, site de torcida ou blog continua saindo. Fontes que discordam entre si: o fato sai.
