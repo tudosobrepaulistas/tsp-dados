@@ -399,6 +399,13 @@ def cmd_gerar(a=None):
             j = dict(j)
             j["paulistas"] = por_clube.get(chave_clube(j["casa"]), []) + por_clube.get(chave_clube(j["fora"]), [])
             j["slug_casa"], j["slug_fora"] = slug(j["casa"]), slug(j["fora"])  # página /clube-mundo/<slug>/
+            # 01/12/2026 (Thiago): seleção ou time de base tem página própria: franca-sub-17, "França Sub-17"
+            cat = re.search(r"sub[- ]?(\d{2})", j.get("liga_nome") or "", re.I)
+            if cat:
+                for lado in ("casa", "fora"):
+                    if not re.search(r"sub[- ]?\d{2}", j[lado], re.I):
+                        j["slug_" + lado] = f"{slug(j[lado])}-sub-{cat.group(1)}"
+                        j["rotulo_" + lado] = f"{j[lado]} Sub-{cat.group(1)}"
             for lado in ("casa", "fora"):  # 01/12/2026: escudo direto para quem não tem escudo livre na Wikipédia
                 if esc_extra.get(j[lado]) and not j.get("escudo_" + lado):
                     j["escudo_" + lado] = esc_extra[j[lado]]
