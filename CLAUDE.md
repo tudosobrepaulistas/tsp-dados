@@ -84,3 +84,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 22. **Jogos do mundo (01/12/2026, regra do Thiago):** a página Futebol internacional mostra só os 10 a 20 jogos em destaque do dia, cada um
     com o pré-jogo mais recente e, 45 min depois do fim, o pós-jogo, escritos pela Máquina todo dia. Os demais jogos ficam nas páginas dos
     campeonatos. Como fazer: `diretrizes/jogos-mundo-materias.md`. Escudos que faltam: `pelo_mundo.py sem-escudo` e `dados/escudos_mundo.json`.
+23. **Página pilar dos clubes do mundo (01/12/2026, regra do Thiago):** /clube-mundo/<slug>/ com ficha, elenco (site oficial), títulos, rivais,
+    estádio, história, brasileiros, estatísticas (recorte do TSP), FAQ e jogos, para ser indexada nas buscas sobre o clube. Só com fonte;
+    oGol e Transfermarkt nunca. Como fazer: `diretrizes/clubes-mundo.md` e `ferramentas/clubes_mundo.py`.
