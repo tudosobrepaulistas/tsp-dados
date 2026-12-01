@@ -1,0 +1,427 @@
+{
+ "_leia": "Fichas dos clubes e seleções do mundo (página pilar /clube-mundo/<slug>/). Não edite à mão: use ferramentas/clubes_mundo.py.",
+ "clubes": {
+  "bayern-de-munique": {
+   "slug": "bayern-de-munique",
+   "nome": "Bayern de Munique",
+   "nome_completo": "FC Bayern München e.V.",
+   "apelidos": [
+    "Bávaros",
+    "Rekordmeister (o recordista de títulos alemães)"
+   ],
+   "tipo": "clube",
+   "pais": "Alemanha",
+   "cidade": "Munique",
+   "fundacao": "1900-02-27",
+   "cores": [
+    "vermelho",
+    "branco"
+   ],
+   "liga": "Bundesliga",
+   "estadio": {
+    "nome": "Allianz Arena",
+    "capacidade": 75024,
+    "inauguracao": "2005-05-30",
+    "cidade": "Munique (bairro de Fröttmaning)",
+    "endereco": "Franz-Beckenbauer-Platz 5, 80939 München",
+    "obs": "Projeto dos arquitetos suíços Herzog & de Meuron; a fachada de almofadas de plástico (ETFE) acende em vermelho nos jogos do Bayern. Recebeu a abertura da Copa de 2006 e a final da Champions de 2012."
+   },
+   "tecnico": {
+    "nome": "Vincent Kompany",
+    "desde": "2024",
+    "contrato_ate": "2029",
+    "nacionalidade": "Bélgica"
+   },
+   "presidente": "Herbert Hainer",
+   "titulos": [
+    {
+     "nome": "Campeonato Alemão",
+     "qtd": 35,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Copa da Alemanha (DFB-Pokal)",
+     "qtd": 21,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Supercopa da Alemanha",
+     "qtd": 13,
+     "ultimo": "2026",
+     "obs": "contagem do clube, que inclui a edição não oficial de 1983"
+    },
+    {
+     "nome": "Copa da Liga Alemã",
+     "qtd": 6,
+     "ultimo": "2007"
+    },
+    {
+     "nome": "Liga dos Campeões / Copa dos Campeões da Europa",
+     "qtd": 6,
+     "ultimo": "2019/20"
+    },
+    {
+     "nome": "Copa da Uefa",
+     "qtd": 1,
+     "ultimo": "1995/96"
+    },
+    {
+     "nome": "Recopa Europeia (Copa dos Vencedores de Copas)",
+     "qtd": 1,
+     "ultimo": "1966/67"
+    },
+    {
+     "nome": "Supercopa da Uefa",
+     "qtd": 2,
+     "ultimo": "2020"
+    },
+    {
+     "nome": "Copa Intercontinental",
+     "qtd": 2,
+     "ultimo": "2001"
+    },
+    {
+     "nome": "Mundial de Clubes da Fifa",
+     "qtd": 2,
+     "ultimo": "2020",
+     "obs": "a edição de 2020 foi disputada em fevereiro de 2021"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Borussia Dortmund",
+     "classico": "O Clássico (Der Klassiker)",
+     "slug": "borussia-dortmund"
+    },
+    {
+     "nome": "TSV 1860 München",
+     "classico": "Dérbi de Munique",
+     "slug": "1860-munique"
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Gerd Müller",
+     "obs": "maior artilheiro da história do clube: 566 gols em 607 jogos oficiais (1964-1979)"
+    },
+    {
+     "nome": "Thomas Müller",
+     "obs": "recordista de jogos pelo clube (756 oficiais, segundo o Bayern em 2025) e de títulos alemães (13)"
+    },
+    {
+     "nome": "Franz Beckenbauer",
+     "obs": "capitão do tri da Copa dos Campeões (1974-1976); o endereço da Allianz Arena leva o nome dele"
+    }
+   ],
+   "brasileiros": [],
+   "brasileiros_historia": [
+    {
+     "nome": "Giovane Élber",
+     "periodo": "1997-2003",
+     "obs": "140 gols em 266 jogos; campeão da Champions e do Mundial (Intercontinental) em 2001"
+    },
+    {
+     "nome": "Rafinha",
+     "periodo": "2011-2019",
+     "obs": "266 jogos; sete títulos alemães seguidos (2013 a 2019) e a Champions de 2013"
+    },
+    {
+     "nome": "Zé Roberto",
+     "periodo": "2002-2009",
+     "obs": "248 jogos, com uma pausa de um ano no Santos; quatro títulos alemães"
+    },
+    {
+     "nome": "Lúcio",
+     "periodo": "2004-2009",
+     "obs": "218 jogos; três títulos alemães"
+    },
+    {
+     "nome": "Dante",
+     "periodo": "a partir de 2012",
+     "obs": "133 jogos; Champions e Mundial de Clubes de 2013"
+    },
+    {
+     "nome": "Paulo Sérgio",
+     "periodo": "a partir de 1999",
+     "obs": "34 gols em 125 jogos; Champions de 2001"
+    },
+    {
+     "nome": "Luiz Gustavo",
+     "periodo": "2011-2013",
+     "obs": "100 jogos; tríplice coroa de 2013"
+    },
+    {
+     "nome": "Philippe Coutinho",
+     "periodo": "2019-2020",
+     "obs": "emprestado pelo Barcelona; 11 gols em 38 jogos e a Champions de 2020"
+    },
+    {
+     "nome": "Douglas Costa",
+     "periodo": "2015-2017 e 2020-2021",
+     "obs": "último brasileiro do elenco antes de voltar ao Grêmio, em 2021"
+    },
+    {
+     "nome": "Jorginho",
+     "periodo": "1992-1995",
+     "obs": "campeão alemão de 1994"
+    },
+    {
+     "nome": "Mazinho",
+     "periodo": "1991-1995",
+     "obs": "campeão alemão de 1994"
+    },
+    {
+     "nome": "Breno",
+     "periodo": "a partir de 2008",
+     "obs": "campeão alemão e da Copa da Alemanha em 2008"
+    }
+   ],
+   "elenco": [
+    {
+     "nome": "Manuel Neuer",
+     "posicao": "Goleiro",
+     "numero": 1
+    },
+    {
+     "nome": "Sven Ulreich",
+     "posicao": "Goleiro",
+     "numero": 26
+    },
+    {
+     "nome": "Jonas Urbig",
+     "posicao": "Goleiro",
+     "numero": 40
+    },
+    {
+     "nome": "Dayot Upamecano",
+     "posicao": "Defensor",
+     "numero": 2
+    },
+    {
+     "nome": "Minjae Kim",
+     "posicao": "Defensor",
+     "numero": 3
+    },
+    {
+     "nome": "Jonathan Tah",
+     "posicao": "Defensor",
+     "numero": 4
+    },
+    {
+     "nome": "Nathaniel Brown",
+     "posicao": "Defensor",
+     "numero": 11
+    },
+    {
+     "nome": "Alphonso Davies",
+     "posicao": "Defensor",
+     "numero": 19
+    },
+    {
+     "nome": "Hiroki Ito",
+     "posicao": "Defensor",
+     "numero": 21
+    },
+    {
+     "nome": "Sacha Boey",
+     "posicao": "Defensor",
+     "numero": 23
+    },
+    {
+     "nome": "Josip Stanišić",
+     "posicao": "Defensor",
+     "numero": 44
+    },
+    {
+     "nome": "Joshua Kimmich",
+     "posicao": "Meio-campista",
+     "numero": 6
+    },
+    {
+     "nome": "Tom Bischof",
+     "posicao": "Meio-campista",
+     "numero": 8
+    },
+    {
+     "nome": "Jamal Musiala",
+     "posicao": "Meio-campista",
+     "numero": 10
+    },
+    {
+     "nome": "Konrad Laimer",
+     "posicao": "Meio-campista",
+     "numero": 27
+    },
+    {
+     "nome": "Bara Sapoko Ndiaye",
+     "posicao": "Meio-campista",
+     "numero": 39
+    },
+    {
+     "nome": "Lennart Karl",
+     "posicao": "Meio-campista",
+     "numero": 42
+    },
+    {
+     "nome": "Aleksandar Pavlović",
+     "posicao": "Meio-campista",
+     "numero": 45
+    },
+    {
+     "nome": "David Santos Daiber",
+     "posicao": "Meio-campista"
+    },
+    {
+     "nome": "Serge Gnabry",
+     "posicao": "Atacante",
+     "numero": 7
+    },
+    {
+     "nome": "Harry Kane",
+     "posicao": "Atacante",
+     "numero": 9
+    },
+    {
+     "nome": "Luis Díaz",
+     "posicao": "Atacante",
+     "numero": 14
+    },
+    {
+     "nome": "Michael Olise",
+     "posicao": "Atacante",
+     "numero": 17
+    },
+    {
+     "nome": "Ismael Saibari",
+     "posicao": "Atacante",
+     "numero": 34
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://fcbayern.com/de/teams/profis",
+   "historia": [
+    "O Bayern nasceu em 27 de fevereiro de 1900, quando um grupo de jovens liderado por Franz John, primeiro presidente do clube, se reuniu no Café Gisela, em Munique. O primeiro título alemão veio em 1932, com vitória por 2 a 0 sobre o Eintracht Frankfurt na final disputada em Nuremberg.",
+    "O clube não estava entre os fundadores da Bundesliga: subiu em 1965, depois de ganhar a Regionalliga Süd com saldo de 114 gols em 36 jogos. Na década seguinte, com Beckenbauer, Sepp Maier e Gerd Müller, virou potência europeia e foi tricampeão seguido da Copa dos Campeões (1974, 1975 e 1976), o primeiro alemão a erguer a taça.",
+    "Em 2005 trocou o Estádio Olímpico pela Allianz Arena, na zona norte de Munique. Em 2013 foi o primeiro clube alemão a ganhar a tríplice coroa (Alemão, Copa da Alemanha e Champions, esta contra o Dortmund em Wembley), e em 2020 repetiu o feito e fechou um ciclo de seis títulos em um ano, feito igualado só pelo Barcelona.",
+    "Maior campeão da Alemanha, o Bayern chegou ao 35º título alemão na temporada 2025/26, quando também levou a 21ª Copa da Alemanha. Desde 2024 o time é dirigido pelo belga Vincent Kompany, ex-zagueiro do Manchester City, com contrato renovado até 2029."
+   ],
+   "curiosidades": [
+    "A Allianz Arena tem a maior cobertura de membrana do mundo, segundo o clube: 2.784 almofadas de plástico em formato de losango, que cobrem 66.500 m² entre teto e fachada.",
+    "O jogo de inauguração da Allianz Arena, em 30 de maio de 2005, não teve o Bayern em campo: foi TSV 1860 x Nuremberg, já que o rival de Munique dividiu o estádio por alguns anos.",
+    "Gerd Müller marcou 365 gols na Bundesliga, recorde da história da liga, e foi artilheiro do campeonato sete vezes.",
+    "Na temporada 2021/22 o Bayern ficou sem nenhum brasileiro no elenco pela primeira vez em 25 anos, depois da volta de Douglas Costa ao Grêmio.",
+    "Thomas Müller, revelado pelo clube, estreou em 2008 e conquistou 13 títulos alemães, recorde absoluto no país."
+   ],
+   "faq": [
+    [
+     "Quantos títulos alemães tem o Bayern de Munique?",
+     "O Bayern tem 35 títulos do Campeonato Alemão, segundo o próprio clube. O mais recente foi o da temporada 2025/26. O primeiro veio em 1932, com vitória por 2 a 0 sobre o Eintracht Frankfurt, em Nuremberg. É o maior campeão da Alemanha."
+    ],
+    [
+     "Quantas Champions League o Bayern tem?",
+     "São seis títulos europeus: as Copas dos Campeões de 1974, 1975 e 1976 e as Champions League de 2001, 2013 e 2020. Em 2013 e 2020 o Bayern também ganhou o Alemão e a Copa da Alemanha na mesma temporada (tríplice coroa)."
+    ],
+    [
+     "Quem é o técnico do Bayern de Munique?",
+     "O técnico é o belga Vincent Kompany, ex-zagueiro do Manchester City e da seleção da Bélgica. Ele chegou em 2024 e, em outubro de 2025, renovou o contrato até 2029. Com ele, o Bayern foi campeão alemão em 2024/25 e 2025/26."
+    ],
+    [
+     "Qual é o estádio do Bayern e quantas pessoas cabem?",
+     "O Bayern joga na Allianz Arena, no bairro de Fröttmaning, zona norte de Munique. O estádio foi inaugurado em 30 de maio de 2005 e tem capacidade para 75.024 torcedores (70 mil em jogos internacionais), segundo o portal oficial da cidade de Munique."
+    ],
+    [
+     "Qual é o maior rival do Bayern?",
+     "O maior rival dos tempos de Bundesliga é o Borussia Dortmund, adversário do Clássico (Der Klassiker), jogo que costuma decidir o título alemão. Na cidade, o rival histórico é o TSV 1860 Munique, com quem o Bayern disputa o dérbi de Munique."
+    ],
+    [
+     "Tem brasileiro no Bayern de Munique?",
+     "Não há brasileiro no elenco principal de 2026/27, segundo a página oficial do clube. Na história, se destacaram Élber, Zé Roberto, Lúcio, Rafinha, Dante, Paulo Sérgio, Luiz Gustavo, Douglas Costa e Philippe Coutinho, campeão da Champions de 2020."
+    ],
+    [
+     "Quem é o maior artilheiro da história do Bayern?",
+     "É Gerd Müller, com 566 gols em 607 jogos oficiais entre 1964 e 1979, segundo o clube. Ele também é o maior artilheiro da história da Bundesliga, com 365 gols, e foi artilheiro do campeonato sete vezes."
+    ],
+    [
+     "Quando o Bayern de Munique foi fundado?",
+     "O Bayern foi fundado em 27 de fevereiro de 1900, no Café Gisela, em Munique, por um grupo de jovens liderado por Franz John, primeiro presidente do clube. O atual presidente é Herbert Hainer, reeleito em novembro de 2025."
+    ]
+   ],
+   "palavras_chave": [
+    "elenco do Bayern 2026/27",
+    "títulos do Bayern de Munique",
+    "quantos títulos alemães tem o Bayern",
+    "estádio do Bayern",
+    "Allianz Arena capacidade",
+    "técnico do Bayern",
+    "rival do Bayern",
+    "brasileiros no Bayern",
+    "maior artilheiro do Bayern",
+    "Bayern de Munique fundação"
+   ],
+   "site_oficial": "https://fcbayern.com",
+   "redes": {
+    "instagram": "https://www.instagram.com/fcbayern/",
+    "x": "https://x.com/FCBayern"
+   },
+   "fontes": [
+    {
+     "nome": "Site oficial do Bayern - elenco profissional 2026/27",
+     "url": "https://fcbayern.com/de/teams/profis"
+    },
+    {
+     "nome": "Site oficial do Bayern - títulos (Erfolge)",
+     "url": "https://fcbayern.com/de/club/erfolge"
+    },
+    {
+     "nome": "Site oficial do Bayern - marcos da história",
+     "url": "https://fcbayern.com/en/club/history/mile-stones/milestones-in-bayern-s-history"
+    },
+    {
+     "nome": "Site oficial do Bayern - fatos da Allianz Arena",
+     "url": "https://fcbayern.com/de/allianz-arena/fakten"
+    },
+    {
+     "nome": "Portal oficial da cidade de Munique - Allianz Arena",
+     "url": "https://www.muenchen.de/en/sights/allianz-arena-stadium-munich-frottmaning"
+    },
+    {
+     "nome": "Site oficial do Bayern - renovação de Kompany até 2029",
+     "url": "https://www.fcbayern.com/en/news/2025/10/fc-bayern-extend-contract-with-coach-vincent-kompany"
+    },
+    {
+     "nome": "Bundesliga - renovação de Kompany",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-signs-new-deal-with-bayern-munich-34479"
+    },
+    {
+     "nome": "Site oficial do Bayern - Herbert Hainer reeleito presidente",
+     "url": "https://fcbayern.com/de/news/2025/11/herbert-hainer-als-praesident-des-fc-bayern-wiedergewaehlt"
+    },
+    {
+     "nome": "Site oficial do Bayern - Gerd Müller (Hall of Fame)",
+     "url": "https://fcbayern.com/en/club/hall-of-fame/gerd-muller"
+    },
+    {
+     "nome": "Site oficial do Bayern - recordes de Thomas Müller",
+     "url": "https://fcbayern.com/de/news/2025/05/titelhamster-im-dauereinsatz-das-sind-thomas-muellers-groesste-rekorde"
+    },
+    {
+     "nome": "Site oficial do Bayern - os brasileiros do Bayern",
+     "url": "https://fcbayern.com/en/news/2020/11/bayerns-brazilians"
+    },
+    {
+     "nome": "Metrópoles - Bayern sem brasileiros pela primeira vez em 25 anos",
+     "url": "https://www.metropoles.com/esportes/futebol/pela-primeira-vez-em-25-anos-bayern-de-munique-nao-tem-brasileiros-no-elenco"
+    },
+    {
+     "nome": "Bundesliga - os maiores clássicos da Alemanha",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/biggest-soccer-derbies-in-germany-klassiker-revierderby-oldest-rivalries-7578"
+    },
+    {
+     "nome": "ESPN - a rivalidade entre 1860 e Bayern",
+     "url": "https://global.espn.com/football/story/_/id/37484727/tsv-1860-munich-enjoy-revival-city-rivalry-bayern-munich-clash"
+    }
+   ],
+   "atualizado": "2026-12-01"
+  }
+ }
+}

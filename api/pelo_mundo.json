@@ -1,18 +1,20 @@
 {
  "_leia": "Gerado por ferramentas/pelo_mundo.py. Não edite.",
- "gerado": "2026-12-01T20:20-03:00",
+ "gerado": "2026-12-01T20:52-03:00",
  "numeros": {
-  "jogadores": 5,
-  "paises": 4,
-  "clubes_origem": 3,
-  "titulos_ano": 0,
+  "jogadores": 11,
+  "paises": 6,
+  "clubes_origem": 6,
+  "titulos_ano": 1,
   "ano": "2026"
  },
  "ligas_ativas": [
   "campeonato-espanhol",
+  "campeonato-holandes",
   "campeonato-ingles",
   "campeonato-japones",
-  "campeonato-portugues"
+  "campeonato-portugues",
+  "campeonato-saudita"
  ],
  "tipos_destaque": {
   "titulo": "Título",
@@ -22,6 +24,187 @@
   "selecao": "Seleção"
  },
  "jogadores": [
+  {
+   "id": "angelo",
+   "nome": "Ângelo",
+   "posicao": "Atacante",
+   "origem": [
+    {
+     "slug": "santos",
+     "tipo": "base",
+     "ate": 2023,
+     "obs": "Formado na base; vendido ao Chelsea em 2023",
+     "clube": "Santos"
+    }
+   ],
+   "atual": {
+    "clube": "Al-Nassr",
+    "pais": "Arábia Saudita",
+    "liga": "Saudi Pro League",
+    "divisao": 1,
+    "desde": "2024",
+    "bandeira": "🇸🇦",
+    "continente": "asia",
+    "liga_slug": "campeonato-saudita"
+   },
+   "trajetoria": [
+    {
+     "ano": "até 2023",
+     "clube": "Santos",
+     "pais": "Brasil",
+     "obs": "",
+     "fonte": "https://www.lance.com.br/santos/santos-oficializa-venda-do-atacante-angelo-ao-chelsea.html"
+    },
+    {
+     "ano": "2023-2024",
+     "clube": "Chelsea",
+     "pais": "Inglaterra",
+     "obs": "",
+     "fonte": "https://global.espn.com/football/story/_/id/41105441/angelo-gabriel-moves-saudi-one-year-joining-chelsea"
+    },
+    {
+     "ano": "2024",
+     "clube": "Al-Nassr",
+     "pais": "Arábia Saudita",
+     "obs": "Gol na vitória por 3 a 1 sobre o Al-Faisaly (23/10/2026)",
+     "fonte": "https://www.gazetaesportiva.com/al-nassr/cristiano-ronaldo-e-angelo-marcam-e-al-nassr-vence-o-al-faisaly-no-campeonato-saudita/"
+    }
+   ],
+   "titulos": [],
+   "foto_referencia": {
+    "url": "https://static.gazetaesportiva.com/uploads/2026/10/SnapDownloader.App_861496176_18642115525018981_448242927993531999_n.webp",
+    "credito": "Reprodução/@alnassr",
+    "fonte": "https://www.gazetaesportiva.com/al-nassr/cristiano-ronaldo-e-angelo-marcam-e-al-nassr-vence-o-al-faisaly-no-campeonato-saudita/"
+   },
+   "fontes": [
+    "https://www.gazetaesportiva.com/al-nassr/cristiano-ronaldo-e-angelo-marcam-e-al-nassr-vence-o-al-faisaly-no-campeonato-saudita/",
+    "https://global.espn.com/football/story/_/id/41105441/angelo-gabriel-moves-saudi-one-year-joining-chelsea"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-angelo.webp",
+    "credito": "Foto: Divulgação/Al-Nassr (enviada pela redação)",
+    "fonte": "https://www.alnassr.sa/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/angelo-gabriel/723482",
+    "competicoes": [
+     {
+      "nome": "AFC Champions League Elite",
+      "jogos": 4,
+      "minutos": 286,
+      "gols": 2,
+      "assistencias": 1
+     },
+     {
+      "nome": "Saudi Premier League",
+      "jogos": 12,
+      "minutos": 874,
+      "gols": 5,
+      "assistencias": 3
+     },
+     {
+      "nome": "King's Cup",
+      "jogos": 1,
+      "minutos": 90,
+      "gols": 0,
+      "assistencias": 1
+     }
+    ],
+    "total": {
+     "jogos": 17,
+     "minutos": 1250,
+     "gols": 7,
+     "assistencias": 5
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "Al-Nassr",
+     "jogos": 17,
+     "gols": 7,
+     "assistencias": 5
+    },
+    {
+     "temporada": "2025/26",
+     "clube": "Al-Nassr",
+     "jogos": 40,
+     "gols": 8,
+     "assistencias": 12
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "Al-Nassr",
+     "jogos": 38,
+     "gols": 2,
+     "assistencias": 9
+    },
+    {
+     "temporada": "2023/24",
+     "clube": "Strasbourg",
+     "jogos": 25,
+     "gols": 0,
+     "assistencias": 3,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2023",
+     "clube": "Santos",
+     "jogos": 32,
+     "gols": 2,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2022",
+     "clube": "Santos",
+     "jogos": 46,
+     "gols": 2,
+     "assistencias": 8
+    },
+    {
+     "temporada": "2021",
+     "clube": "Santos",
+     "jogos": 48,
+     "gols": 1,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2020",
+     "clube": "Santos",
+     "jogos": 3,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2020",
+     "clube": "Santos (sub-20)",
+     "jogos": 5,
+     "gols": 2,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2020",
+     "clube": "Santos (sub-17)",
+     "jogos": 1,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2019",
+     "clube": "Santos (sub-17)",
+     "jogos": 3,
+     "gols": 0,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/angelo-gabriel/723482",
+   "nascimento": "2004-12-21"
+  },
   {
    "nome": "Endrick",
    "nome_completo": "Endrick Felipe Moreira de Sousa",
@@ -205,6 +388,546 @@
     }
    ],
    "carreira_fonte": "https://www.ogol.com.br/jogador/endrick/829333"
+  },
+  {
+   "id": "gabriel-moscardo",
+   "nome": "Gabriel Moscardo",
+   "posicao": "Volante",
+   "origem": [
+    {
+     "slug": "corinthians",
+     "tipo": "base",
+     "ate": 2024,
+     "obs": "Prata da casa; vendido ao PSG em janeiro de 2024",
+     "clube": "Corinthians"
+    }
+   ],
+   "atual": {
+    "clube": "Espanyol",
+    "pais": "Espanha",
+    "liga": "LaLiga",
+    "divisao": 1,
+    "desde": "2026",
+    "bandeira": "🇪🇸",
+    "continente": "europa",
+    "liga_slug": "campeonato-espanhol"
+   },
+   "trajetoria": [
+    {
+     "ano": "até 2024",
+     "clube": "Corinthians",
+     "pais": "Brasil",
+     "obs": "Formado na base",
+     "fonte": "https://www.dgabc.com.br/Noticia/4334041/moscardo-e-emprestado-pela-3-vez-pelo-psg-agora-para-espanha-e-frustra-planos-do-corinthians"
+    },
+    {
+     "ano": "2024",
+     "clube": "Paris Saint-Germain",
+     "pais": "França",
+     "obs": "Contratado em janeiro de 2024; emprestado ao Reims e ao Braga",
+     "fonte": "https://www.psg.fr/en/content/pr-gabriel-moscardo-loaned-out-to-rcd-espanyol"
+    },
+    {
+     "ano": "2026",
+     "clube": "Espanyol",
+     "pais": "Espanha",
+     "obs": "Empréstimo de uma temporada, sem opção de compra (julho de 2026)",
+     "fonte": "https://www.psg.fr/en/content/pr-gabriel-moscardo-loaned-out-to-rcd-espanyol"
+    }
+   ],
+   "titulos": [],
+   "foto_referencia": {
+    "url": "https://media.psg.fr/image/upload/w_3840,c_fill,g_auto,ar_16:9/f_avif,q_75/Gabriel_Moscardo_rhdwqv",
+    "credito": "PSG (site oficial)",
+    "fonte": "https://www.psg.fr/en/content/pr-gabriel-moscardo-loaned-out-to-rcd-espanyol"
+   },
+   "fontes": [
+    "https://www.psg.fr/en/content/pr-gabriel-moscardo-loaned-out-to-rcd-espanyol",
+    "https://www.dgabc.com.br/Noticia/4334041/moscardo-e-emprestado-pela-3-vez-pelo-psg-agora-para-espanha-e-frustra-planos-do-corinthians"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-gabriel-moscardo.webp",
+    "credito": "Foto: Divulgação/RCD Espanyol (enviada pela redação)",
+    "fonte": "https://www.rcdespanyol.com/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/gabriel-moscardo/730300",
+    "competicoes": [
+     {
+      "nome": "Campeonato Espanhol",
+      "jogos": 8,
+      "minutos": 229,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Copa del Rey",
+      "jogos": 1,
+      "minutos": 56,
+      "gols": 1,
+      "assistencias": 0
+     }
+    ],
+    "total": {
+     "jogos": 9,
+     "minutos": 285,
+     "gols": 1,
+     "assistencias": 0
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "Espanyol",
+     "jogos": 9,
+     "gols": 1,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2025/26",
+     "clube": "SC Braga",
+     "jogos": 39,
+     "gols": 1,
+     "assistencias": 1,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "Stade de Reims",
+     "jogos": 10,
+     "gols": 1,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2024",
+     "clube": "Corinthians",
+     "jogos": 2,
+     "gols": 0,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2023",
+     "clube": "Corinthians",
+     "jogos": 25,
+     "gols": 1,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2023",
+     "clube": "Corinthians (sub-20)",
+     "jogos": 19,
+     "gols": 3,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "Corinthians (sub-20)",
+     "jogos": 1,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "Corinthians (sub-17)",
+     "jogos": 26,
+     "gols": 10,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2021",
+     "clube": "Corinthians (sub-17)",
+     "jogos": 15,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2019",
+     "clube": "Corinthians (sub-17)",
+     "jogos": 1,
+     "gols": 0,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/gabriel-moscardo/730300",
+   "nascimento": "2005-09-28"
+  },
+  {
+   "id": "marcos-leonardo",
+   "nome": "Marcos Leonardo",
+   "nome_completo": "Marcos Leonardo Santos Almeida",
+   "posicao": "Atacante",
+   "nascimento": "2003-05-02",
+   "origem": [
+    {
+     "slug": "santos",
+     "tipo": "base",
+     "ate": 2024,
+     "obs": "Formado na base; estreou em 21/08/2020; 168 jogos, 54 gols e 11 assistências",
+     "clube": "Santos"
+    }
+   ],
+   "atual": {
+    "clube": "Ajax",
+    "pais": "Holanda",
+    "liga": "Eredivisie",
+    "divisao": 1,
+    "desde": "2026",
+    "bandeira": "🇳🇱",
+    "continente": "europa",
+    "liga_slug": "campeonato-holandes"
+   },
+   "trajetoria": [
+    {
+     "ano": "2020-2024",
+     "clube": "Santos",
+     "pais": "Brasil",
+     "obs": "168 jogos, 54 gols",
+     "fonte": "https://english.ajax.nl/articles/new-striker-in-amsterdam-meet-marcos-leonardo/"
+    },
+    {
+     "ano": "2024",
+     "clube": "Benfica",
+     "pais": "Portugal",
+     "obs": "24 jogos, 8 gols",
+     "fonte": "https://english.ajax.nl/articles/new-striker-in-amsterdam-meet-marcos-leonardo/"
+    },
+    {
+     "ano": "2024-2026",
+     "clube": "Al-Hilal",
+     "pais": "Arábia Saudita",
+     "obs": "48 gols em duas temporadas; artilheiro (empatado) do Mundial de Clubes 2025 com 4 gols",
+     "fonte": "https://english.ajax.nl/articles/new-striker-in-amsterdam-meet-marcos-leonardo/"
+    },
+    {
+     "ano": "2026",
+     "clube": "Ajax",
+     "pais": "Holanda",
+     "obs": "Contrato até junho de 2031; pouco menos de 20 milhões de euros",
+     "fonte": "https://www.gazetaesportiva.com/times/ajax/ex-santos-marcos-leonardo-e-anunciado-como-reforco-do-ajax/"
+    }
+   ],
+   "titulos": [],
+   "foto_referencia": {
+    "url": "https://english.ajax.nl/media/d4jhba15/marcos-header.png",
+    "credito": "AFC Ajax",
+    "fonte": "https://english.ajax.nl/articles/new-striker-in-amsterdam-meet-marcos-leonardo/"
+   },
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/ajax/ex-santos-marcos-leonardo-e-anunciado-como-reforco-do-ajax/",
+    "https://english.ajax.nl/articles/new-striker-in-amsterdam-meet-marcos-leonardo/"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-marcos-leonardo.webp",
+    "credito": "Foto: Reprodução (enviada pela redação)",
+    "fonte": "https://english.ajax.nl/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/marcos-leonardo/570117",
+    "competicoes": [
+     {
+      "nome": "UEFA Conference League",
+      "jogos": 4,
+      "minutos": 190,
+      "gols": 2,
+      "assistencias": 1
+     },
+     {
+      "nome": "UEFA Conference League (Qual.)",
+      "jogos": 5,
+      "minutos": 225,
+      "gols": 1,
+      "assistencias": 0
+     },
+     {
+      "nome": "Campeonato Holandês",
+      "jogos": 10,
+      "minutos": 275,
+      "gols": 1,
+      "assistencias": 0
+     }
+    ],
+    "total": {
+     "jogos": 19,
+     "minutos": 690,
+     "gols": 4,
+     "assistencias": 1
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "Ajax",
+     "jogos": 19,
+     "gols": 4,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2025/26",
+     "clube": "Al-Hilal",
+     "jogos": 39,
+     "gols": 19,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "Al-Hilal",
+     "jogos": 43,
+     "gols": 29,
+     "assistencias": 3
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "Benfica",
+     "jogos": 3,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2023/24",
+     "clube": "Benfica",
+     "jogos": 21,
+     "gols": 7,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2023",
+     "clube": "Santos",
+     "jogos": 49,
+     "gols": 21,
+     "assistencias": 4
+    },
+    {
+     "temporada": "2022",
+     "clube": "Santos",
+     "jogos": 57,
+     "gols": 21,
+     "assistencias": 5
+    },
+    {
+     "temporada": "2021",
+     "clube": "Santos",
+     "jogos": 46,
+     "gols": 10,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2020",
+     "clube": "Santos",
+     "jogos": 16,
+     "gols": 2,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2020",
+     "clube": "Santos (sub-19)",
+     "jogos": 3,
+     "gols": 3,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2019",
+     "clube": "Santos (sub-20)",
+     "jogos": 6,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2019",
+     "clube": "Santos (sub-19)",
+     "jogos": 2,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2019",
+     "clube": "Santos (sub-17)",
+     "jogos": 17,
+     "gols": 13,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2018",
+     "clube": "Santos (sub-17)",
+     "jogos": 4,
+     "gols": 3,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/marcos-leonardo/570117"
+  },
+  {
+   "id": "allan-elias",
+   "nome": "Allan",
+   "nome_completo": "Pablo Allan Andrade Elias",
+   "posicao": "Ponta-direita",
+   "origem": [
+    {
+     "slug": "palmeiras",
+     "tipo": "base",
+     "ate": 2026,
+     "obs": "Sub-20 e profissional; 3ª maior venda da história do clube",
+     "clube": "Palmeiras"
+    }
+   ],
+   "atual": {
+    "clube": "Manchester City",
+    "pais": "Inglaterra",
+    "liga": "Premier League",
+    "divisao": 1,
+    "desde": "2026",
+    "bandeira": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "continente": "europa",
+    "liga_slug": "campeonato-ingles"
+   },
+   "trajetoria": [
+    {
+     "ano": "até 2026",
+     "clube": "Palmeiras",
+     "pais": "Brasil",
+     "obs": "2024/25: 54 jogos, 3 gols; 2025/26: 42 jogos, 6 gols",
+     "fonte": "https://www.mancity.com/news/mens/allan-elias-signs-for-manchester-city-63923773"
+    },
+    {
+     "ano": "2026",
+     "clube": "Manchester City",
+     "pais": "Inglaterra",
+     "obs": "Contrato até 2031; 40 milhões de euros (31/08/2026)",
+     "fonte": "https://www.jornaldocomercio.com/esportes/2026/08/1261578-manchester-city-anuncia-allan-em-transacao-de-rs-240-milhoes.html"
+    }
+   ],
+   "titulos": [],
+   "foto_referencia": {
+    "url": "https://sportal365images.com/process/smp-images-production/abola.pt/31082026/e70beff2-45ed-45f4-91e0-04d0d7dc870e.png",
+    "credito": "Man. City",
+    "fonte": "https://www.abola.pt/noticias/mercado-oficial-man-city-contrata-ao-palmeiras-por-euro40-m-2026083112400530532"
+   },
+   "fontes": [
+    "https://www.mancity.com/news/mens/allan-elias-signs-for-manchester-city-63923773",
+    "https://www.jornaldocomercio.com/esportes/2026/08/1261578-manchester-city-anuncia-allan-em-transacao-de-rs-240-milhoes.html",
+    "https://www.abola.pt/noticias/mercado-oficial-man-city-contrata-ao-palmeiras-por-euro40-m-2026083112400530532"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-allan-elias.webp",
+    "credito": "Foto: Divulgação/Manchester City (enviada pela redação)",
+    "fonte": "https://www.mancity.com/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/allan-elias/790107",
+    "competicoes": [
+     {
+      "nome": "UEFA Champions League",
+      "jogos": 3,
+      "minutos": 152,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Premier League",
+      "jogos": 3,
+      "minutos": 33,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Copa da Liga Inglesa",
+      "jogos": 2,
+      "minutos": 132,
+      "gols": 1,
+      "assistencias": 1
+     }
+    ],
+    "total": {
+     "jogos": 8,
+     "minutos": 317,
+     "gols": 1,
+     "assistencias": 1
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "Manchester City",
+     "jogos": 8,
+     "gols": 1,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2026",
+     "clube": "Palmeiras",
+     "jogos": 42,
+     "gols": 6,
+     "assistencias": 6
+    },
+    {
+     "temporada": "2025",
+     "clube": "Palmeiras",
+     "jogos": 54,
+     "gols": 3,
+     "assistencias": 6
+    },
+    {
+     "temporada": "2025",
+     "clube": "Palmeiras (sub-20)",
+     "jogos": 2,
+     "gols": 0,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2024",
+     "clube": "Palmeiras (sub-20)",
+     "jogos": 45,
+     "gols": 17,
+     "assistencias": 4
+    },
+    {
+     "temporada": "2023",
+     "clube": "Palmeiras (sub-20)",
+     "jogos": 34,
+     "gols": 7,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "Palmeiras (sub-20)",
+     "jogos": 32,
+     "gols": 9,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2021",
+     "clube": "Palmeiras (sub-17)",
+     "jogos": 32,
+     "gols": 24,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2020",
+     "clube": "Palmeiras (sub-17)",
+     "jogos": 9,
+     "gols": 0,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/allan-elias/790107",
+   "nascimento": "2004-04-19"
   },
   {
    "nome": "Estêvão",
@@ -921,6 +1644,367 @@
     }
    ],
    "carreira_fonte": "https://www.ogol.com.br/jogador/sorriso/691147"
+  },
+  {
+   "id": "souza-lateral",
+   "nome": "Souza",
+   "posicao": "Lateral-esquerdo",
+   "origem": [
+    {
+     "slug": "santos",
+     "tipo": "base",
+     "ate": 2026,
+     "obs": "Formado na base; promovido em 2024; 38 jogos, 1 gol e 4 assistências",
+     "clube": "Santos"
+    }
+   ],
+   "atual": {
+    "clube": "Porto",
+    "pais": "Portugal",
+    "liga": "Liga Portugal",
+    "divisao": 1,
+    "desde": "2026",
+    "bandeira": "🇵🇹",
+    "continente": "europa",
+    "liga_slug": "campeonato-portugues"
+   },
+   "trajetoria": [
+    {
+     "ano": "2024-2025",
+     "clube": "Santos",
+     "pais": "Brasil",
+     "obs": "38 jogos, 1 gol",
+     "fonte": "https://www.lance.com.br/futebol-internacional/ex-santos-deixa-o-tottenham-e-acerta-com-o-porto.html"
+    },
+    {
+     "ano": "2026",
+     "clube": "Tottenham",
+     "pais": "Inglaterra",
+     "obs": "Contratado em janeiro de 2026; 4 jogos",
+     "fonte": "https://www.lance.com.br/futebol-internacional/ex-santos-deixa-o-tottenham-e-acerta-com-o-porto.html"
+    },
+    {
+     "ano": "2026",
+     "clube": "Porto",
+     "pais": "Portugal",
+     "obs": "Empréstimo do Tottenham até o fim da temporada, sem opção de compra",
+     "fonte": "https://www.rtp.pt/noticias/fc-porto/souza-reforca-o-fc-porto-por-emprestimo-do-tottenham_d1762709"
+    }
+   ],
+   "titulos": [],
+   "foto_referencia": {
+    "url": "https://cdn-images.rtp.pt/icm/noticias/images/63/63afca978da207e773932d9da9e954ab?w=860&q=90&rect=0,0,1499,822&auto=format",
+    "credito": "FC Porto (via RTP)",
+    "fonte": "https://www.rtp.pt/noticias/fc-porto/souza-reforca-o-fc-porto-por-emprestimo-do-tottenham_d1762709"
+   },
+   "fontes": [
+    "https://www.rtp.pt/noticias/fc-porto/souza-reforca-o-fc-porto-por-emprestimo-do-tottenham_d1762709",
+    "https://www.lance.com.br/futebol-internacional/ex-santos-deixa-o-tottenham-e-acerta-com-o-porto.html"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-souza-lateral.webp",
+    "credito": "Foto: Divulgação/FC Porto (enviada pela redação)",
+    "fonte": "https://www.fcporto.pt/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/joao-souza/941506",
+    "competicoes": [
+     {
+      "nome": "UEFA Champions League",
+      "jogos": 1,
+      "minutos": 21,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Campeonato Português",
+      "jogos": 1,
+      "minutos": 45,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Taça de Portugal",
+      "jogos": 1,
+      "minutos": 120,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Taça da Liga",
+      "jogos": 1,
+      "minutos": 73,
+      "gols": 0,
+      "assistencias": 0
+     }
+    ],
+    "total": {
+     "jogos": 4,
+     "minutos": 259,
+     "gols": 0,
+     "assistencias": 0
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "FC Porto",
+     "jogos": 4,
+     "gols": 0,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": "2025/26",
+     "clube": "Tottenham",
+     "jogos": 4,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2025",
+     "clube": "Santos",
+     "jogos": 29,
+     "gols": 1,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2024",
+     "clube": "Santos",
+     "jogos": 9,
+     "gols": 0,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2024",
+     "clube": "Santos (sub-20)",
+     "jogos": 13,
+     "gols": 1,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2023",
+     "clube": "Santos (sub-20)",
+     "jogos": 9,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2023",
+     "clube": "Santos (sub-17)",
+     "jogos": 19,
+     "gols": 4,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "Santos (sub-20)",
+     "jogos": 1,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "Santos (sub-17)",
+     "jogos": 34,
+     "gols": 2,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/joao-souza/941506",
+   "nascimento": "2006-06-16"
+  },
+  {
+   "id": "william-gomes",
+   "nome": "William Gomes",
+   "posicao": "Atacante",
+   "origem": [
+    {
+     "slug": "saopaulo",
+     "tipo": "base",
+     "ate": 2025,
+     "obs": "Formado em Cotia; 20 jogos, 3 gols e 1 assistência no profissional",
+     "clube": "São Paulo"
+    }
+   ],
+   "atual": {
+    "clube": "Porto",
+    "pais": "Portugal",
+    "liga": "Liga Portugal",
+    "divisao": 1,
+    "desde": "2025",
+    "bandeira": "🇵🇹",
+    "continente": "europa",
+    "liga_slug": "campeonato-portugues"
+   },
+   "trajetoria": [
+    {
+     "ano": "até 2025",
+     "clube": "São Paulo",
+     "pais": "Brasil",
+     "obs": "Base e profissional: 20 jogos, 3 gols",
+     "fonte": "https://www.gazetaesportiva.com/times/porto/ex-sao-paulo-william-gomes-renova-com-o-porto-ate-2031/"
+    },
+    {
+     "ano": "2025",
+     "clube": "Porto",
+     "pais": "Portugal",
+     "obs": "Vendido em janeiro de 2025 por 10 milhões de euros; renovou em outubro de 2026 até 2031",
+     "fonte": "https://www.gazetaesportiva.com/times/porto/ex-sao-paulo-william-gomes-renova-com-o-porto-ate-2031/"
+    }
+   ],
+   "titulos": [
+    {
+     "ano": 2026,
+     "titulo": "Campeão português 2025/26 pelo Porto",
+     "fonte": "https://www.gazetaesportiva.com/times/porto/ex-sao-paulo-william-gomes-renova-com-o-porto-ate-2031/"
+    }
+   ],
+   "foto_referencia": {
+    "url": "https://static.gazetaesportiva.com/uploads/2026/10/6ac79d4552bdaJYLNCpwSlXnVn9IS.webp",
+    "credito": "Divulgação/FC Porto",
+    "fonte": "https://www.gazetaesportiva.com/times/porto/ex-sao-paulo-william-gomes-renova-com-o-porto-ate-2031/"
+   },
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/porto/ex-sao-paulo-william-gomes-renova-com-o-porto-ate-2031/",
+    "https://www.band.com.br/esportes/porto-estipula-multa-milionaria-para-vender-ex-sao-paulo-veja-os-valores-202605201931",
+    "https://www.rtp.pt/noticias/fc-porto/william-gomes-troca-sao-paulo-pelo-fc-porto_d1631219"
+   ],
+   "status": "ativo",
+   "conferido": "2026-12-01",
+   "entrou": "2026-12-01",
+   "foto": {
+    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/mundo-william-gomes.webp",
+    "credito": "Foto: Divulgação/FC Porto (enviada pela redação)",
+    "fonte": "https://www.fcporto.pt/"
+   },
+   "numeros": {
+    "temporada": "2026/27",
+    "ate": "2026-12-01",
+    "fonte": "https://www.ogol.com.br/jogador/william-gomes/890221",
+    "competicoes": [
+     {
+      "nome": "UEFA Champions League",
+      "jogos": 2,
+      "minutos": 89,
+      "gols": 0,
+      "assistencias": 0
+     },
+     {
+      "nome": "Campeonato Português",
+      "jogos": 9,
+      "minutos": 585,
+      "gols": 2,
+      "assistencias": 2
+     },
+     {
+      "nome": "Supertaça",
+      "jogos": 1,
+      "minutos": 62,
+      "gols": 0,
+      "assistencias": 0
+     }
+    ],
+    "total": {
+     "jogos": 12,
+     "minutos": 736,
+     "gols": 2,
+     "assistencias": 2
+    }
+   },
+   "carreira": [
+    {
+     "temporada": "2026/27",
+     "clube": "FC Porto",
+     "jogos": 12,
+     "gols": 2,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2025/26",
+     "clube": "FC Porto",
+     "jogos": 46,
+     "gols": 13,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "FC Porto",
+     "jogos": 11,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "FC Porto [B]",
+     "jogos": 1,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2024/25",
+     "clube": "São Paulo",
+     "jogos": 1,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2024",
+     "clube": "São Paulo",
+     "jogos": 16,
+     "gols": 3,
+     "assistencias": 1
+    },
+    {
+     "temporada": "2024",
+     "clube": "São Paulo (sub-20)",
+     "jogos": 4,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2023",
+     "clube": "São Paulo",
+     "jogos": 3,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2023",
+     "clube": "São Paulo (sub-20)",
+     "jogos": 9,
+     "gols": 2,
+     "assistencias": 2
+    },
+    {
+     "temporada": "2023",
+     "clube": "São Paulo (sub-17)",
+     "jogos": 33,
+     "gols": 11,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2022",
+     "clube": "São Paulo (sub-17)",
+     "jogos": 31,
+     "gols": 14,
+     "assistencias": 0
+    },
+    {
+     "temporada": "2021",
+     "clube": "São Paulo (sub-15)",
+     "jogos": 16,
+     "gols": 4,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/william-gomes/890221",
+   "nascimento": "2006-03-15"
   }
  ],
  "destaques": []
