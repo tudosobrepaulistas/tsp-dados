@@ -294,6 +294,7 @@ def cmd_gerar(a=None):
     for j in out:
         por_clube.setdefault(chave_clube(j["atual"]["clube"]), []).append(j["id"])
     jg = base_jogos()
+    esc_extra = tsp.ler(DADOS / "escudos_mundo.json", {}).get("escudos", {})
     dias = {}
     for dia, lista in jg["dias"].items():
         dias[dia] = []
@@ -301,9 +302,29 @@ def cmd_gerar(a=None):
             j = dict(j)
             j["paulistas"] = por_clube.get(chave_clube(j["casa"]), []) + por_clube.get(chave_clube(j["fora"]), [])
             j["slug_casa"], j["slug_fora"] = slug(j["casa"]), slug(j["fora"])  # página /clube-mundo/<slug>/
+            for lado in ("casa", "fora"):  # 01/12/2026: escudo direto para quem não tem escudo livre na Wikipédia
+                if esc_extra.get(j[lado]) and not j.get("escudo_" + lado):
+                    j["escudo_" + lado] = esc_extra[j[lado]]
             dias[dia].append(j)
     salvar(API / "jogos_mundo.json", {"_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.", "gerado": api["gerado"], "dias": dias})
     print("api/pelo_mundo.json:", len(out), "jogadores ·", api["numeros"]["paises"], "países · jogos em", len(dias), "dias")
+
+
+def cmd_sem_escudo(a=None):
+    """Times dos jogos de hoje em diante sem escudo garantido (sem endereço em dados/escudos_mundo.json).
+    Confira no site se a Wikipédia deu o escudo; se aparecer só a inicial, ache o escudo no site oficial do clube."""
+    esc = tsp.ler(DADOS / "escudos_mundo.json", {}).get("escudos", {})
+    hj = hoje().isoformat()
+    vistos = set()
+    for dia, lista in sorted(base_jogos()["dias"].items()):
+        if dia < hj:
+            continue
+        for j in lista:
+            for lado in ("casa", "fora"):
+                n = j[lado]
+                if n not in esc and n not in vistos and not j.get("escudo_" + lado):
+                    vistos.add(n)
+                    print(f"{dia} {n} (wiki: {j.get('wiki_' + lado) or '-'})")
 
 
 def cmd_validar(a=None):
@@ -414,6 +435,7 @@ def main():
     x = s.add_parser("numeros"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_numeros)
     x = s.add_parser("figurinha"); x.add_argument("id"); x.add_argument("--img", required=True); x.add_argument("--ref", required=True); x.set_defaults(f=cmd_figurinha)
     s.add_parser("gerar").set_defaults(f=cmd_gerar)
+    s.add_parser("sem-escudo", help="times dos jogos de hoje em diante sem escudo direto").set_defaults(f=cmd_sem_escudo)
     s.add_parser("validar").set_defaults(f=lambda a: sys.exit(1 if cmd_validar(a) else 0))
     a = p.parse_args()
     a.f(a)
