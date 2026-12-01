@@ -17,6 +17,8 @@ Uso:
   python3 ferramentas/pelo_mundo.py listar [--clube guarani] [--pais Portugal]
   python3 ferramentas/pelo_mundo.py fila [--n 20]   (os 20 do dia: pendentes primeiro, depois os conferidos há mais tempo)
   python3 ferramentas/pelo_mundo.py numeros --json ARQ.json   (números da temporada e carreira do oGol, página por página)
+  python3 ferramentas/pelo_mundo.py resultado --data 2026-12-01 --casa "Bayern de Munique" --fora "Hertha Berlin" --placar 3x0 --fontes URL1 [URL2] [--oficial]
+      (placar do jogo do mundo: 2 fontes, ou 1 confiável/oficial; vai para a página do clube /clube-mundo/<slug>/)
   python3 ferramentas/pelo_mundo.py gerar     (escreve api/pelo_mundo.json e api/jogos_mundo.json)
   python3 ferramentas/pelo_mundo.py validar
 
@@ -220,10 +222,37 @@ def cmd_jogos(a):
         if not (j.get("liga") and re.match(r"^\d{2}:\d{2}$", j.get("hora", "")) and j.get("casa") and j.get("fora") and str(j.get("fonte", "")).startswith("http")):
             sys.exit("jogo inválido (liga, hora HH:MM, casa, fora, fonte): %s" % j)
     d["dias"][a.data] = sorted(lista, key=lambda j: j["hora"])
-    corte = (hoje() - datetime.timedelta(days=2)).isoformat()
+    # 01/12/2026: guarda 60 dias (resultados e páginas dos clubes do mundo); placar já gravado de um jogo é mantido
+    antigos = {(x["casa"], x["fora"]): x for x in d["dias"].get(a.data, []) if x.get("placar")}
+    for j in d["dias"][a.data]:
+        v = antigos.get((j["casa"], j["fora"]))
+        if v:
+            j["placar"], j["fontes_resultado"] = v["placar"], v.get("fontes_resultado", [])
+    corte = (hoje() - datetime.timedelta(days=60)).isoformat()
     d["dias"] = {k: v for k, v in sorted(d["dias"].items()) if k >= corte}
     salvar(ARQ_JOGOS, d)
     print(a.data, len(lista), "jogos")
+
+
+def cmd_resultado(a):
+    """resultado --data D --casa X --fora Y --placar 2x1 --fontes URL [URL2] [--oficial] [--penaltis 4x3]"""
+    from tsp import fontes_ok
+    d = base_jogos()
+    lista = d["dias"].get(a.data, [])
+    j = next((x for x in lista if slug(x["casa"]) == slug(a.casa) and slug(x["fora"]) == slug(a.fora)), None)
+    if not j:
+        sys.exit("jogo não está na agenda desse dia (use o nome exato de casa e fora)")
+    m = re.match(r"^(\d+)x(\d+)$", a.placar)
+    if not m:
+        sys.exit("placar no formato 2x1")
+    if not fontes_ok(a.fontes, a.oficial):
+        sys.exit("resultado precisa de 2 fontes, ou 1 de veículo confiável/site oficial (--oficial)")
+    j["placar"] = [int(m.group(1)), int(m.group(2))]
+    if a.penaltis:
+        j["penaltis"] = a.penaltis
+    j["fontes_resultado"] = list(dict.fromkeys(a.fontes))
+    salvar(ARQ_JOGOS, d)
+    print("OK:", j["casa"], a.placar, j["fora"])
 
 
 def chave_clube(n):
@@ -271,6 +300,7 @@ def cmd_gerar(a=None):
         for j in lista:
             j = dict(j)
             j["paulistas"] = por_clube.get(chave_clube(j["casa"]), []) + por_clube.get(chave_clube(j["fora"]), [])
+            j["slug_casa"], j["slug_fora"] = slug(j["casa"]), slug(j["fora"])  # página /clube-mundo/<slug>/
             dias[dia].append(j)
     salvar(API / "jogos_mundo.json", {"_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.", "gerado": api["gerado"], "dias": dias})
     print("api/pelo_mundo.json:", len(out), "jogadores ·", api["numeros"]["paises"], "países · jogos em", len(dias), "dias")
@@ -378,6 +408,7 @@ def main():
     x = s.add_parser("voltou"); x.add_argument("id"); x.add_argument("--obs"); x.set_defaults(f=cmd_voltou)
     x = s.add_parser("destaque"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_destaque)
     x = s.add_parser("jogos"); x.add_argument("--data", required=True); x.add_argument("--json", required=True); x.set_defaults(f=cmd_jogos)
+    x = s.add_parser("resultado"); x.add_argument("--data", required=True); x.add_argument("--casa", required=True); x.add_argument("--fora", required=True); x.add_argument("--placar", required=True); x.add_argument("--fontes", nargs="+", required=True); x.add_argument("--oficial", action="store_true"); x.add_argument("--penaltis", default=""); x.set_defaults(f=cmd_resultado)
     x = s.add_parser("listar"); x.add_argument("--clube"); x.add_argument("--pais"); x.set_defaults(f=cmd_listar)
     x = s.add_parser("fila"); x.add_argument("--n", default="20"); x.set_defaults(f=cmd_fila)
     x = s.add_parser("numeros"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_numeros)
