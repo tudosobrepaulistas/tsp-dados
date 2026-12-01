@@ -164,3 +164,8 @@ Matéria sobre a história do clube (fundação, títulos, campanhas, como nasce
 o **estádio**, a sede, a taça ou a torcida. Nunca o retrato de um jogador qualquer. Escudo: página do clube na Wikipédia
 (Wikimedia Commons) ou site oficial. Diga em `foto.mostra` o que aparece ("escudo do Flamengo de Guarulhos"). O `adicionar` recusa
 história de clube sem isso. Matéria sobre um jogador (ex.: "Tchê Tchê saiu do Audax...") continua com a foto do jogador certo.
+
+## Foto escolhida pela redação não se troca (01/12/2026, regra do Thiago)
+Se uma pessoa da redação pôs ou trocou a foto de uma matéria, a Máquina **nunca** volta a trocar essa foto (nem por escudo,
+estádio ou foto de arquivo). `trocar-foto` confere no site quem enviou a foto atual e recusa quando foi gente.
+Sem conseguir conferir, também recusa. Só com pedido do Thiago: `--forcar`.

@@ -384,6 +384,32 @@ def cmd_lixeira(a):
     print(f"OK: {nome}. Commit, push e avisar-site.")
 
 
+def foto_escolhida_por_redator(titulo):
+    """01/12/2026 (Thiago: "atualizamos a foto e você voltou pra antiga"): a Máquina NUNCA troca uma foto que uma pessoa
+    da redação pôs na matéria. Foto enviada pela Máquina tem autor 0 na biblioteca; qualquer outro autor = foto de gente.
+    Devolve o motivo da recusa (texto) ou "" se pode trocar. Sem acesso ao site, recusa (use --forcar só com ordem do Thiago)."""
+    import html as _h
+    import urllib.parse as _u
+    try:
+        ms = baixar(f"{SITE}materia?search={_u.quote(titulo[:80])}&per_page=5&_fields=id,title,featured_media")
+    except Exception as e:  # noqa: BLE001
+        return f"não consegui conferir no site quem pôs a foto atual ({e}); sem conferir, não troco (regra de 01/12/2026)"
+    for m in ms:
+        if norm(_h.unescape((m.get("title") or {}).get("rendered", ""))) != norm(titulo):
+            continue
+        if not m.get("featured_media"):
+            return ""
+        try:
+            md = baixar(f"{SITE}media/{m['featured_media']}?_fields=id,author")
+        except Exception:  # noqa: BLE001
+            return "não consegui ler a foto atual da matéria no site; sem conferir, não troco"
+        if int(md.get("author") or 0) != 0:
+            return (f"a foto atual da matéria (mídia {md.get('id')}) foi posta por uma pessoa da redação: a Máquina não troca "
+                    "foto escolhida por gente (regra do Thiago, 01/12/2026)")
+        return ""
+    return ""
+
+
 def cmd_trocar_foto(a):
     alvo = a[0]
     def opt(n):
@@ -398,6 +424,10 @@ def cmd_trocar_foto(a):
         raise SystemExit("ERRO:\n" + "\n".join(err))
     if not any(i["id"] == alvo for i in historico()["itens"]):
         raise SystemExit(f"ERRO: matéria {alvo} não está no histórico da Máquina")
+    if "--forcar" not in a:
+        dono = foto_escolhida_por_redator((h or {}).get("titulo", ""))
+        if dono:
+            raise SystemExit("ERRO: " + dono)
     slot = agora().strftime("%Y-%m-%d %H:%M")
     it = {"id": "f" + hashlib.md5((alvo + foto["url"]).encode()).hexdigest()[:12], "tipo": "troca_foto", "alvo": alvo, "foto": foto}
     z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
