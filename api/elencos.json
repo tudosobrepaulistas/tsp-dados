@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T06:56:00-03:00",
+ "gerado": "2026-12-02T01:26:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -7700,7 +7700,7 @@
    "sairam": []
   },
   "marilia": {
-   "atualizado": "2026-11-26",
+   "atualizado": "2026-11-30",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -8505,6 +8505,18 @@
       }
      },
      "comissao": false
+    },
+    {
+     "nome": "Wagner Coradin",
+     "posicao": "Goleiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Hercílio Luz",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -8597,6 +8609,12 @@
      "de": "Hercílio Luz",
      "tipo": "Contratação",
      "data": "2026-11-26"
+    },
+    {
+     "nome": "Wagner Coradin",
+     "de": "Hercílio Luz",
+     "tipo": "Volta de empréstimo",
+     "data": "2026-11-30"
     }
    ],
    "sairam": []
@@ -12859,8 +12877,8 @@
      "comissao": false
     },
     {
-     "nome": "Guilherme",
-     "posicao": "",
+     "nome": "Guilherme Silva",
+     "posicao": "Lateral",
      "foto": {
       "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-20-guilherme-votuporanguense.webp",
       "credito": "Montagem com IA (ilustrativa) · TSP",
@@ -12873,7 +12891,14 @@
      "selos": [],
      "nascimento": "",
      "de": "",
-     "ficha": {},
+     "ficha": {
+      "idade": 23,
+      "idade_em": "2026-11-24",
+      "clubes_anteriores": [
+       "Ypiranga-PE",
+       "XV de Jaú"
+      ]
+     },
      "comissao": false
     },
     {
@@ -13097,7 +13122,7 @@
      "data": "2026-11-20"
     },
     {
-     "nome": "Guilherme",
+     "nome": "Guilherme Silva",
      "de": "",
      "tipo": "Contratação",
      "data": "2026-11-20"
