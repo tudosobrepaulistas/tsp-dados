@@ -800,6 +800,8 @@ def cmd_adicionar(a):
         if cota_do_dia(dia_c)[c["grupo"]] >= COTA[c["grupo"]]:
             erros.append(f"a cota de {dia_c} para este grupo ({COTA[c['grupo']]} matérias) já está completa: escolha um clube de outro grupo")
     if foto:
+        if re.search(r"\.avif(\?|$)", foto.get("url", ""), re.I):
+            erros.append("foto em AVIF não entra no site (02/12/2026): use a versão JPG/PNG/WebP da mesma foto")
         if not FOTO_OK.match(foto.get("url", "")):
             erros.append("foto.url precisa ser https de site permitido")
         if not foto.get("credito") or not foto.get("fonte"):
