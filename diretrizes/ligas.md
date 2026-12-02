@@ -17,3 +17,11 @@ Ferramenta: `ferramentas/ligas.py` (veja `--help`). Dados: `dados/ligas.json` �
 Fontes do placar: site oficial da liga, ge, ESPN, UOL, Lance!, Gazeta Esportiva, AFP, BBC, Sky Sports, Marca, AS, Gazzetta,
 Kicker, L'Équipe, A Bola, Record, Olé e sites oficiais dos clubes. Nunca Sofascore, Flashscore, oGol, Transfermarkt, FotMob,
 placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
+
+## Dicas LaLiga (laliga.com, 02/12/2026)
+- Placar, intervalo, cartões e escanteios: página do jogo (`/partido/...` ou `/en-GB/match/...-<rodada>`), achada pelo WebSearch
+  (o WebFetch só abre endereço que apareceu numa busca). Página geral da rodada: `/en-GB/laliga-easports/results/2026-27/gameweek-N`.
+- Fuso: `/partido/` sem idioma mostra hora da Espanha (horários 14:00/16:15/18:30/21:00 → Brasília −4 no inverno);
+  `en-GB`, `es-CO`, `es-NG`, `es-US`, `es-FR` mostram UTC (13:00/15:15/17:30/20:00 → Brasília −3).
+- Cartões = amarelos + vermelhos de jogadores do painel. Se o painel e o lance a lance discordam, o campo fica de fora.
+- Próximos jogos: `/en-GB/clubs/<clube>/next-matches` (UTC); resultados de cada clube: `/en-GB/clubs/<clube>/results`.
