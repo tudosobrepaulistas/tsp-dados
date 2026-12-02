@@ -743,6 +743,13 @@ def cmd_calcular(a):
            "painel_feminino": ler(DADOS / "painel_feminino.json", {}).get("competicoes", []),
            "elencos": {str(tm[f.stem]["id"]): ler(f) for f in sorted((DADOS / "elencos").glob("*.json")) if f.stem in tm}}
     gravar(API / "tsp.json", tsp)
+    # Guias das páginas de campeonato (02/12/2026): o tema lê api/guias.json pelo slug do site
+    guias = {}
+    for c in ler(DADOS / "competicoes.json", {}).get("competicoes", []):
+        g = c.get("guia")
+        if g and g.get("slug_site"):
+            guias[g["slug_site"]] = g
+    gravar(API / "guias.json", {"gerado": iso(agora()), "guias": guias})
     n_t = estatisticas.gerar(jpc, tm, cps, iso(agora()))
     print(f"OK: api/tsp.json com {len(fixtures)} jogos, {len(classif)} classificações, {n_t} páginas de time, {len(PREV)} previsões")
 
