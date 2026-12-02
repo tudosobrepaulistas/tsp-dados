@@ -384,6 +384,21 @@ def cmd_lixeira(a):
     print(f"OK: {nome}. Commit, push e avisar-site.")
 
 
+def cmd_despublicar(a):
+    """despublicar MAQ_ID --motivo "texto": tira do ar (volta a rascunho) uma matéria PUBLICADA pela Máquina (plugin 1.9.3+)."""
+    alvo = a[0]
+    motivo = a[a.index("--motivo") + 1] if "--motivo" in a else ""
+    if not any(i["id"] == alvo for i in historico()["itens"]):
+        raise SystemExit(f"ERRO: {alvo} não é matéria da Máquina (matéria de redator não se mexe por aqui)")
+    slot = agora().strftime("%Y-%m-%d %H:%M")
+    it = {"id": "d" + hashlib.md5(alvo.encode()).hexdigest()[:12], "tipo": "despublicar", "alvo": alvo, "motivo": motivo}
+    z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
+    nome = f"{slot.replace('-', '').replace(' ', '-').replace(':', '')}-despublicar-{alvo}.json"
+    gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
+    escrever_indice()
+    print(f"OK: {nome}. Commit, push e avisar-site.")
+
+
 def foto_escolhida_por_redator(titulo):
     """01/12/2026 (Thiago: "atualizamos a foto e você voltou pra antiga"): a Máquina NUNCA troca uma foto que uma pessoa
     da redação pôs na matéria. Foto enviada pela Máquina tem autor 0 na biblioteca; qualquer outro autor = foto de gente.
@@ -752,7 +767,7 @@ def cmd_adicionar(a):
     foto = it.get("foto") or {}
     pend = str(it.get("foto_pendente") or "").strip()
     # 24/11/2026 (Thiago: a máquina não pode ficar parada esperando foto): sem foto conferida, foto de arquivo do clube
-    if pend and not foto and not it.get("so_rascunho"):
+    if pend and not foto and not it.get("so_rascunho") and not it.get("efemeride"):
         fa = foto_de_arquivo(it.get("clube", ""), titulo=it.get("titulo", ""))
         if fa:
             fa["mostra"] = f"Foto de arquivo do {c.get('nome', '')}, usada em outra matéria do TSP ({fa['credito']})"
@@ -765,7 +780,10 @@ def cmd_adicionar(a):
     if pend and len(pend) < 40:
         erros.append("foto_pendente: diga ao redator que foto falta e onde procurar (links e crédito sugerido), pelo menos 40 letras")
     if not posjogo and not foto and not pend:
-        erros.append("foto obrigatória (07/11/2026): sem foto que você abriu e conferiu, use 'foto_pendente' (a matéria vai pronta como rascunho para um redator pôr a foto e publicar)")
+        erros.append("foto obrigatória (07/11/2026): ache a foto ANTES de escrever")
+    if pend and not foto and not it.get("so_rascunho"):
+        # 02/12/2026 (Thiago): "pauta → foto que condiz com a pauta → matéria. Pauta sem foto não avançamos pra matéria."
+        erros.append("pauta sem foto não vira matéria (regra de 02/12/2026): primeiro ache uma foto autorizada (regra 25) que mostre o fato da pauta; sem foto, troque de pauta")
     pedido = bool(it.get("pedido"))  # matéria pedida pelo Thiago: fora da cota e dos limites de evergreen
     intc = it.get("intencao") or {}
     if intc:
@@ -808,6 +826,11 @@ def cmd_adicionar(a):
                 erros.append(f"efeméride: o jogo ({dj}) precisa ser no mesmo dia e mês da publicação ({dp}), há 5, 10, 15, 20... anos")
         except ValueError:
             erros.append("efeméride: data = 'AAAA-MM-DD' do jogo histórico")
+        # 02/12/2026 (Thiago): nada de "Neste dia" de derrota de clube paulista para time de fora do estado
+        if efem.get("resultado") not in ("vitoria", "empate", "derrota") or not isinstance(efem.get("adversario_paulista"), bool):
+            erros.append("efeméride: informe 'resultado' (vitoria, empate ou derrota, do ponto de vista do clube) e 'adversario_paulista' (true/false)")
+        elif efem["resultado"] == "derrota" and not efem["adversario_paulista"]:
+            erros.append("efeméride: derrota de clube paulista para time de fora não vira matéria (regra de 02/12/2026); escolha outro jogo")
         if it.get("tipo") != "historia" or len(fontes) < 1:
             erros.append("efeméride: tipo 'historia' com pelo menos 1 fonte (jornal da época, site oficial, FPF, Wikipédia)")
         if any(i.get("efemeride") and i["publish_at"][:10] == dia_pub for i in historico()["itens"]):
@@ -1383,4 +1406,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     {"proximo": cmd_proximo, "historico": cmd_historico, "adicionar": cmd_adicionar, "sem-pauta": cmd_sem_pauta,
      "clube": cmd_clube, "limpar": cmd_limpar,
-     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "grandes": cmd_grandes, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])
+     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "despublicar": cmd_despublicar, "grandes": cmd_grandes, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])

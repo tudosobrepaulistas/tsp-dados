@@ -20,3 +20,9 @@ Divisão, clubes sem divisão, feminino. Ex.: em 09/11/2026, um jogo de 09/11/19
    com crédito) ou do estádio/clube hoje (dizendo isso no `foto.mostra`). Fora da regra "só notícia" e do limite de evergreen.
 7. `python3 ferramentas/maquina.py adicionar /tmp/neste-dia.json`, commit ("neste dia: <clube> - <assunto>") e push,
    depois `python3 ferramentas/maquina.py avisar-site`. Sem jogo confirmado: não publique e diga isso no resumo.
+
+## Regras de 02/12/2026 (Thiago)
+- **Nunca derrota de clube paulista para time de fora do estado.** Vale vitória, empate ou clássico paulista. No item:
+  `"efemeride": {"data": "AAAA-MM-DD", "resultado": "vitoria"|"empate"|"derrota", "adversario_paulista": true|false}`.
+- **Foto primeiro:** a pauta só vira matéria se houver foto autorizada (regra 25) que mostre aquele jogo ou o clube naquela época
+  (site/acervo oficial do clube, Commons livre). Sem foto que represente o fato, escolha outro jogo.
