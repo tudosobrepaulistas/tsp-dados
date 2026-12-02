@@ -43,3 +43,9 @@
 - **Contexto:** H2 "Momento das equipes" (posição na tabela, últimos 5 resultados, artilheiro, desfalques) e "O que está em
   jogo" (briga por título, vaga europeia, rebaixamento, mata-mata), sempre com fonte e com nossas palavras.
 - Rascunho de pré-jogo que ficou sem foto: `python3 ferramentas/maquina.py trocar-foto ID --url ... --credito ... --fonte ... --mostra ... --publicar` publica na hora.
+
+## Fotos autorizadas (02/12/2026, regra 25 do CLAUDE.md) — SUBSTITUI a seção de foto acima
+- Pré-jogo / onde assistir: foto do ESTÁDIO onde o jogo acontece (Wikimedia Commons com licença livre: crédito
+  "Foto: <autor>/Wikimedia Commons (CC BY-SA 4.0)", ou site oficial do clube mandante). foto.mostra: "Estádio X, casa do Y".
+- Pós-jogo: foto do site/rede oficial de um dos clubes ou da liga, com o crédito que eles publicam; sem isso, o estádio.
+- Nunca foto de agência (AFP, Getty, Reuters, EFE...) nem de jornal/portal (Lance!, ge, ESPN...).

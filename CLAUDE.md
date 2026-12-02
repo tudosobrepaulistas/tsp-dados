@@ -90,3 +90,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 24. **Central das ligas e jogador completo (02/12/2026, regra do Thiago):** cada liga do mundo (começando pela Premier League) tem rodada a rodada
     com placar e fontes, classificação, próximos jogos com onde assistir e artilharia/assistências/cartões (`ferramentas/ligas.py`). A página do
     jogador tem nome completo, nascimento, pé, altura, contrato, características e soma da carreira (`pelo_mundo.py perfil`). Só com fonte.
+25. **Só foto autorizada (02/12/2026, regra do Thiago):** nada de foto de agência (AFP, Getty, Reuters, EFE etc.) ou de jornal/portal.
+    Vale: foto do site ou rede oficial do clube/federação/liga (com o crédito que eles publicam), foto da redação ou enviada pelo
+    Thiago, miniatura dos vídeos do próprio TSP e foto com licença livre do Wikimedia Commons (autor + licença no crédito).
+    Pré-jogo / onde assistir: pode usar sempre a foto do ESTÁDIO onde o jogo acontece.
+
