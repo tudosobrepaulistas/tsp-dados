@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T01:28:00-03:00",
+ "gerado": "2026-12-02T01:59:00-03:00",
  "guias": {
   "paulistao-a2": {
    "slug_site": "paulistao-a2",
@@ -300,7 +300,525 @@
     [
      "Quanto custa o ingresso do Paulistão A2 2027?",
      "O preço mínimo é R$ 50, e só pode ser reduzido com autorização da FPF e para cumprir a lei (como a meia-entrada). O torcedor visitante paga no máximo o dobro do ingresso inteiro mais barato da torcida mandante."
+    ],
+    [
+     "Quem é o atual campeão da Série A2 do Paulistão?",
+     "O Juventus, da Mooca. Depois de empatar por 0 a 0 na Rua Javari, venceu a Ferroviária por 2 a 1 em Araraquara, em 13 de maio de 2026, com gol de Thomás Kayck aos 48 minutos do 2º tempo. Os dois finalistas subiram para a Série A1 de 2027."
+    ],
+    [
+     "Quem foi o vice-campeão da Série A2 2026?",
+     "A Ferroviária. O time de Araraquara tinha a melhor campanha e jogava pelo empate na volta da final, na Fonte Luminosa, mas perdeu por 2 a 1 para o Juventus. Mesmo com o vice, a Ferroviária garantiu o acesso à Série A1 de 2027."
+    ],
+    [
+     "Quem foi o campeão da Série A2 2025?",
+     "O Capivariano. Na final, empatou por 0 a 0 com o Primavera e venceu por 2 a 1 em Indaiatuba. Capivariano e Primavera subiram para a Série A1 de 2026."
+    ],
+    [
+     "Quem tem mais títulos da Série A2?",
+     "Entre os títulos já conferidos pelo TSP desde 1994, Santo André (2008, 2016 e 2019) e São Caetano (2000, 2017 e 2020) lideram com 3 cada. O Lance! registra que a Portuguesa também chegou ao 3º título em 2022. A lista segue em atualização."
+    ],
+    [
+     "Quantos títulos da Série A2 o Juventus tem?",
+     "Como Série A2, dois: 2005 e 2026, por isso o título de 2026 foi chamado de bi. Antes, em 1929, o clube venceu a segunda divisão paulista ainda com o nome de Cotonifício Rodolfo Crespi."
+    ],
+    [
+     "Desde quando o torneio se chama Série A2?",
+     "Desde 1994, quando o Campeonato Paulista passou a ter Série A1 (elite) e Série A2 (segundo nível). Antes disso, o segundo nível teve outros nomes, como Segunda Divisão. O TSP conta os títulos \"da Série A2\" a partir de 1994."
+    ],
+    [
+     "Quem subiu da Série A2 2026 para a Série A1?",
+     "Juventus e Ferroviária, os dois finalistas. O Juventus voltou à elite paulista pela primeira vez desde 2008. Na outra ponta, Grêmio Prudente e São Bento foram rebaixados para a Série A3."
     ]
+   ],
+   "ultimo_campeao": {
+    "clube": "Juventus",
+    "ano": 2026,
+    "texto": "O Juventus, da Mooca, é o atual campeão da Série A2: depois do 0 a 0 na Rua Javari, venceu a Ferroviária por 2 a 1 na Fonte Luminosa, em Araraquara, em 13 de maio de 2026, com gol de Thomás Kayck aos 48 minutos do 2º tempo. É o bi da A2 (o outro título foi em 2005), sob o comando de Thiago Carvalho.",
+    "foto": {
+     "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/campeonatos/paulistao-a2-2026-juventus.jpg",
+     "credito": "Foto: Divulgação/Paulistão",
+     "mostra": "elenco do Juventus comemora o título da A2 2026 com a taça"
+    },
+    "ficha": [
+     [
+      "Final (ida)",
+      "Juventus 0 x 0 Ferroviária, 07/05/2026, Rua Javari (São Paulo)"
+     ],
+     [
+      "Final (volta)",
+      "Ferroviária 1 x 2 Juventus, 13/05/2026, Fonte Luminosa (Araraquara)"
+     ],
+     [
+      "Gols da volta",
+      "Elkin Muñoz (Juventus), Vitor Barreto (Ferroviária) e Thomás Kayck (Juventus, 48' do 2º tempo)"
+     ],
+     [
+      "Técnico",
+      "Thiago Carvalho"
+     ],
+     [
+      "Vice",
+      "Ferroviária (tinha a melhor campanha e jogava pelo empate)"
+     ],
+     [
+      "Acesso",
+      "Juventus e Ferroviária sobem para a Série A1 de 2027"
+     ],
+     [
+      "Artilheiro da competição",
+      "Em atualização"
+     ]
+    ],
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+     "https://tmc.com.br/?p=59501",
+     "https://www.gazetaesportiva.com/?p=3785613",
+     "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/juventus-elimina-votuporanguense-e-retorna-a-serie-a1-do-paulistao/",
+     "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+     "https://tribunadoplanalto.com.br/goiano-leva-o-juventus-sp-a-elite-do-futebol-paulista/"
+    ]
+   },
+   "secoes": [
+    {
+     "id": "campeoes",
+     "titulo": "Campeões e vices da Série A2",
+     "texto": "A lista vale desde 1994, quando o segundo nível do Campeonato Paulista passou a se chamar Série A2 (veja a linha do tempo abaixo). O TSP só publica campeão, vice, placar e acesso conferidos em matérias jornalísticas; o que ainda não foi conferido aparece como \"Em atualização\".",
+     "colunas": [
+      "Ano",
+      "Campeão",
+      "Vice",
+      "Decisão",
+      "Acesso à A1"
+     ],
+     "linhas": [
+      [
+       "2026",
+       "Juventus",
+       "Ferroviária",
+       "0 x 0 (Javari) e 2 x 1 (Fonte Luminosa)",
+       "Juventus e Ferroviária"
+      ],
+      [
+       "2025",
+       "Capivariano",
+       "Primavera",
+       "0 x 0 e 2 x 1 (em Indaiatuba)",
+       "Capivariano e Primavera"
+      ],
+      [
+       "2024",
+       "Em atualização (final Velo Clube x Noroeste)",
+       "Em atualização",
+       "Ida: Noroeste 0 x 1 Velo Clube; volta: Em atualização",
+       "Velo Clube e Noroeste"
+      ],
+      [
+       "2023",
+       "Ponte Preta",
+       "Novorizontino",
+       "1 x 1 na ida; título nos pênaltis no Moisés Lucarelli",
+       "Ponte Preta e Novorizontino"
+      ],
+      [
+       "2022",
+       "Portuguesa",
+       "São Bento",
+       "Empate na ida; vitória da Portuguesa na volta",
+       "Portuguesa (Em atualização o 2º)"
+      ],
+      [
+       "2021",
+       "São Bernardo",
+       "Água Santa",
+       "0 x 0 e 2 x 2 (4 x 3 nos pênaltis, no Canindé)",
+       "São Bernardo e Água Santa"
+      ],
+      [
+       "2020",
+       "São Caetano",
+       "São Bento",
+       "Título nos pênaltis",
+       "Em atualização"
+      ],
+      [
+       "2019",
+       "Santo André",
+       "Inter de Limeira",
+       "Santo André venceu em casa",
+       "Santo André e Inter de Limeira"
+      ],
+      [
+       "2018",
+       "Guarani",
+       "Oeste",
+       "4 x 0 (jogo único, Brinco de Ouro)",
+       "Guarani e Oeste"
+      ],
+      [
+       "2017",
+       "São Caetano",
+       "Bragantino",
+       "2 x 1 (jogo único, Anacleto Campanella)",
+       "São Caetano e Bragantino"
+      ],
+      [
+       "2016",
+       "Santo André",
+       "Mirassol",
+       "1 x 0 (gol de Dudu Vieira)",
+       "Santo André e Mirassol"
+      ],
+      [
+       "2015",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Ferroviária (Em atualização os demais)"
+      ],
+      [
+       "2014",
+       "Capivariano",
+       "Red Bull Brasil",
+       "Pontos corridos: 40 pontos cada; Capivariano campeão por ter mais vitórias (12 x 11)",
+       "Capivariano, Red Bull Brasil, São Bento e Marília"
+      ],
+      [
+       "2013",
+       "Em atualização (Portuguesa foi finalista)",
+       "Em atualização",
+       "Em atualização",
+       "Portuguesa (Em atualização os demais)"
+      ],
+      [
+       "2012",
+       "Em atualização (final São Bernardo x União Barbarense)",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2011",
+       "XV de Piracicaba",
+       "Guarani",
+       "2 x 2 com prorrogação; 4 x 2 nos pênaltis (07/05/2011)",
+       "Em atualização"
+      ],
+      [
+       "2010",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2009",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2008",
+       "Santo André",
+       "Oeste",
+       "2 x 0 (01/06/2008, Anacleto Campanella)",
+       "Santo André (Em atualização os demais)"
+      ],
+      [
+       "2007",
+       "Portuguesa*",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2006",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2005",
+       "Juventus",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2004",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2003",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2002",
+       "Marília*",
+       "Em atualização",
+       "Em atualização",
+       "Marília (Em atualização os demais)"
+      ],
+      [
+       "2001",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "2000",
+       "São Caetano*",
+       "Etti Jundiaí",
+       "1 x 0 (Jayme Cintra) e 0 x 0 (Anacleto Campanella, 23/07/2000)",
+       "Em atualização"
+      ],
+      [
+       "1999",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "1998",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "1997",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "1996",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "1995",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ],
+      [
+       "1994",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização",
+       "Em atualização"
+      ]
+     ],
+     "nota": "* 2000, 2002 e 2007: campeão confirmado em matéria jornalística (ABC do ABC, Trivela e Lance!, respectivamente) e na lista histórica da RSSSF, usada como segunda fonte de tabela histórica por falta de outra. Os anos marcados \"Em atualização\" seguem em conferência.",
+     "fontes": [
+      "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+      "https://www.lance.com.br/futebol-nacional/paulistao-capivariano-aposta-em-continuidade-e-reforcos-para-se-manter-na-elite.html",
+      "https://www.bahianoticias.com.br/esportes/noticia/65080-adversaria-do-vitoria-na-serie-b-ponte-preta-e-campea-da-a2-paulista-veja-numeros-da-macaca-na-temporada",
+      "https://www.gazetaesportiva.com/?p=3032600",
+      "https://www.gazetaesportiva.com/?p=2568210",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/sao-caetano-bate-o-bragantino-e-e-o-campeao-da-serie-a2-do-paulista/",
+      "https://correiodoestado.com.br/esportes/capivariano-e-campeao-da-seria-a2-do-paulista/213262/",
+      "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+      "https://diariodonordeste.verdesmares.com.br/jogada/santo-andre-e-o-campeao-do-paulista-serie-a2-1.877148",
+      "https://abcdoabc.com.br/ha-20-anos-azulao-era-campeao-da-serie-a-2/",
+      "https://trivela.com.br/sem-categoria/marilia-revezando-a-preferencia/",
+      "https://rsssf.org/tabless/spl2champ.html",
+      "https://trivela.com.br/brasil/primavera-indaiatuba-elite-futebol-paulista/",
+      "https://tribunaonline.com.br/_/175785",
+      "https://trivela.com.br/brasil/titulo-paulista-a2-noroeste-velo-clube/",
+      "https://www.gazetaesportiva.com/?p=3330385",
+      "https://www.dgabc.com.br/Noticia/3956894/ponte-preta-e-novorizontino-confirmam-a-volta-a-elite-e-vao-decidir-titulo-da-a2",
+      "https://www.lance.com.br/campeonato-paulista/portuguesa-vence-sao-bento-e-conquista-titulo-da-serie-a-do-paulista-pela-terceira-vez.html",
+      "https://www.gazetasp.com.br/estado/portuguesa-e-campea-da-serie-a2-do-paulistao-com-historia-emocionante/",
+      "https://www.metropoles.com/esportes/futebol/torcida-apoie-e-portuguesa-volta-a-elite-do-paulista-apos-sete-anos",
+      "https://www.dgabc.com.br/Noticia/3724893/sao-bernardo-bate-oeste-nos-penaltis-sobe-para-a-elite-e-vai-a-decisao-da-a-2",
+      "https://www.gazetaesportiva.com/?p=2924088",
+      "https://www.dgabc.com.br/Noticia/3576734/tecnico-alexandre-gallo-pede-demissao-do-sao-caetano-apos-conquista-da-serie-a-2",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/santo-andre-bate-inter-de-limeira-em-casa-e-fica-com-o-titulo-da-serie-a2/",
+      "https://jovempan.com.br/esportes/futebol/tradicionais-inter-de-limeira-e-santo-andre-voltam-para-elite-do-campeonato-paulista/",
+      "https://www.gazetaesportiva.com/?p=2567065",
+      "https://www.gazetaesportiva.com/?p=2566577",
+      "https://www.dgabc.com.br/Noticia/2671766/carlao-celebra-triplice-coroa-pelo-sao-caetano-na-serie-a-2",
+      "https://www.gazetaesportiva.com/times/santo-andre/dudu-vieira-e-guilherme-garre-comemoram-4-anos-do-titulo-da-serie-a2-pelo-santo-andre/",
+      "https://istoe.com.br/santo-andre-empata-com-barretos-e-volta-a-elite-do-futebol-paulista-em-2017",
+      "https://www.gazetaesportiva.com/?p=2308039",
+      "https://dol.com.br/esporte/esporte-brasil/noticia-327584-apos-19-anos-ferroviaria-volta-a-elite-em-sp.html",
+      "https://jornaldebrasilia.com.br/futebol/com-gol-no-fim-lusa-vence-capivariano-e-confirma-retorno-a-elite/",
+      "https://trivela.com.br/brasil/portuguesa-garante-vaga-na-final-do-paulista-a-2-e-retorna-a-elite-estadual-apos-sete-anos/",
+      "https://abcdoabc.com.br/tigre-enfrenta-no-sabado-12-o-uniao-barbarense-pelo-titulo-da-serie-a2-do-campeonato-paulista/",
+      "https://dol.com.br/esporte/esporte-brasil/noticia-147016-xv-de-piracicaba-bate-guarani-nos-penaltis.html"
+     ]
+    },
+    {
+     "id": "ranking-titulos",
+     "titulo": "Ranking de títulos da Série A2",
+     "texto": "Contagem feita pelo TSP só com os títulos já conferidos desde 1994 (era Série A2). Ela pode mudar conforme os anos \"Em atualização\" forem confirmados.",
+     "colunas": [
+      "Clube",
+      "Títulos conferidos (desde 1994)",
+      "Anos"
+     ],
+     "linhas": [
+      [
+       "Santo André",
+       "3",
+       "2008, 2016, 2019"
+      ],
+      [
+       "São Caetano",
+       "3",
+       "2000, 2017, 2020"
+      ],
+      [
+       "Juventus",
+       "2",
+       "2005, 2026"
+      ],
+      [
+       "Capivariano",
+       "2",
+       "2014, 2025"
+      ],
+      [
+       "Portuguesa",
+       "2",
+       "2007, 2022"
+      ],
+      [
+       "São Bernardo",
+       "1",
+       "2021"
+      ],
+      [
+       "Ponte Preta",
+       "1",
+       "2023"
+      ],
+      [
+       "Guarani",
+       "1",
+       "2018"
+      ],
+      [
+       "XV de Piracicaba",
+       "1",
+       "2011"
+      ],
+      [
+       "Marília",
+       "1",
+       "2002"
+      ]
+     ],
+     "nota": "O Lance! registra que o título de 2022 foi o terceiro da Portuguesa na Série A2; o terceiro ano ainda está em conferência. A Gazeta Esportiva registra que o título de 2021 foi o segundo do São Bernardo na A2. Somando a antiga Segunda Divisão (1975 e 1981), o Santo André chega a 5 títulos do segundo nível.",
+     "fontes": [
+      "https://diariodonordeste.verdesmares.com.br/jogada/santo-andre-e-o-campeao-do-paulista-serie-a2-1.877148",
+      "https://www.dgabc.com.br/Noticia/905684/ramalhao-historia-coroada-de-sucessos",
+      "https://www.gazetaesportiva.com/times/santo-andre/dudu-vieira-e-guilherme-garre-comemoram-4-anos-do-titulo-da-serie-a2-pelo-santo-andre/",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/santo-andre-bate-inter-de-limeira-em-casa-e-fica-com-o-titulo-da-serie-a2/",
+      "https://abcdoabc.com.br/ha-20-anos-azulao-era-campeao-da-serie-a-2/",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/sao-caetano-bate-o-bragantino-e-e-o-campeao-da-serie-a2-do-paulista/",
+      "https://www.gazetaesportiva.com/?p=2924088",
+      "https://www.lance.com.br/campeonato-paulista/portuguesa-vence-sao-bento-e-conquista-titulo-da-serie-a-do-paulista-pela-terceira-vez.html",
+      "https://www.gazetaesportiva.com/?p=3032600"
+     ]
+    },
+    {
+     "id": "artilheiros",
+     "titulo": "Artilheiros da Série A2",
+     "texto": "Em atualização. O TSP ainda não encontrou, para nenhuma edição, duas fontes jornalísticas (ou a artilharia oficial da FPF) com o artilheiro e o número de gols batendo. A lista entra assim que for conferida.",
+     "itens": []
+    },
+    {
+     "id": "recordes",
+     "titulo": "Recordes e marcas da Série A2",
+     "itens": [
+      "Recorde de público: 17.721 pagantes em Guarani 4 x 0 Oeste, final de jogo único de 7 de abril de 2018, no Brinco de Ouro, em Campinas. A Gazeta Esportiva tratou o número como recorde da competição.",
+      "Goleada em final: o mesmo Guarani 4 x 0 Oeste de 2018, com gols de Bruno Mendes (de calcanhar), Bruno Nazário, Rondinelly e Caíque.",
+      "Título no detalhe: em 2014, Capivariano e Red Bull Brasil terminaram com 40 pontos; o Capivariano ficou com a taça por ter mais vitórias (12 a 11).",
+      "Título nos acréscimos: Thomás Kayck, aos 48 minutos do 2º tempo, deu ao Juventus o título de 2026 em Araraquara.",
+      "Campanha arrasadora: o São Caetano de 2000 venceu 12 dos 15 jogos da 2ª fase (2 empates e 1 derrota), com 38 gols marcados e 8 sofridos."
+     ],
+     "fontes": [
+      "https://www.gazetaesportiva.com/?p=2568210",
+      "https://correiodoestado.com.br/esportes/capivariano-e-campeao-da-seria-a2-do-paulista/213262/",
+      "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+      "https://abcdoabc.com.br/ha-20-anos-azulao-era-campeao-da-serie-a-2/"
+     ]
+    },
+    {
+     "id": "curiosidades",
+     "titulo": "Curiosidades da Série A2",
+     "itens": [
+      "O Juventus já tinha vencido a segunda divisão paulista em 1929, ainda com o nome de Cotonifício Rodolfo Crespi. Como Série A2, o clube da Mooca é bicampeão (2005 e 2026).",
+      "O título de 2026 foi o primeiro do Juventus na era SAF e devolveu o clube à elite paulista, que ele não disputava desde 2008.",
+      "Na final de 2026, a Ferroviária tinha a melhor campanha e seria campeã com um empate em casa; o Juventus virou o jogo nos acréscimos.",
+      "Em 2021, a final foi disputada no Canindé porque a Arena Inamar, em Diadema, não tinha condições de receber o árbitro de vídeo. O São Bernardo venceu o Água Santa nos pênaltis (4 a 3).",
+      "Em 2011, XV de Piracicaba e Guarani empataram por 2 a 2 no tempo normal e na prorrogação; o XV levou o título nos pênaltis, por 4 a 2.",
+      "Em 2008, o Santo André decidiu o título em São Caetano do Sul, no Anacleto Campanella, porque o seu estádio estava em reforma. Marcelinho Carioca fez um dos gols, de falta, nos 2 a 0 sobre o Oeste.",
+      "Em 2000, Túlio Maravilha marcou de bicicleta no jogo de ida da final, em Jundiaí, foi expulso por causa da comemoração e desfalcou o São Caetano na volta.",
+      "A final de 2017 foi em jogo único, sob chuva forte, para 6.372 torcedores no Anacleto Campanella. O campeão São Caetano ganhou R$ 280 mil e vaga na Copa do Brasil de 2018.",
+      "O título de 2023 foi o primeiro da Ponte Preta no segundo nível paulista desde 1969.",
+      "O Velo Clube, finalista de 2024, voltou à elite do Paulistão depois de 45 anos: a última participação tinha sido em 1979.",
+      "Em 2014, além do campeão Capivariano, Red Bull Brasil, São Bento e Marília subiram; Grêmio Barueri, Itapirense, Grêmio Osasco e São José caíram para a A3.",
+      "Na 1ª fase de 2026, o Água Santa foi o líder, com 31 pontos; Grêmio Prudente (12 pontos) e São Bento (5) foram rebaixados para a A3."
+     ],
+     "fontes": [
+      "https://rsssf.org/tabless/spl2champ.html",
+      "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+      "https://tmc.com.br/?p=59501",
+      "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+      "https://www.gazetaesportiva.com/?p=3032600",
+      "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+      "https://diariodonordeste.verdesmares.com.br/jogada/santo-andre-e-o-campeao-do-paulista-serie-a2-1.877148",
+      "https://abcdoabc.com.br/ha-20-anos-azulao-era-campeao-da-serie-a-2/",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/sao-caetano-bate-o-bragantino-e-e-o-campeao-da-serie-a2-do-paulista/",
+      "https://www.bahianoticias.com.br/esportes/noticia/65080-adversaria-do-vitoria-na-serie-b-ponte-preta-e-campea-da-a2-paulista-veja-numeros-da-macaca-na-temporada",
+      "https://trivela.com.br/brasil/velo-clube-acesso-paulista-a1/",
+      "https://tribunaonline.com.br/_/175785",
+      "https://correiodoestado.com.br/esportes/capivariano-e-campeao-da-seria-a2-do-paulista/213262/",
+      "https://www.gazetaesportiva.com/?p=3767097"
+     ]
+    },
+    {
+     "id": "participacoes",
+     "titulo": "Clubes que mais disputaram a Série A2",
+     "texto": "Em atualização. O TSP não encontrou uma fonte confiável com a contagem de participações de cada clube na Série A2; o ranking entra quando houver contagem conferida.",
+     "itens": []
+    },
+    {
+     "id": "historia",
+     "titulo": "Linha do tempo: os nomes da Série A2",
+     "itens": [
+      "1929: na fase amadora, o Cotonifício Rodolfo Crespi (hoje Juventus) vence a segunda divisão e sobe para a elite de 1930.",
+      "1947: com o profissionalismo, a Federação Paulista de Futebol passa a organizar a Segunda Divisão profissional, o segundo nível do estadual.",
+      "Anos 1970 e 1980: o segundo nível aparece na imprensa ora como \"Segunda Divisão\" (Santo André campeão em 1975 e 1981), ora como \"1ª Divisão\", quando a elite tinha outro nome.",
+      "1994: o segundo nível passa a se chamar Série A2 (A-2), com a elite rebatizada de Série A1. É a partir deste ano que o TSP conta os títulos \"da Série A2\".",
+      "Hoje: o nome oficial é \"Campeonato Paulista de Futebol Profissional da Primeira Divisão - Série A2\" (regulamento de 2027), e a marca usada pela FPF e pela imprensa é Paulistão A2."
+     ],
+     "nota": "As eras anteriores a 1994 (Segunda Divisão e afins) ficam fora do ranking da Série A2 e serão detalhadas à parte depois de conferidas.",
+     "fontes": [
+      "https://rsssf.org/tabless/spl2champ.html",
+      "https://rsssfbrasil.com/tablessz/sp1994l2.htm",
+      "https://www.dgabc.com.br/Noticia/905684/ramalhao-historia-coroada-de-sucessos",
+      "https://trivela.com.br/sem-categoria/marilia-revezando-a-preferencia/",
+      "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/"
+     ]
+    }
    ]
   }
  }
