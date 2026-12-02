@@ -138,7 +138,312 @@
    "nome": "Paulistão A2",
    "temporada": 2027,
    "formato": "pontos",
-   "status": "aguardando"
+   "status": "aguardando",
+   "nome_oficial": "Campeonato Paulista de Futebol Profissional da Primeira Divisão - Série A2 2027",
+   "inicio": "2027-01-17",
+   "fim": "2027-05-12",
+   "guia": {
+    "slug_site": "paulistao-a2",
+    "dado": "paulistao_a2",
+    "nome": "Paulistão A2",
+    "curto": "Paulistão A2",
+    "temporada": "2027",
+    "grupo": [
+     "d2"
+    ],
+    "conferido": "2026-12-02",
+    "fontes": [
+     "Regulamento Específico do Paulistão A2 2027 (FPF, assinado em 01/12/2026; PDF enviado pela redação)",
+     "Tabela oficial FPF (PDF enviado pela redação)"
+    ],
+    "resposta_rapida": "O Paulistão A2 2027 começa em 17 de janeiro e termina em 12 de maio de 2027, com 16 clubes. Na 1ª fase todos se enfrentam em turno único (15 rodadas): os 8 melhores vão ao mata-mata e os 2 últimos caem para a A3. Os 2 finalistas sobem para a A1 de 2028.",
+    "resumo": "O Paulistão A2 2027, a Série A2 do Campeonato Paulista, é organizado pela Federação Paulista de Futebol e reúne 16 clubes de 17 de janeiro a 12 de maio de 2027. Na 1ª fase, todos jogam contra todos em turno único (15 rodadas). Os 8 primeiros disputam quartas, semifinal e final, sempre em ida e volta. Os 2 finalistas sobem para a Série A1 de 2028 e os 2 últimos da 1ª fase caem para a Série A3 de 2028.",
+    "clubes": [
+     "Água Santa",
+     "Inter de Limeira",
+     "Ituano",
+     "Linense",
+     "Marília",
+     "Monte Azul",
+     "Osasco Sporting",
+     "Ponte Preta",
+     "Portuguesa Santista",
+     "Santo André",
+     "Sertãozinho",
+     "São José",
+     "Taubaté",
+     "Velo Clube",
+     "Votuporanguense",
+     "XV de Piracicaba"
+    ],
+    "formato": [
+     [
+      "Clubes",
+      "16"
+     ],
+     [
+      "Início",
+      "17 de janeiro de 2027 (domingo)"
+     ],
+     [
+      "Fim",
+      "12 de maio de 2027 (quarta-feira), com o jogo de volta da final"
+     ],
+     [
+      "1ª fase",
+      "Todos contra todos em turno único: 15 rodadas, de 17/01 a 20/03"
+     ],
+     [
+      "Quartas de final",
+      "1º x 8º, 2º x 7º, 3º x 6º e 4º x 5º, em ida e volta (7/4 e 14/4)"
+     ],
+     [
+      "Semifinal",
+      "1ª x 4ª e 2ª x 3ª melhor campanha, em ida e volta (21/4 e 28/4)"
+     ],
+     [
+      "Final",
+      "Ida e volta (5/5 e 12/5)"
+     ],
+     [
+      "Acesso",
+      "Os 2 finalistas sobem para a Série A1 de 2028"
+     ],
+     [
+      "Rebaixamento",
+      "Os 2 últimos da 1ª fase caem para a Série A3 de 2028"
+     ],
+     [
+      "Jogos por clube",
+      "De 15 a 21"
+     ]
+    ],
+    "fases": [
+     {
+      "nome": "Primeira fase",
+      "rodadas": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "inicio": "2027-01-17",
+      "fim": "2027-03-20",
+      "como": "Turno único, todos contra todos. Os 8 primeiros avançam; os 2 últimos são rebaixados."
+     },
+     {
+      "nome": "Quartas de final",
+      "rodadas": [
+       16,
+       17
+      ],
+      "datas": [
+       "2027-04-07",
+       "2027-04-14"
+      ],
+      "grupos": {
+       "2": [
+        "1º",
+        "8º"
+       ],
+       "3": [
+        "2º",
+        "7º"
+       ],
+       "4": [
+        "3º",
+        "6º"
+       ],
+       "5": [
+        "4º",
+        "5º"
+       ]
+      },
+      "como": "Ida e volta. O melhor colocado na 1ª fase joga a ida fora e a volta em casa."
+     },
+     {
+      "nome": "Semifinal",
+      "rodadas": [
+       18,
+       19
+      ],
+      "datas": [
+       "2027-04-21",
+       "2027-04-28"
+      ],
+      "grupos": {
+       "6": [
+        "1ª melhor campanha",
+        "4ª melhor campanha"
+       ],
+       "7": [
+        "2ª melhor campanha",
+        "3ª melhor campanha"
+       ]
+      },
+      "como": "Ida e volta. A melhor campanha (soma de todas as fases) joga a ida fora e a volta em casa."
+     },
+     {
+      "nome": "Final",
+      "rodadas": [
+       20,
+       21
+      ],
+      "datas": [
+       "2027-05-05",
+       "2027-05-12"
+      ],
+      "como": "Ida e volta. A melhor campanha (soma de todas as fases) joga a ida fora e a volta em casa."
+     }
+    ],
+    "regras": [
+     "Mata-mata (quartas, semifinal e final): avança quem somar mais pontos nos dois jogos da fase. Empate em pontos: 1) mais vitórias; 2) maior saldo de gols na fase. Persistindo, pênaltis logo depois do jogo de volta. Não existe gol fora de casa como critério.",
+     "Quem tem a melhor campanha joga a ida fora e decide em casa. Nas quartas vale a posição na 1ª fase; na semifinal e na final, a soma de pontos de todas as fases.",
+     "Desempate na 1ª fase, nesta ordem: 1) mais vitórias; 2) maior saldo de gols; 3) mais gols marcados; 4) menos cartões vermelhos; 5) menos cartões amarelos; 6) sorteio público na sede da FPF.",
+     "Cartões: 3 amarelos dão suspensão automática. Ao fim da 1ª fase os amarelos são zerados, exceto quando o último for o 3º da série (aí a suspensão é cumprida).",
+     "Inscrição: Lista A com até 26 atletas e Lista B ilimitada para jogadores formados no clube (16 anos ou mais, nascidos até 2006, 6 meses de registro). No máximo 7 da Lista B em campo ao mesmo tempo, 5 não profissionais e 7 estrangeiros na súmula.",
+     "Treinador: o clube não pode contratar um técnico que já tenha dirigido outro clube na A2 2027.",
+     "Salário atrasado: o clube perde 3 pontos por partida depois de decisão da Justiça Desportiva, enquanto durar a dívida.",
+     "VAR: a FPF pode usar o VAR ou o Desafio de Vídeo (FVS) a partir das quartas de final, se tiver autorização, mas não é obrigada.",
+     "Todas as partidas têm duas paradas de hidratação de 2 minutos, perto dos 22 e dos 67 minutos.",
+     "Ingresso: preço mínimo de R$ 50 (só pode baixar com autorização da FPF e para cumprir a lei). O visitante paga no máximo o dobro do ingresso inteiro mais barato da torcida mandante.",
+     "Horários padrão: em estádio com iluminação, domingo às 16h e quarta às 20h; sem iluminação, domingo e quarta às 15h. A última rodada da 1ª fase é toda no sábado, 20/03, às 15h. Datas e horários podem mudar pela TV ou a pedido da Polícia Militar.",
+     "Premiação: troféus de campeão e vice, 60 medalhas para cada um e premiação em dinheiro para os 14 primeiros da classificação final (valores não divulgados no regulamento).",
+     "Série D e Copa do Brasil de 2028: as vagas do Paulista vão primeiro para os clubes da A1; a A2 só recebe vaga se sobrar, pela classificação final."
+    ],
+    "datas": [
+     [
+      "2026-12-07",
+      "Prazo para os clubes enviarem à FPF data e horário de preferência para os jogos em casa"
+     ],
+     [
+      "2027-01-05",
+      "Prazo para cadastrar os 3 uniformes"
+     ],
+     [
+      "2027-01-13",
+      "Prazo para registrar contratos dos atletas que jogarão a 1ª rodada"
+     ],
+     [
+      "2027-01-15",
+      "Entrega das primeiras relações das Listas A (até 26 atletas) e B"
+     ],
+     [
+      "2027-01-17",
+      "1ª rodada (domingo)"
+     ],
+     [
+      "2027-03-02",
+      "Último dia para inscrever atletas na Lista A para a 1ª fase"
+     ],
+     [
+      "2027-03-20",
+      "15ª e última rodada da 1ª fase (sábado, todos os jogos às 15h)"
+     ],
+     [
+      "2027-04-05",
+      "Prazo para os classificados às quartas trocarem até 4 atletas"
+     ],
+     [
+      "2027-04-07",
+      "Quartas de final - ida"
+     ],
+     [
+      "2027-04-14",
+      "Quartas de final - volta"
+     ],
+     [
+      "2027-04-21",
+      "Semifinal - ida"
+     ],
+     [
+      "2027-04-28",
+      "Semifinal - volta"
+     ],
+     [
+      "2027-05-05",
+      "Final - ida"
+     ],
+     [
+      "2027-05-12",
+      "Final - volta"
+     ]
+    ],
+    "transmissao": "",
+    "faq_extra": [
+     [
+      "Quando começa o Paulistão A2 2027?",
+      "O Paulistão A2 2027 começa no domingo, 17 de janeiro de 2027, com os 8 jogos da 1ª rodada, e termina na quarta-feira, 12 de maio, com a volta da final. Horários e estádios da 1ª rodada ainda serão definidos pela Federação Paulista."
+     ],
+     [
+      "Quantos times disputam o Paulistão A2 2027?",
+      "São 16 clubes: Água Santa, Inter de Limeira, Ituano, Linense, Marília, Monte Azul, Osasco Sporting, Ponte Preta, Portuguesa Santista, Santo André, Sertãozinho, São José, Taubaté, Velo Clube, Votuporanguense e XV de Piracicaba."
+     ],
+     [
+      "Quantos times sobem no Paulistão A2 2027?",
+      "Dois. Os dois finalistas do Paulistão A2 2027 garantem o acesso à Série A1 de 2028. Se um classificado desistir antes do Conselho Técnico da A1, o regulamento prevê a convocação de outro clube para a vaga."
+     ],
+     [
+      "Quantos times caem no Paulistão A2 2027?",
+      "Dois. Os dois clubes com menos pontos ao fim da 1ª fase (15º e 16º colocados) são rebaixados para a Série A3 de 2028. Empate em pontos é resolvido pelos critérios de desempate do regulamento: vitórias, saldo, gols marcados, cartões e sorteio."
+     ],
+     [
+      "Como funciona o Paulistão A2 2027?",
+      "Na 1ª fase, os 16 clubes jogam todos contra todos em turno único (15 rodadas). Os 8 primeiros vão às quartas (1º x 8º, 2º x 7º, 3º x 6º e 4º x 5º). Quartas, semifinal e final são em ida e volta. Os 2 últimos da 1ª fase caem."
+     ],
+     [
+      "Como é decidido o mata-mata do Paulistão A2 2027?",
+      "Avança quem somar mais pontos nos dois jogos. Empatou em pontos: vale quem tiver mais vitórias e, depois, maior saldo de gols na fase. Persistindo a igualdade, a vaga é decidida nos pênaltis logo após o jogo de volta. A melhor campanha decide em casa."
+     ],
+     [
+      "Quais são os critérios de desempate do Paulistão A2 2027?",
+      "Na 1ª fase, nesta ordem: mais vitórias, maior saldo de gols, mais gols marcados, menos cartões vermelhos, menos cartões amarelos e sorteio público na sede da FPF. Confronto direto não está entre os critérios."
+     ],
+     [
+      "Onde ver a tabela do Paulistão A2 2027?",
+      "A tabela completa das 15 rodadas da 1ª fase está nesta página e na página de cada jogo do Tudo Sobre Paulista. A FPF já definiu datas e confrontos; horários e estádios serão marcados depois que os clubes enviarem suas preferências, até 7 de dezembro de 2026."
+     ],
+     [
+      "Quais são os jogos da 1ª rodada do Paulistão A2 2027?",
+      "Domingo, 17/01/2027: Monte Azul x São José, Inter de Limeira x Ituano, Portuguesa Santista x Velo Clube, Linense x Água Santa, Santo André x Votuporanguense, Taubaté x Sertãozinho, Marília x Ponte Preta e Osasco Sporting x XV de Piracicaba. Horários e estádios ainda a definir pela FPF."
+     ],
+     [
+      "Onde assistir ao Paulistão A2 2027?",
+      "Em atualização. O regulamento diz que a transmissão é responsabilidade da Federação Paulista, que negocia os contratos com exclusividade, mas os canais que vão mostrar a A2 2027 ainda não foram anunciados oficialmente."
+     ],
+     [
+      "Quando é a final do Paulistão A2 2027?",
+      "A final é em ida e volta: quarta-feira, 5 de maio, e quarta-feira, 12 de maio de 2027. O finalista com melhor campanha somando todas as fases joga a ida fora e decide em casa. A partir das quartas, os classificados podem mudar datas por maioria."
+     ],
+     [
+      "Que horas são os jogos do Paulistão A2 2027?",
+      "Ainda a definir jogo a jogo. A tabela da FPF prevê horários padrão: com iluminação, domingo às 16h e quarta às 20h; sem iluminação, domingo e quarta às 15h. A última rodada da 1ª fase será toda no sábado, 20 de março, às 15h (Brasília)."
+     ],
+     [
+      "Quantos jogos cada time faz no Paulistão A2 2027?",
+      "De 15 a 21 partidas: 15 na 1ª fase e até 6 no mata-mata, porque quartas, semifinal e final são disputadas em ida e volta."
+     ],
+     [
+      "O Paulistão A2 2027 tem VAR?",
+      "Pode ter a partir das quartas de final. O regulamento permite que a FPF use o VAR ou o Desafio de Vídeo (FVS), se tiver as autorizações, mas não obriga: a federação pode adotar um, outro ou nenhum, conforme a disponibilidade."
+     ],
+     [
+      "Quanto custa o ingresso do Paulistão A2 2027?",
+      "O preço mínimo é R$ 50, e só pode ser reduzido com autorização da FPF e para cumprir a lei (como a meia-entrada). O torcedor visitante paga no máximo o dobro do ingresso inteiro mais barato da torcida mandante."
+     ]
+    ]
+   }
   },
   {
    "chave": "paulistao_a3",

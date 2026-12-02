@@ -7,6 +7,9 @@ Comandos (rodar na raiz do repositório):
       (início + 2h10), e os jogos "pendentes" (já deveriam ter terminado e estão sem resultado).
   python3 ferramentas/tsp.py jogo-novo --comp serie_a --data "2026-10-28 19:30" --casa "Santos" --fora "Palmeiras"
       [--rodada 33] [--fase "Semifinal - ida"] [--grupo A] [--estadio "Vila Belmiro"] [--cidade "Santos"] [--fonte URL]
+      [--obs "Horário e estádio a definir pela FPF"] [--fonte-calendario "Tabela oficial FPF (PDF ...)"]
+      --data só com o dia ("2027-01-17") = horário a definir: o jogo fica marcado sem_hora (status TBD no site) até o remarcar.
+      --fonte-calendario: de onde vieram data/rodada (tabela oficial). NÃO conta como fonte de resultado.
   python3 ferramentas/tsp.py remarcar ID --data "2026-10-29 21:30" [--obs "Remarcado pela CBF"] [--fonte URL]
   python3 ferramentas/tsp.py resultado ID --placar 2x1 --fontes URL1 URL2 [--penaltis 4x3]
       [--gols "casa|Fulano|23|normal; fora|Beltrano|45+2|penalti; casa|Ciclano|80|contra"]
@@ -200,7 +203,9 @@ def cmd_agenda(a):
 def cmd_jogo_novo(a):
     chave = opc(a, "--comp")
     comp(chave)
-    d0 = data(opc(a, "--data"))
+    ds = opc(a, "--data").strip()
+    sem_hora = bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds))
+    d0 = data(ds + " 12:00" if sem_hora else ds)
     casa, fora = time_chave(opc(a, "--casa")), time_chave(opc(a, "--fora"))
     if casa == fora:
         raise SystemExit("ERRO: mandante e visitante iguais")
@@ -213,8 +218,12 @@ def cmd_jogo_novo(a):
     j = {"id": novo, "data": iso(d0), "casa": casa, "fora": fora, "status": "agendado",
          "rodada": opc(a, "--rodada"), "fase": opc(a, "--fase"), "grupo": opc(a, "--grupo"),
          "estadio": opc(a, "--estadio"), "cidade": opc(a, "--cidade"),
-         "gols_casa": None, "gols_fora": None, "penaltis": "", "minuto": 0, "gols": [], "obs": "",
+         "gols_casa": None, "gols_fora": None, "penaltis": "", "minuto": 0, "gols": [], "obs": opc(a, "--obs"),
          "fontes": [x for x in [opc(a, "--fonte")] if x], "atualizado": iso(agora())}
+    if sem_hora:
+        j["sem_hora"] = True  # horário a definir (o 12:00 guardado é só marcador)
+    if opc(a, "--fonte-calendario"):
+        j["fonte_calendario"] = opc(a, "--fonte-calendario")
     d["jogos"].append(j)
     salvar_comp(chave, d)
     print(f"OK: jogo {novo} criado ({chave}) {j['data'][:16]} {times()[casa]['nome']} x {times()[fora]['nome']}")
@@ -222,7 +231,12 @@ def cmd_jogo_novo(a):
 
 def cmd_remarcar(a):
     chave, d, j = achar(a[0])
-    j["data"] = iso(data(opc(a, "--data")))
+    ds = opc(a, "--data").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds):
+        j["data"], j["sem_hora"] = iso(data(ds + " 12:00")), True
+    else:
+        j["data"] = iso(data(ds))
+        j.pop("sem_hora", None)
     if j["status"] == "adiado":
         j["status"] = "agendado"
     obs = opc(a, "--obs")
@@ -687,6 +701,8 @@ def cmd_calcular(a):
             st = STATUS.get(j["status"], "NS")
             if st == "FT" and j.get("penaltis"):
                 st = "PEN"
+            if st == "NS" and j.get("sem_hora"):
+                st = "TBD"  # horário a definir (o plugin mostra "Horário a definir")
             eventos = []
             for g in j.get("gols", []):
                 autor_lado = g["lado"] if g["tipo"] != "contra" else ("fora" if g["lado"] == "casa" else "casa")
@@ -699,6 +715,7 @@ def cmd_calcular(a):
                     artilh[chave][k] = artilh[chave].get(k, 0) + 1
             fixtures.append({
                 "liga": chave, "temporada": c["temporada"], "obs": j.get("obs", ""), "fontes": j.get("fontes", []),
+                "sem_hora": bool(j.get("sem_hora")), "fonte_calendario": j.get("fonte_calendario", ""),
                 "fixture": {"id": j["id"], "timestamp": int(ini.timestamp()), "status": {"short": st, "elapsed": j.get("minuto") or None},
                             "venue": {"name": j.get("estadio", ""), "city": j.get("cidade", "")}, "referee": ""},
                 "league": {"round": " - ".join(x for x in [j.get("fase", ""), (f"Rodada {j['rodada']}" if j.get("rodada") else ""), (f"Grupo {j['grupo']}" if j.get("grupo") else "")] if x)},

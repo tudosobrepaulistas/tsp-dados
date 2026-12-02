@@ -98,6 +98,8 @@ def calcular_times(jogos_por_comp, tm, comps):
                 item = {"id": j["id"], "comp": comp, "nome_comp": nome_comp.get(comp, comp), "data": j["data"], "fase": j.get("fase", ""),
                         "rodada": j.get("rodada", ""), "mando": lado, "adv": j[outro], "adv_nome": tm.get(j[outro], {}).get("nome", j[outro]),
                         "estadio": j.get("estadio", ""), "status": j.get("status"), "gp": None, "gc": None, "pen": j.get("penaltis", "")}
+                if j.get("sem_hora"):
+                    item["sem_hora"] = True  # horário a definir: o 12:00 da data é só marcador
                 if not enc:
                     t["jogos"].append(item)
                     continue

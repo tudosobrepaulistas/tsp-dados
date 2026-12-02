@@ -44,3 +44,11 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   O oGol passou a devolver páginas de outros jogadores no fim da leitura (proteção contra robô): NÃO repetir leitura em sequência; só uma página por vez, à mão.
 - Radar: Thiago mandou os links do oGol de 6 jogadores; números da temporada 2026/27 (por competição) e carreira gravados com `pelo_mundo.py numeros --json` (fonte = página do oGol, só números). Tema 1.15.1 no ar: card mostra "Temporada 2026/27: J · G · A" e a ficha tem as tabelas. Jhon Jhon ainda sem link do oGol e sem foto.
 
+
+## 02/12/2026: Paulistão A2 2027 montado (regulamento e tabela da FPF enviados pelo Thiago)
+- 16 clubes e os 120 jogos da 1ª fase em dados/jogos/paulistao_a2.json (status da competição: aguardando). Rodadas 1 a 14 sem horário
+  (sem_hora, status TBD no site) e sem estádio; rodada 15 (20/03) às 15h, estádio a definir. Fonte de calendário: campo `fonte_calendario`
+  (não conta como fonte de resultado). Quando a FPF publicar a tabela detalhada: `tsp.py remarcar ID --data "AAAA-MM-DD HH:MM"`.
+- Guia/intenções de busca do torneio (resumo, fórmula, regras, datas, 15 perguntas com resposta de até 55 palavras) em
+  dados/competicoes.json → paulistao_a2.guia (sai em api/tsp.json). O tema ainda não lê esse campo (pendente).
+- Mata-mata (quartas 7 e 14/4, semi 21 e 28/4, final 5 e 12/5): cadastrar com `--fase` e `--grupo` quando os classificados saírem.
