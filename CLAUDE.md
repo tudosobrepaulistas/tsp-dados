@@ -94,4 +94,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Vale: foto do site ou rede oficial do clube/federação/liga (com o crédito que eles publicam), foto da redação ou enviada pelo
     Thiago, miniatura dos vídeos do próprio TSP e foto com licença livre do Wikimedia Commons (autor + licença no crédito).
     Pré-jogo / onde assistir: pode usar sempre a foto do ESTÁDIO onde o jogo acontece.
+    Também vale Flickr com licença livre (CC0, domínio público, CC BY, CC BY-SA; nunca NC/ND). Toda foto autorizada achada vai
+    para o BANCO DE IMAGENS (`python3 ferramentas/banco_imagens.py`, `dados/banco_imagens.json`): antes de procurar foto, `buscar`.
 
