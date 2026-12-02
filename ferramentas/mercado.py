@@ -19,7 +19,7 @@ Movimento (JSON):
   {"data": "2026-11-13", "jogador": "Fulano", "posicao": "Atacante",
    "de": "Flamengo", "para": "Palmeiras",           (renovação: de = para)
    "de_slug": "", "para_slug": "palmeiras",          (clube paulista: endereço /times/<slug>/; em branco o sistema tenta achar)
-   "tipo": "contratacao",                            (contratacao, emprestimo, venda, saida, retorno, renovacao, promovido)
+   "tipo": "contratacao",                            (contratacao, emprestimo, venda, saida, retorno, renovacao, promovido, permanece)
    "situacao": "oficial",                            (oficial = clube anunciou; acertado = 2 veículos dizem que está fechado)
    "feminino": false, "obs": "contrato até dezembro de 2028",
    "foto": {"url": "https://...", "credito": "Fulano/Clube", "fonte": "https://página-da-foto"},   (opcional)
@@ -44,7 +44,8 @@ import tsp  # noqa: E402
 DADOS, API = tsp.DADOS, tsp.API
 ARQ = DADOS / "mercado.json"
 TIPOS = {"contratacao": "Contratação", "emprestimo": "Empréstimo", "venda": "Venda", "saida": "Saída",
-         "retorno": "Volta de empréstimo", "renovacao": "Renovação", "promovido": "Subiu da base"}
+         "retorno": "Volta de empréstimo", "renovacao": "Renovação", "promovido": "Subiu da base",
+         "permanece": "Segue no elenco"}  # permanece: fonte diz que continua (não aparece no feed do mercado, só no Elenco 2027)
 SITUACOES = {"oficial": "Oficial", "acertado": "Acertado"}
 FEM = {"corinthians": "corinthians-feminino", "palmeiras": "palmeiras-feminino", "sao paulo": "sao-paulo-feminino",
        "santos": "santos-feminino", "ferroviaria": "ferroviaria-feminino", "bragantino": "red-bull-bragantino-feminino",
@@ -281,9 +282,10 @@ def cmd_gerar(a):
                       "carreira": carreira, "carreira_fonte": m.get("carreira_fonte", ""),
                       "ficha": ficha_pub(m.get("ficha")), "comissao": m.get("posicao", "") in COMISSAO,
                       "dono": dono})
+    feed = [x for x in saida if x["tipo"] != "permanece"]
     tsp.gravar(API / "mercado.json", {"gerado": tsp.iso(tsp.agora()), "temporada": b.get("temporada", 2027),
-                                      "tipos": TIPOS, "itens": saida})
-    print(f"OK: api/mercado.json com {len(saida)} movimento(s)")
+                                      "tipos": TIPOS, "itens": feed})
+    print(f"OK: api/mercado.json com {len(feed)} movimento(s) ({len(saida) - len(feed)} 'segue no elenco' só no elenco)")
     print(f"OK: api/elencos.json com {gerar_elencos(saida, tm, pl)} elenco(s)")
 
 
@@ -324,16 +326,16 @@ def gerar_elencos(itens, tm, pl):
         if m["situacao"] != "oficial":
             continue
         p0 = m["para"]["slug"]
-        if p0 and p0 not in saida and (m["tipo"] in CHEGA or m["tipo"] == "renovacao"):
+        if p0 and p0 not in saida and (m["tipo"] in CHEGA or m["tipo"] in ("renovacao", "permanece")):
             saida[p0] = {"atualizado": m["data"], "fonte": "", "em_montagem": True, "jogadores": [], "chegaram": [], "sairam": []}
-        if m["tipo"] == "renovacao":
+        if m["tipo"] in ("renovacao", "permanece"):
             el = saida.get(p0)
             if el is not None:
                 j = next((x for x in el["jogadores"] if norm(x["nome"]) == norm(m["jogador"])), None)
                 if not j:
                     j = {"nome": m["jogador"], "posicao": m["posicao"]}
                     el["jogadores"].append(j)
-                j.update({"renovou": True, "foto": j.get("foto") or m["foto"] or None,
+                j.update({"renovou": m["tipo"] == "renovacao", "segue": m["tipo"] == "permanece", "foto": j.get("foto") or m["foto"] or None,
                           "numeros": m["numeros"] or j.get("numeros"), "selos": m["selos"],
                           "ficha": m.get("ficha") or j.get("ficha") or {}, "comissao": m.get("comissao", False)})
                 el["atualizado"] = max(el["atualizado"], m["data"])
