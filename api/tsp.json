@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T01:59:00-03:00",
+ "gerado": "2026-12-02T03:34:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -714,9 +714,21 @@
      2
     ],
     [
+     900017,
+     900014,
+     2,
+     0
+    ],
+    [
      900001,
      900019,
      3,
+     0
+    ],
+    [
+     900020,
+     900018,
+     0,
      0
     ],
     [
@@ -8488,6 +8500,85 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.correio24horas.com.br/esportes/com-atuacao-ruim-vitoria-perde-para-o-gremio-por-2x0-e-segue-sem-vencer-fora-no-brasileirao-0326",
+    "https://atarde.com.br/esportes/vitoria-joga-mal-e-perde-para-o-gremio-em-porto-alegre-1383209"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000776,
+    "timestamp": 1773957600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena do Grêmio",
+     "city": "Porto Alegre"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900017,
+     "name": "Grêmio"
+    },
+    "away": {
+     "id": 900014,
+     "name": "Vitória"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Camutanga"
+     },
+     "type": "Goal",
+     "detail": "Own Goal"
+    },
+    {
+     "time": {
+      "elapsed": 54,
+      "extra": null,
+      "texto": "54"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Amuzu"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/times/flamengo/flamengo-supera-remo-vence-a-quarta-seguida-e-entra-no-g4-do-brasileiro/",
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/flamengo-vence-o-remo-com-facilidade-e-chega-ao-g4-do-brasileirao/"
    ],
@@ -8577,6 +8668,52 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/com-time-alternativo-corinthians-empata-contra-a-chape-e-ve-jejum-aumentar/",
+    "https://www.campograndenews.com.br/esportes/chapecoense-e-corinthians-empatam-sem-gols-na-arena-conda"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000777,
+    "timestamp": 1773966600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Condá",
+     "city": "Chapecó"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900020,
+     "name": "Chapecoense"
+    },
+    "away": {
+     "id": 900018,
+     "name": "Corinthians"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_a",
@@ -31620,17 +31757,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 90,
-    "empate": 7,
+    "casa": 89,
+    "empate": 8,
     "fora": 3,
     "placar": "3x0",
     "gols_esperados": [
-     3.54,
-     0.56
+     3.42,
+     0.54
     ],
     "base": [
      32,
-     30
+     31
     ]
    },
    "events": []
@@ -31770,17 +31907,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 58,
+    "casa": 59,
     "empate": 21,
-    "fora": 21,
+    "fora": 20,
     "placar": "2x1",
     "gols_esperados": [
-     2.03,
-     1.12
+     2.04,
+     1.08
     ],
     "base": [
      31,
-     31
+     32
     ]
    },
    "events": []
@@ -31924,7 +32061,7 @@
     "fora": 20,
     "placar": "2x1",
     "gols_esperados": [
-     2.05,
+     2.04,
      1.11
     ],
     "base": [
@@ -32555,16 +32692,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
+    "casa": 43,
     "empate": 27,
-    "fora": 31,
+    "fora": 30,
     "placar": "1x1",
     "gols_esperados": [
-     1.31,
-     1.1
+     1.33,
+     1.06
     ],
     "base": [
-     35,
+     36,
      39
     ]
    },
@@ -32712,7 +32849,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.61,
-     1.01
+     1.0
     ],
     "base": [
      42,
@@ -32878,7 +33015,7 @@
     "fora": 23,
     "placar": "1x0",
     "gols_esperados": [
-     1.54,
+     1.53,
      0.92
     ],
     "base": [
@@ -33021,17 +33158,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 41,
-    "empate": 24,
+    "casa": 40,
+    "empate": 25,
     "fora": 35,
     "placar": "1x1",
     "gols_esperados": [
-     1.56,
-     1.43
+     1.51,
+     1.38
     ],
     "base": [
      39,
-     33
+     34
     ]
    },
    "events": []
@@ -36918,6 +37055,53 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.opovo.com.br/agencia/jogada10/2026/04/26/amp/vila-nova-arranca-empate-no-ceara-e-segue-na-lideranca-da-serie-b.html",
+    "https://www.gazetaesportiva.com/times/botafogo-sp/cuiaba-botafogo-sp-empate-serie-b-2026/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000770,
+    "timestamp": 1776904200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Pantanal",
+     "city": "Cuiabá"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900033,
+     "name": "Cuiabá"
+    },
+    "away": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-b/ex-cruzeiro-decide-e-america-e-derrotado-pela-ponte-em-jogo-da-serie-b/",
     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/ponte-preta-x-america/832932"
    ],
@@ -37107,6 +37291,147 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.opovo.com.br/agencia/jogada10/2026/04/26/amp/vila-nova-arranca-empate-no-ceara-e-segue-na-lideranca-da-serie-b.html",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/serie-b-6-rodada-onde-assistir-domingo/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000771,
+    "timestamp": 1777230000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Municipal 1º de Maio",
+     "city": "São Bernardo do Campo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900031,
+     "name": "São Bernardo"
+    },
+    "away": {
+     "id": 900030,
+     "name": "Goiás"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.opovo.com.br/agencia/jogada10/2026/04/26/amp/vila-nova-arranca-empate-no-ceara-e-segue-na-lideranca-da-serie-b.html",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/serie-b-6-rodada-onde-assistir-domingo/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000772,
+    "timestamp": 1777237200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Germano Krüger",
+     "city": "Ponta Grossa"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900029,
+     "name": "Operário-PR"
+    },
+    "away": {
+     "id": 900024,
+     "name": "Fortaleza"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/04/27/apos-empate-frustrante-em-casa-ceara-perde-posicoes-na-tabela-da-serie-b.html",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/serie-b-6-rodada-onde-assistir-domingo/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000773,
+    "timestamp": 1777237200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900035,
+     "name": "Ceará"
+    },
+    "away": {
+     "id": 900023,
+     "name": "Vila Nova"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/atletico-goianiense-saf-x-avai/832937",
     "https://ohoje.com/2026/04/26/atletico-go-bate-o-avai-no-accioly-e-afasta-do-z-4/"
    ],
@@ -37196,6 +37521,163 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.tnh1.com.br/noticia/nid/quem-e-que-marca-apagao-na-defesa-do-crb-chama-atencao-em-gol-do-criciuma/",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/serie-b-6-rodada-onde-assistir-domingo/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000774,
+    "timestamp": 1777246200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Heriberto Hülse",
+     "city": "Criciúma"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900025,
+     "name": "Criciúma"
+    },
+    "away": {
+     "id": 900026,
+     "name": "CRB"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-se-mant%C3%A9m-na-vice-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-6%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3760033",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/04/11713056-com-belo-gol-de-victor-andrade-nautico-vence-o-athletic-mg-fora-de-casa-e-sobe-na-tabela-da-serie-b.html",
+    "https://www.folhape.com.br/esportes/vitor-andrade-decide-nautico-vence-o-athletic-e-se-aproxima-do-g6-da/483577/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000775,
+    "timestamp": 1777327200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Sicredi",
+     "city": "São João del-Rei"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900034,
+     "name": "Athletic"
+    },
+    "away": {
+     "id": 900036,
+     "name": "Náutico"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 81,
+      "extra": null,
+      "texto": "81"
+     },
+     "team": {
+      "id": 900036,
+      "name": "Náutico"
+     },
+     "player": {
+      "name": "Victor Andrade"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-assume-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-9%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3761548",
+    "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/05/05/fortaleza-segue-lider-da-serie-b-apos-empate-do-vila-nova.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000778,
+    "timestamp": 1777734000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900024,
+     "name": "Fortaleza"
+    },
+    "away": {
+     "id": 900030,
+     "name": "Goiás"
+    }
+   },
+   "goals": {
+    "home": 4,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -37568,6 +38050,145 @@
    "goals": {
     "home": 0,
     "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-assume-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-9%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3761548",
+    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-b/em-casa-america-perde-para-crb-de-virada-e-se-afunda-na-lanterna-da-serie-b/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000779,
+    "timestamp": 1777851000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Independência",
+     "city": "Belo Horizonte"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900039,
+     "name": "América-MG"
+    },
+    "away": {
+     "id": 900026,
+     "name": "CRB"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-assume-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-9%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3761548",
+    "https://www.gazetaesportiva.com/?p=3784608"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000780,
+    "timestamp": 1777851000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ressacada",
+     "city": "Florianópolis"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900037,
+     "name": "Avaí"
+    },
+    "away": {
+     "id": 900021,
+     "name": "Novorizontino"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-assume-lideran%C3%A7a-da-s%C3%A9rie-b-com-cear%C3%A1-na-9%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3761548",
+    "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-tem-lideranca-na-serie-b-confirmada-apos-empate-do-vila-nova-1.3761729",
+    "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/05/05/fortaleza-segue-lider-da-serie-b-apos-empate-do-vila-nova.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000781,
+    "timestamp": 1777932000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "OBA",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900023,
+     "name": "Vila Nova"
+    },
+    "away": {
+     "id": 900034,
+     "name": "Athletic"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {},
@@ -53280,16 +53901,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 26,
+    "casa": 27,
     "empate": 26,
-    "fora": 48,
+    "fora": 47,
     "placar": "1x1",
     "gols_esperados": [
-     1.02,
-     1.5
+     1.04,
+     1.46
     ],
     "base": [
-     35,
+     36,
      35
     ]
    },
@@ -68656,6 +69277,12 @@
     "gols": 5
    },
    {
+    "jogador": "Amuzu",
+    "time": "Grêmio",
+    "time_id": 900017,
+    "gols": 4
+   },
+   {
     "jogador": "Barreal",
     "time": "Santos",
     "time_id": 900008,
@@ -68749,12 +69376,6 @@
     "jogador": "Alerrandro",
     "time": "Internacional",
     "time_id": 900016,
-    "gols": 3
-   },
-   {
-    "jogador": "Amuzu",
-    "time": "Grêmio",
-    "time_id": 900017,
     "gols": 3
    },
    {
@@ -70314,6 +70935,12 @@
     "gols": 2
    },
    {
+    "jogador": "Victor Andrade",
+    "time": "Náutico",
+    "time_id": 900036,
+    "gols": 2
+   },
+   {
     "jogador": "Vilar",
     "time": "Botafogo-SP",
     "time_id": 900032,
@@ -71013,12 +71640,6 @@
     "jogador": "Terans",
     "time": "Atlético-GO",
     "time_id": 900028,
-    "gols": 1
-   },
-   {
-    "jogador": "Victor Andrade",
-    "time": "Náutico",
-    "time_id": 900036,
     "gols": 1
    },
    {
