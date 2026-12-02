@@ -29,3 +29,17 @@
 - **Pré-jogo** de cada destaque (onde assistir, escalações e momento das equipes) antes do início: tarefa de hora em hora.
 - **Pós-jogo 45 min depois do fim** (início + 2h40): a tarefa da noite cria uma tarefa única para cada horário de término
   (o card troca o link para "Veja como foi"). A tarefa de hora em hora pega o que sobrar.
+
+## Pré-jogo completo: foto do último confronto e estatísticas (02/12/2026, pedido do Thiago)
+- **Foto:** de preferência a foto do ÚLTIMO CONFRONTO entre as duas equipes (lance do jogo), tirada de matéria de veículo
+  aceito ou do site oficial de um dos clubes, com o crédito do fotógrafo/agência exatamente como a fonte publica
+  ("Foto: Fulano/Getty Images", "Foto: Fulano/Chelsea FC"). Abra e confira a foto; `foto.mostra` diz o jogo e o ano
+  ("lance de Chelsea x Crystal Palace, Premier League 2025/26"). Sem foto do último confronto: foto de jogo recente de um
+  dos dois times, com crédito. Nunca arte, escudo, montagem ou print de TV. Sem foto nenhuma, a matéria fica rascunho e
+  ninguém vê: evite ao máximo.
+- **Estatísticas entre as equipes (H2H):** H2 "Retrospecto do confronto": último jogo (data, competição, placar, gols),
+  números gerais (vitórias de cada lado e empates) só com 2 fontes que batam ou o site oficial da liga/clube, e os últimos
+  5 confrontos em tabela quando houver fonte. Número da base do TSP = recorte (regra 16).
+- **Contexto:** H2 "Momento das equipes" (posição na tabela, últimos 5 resultados, artilheiro, desfalques) e "O que está em
+  jogo" (briga por título, vaga europeia, rebaixamento, mata-mata), sempre com fonte e com nossas palavras.
+- Rascunho de pré-jogo que ficou sem foto: `python3 ferramentas/maquina.py trocar-foto ID --url ... --credito ... --fonte ... --mostra ... --publicar` publica na hora.

@@ -430,6 +430,8 @@ def cmd_trocar_foto(a):
             raise SystemExit("ERRO: " + dono)
     slot = agora().strftime("%Y-%m-%d %H:%M")
     it = {"id": "f" + hashlib.md5((alvo + foto["url"]).encode()).hexdigest()[:12], "tipo": "troca_foto", "alvo": alvo, "foto": foto}
+    if "--publicar" in a:
+        it["publicar"] = True  # rascunho que só esperava a foto é publicado na hora (02/12/2026)
     z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
     nome = f"{slot.replace('-', '').replace(' ', '-').replace(':', '')}-foto-{alvo}.json"
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
