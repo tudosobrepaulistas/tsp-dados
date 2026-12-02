@@ -1,5 +1,1457 @@
 {
  "_leia": "Gerado por ferramentas/clubes_mundo.py. Não edite.",
- "gerado": "2026-12-01T20:43-03:00",
- "clubes": {}
+ "gerado": "2026-12-01T21:03-03:00",
+ "clubes": {
+  "bayern-de-munique": {
+   "slug": "bayern-de-munique",
+   "nome": "Bayern de Munique",
+   "nome_completo": "FC Bayern München e.V.",
+   "apelidos": [
+    "Bávaros",
+    "Rekordmeister (o recordista de títulos alemães)"
+   ],
+   "tipo": "clube",
+   "pais": "Alemanha",
+   "cidade": "Munique",
+   "fundacao": "1900-02-27",
+   "cores": [
+    "vermelho",
+    "branco"
+   ],
+   "liga": "Bundesliga",
+   "estadio": {
+    "nome": "Allianz Arena",
+    "capacidade": 75024,
+    "inauguracao": "2005-05-30",
+    "cidade": "Munique (bairro de Fröttmaning)",
+    "endereco": "Franz-Beckenbauer-Platz 5, 80939 München",
+    "obs": "Projeto dos arquitetos suíços Herzog & de Meuron; a fachada de almofadas de plástico (ETFE) acende em vermelho nos jogos do Bayern. Recebeu a abertura da Copa de 2006 e a final da Champions de 2012."
+   },
+   "tecnico": {
+    "nome": "Vincent Kompany",
+    "desde": "2024",
+    "contrato_ate": "2029",
+    "nacionalidade": "Bélgica"
+   },
+   "presidente": "Herbert Hainer",
+   "titulos": [
+    {
+     "nome": "Campeonato Alemão",
+     "qtd": 35,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Copa da Alemanha (DFB-Pokal)",
+     "qtd": 21,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Supercopa da Alemanha",
+     "qtd": 13,
+     "ultimo": "2026",
+     "obs": "contagem do clube, que inclui a edição não oficial de 1983"
+    },
+    {
+     "nome": "Copa da Liga Alemã",
+     "qtd": 6,
+     "ultimo": "2007"
+    },
+    {
+     "nome": "Liga dos Campeões / Copa dos Campeões da Europa",
+     "qtd": 6,
+     "ultimo": "2019/20"
+    },
+    {
+     "nome": "Copa da Uefa",
+     "qtd": 1,
+     "ultimo": "1995/96"
+    },
+    {
+     "nome": "Recopa Europeia (Copa dos Vencedores de Copas)",
+     "qtd": 1,
+     "ultimo": "1966/67"
+    },
+    {
+     "nome": "Supercopa da Uefa",
+     "qtd": 2,
+     "ultimo": "2020"
+    },
+    {
+     "nome": "Copa Intercontinental",
+     "qtd": 2,
+     "ultimo": "2001"
+    },
+    {
+     "nome": "Mundial de Clubes da Fifa",
+     "qtd": 2,
+     "ultimo": "2020",
+     "obs": "a edição de 2020 foi disputada em fevereiro de 2021"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Borussia Dortmund",
+     "classico": "O Clássico (Der Klassiker)",
+     "slug": "borussia-dortmund"
+    },
+    {
+     "nome": "TSV 1860 München",
+     "classico": "Dérbi de Munique",
+     "slug": "1860-munique"
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Gerd Müller",
+     "obs": "maior artilheiro da história do clube: 566 gols em 607 jogos oficiais (1964-1979)"
+    },
+    {
+     "nome": "Thomas Müller",
+     "obs": "recordista de jogos pelo clube (756 oficiais, segundo o Bayern em 2025) e de títulos alemães (13)"
+    },
+    {
+     "nome": "Franz Beckenbauer",
+     "obs": "capitão do tri da Copa dos Campeões (1974-1976); o endereço da Allianz Arena leva o nome dele"
+    }
+   ],
+   "brasileiros": [],
+   "brasileiros_historia": [
+    {
+     "nome": "Giovane Élber",
+     "periodo": "1997-2003",
+     "obs": "140 gols em 266 jogos; campeão da Champions e do Mundial (Intercontinental) em 2001"
+    },
+    {
+     "nome": "Rafinha",
+     "periodo": "2011-2019",
+     "obs": "266 jogos; sete títulos alemães seguidos (2013 a 2019) e a Champions de 2013"
+    },
+    {
+     "nome": "Zé Roberto",
+     "periodo": "2002-2009",
+     "obs": "248 jogos, com uma pausa de um ano no Santos; quatro títulos alemães"
+    },
+    {
+     "nome": "Lúcio",
+     "periodo": "2004-2009",
+     "obs": "218 jogos; três títulos alemães"
+    },
+    {
+     "nome": "Dante",
+     "periodo": "a partir de 2012",
+     "obs": "133 jogos; Champions e Mundial de Clubes de 2013"
+    },
+    {
+     "nome": "Paulo Sérgio",
+     "periodo": "a partir de 1999",
+     "obs": "34 gols em 125 jogos; Champions de 2001"
+    },
+    {
+     "nome": "Luiz Gustavo",
+     "periodo": "2011-2013",
+     "obs": "100 jogos; tríplice coroa de 2013"
+    },
+    {
+     "nome": "Philippe Coutinho",
+     "periodo": "2019-2020",
+     "obs": "emprestado pelo Barcelona; 11 gols em 38 jogos e a Champions de 2020"
+    },
+    {
+     "nome": "Douglas Costa",
+     "periodo": "2015-2017 e 2020-2021",
+     "obs": "último brasileiro do elenco antes de voltar ao Grêmio, em 2021"
+    },
+    {
+     "nome": "Jorginho",
+     "periodo": "1992-1995",
+     "obs": "campeão alemão de 1994"
+    },
+    {
+     "nome": "Mazinho",
+     "periodo": "1991-1995",
+     "obs": "campeão alemão de 1994"
+    },
+    {
+     "nome": "Breno",
+     "periodo": "a partir de 2008",
+     "obs": "campeão alemão e da Copa da Alemanha em 2008"
+    }
+   ],
+   "elenco": [
+    {
+     "nome": "Manuel Neuer",
+     "posicao": "Goleiro",
+     "numero": 1
+    },
+    {
+     "nome": "Sven Ulreich",
+     "posicao": "Goleiro",
+     "numero": 26
+    },
+    {
+     "nome": "Jonas Urbig",
+     "posicao": "Goleiro",
+     "numero": 40
+    },
+    {
+     "nome": "Dayot Upamecano",
+     "posicao": "Defensor",
+     "numero": 2
+    },
+    {
+     "nome": "Minjae Kim",
+     "posicao": "Defensor",
+     "numero": 3
+    },
+    {
+     "nome": "Jonathan Tah",
+     "posicao": "Defensor",
+     "numero": 4
+    },
+    {
+     "nome": "Nathaniel Brown",
+     "posicao": "Defensor",
+     "numero": 11
+    },
+    {
+     "nome": "Alphonso Davies",
+     "posicao": "Defensor",
+     "numero": 19
+    },
+    {
+     "nome": "Hiroki Ito",
+     "posicao": "Defensor",
+     "numero": 21
+    },
+    {
+     "nome": "Sacha Boey",
+     "posicao": "Defensor",
+     "numero": 23
+    },
+    {
+     "nome": "Josip Stanišić",
+     "posicao": "Defensor",
+     "numero": 44
+    },
+    {
+     "nome": "Joshua Kimmich",
+     "posicao": "Meio-campista",
+     "numero": 6
+    },
+    {
+     "nome": "Tom Bischof",
+     "posicao": "Meio-campista",
+     "numero": 8
+    },
+    {
+     "nome": "Jamal Musiala",
+     "posicao": "Meio-campista",
+     "numero": 10
+    },
+    {
+     "nome": "Konrad Laimer",
+     "posicao": "Meio-campista",
+     "numero": 27
+    },
+    {
+     "nome": "Bara Sapoko Ndiaye",
+     "posicao": "Meio-campista",
+     "numero": 39
+    },
+    {
+     "nome": "Lennart Karl",
+     "posicao": "Meio-campista",
+     "numero": 42
+    },
+    {
+     "nome": "Aleksandar Pavlović",
+     "posicao": "Meio-campista",
+     "numero": 45
+    },
+    {
+     "nome": "David Santos Daiber",
+     "posicao": "Meio-campista"
+    },
+    {
+     "nome": "Serge Gnabry",
+     "posicao": "Atacante",
+     "numero": 7
+    },
+    {
+     "nome": "Harry Kane",
+     "posicao": "Atacante",
+     "numero": 9
+    },
+    {
+     "nome": "Luis Díaz",
+     "posicao": "Atacante",
+     "numero": 14
+    },
+    {
+     "nome": "Michael Olise",
+     "posicao": "Atacante",
+     "numero": 17
+    },
+    {
+     "nome": "Ismael Saibari",
+     "posicao": "Atacante",
+     "numero": 34
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://fcbayern.com/de/teams/profis",
+   "historia": [
+    "O Bayern nasceu em 27 de fevereiro de 1900, quando um grupo de jovens liderado por Franz John, primeiro presidente do clube, se reuniu no Café Gisela, em Munique. O primeiro título alemão veio em 1932, com vitória por 2 a 0 sobre o Eintracht Frankfurt na final disputada em Nuremberg.",
+    "O clube não estava entre os fundadores da Bundesliga: subiu em 1965, depois de ganhar a Regionalliga Süd com saldo de 114 gols em 36 jogos. Na década seguinte, com Beckenbauer, Sepp Maier e Gerd Müller, virou potência europeia e foi tricampeão seguido da Copa dos Campeões (1974, 1975 e 1976), o primeiro alemão a erguer a taça.",
+    "Em 2005 trocou o Estádio Olímpico pela Allianz Arena, na zona norte de Munique. Em 2013 foi o primeiro clube alemão a ganhar a tríplice coroa (Alemão, Copa da Alemanha e Champions, esta contra o Dortmund em Wembley), e em 2020 repetiu o feito e fechou um ciclo de seis títulos em um ano, feito igualado só pelo Barcelona.",
+    "Maior campeão da Alemanha, o Bayern chegou ao 35º título alemão na temporada 2025/26, quando também levou a 21ª Copa da Alemanha. Desde 2024 o time é dirigido pelo belga Vincent Kompany, ex-zagueiro do Manchester City, com contrato renovado até 2029."
+   ],
+   "curiosidades": [
+    "A Allianz Arena tem a maior cobertura de membrana do mundo, segundo o clube: 2.784 almofadas de plástico em formato de losango, que cobrem 66.500 m² entre teto e fachada.",
+    "O jogo de inauguração da Allianz Arena, em 30 de maio de 2005, não teve o Bayern em campo: foi TSV 1860 x Nuremberg, já que o rival de Munique dividiu o estádio por alguns anos.",
+    "Gerd Müller marcou 365 gols na Bundesliga, recorde da história da liga, e foi artilheiro do campeonato sete vezes.",
+    "Na temporada 2021/22 o Bayern ficou sem nenhum brasileiro no elenco pela primeira vez em 25 anos, depois da volta de Douglas Costa ao Grêmio.",
+    "Thomas Müller, revelado pelo clube, estreou em 2008 e conquistou 13 títulos alemães, recorde absoluto no país."
+   ],
+   "faq": [
+    [
+     "Quantos títulos alemães tem o Bayern de Munique?",
+     "O Bayern tem 35 títulos do Campeonato Alemão, segundo o próprio clube. O mais recente foi o da temporada 2025/26. O primeiro veio em 1932, com vitória por 2 a 0 sobre o Eintracht Frankfurt, em Nuremberg. É o maior campeão da Alemanha."
+    ],
+    [
+     "Quantas Champions League o Bayern tem?",
+     "São seis títulos europeus: as Copas dos Campeões de 1974, 1975 e 1976 e as Champions League de 2001, 2013 e 2020. Em 2013 e 2020 o Bayern também ganhou o Alemão e a Copa da Alemanha na mesma temporada (tríplice coroa)."
+    ],
+    [
+     "Quem é o técnico do Bayern de Munique?",
+     "O técnico é o belga Vincent Kompany, ex-zagueiro do Manchester City e da seleção da Bélgica. Ele chegou em 2024 e, em outubro de 2025, renovou o contrato até 2029. Com ele, o Bayern foi campeão alemão em 2024/25 e 2025/26."
+    ],
+    [
+     "Qual é o estádio do Bayern e quantas pessoas cabem?",
+     "O Bayern joga na Allianz Arena, no bairro de Fröttmaning, zona norte de Munique. O estádio foi inaugurado em 30 de maio de 2005 e tem capacidade para 75.024 torcedores (70 mil em jogos internacionais), segundo o portal oficial da cidade de Munique."
+    ],
+    [
+     "Qual é o maior rival do Bayern?",
+     "O maior rival dos tempos de Bundesliga é o Borussia Dortmund, adversário do Clássico (Der Klassiker), jogo que costuma decidir o título alemão. Na cidade, o rival histórico é o TSV 1860 Munique, com quem o Bayern disputa o dérbi de Munique."
+    ],
+    [
+     "Tem brasileiro no Bayern de Munique?",
+     "Não há brasileiro no elenco principal de 2026/27, segundo a página oficial do clube. Na história, se destacaram Élber, Zé Roberto, Lúcio, Rafinha, Dante, Paulo Sérgio, Luiz Gustavo, Douglas Costa e Philippe Coutinho, campeão da Champions de 2020."
+    ],
+    [
+     "Quem é o maior artilheiro da história do Bayern?",
+     "É Gerd Müller, com 566 gols em 607 jogos oficiais entre 1964 e 1979, segundo o clube. Ele também é o maior artilheiro da história da Bundesliga, com 365 gols, e foi artilheiro do campeonato sete vezes."
+    ],
+    [
+     "Quando o Bayern de Munique foi fundado?",
+     "O Bayern foi fundado em 27 de fevereiro de 1900, no Café Gisela, em Munique, por um grupo de jovens liderado por Franz John, primeiro presidente do clube. O atual presidente é Herbert Hainer, reeleito em novembro de 2025."
+    ]
+   ],
+   "palavras_chave": [
+    "elenco do Bayern 2026/27",
+    "títulos do Bayern de Munique",
+    "quantos títulos alemães tem o Bayern",
+    "estádio do Bayern",
+    "Allianz Arena capacidade",
+    "técnico do Bayern",
+    "rival do Bayern",
+    "brasileiros no Bayern",
+    "maior artilheiro do Bayern",
+    "Bayern de Munique fundação"
+   ],
+   "site_oficial": "https://fcbayern.com",
+   "redes": {
+    "instagram": "https://www.instagram.com/fcbayern/",
+    "x": "https://x.com/FCBayern"
+   },
+   "fontes": [
+    {
+     "nome": "Site oficial do Bayern - elenco profissional 2026/27",
+     "url": "https://fcbayern.com/de/teams/profis"
+    },
+    {
+     "nome": "Site oficial do Bayern - títulos (Erfolge)",
+     "url": "https://fcbayern.com/de/club/erfolge"
+    },
+    {
+     "nome": "Site oficial do Bayern - marcos da história",
+     "url": "https://fcbayern.com/en/club/history/mile-stones/milestones-in-bayern-s-history"
+    },
+    {
+     "nome": "Site oficial do Bayern - fatos da Allianz Arena",
+     "url": "https://fcbayern.com/de/allianz-arena/fakten"
+    },
+    {
+     "nome": "Portal oficial da cidade de Munique - Allianz Arena",
+     "url": "https://www.muenchen.de/en/sights/allianz-arena-stadium-munich-frottmaning"
+    },
+    {
+     "nome": "Site oficial do Bayern - renovação de Kompany até 2029",
+     "url": "https://www.fcbayern.com/en/news/2025/10/fc-bayern-extend-contract-with-coach-vincent-kompany"
+    },
+    {
+     "nome": "Bundesliga - renovação de Kompany",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-signs-new-deal-with-bayern-munich-34479"
+    },
+    {
+     "nome": "Site oficial do Bayern - Herbert Hainer reeleito presidente",
+     "url": "https://fcbayern.com/de/news/2025/11/herbert-hainer-als-praesident-des-fc-bayern-wiedergewaehlt"
+    },
+    {
+     "nome": "Site oficial do Bayern - Gerd Müller (Hall of Fame)",
+     "url": "https://fcbayern.com/en/club/hall-of-fame/gerd-muller"
+    },
+    {
+     "nome": "Site oficial do Bayern - recordes de Thomas Müller",
+     "url": "https://fcbayern.com/de/news/2025/05/titelhamster-im-dauereinsatz-das-sind-thomas-muellers-groesste-rekorde"
+    },
+    {
+     "nome": "Site oficial do Bayern - os brasileiros do Bayern",
+     "url": "https://fcbayern.com/en/news/2020/11/bayerns-brazilians"
+    },
+    {
+     "nome": "Metrópoles - Bayern sem brasileiros pela primeira vez em 25 anos",
+     "url": "https://www.metropoles.com/esportes/futebol/pela-primeira-vez-em-25-anos-bayern-de-munique-nao-tem-brasileiros-no-elenco"
+    },
+    {
+     "nome": "Bundesliga - os maiores clássicos da Alemanha",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/biggest-soccer-derbies-in-germany-klassiker-revierderby-oldest-rivalries-7578"
+    },
+    {
+     "nome": "ESPN - a rivalidade entre 1860 e Bayern",
+     "url": "https://global.espn.com/football/story/_/id/37484727/tsv-1860-munich-enjoy-revival-city-rivalry-bayern-munich-clash"
+    }
+   ],
+   "atualizado": "2026-12-01"
+  },
+  "inter-de-milao": {
+   "slug": "inter-de-milao",
+   "nome": "Inter de Milão",
+   "nome_completo": "Football Club Internazionale Milano",
+   "apelidos": [
+    "Nerazzurri (os preto e azuis)"
+   ],
+   "tipo": "clube",
+   "pais": "Itália",
+   "cidade": "Milão",
+   "fundacao": "1908-03-09",
+   "cores": [
+    "preto",
+    "azul"
+   ],
+   "liga": "Serie A (Campeonato Italiano)",
+   "estadio": {
+    "nome": "Estádio Giuseppe Meazza (San Siro)",
+    "capacidade": 75817,
+    "inauguracao": "1926",
+    "cidade": "Milão",
+    "endereco": "Piazzale Angelo Moratti, 20151 Milano",
+    "obs": "Dividido com o Milan. Em 5 de novembro de 2025, Inter e Milan compraram o estádio e a área ao redor da prefeitura de Milão por 197 milhões de euros; o plano é erguer um estádio novo no local, com obras a partir de 2027 e abertura prevista para 2030 ou 2031."
+   },
+   "tecnico": {
+    "nome": "Cristian Chivu",
+    "desde": "2025-06-09",
+    "nacionalidade": "Romênia"
+   },
+   "presidente": "Giuseppe Marotta",
+   "titulos": [
+    {
+     "nome": "Campeonato Italiano (Scudetto)",
+     "qtd": 21,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Copa da Itália",
+     "qtd": 10,
+     "ultimo": "2025/26"
+    },
+    {
+     "nome": "Supercopa da Itália",
+     "qtd": 8,
+     "ultimo": "2023",
+     "obs": "final disputada em janeiro de 2024, em Riad, contra o Napoli"
+    },
+    {
+     "nome": "Liga dos Campeões / Copa dos Campeões da Europa",
+     "qtd": 3,
+     "ultimo": "2009/10"
+    },
+    {
+     "nome": "Copa da Uefa",
+     "qtd": 3,
+     "ultimo": "1997/98"
+    },
+    {
+     "nome": "Copa Intercontinental",
+     "qtd": 2,
+     "ultimo": "1965"
+    },
+    {
+     "nome": "Mundial de Clubes da Fifa",
+     "qtd": 1,
+     "ultimo": "2010"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Milan",
+     "classico": "Dérbi de Milão (Derby della Madonnina)",
+     "slug": "milan"
+    },
+    {
+     "nome": "Juventus",
+     "classico": "Dérbi da Itália (Derby d'Italia)",
+     "slug": "juventus"
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Javier Zanetti",
+     "obs": "recordista de jogos pelo clube: 858, com 16 títulos; capitão por 13 anos"
+    },
+    {
+     "nome": "Giuseppe Meazza",
+     "obs": "284 gols em 20 anos de clube (1927-1947); dá nome ao estádio"
+    },
+    {
+     "nome": "Ronaldo",
+     "obs": "59 gols em 99 jogos (1997-2002); campeão da Copa da Uefa de 1998"
+    },
+    {
+     "nome": "Sandro Mazzola",
+     "obs": "membro do Hall da Fama; autor do gol mais rápido da história do dérbi, aos 13 segundos (1963)"
+    },
+    {
+     "nome": "Giacinto Facchetti",
+     "obs": "membro do Hall da Fama do clube"
+    }
+   ],
+   "brasileiros": [
+    {
+     "nome": "Carlos Augusto",
+     "posicao": "Defensor (lateral-esquerdo)",
+     "desde": "2023",
+     "ex_paulista": "corinthians",
+     "id_radar": "",
+     "obs": "chegou do Monza; no Corinthians, foi campeão paulista de 2019"
+    },
+    {
+     "nome": "Luis Henrique",
+     "posicao": "Meio-campista (ala)",
+     "desde": "2025",
+     "ex_paulista": "",
+     "id_radar": "",
+     "obs": "contratado do Olympique de Marselha em junho de 2025; revelado pelo Botafogo"
+    }
+   ],
+   "brasileiros_historia": [
+    {
+     "nome": "Ronaldo",
+     "periodo": "1997-2002",
+     "obs": "59 gols em 99 jogos; Copa da Uefa de 1998"
+    },
+    {
+     "nome": "Júlio César",
+     "periodo": "a partir de 2005",
+     "obs": "300 jogos e 14 títulos; está no Hall da Fama"
+    },
+    {
+     "nome": "Maicon",
+     "periodo": "2006-2012",
+     "obs": "248 jogos, 20 gols e 11 títulos, incluindo Champions e Mundial; está no Hall da Fama"
+    },
+    {
+     "nome": "Maxwell",
+     "periodo": "",
+     "obs": "cinco títulos pela Inter"
+    }
+   ],
+   "elenco": [
+    {
+     "nome": "Josep Martínez",
+     "posicao": "Goleiro",
+     "numero": 1
+    },
+    {
+     "nome": "Raffaele Di Gennaro",
+     "posicao": "Goleiro",
+     "numero": 12
+    },
+    {
+     "nome": "Ivan Provedel",
+     "posicao": "Goleiro",
+     "numero": 49
+    },
+    {
+     "nome": "John Stones",
+     "posicao": "Defensor",
+     "numero": 6
+    },
+    {
+     "nome": "Manuel Akanji",
+     "posicao": "Defensor",
+     "numero": 25
+    },
+    {
+     "nome": "Benjamin Pavard",
+     "posicao": "Defensor",
+     "numero": 28
+    },
+    {
+     "nome": "Carlos Augusto",
+     "posicao": "Defensor",
+     "numero": 30,
+     "nacionalidade": "Brasil"
+    },
+    {
+     "nome": "Yann-Aurel Bisseck",
+     "posicao": "Defensor",
+     "numero": 31
+    },
+    {
+     "nome": "Federico Dimarco",
+     "posicao": "Defensor",
+     "numero": 32
+    },
+    {
+     "nome": "Alessandro Bastoni",
+     "posicao": "Defensor",
+     "numero": 95
+    },
+    {
+     "nome": "Djed Spence",
+     "posicao": "Defensor",
+     "numero": 99
+    },
+    {
+     "nome": "Aleksandar Stanković",
+     "posicao": "Meio-campista",
+     "numero": 5
+    },
+    {
+     "nome": "Piotr Zieliński",
+     "posicao": "Meio-campista",
+     "numero": 7
+    },
+    {
+     "nome": "Petar Sučić",
+     "posicao": "Meio-campista",
+     "numero": 8
+    },
+    {
+     "nome": "Luis Henrique",
+     "posicao": "Meio-campista",
+     "numero": 11,
+     "nacionalidade": "Brasil"
+    },
+    {
+     "nome": "Andy Diouf",
+     "posicao": "Meio-campista",
+     "numero": 17
+    },
+    {
+     "nome": "Hakan Çalhanoğlu",
+     "posicao": "Meio-campista",
+     "numero": 20
+    },
+    {
+     "nome": "Curtis Jones",
+     "posicao": "Meio-campista",
+     "numero": 21
+    },
+    {
+     "nome": "Henrikh Mkhitaryan",
+     "posicao": "Meio-campista",
+     "numero": 22
+    },
+    {
+     "nome": "Nicolò Barella",
+     "posicao": "Meio-campista",
+     "numero": 23
+    },
+    {
+     "nome": "Marcus Thuram",
+     "posicao": "Atacante",
+     "numero": 9
+    },
+    {
+     "nome": "Lautaro Martínez",
+     "posicao": "Atacante",
+     "numero": 10
+    },
+    {
+     "nome": "Ange-Yoan Bonny",
+     "posicao": "Atacante",
+     "numero": 14
+    },
+    {
+     "nome": "Pio Esposito",
+     "posicao": "Atacante",
+     "numero": 94
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://www.inter.it/it/teams/prima-squadra",
+   "historia": [
+    "A Inter nasceu em 9 de março de 1908, numa reunião no restaurante L'Orologio, em Milão, ponto de encontro de artistas. O nome Internazionale foi escolhido, segundo o anúncio publicado no dia da fundação, \"porque somos irmãos do mundo\": a ideia era um clube aberto a jogadores de qualquer país. As cores preto e azul vieram já no primeiro escudo.",
+    "O auge europeu veio duas vezes. Nos anos 1960, a chamada Grande Inter ganhou as Copas dos Campeões e as Copas Intercontinentais de 1964 e 1965. Em 2010, com os brasileiros Júlio César e Maicon no elenco, foi a primeira italiana a fechar a tríplice coroa (Italiano, Copa da Itália e Champions), e no fim daquele ano ganhou o Mundial de Clubes.",
+    "A Inter é o único clube italiano que nunca foi rebaixado. Manda seus jogos no San Siro (oficialmente Estádio Giuseppe Meazza), que divide com o Milan e que os dois clubes compraram da prefeitura em 2025 para construir um estádio novo no mesmo lugar.",
+    "Na temporada 2025/26, a primeira do técnico romeno Cristian Chivu, ex-zagueiro do clube, a Inter ganhou o 21º Scudetto e a 10ª Copa da Itália. O presidente é Giuseppe Marotta, no cargo desde 2024, ano em que o fundo americano Oaktree assumiu o controle do clube."
+   ],
+   "curiosidades": [
+    "A Inter jogou o primeiro dérbi contra o Milan em 18 de outubro de 1908, em Chiasso, na Suíça, poucos meses depois de fundada: perdeu por 2 a 1.",
+    "O dérbi de Milão com mais gols terminou Inter 6 x 5 Milan, em 6 de novembro de 1949.",
+    "O apelido Derby d'Italia para Inter x Juventus foi criado pelo jornalista Gianni Brera em 1967, quando os dois eram os maiores campeões italianos.",
+    "Javier Zanetti disputou 858 jogos pela Inter e só parou de jogar aos 41 anos.",
+    "O lateral Carlos Augusto, revelado pelo Corinthians e campeão paulista de 2019, chegou à Inter em 2023, vindo do Monza."
+   ],
+   "faq": [
+    [
+     "Quantos títulos italianos tem a Inter de Milão?",
+     "A Inter tem 21 títulos do Campeonato Italiano (Scudetto), segundo o site oficial do clube. O mais recente foi o da temporada 2025/26, conquistado com o técnico Cristian Chivu, que na mesma temporada também levou a 10ª Copa da Itália."
+    ],
+    [
+     "Quantas Champions League a Inter tem?",
+     "São três títulos: as Copas dos Campeões de 1964 e 1965, com a Grande Inter, e a Champions League de 2009/10, decidida em 22 de maio de 2010. Naquela temporada a Inter fechou a tríplice coroa, feito inédito na Itália."
+    ],
+    [
+     "Quem é o técnico da Inter de Milão?",
+     "O técnico é o romeno Cristian Chivu, ex-zagueiro do clube, contratado em junho de 2025. Na primeira temporada no cargo, 2025/26, ele levou a Inter ao 21º título italiano e à 10ª Copa da Itália."
+    ],
+    [
+     "Qual é o estádio da Inter e quantas pessoas cabem?",
+     "A Inter joga no Estádio Giuseppe Meazza, o San Siro, em Milão, inaugurado em 1926 e dividido com o Milan. A capacidade é de 75.817 lugares, segundo o clube. Inter e Milan compraram o estádio em 2025 e planejam um novo no local."
+    ],
+    [
+     "Quais são os maiores rivais da Inter?",
+     "O maior rival é o Milan, adversário do Dérbi de Milão, também chamado Derby della Madonnina. O outro grande clássico é contra a Juventus, o Derby d'Italia, nome criado pelo jornalista Gianni Brera em 1967."
+    ],
+    [
+     "Tem brasileiro na Inter de Milão?",
+     "Sim. O elenco de 2026/27 tem o lateral Carlos Augusto, ex-Corinthians, campeão paulista de 2019 e na Inter desde 2023, e o ala Luis Henrique, ex-Botafogo, contratado do Olympique de Marselha em junho de 2025."
+    ],
+    [
+     "Quais brasileiros marcaram época na Inter?",
+     "Ronaldo fez 59 gols em 99 jogos entre 1997 e 2002 e ganhou a Copa da Uefa de 1998. O goleiro Júlio César (300 jogos e 14 títulos) e o lateral Maicon (248 jogos, campeão da Champions e do Mundial) estão no Hall da Fama do clube."
+    ],
+    [
+     "Quando a Inter de Milão foi fundada?",
+     "A Inter foi fundada em 9 de março de 1908, no restaurante L'Orologio, em Milão. O nome Internazionale foi escolhido para mostrar que o clube aceitaria jogadores de todo o mundo: \"somos irmãos do mundo\", dizia o anúncio da fundação."
+    ]
+   ],
+   "palavras_chave": [
+    "elenco da Inter de Milão 2026/27",
+    "títulos da Inter de Milão",
+    "quantos scudettos tem a Inter",
+    "estádio da Inter de Milão",
+    "San Siro capacidade",
+    "técnico da Inter de Milão",
+    "rival da Inter de Milão",
+    "brasileiros na Inter de Milão",
+    "Carlos Augusto Inter",
+    "Inter de Milão fundação"
+   ],
+   "site_oficial": "https://www.inter.it",
+   "redes": {
+    "instagram": "https://www.instagram.com/inter/",
+    "x": "https://x.com/Inter"
+   },
+   "fontes": [
+    {
+     "nome": "Site oficial da Inter - elenco da equipe principal",
+     "url": "https://www.inter.it/it/teams/prima-squadra"
+    },
+    {
+     "nome": "Site oficial da Inter - títulos (Palmarès)",
+     "url": "https://www.inter.it/it/palmares"
+    },
+    {
+     "nome": "Site oficial da Inter - 21º Scudetto (2025/26)",
+     "url": "https://www.inter.it/en/news/21-stages-scudetto-inter-25-26"
+    },
+    {
+     "nome": "Lega Serie A - a caminhada para o 21º título",
+     "url": "https://en.legaseriea.it/serie-a/news/the-nerazzurri-s-march-towards-their-21st-title"
+    },
+    {
+     "nome": "Site oficial da Inter - Chivu após a final da Copa da Itália 2025/26",
+     "url": "https://www.inter.it/en/news/chivu-interview-finale-coppa-italia-2025-26"
+    },
+    {
+     "nome": "Site oficial da Inter - Chivu e o 21º Scudetto",
+     "url": "https://www.inter.it/en/news/chivu-21-scudetto-inter-2026"
+    },
+    {
+     "nome": "Site oficial da Inter - discurso do presidente Marotta (outubro de 2026)",
+     "url": "https://www.inter.it/en/news/speech-president-marotta-shareholders-meeting-october-2026"
+    },
+    {
+     "nome": "Site oficial da Inter - 9 de março de 1908",
+     "url": "https://www.inter.it/en/news/2017-03-8-wisdomwednesday-9-march-1908"
+    },
+    {
+     "nome": "L'Adige - Inter, única italiana com a tríplice coroa e nunca rebaixada",
+     "url": "https://www.ladige.it/sport/i-109-anni-dellinter-unica-italiana-con-il-triplete-e-mai-retrocessa-wdm4k0xb"
+    },
+    {
+     "nome": "Site oficial da Inter - Estádio Giuseppe Meazza",
+     "url": "https://www.inter.it/it/club/stadio-giuseppe-meazza"
+    },
+    {
+     "nome": "Il Post - venda do San Siro a Inter e Milan",
+     "url": "https://www.ilpost.it/2025/11/05/san-siro-milan-inter-rogito/"
+    },
+    {
+     "nome": "Site oficial da Inter - guia do dérbi com o Milan",
+     "url": "https://www.inter.it/en/news/inter-ac-milan-origins-heroes-records-guide-derby"
+    },
+    {
+     "nome": "Il Post - por que Juve x Inter é o Derby d'Italia",
+     "url": "https://www.ilpost.it/2012/11/03/perche-juve-inter-e-il-derby-ditalia/"
+    },
+    {
+     "nome": "Site oficial da Inter - Hall da Fama",
+     "url": "https://www.inter.it/en/club/hall-of-fame"
+    },
+    {
+     "nome": "Site oficial da Inter - Javier Zanetti",
+     "url": "https://www.inter.it/en/club/hall-of-fame/javier-zanetti"
+    },
+    {
+     "nome": "Site oficial da Inter - Ronaldo",
+     "url": "https://www.inter.it/en/club/hall-of-fame/ronaldo"
+    },
+    {
+     "nome": "Site oficial da Inter - Júlio César",
+     "url": "https://www.inter.it/en/club/hall-of-fame/julio-cesar"
+    },
+    {
+     "nome": "Site oficial da Inter - Maicon",
+     "url": "https://www.inter.it/en/club/hall-of-fame/maicon"
+    },
+    {
+     "nome": "Site oficial da Inter - ex-jogadores de Barcelona e Inter",
+     "url": "https://www.inter.it/it/notizie/barcellona-inter-storia-doppi-ex"
+    },
+    {
+     "nome": "Lance! - Carlos Augusto, ex-Corinthians, é anunciado pela Inter",
+     "url": "https://www.lance.com.br/futebol-internacional/carlos-augusto-ex-corinthians-e-anunciado-pela-inter-de-milao.html"
+    },
+    {
+     "nome": "Gazeta Esportiva - Inter confirma Luis Henrique",
+     "url": "https://www.gazetaesportiva.com/times/internazionale/inter-confirma-contratacao-do-brasileiro-luis-henrique-ex-botafogo/"
+    },
+    {
+     "nome": "Site oficial da Inter - Luis Henrique é da Inter",
+     "url": "https://www.inter.it/en/news/luis-henrique-joins-inter"
+    },
+    {
+     "nome": "Site oficial da Inter - discurso da nova propriedade (junho de 2024)",
+     "url": "https://www.inter.it/it/notizie/discorso-introduttivo-nuova-proprietà-inter-giugno-2024"
+    }
+   ],
+   "atualizado": "2026-12-01"
+  },
+  "betis": {
+   "slug": "betis",
+   "nome": "Betis",
+   "nome_completo": "Real Betis Balompié",
+   "apelidos": [
+    "Verdiblancos (os verde e brancos)",
+    "Real Betis"
+   ],
+   "tipo": "clube",
+   "pais": "Espanha",
+   "cidade": "Sevilha",
+   "fundacao": "1907-09-12",
+   "cores": [
+    "verde",
+    "branco"
+   ],
+   "liga": "LaLiga (Campeonato Espanhol)",
+   "estadio": {
+    "nome": "Estádio La Cartuja (casa provisória)",
+    "capacidade": 70000,
+    "inauguracao": "",
+    "cidade": "Sevilha",
+    "obs": "O Betis joga na La Cartuja desde a temporada 2025/26, de forma provisória, enquanto o Estádio Benito Villamarín, que é do clube e fica no bairro de Heliópolis, passa por reforma. O Villamarín tinha capacidade para 60.271 torcedores antes das obras."
+   },
+   "tecnico": {
+    "nome": "Manuel Pellegrini",
+    "desde": "2020",
+    "nacionalidade": "Chile"
+   },
+   "presidente": "Ángel Haro",
+   "titulos": [
+    {
+     "nome": "Campeonato Espanhol (LaLiga)",
+     "qtd": 1,
+     "ultimo": "1934/35"
+    },
+    {
+     "nome": "Copa do Rei",
+     "qtd": 3,
+     "ultimo": "2021/22",
+     "obs": "1977, 2005 e 2022"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Sevilla",
+     "classico": "Grande Dérbi de Sevilha (El Gran Derbi)",
+     "slug": "sevilla"
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Joaquín",
+     "obs": "recordista de jogos pelo Betis (528) e campeão da Copa do Rei em 2005 e 2022; parou em 2023 com 622 jogos na LaLiga, igualando o recorde de Zubizarreta"
+    },
+    {
+     "nome": "Rubén Castro",
+     "obs": "maior artilheiro da história do clube, com 147 gols (2010-2018)"
+    },
+    {
+     "nome": "Rafael Gordillo",
+     "obs": "411 jogos e 41 gols pelo Betis; depois foi presidente do clube"
+    },
+    {
+     "nome": "Hipólito Rincón",
+     "obs": "93 gols pelo clube e artilheiro da LaLiga em 1982/83"
+    },
+    {
+     "nome": "Javi López",
+     "obs": "fez os dois gols da final da Copa do Rei de 1977"
+    },
+    {
+     "nome": "José Ramón Esnaola",
+     "obs": "goleiro, 460 jogos; herói dos pênaltis na Copa do Rei de 1977"
+    }
+   ],
+   "brasileiros": [
+    {
+     "nome": "Antony",
+     "posicao": "Atacante (ponta-direita)",
+     "desde": "2025",
+     "ex_paulista": "sao-paulo",
+     "id_radar": "",
+     "obs": "revelado pelo São Paulo; chegou no meio da temporada 2024/25 e foi comprado do Manchester United em setembro de 2025, com contrato até 2030"
+    },
+    {
+     "nome": "Natan",
+     "posicao": "Defensor (zagueiro)",
+     "desde": "2024",
+     "ex_paulista": "bragantino",
+     "id_radar": "",
+     "obs": "nascido em Itapecerica da Serra (SP), jogou 104 partidas pelo Red Bull Bragantino; chegou emprestado pelo Napoli em 2024/25 e foi comprado em junho de 2025, com contrato até 2030"
+    }
+   ],
+   "brasileiros_historia": [
+    {
+     "nome": "Denílson",
+     "periodo": "1998-2005",
+     "obs": "veio do São Paulo na contratação mais cara do mundo na época"
+    },
+    {
+     "nome": "Ricardo Oliveira",
+     "periodo": "",
+     "obs": "fez gol na final da Copa do Rei de 2005 e os dois gols contra o Monaco que levaram o Betis à Champions de 2005/06"
+    },
+    {
+     "nome": "Edu",
+     "periodo": "",
+     "obs": "fez o gol da vitória por 1 a 0 sobre o Monaco na ida da fase prévia da Champions de 2005/06"
+    },
+    {
+     "nome": "Marcos Assunção",
+     "periodo": "",
+     "obs": "titular nos jogos contra o Monaco que levaram o Betis à Champions de 2005/06"
+    }
+   ],
+   "elenco": [
+    {
+     "nome": "Álvaro Valles",
+     "posicao": "Goleiro",
+     "numero": 1
+    },
+    {
+     "nome": "Diego Conde",
+     "posicao": "Goleiro",
+     "numero": 13
+    },
+    {
+     "nome": "Manu González",
+     "posicao": "Goleiro",
+     "numero": 31
+    },
+    {
+     "nome": "Héctor Bellerín",
+     "posicao": "Defensor",
+     "numero": 2
+    },
+    {
+     "nome": "Diego Llorente",
+     "posicao": "Defensor",
+     "numero": 3
+    },
+    {
+     "nome": "Natan",
+     "posicao": "Defensor",
+     "numero": 4,
+     "nacionalidade": "Brasil"
+    },
+    {
+     "nome": "Marc Bartra",
+     "posicao": "Defensor",
+     "numero": 5
+    },
+    {
+     "nome": "Fran García",
+     "posicao": "Defensor",
+     "numero": 11
+    },
+    {
+     "nome": "Ángel Ortiz",
+     "posicao": "Defensor",
+     "numero": 12
+    },
+    {
+     "nome": "Valentín Gómez",
+     "posicao": "Defensor",
+     "numero": 16
+    },
+    {
+     "nome": "Junior Firpo",
+     "posicao": "Defensor",
+     "numero": 23
+    },
+    {
+     "nome": "F. Bernal",
+     "posicao": "Meio-campista",
+     "numero": 6
+    },
+    {
+     "nome": "Pablo Fornals",
+     "posicao": "Meio-campista",
+     "numero": 8
+    },
+    {
+     "nome": "Iker Losada",
+     "posicao": "Meio-campista",
+     "numero": 14
+    },
+    {
+     "nome": "Á. Fidalgo",
+     "posicao": "Meio-campista",
+     "numero": 15
+    },
+    {
+     "nome": "N. Deossa",
+     "posicao": "Meio-campista",
+     "numero": 18
+    },
+    {
+     "nome": "G. Lo Celso",
+     "posicao": "Meio-campista",
+     "numero": 20
+    },
+    {
+     "nome": "Marc Roca",
+     "posicao": "Meio-campista",
+     "numero": 21
+    },
+    {
+     "nome": "Isco",
+     "posicao": "Meio-campista",
+     "numero": 22
+    },
+    {
+     "nome": "Dani Ceballos",
+     "posicao": "Meio-campista",
+     "numero": 25
+    },
+    {
+     "nome": "Antony",
+     "posicao": "Atacante",
+     "numero": 7,
+     "nacionalidade": "Brasil"
+    },
+    {
+     "nome": "Cucho",
+     "posicao": "Atacante",
+     "numero": 9
+    },
+    {
+     "nome": "Ez Abde",
+     "posicao": "Atacante",
+     "numero": 10
+    },
+    {
+     "nome": "R. Riquelme",
+     "posicao": "Atacante",
+     "numero": 17
+    },
+    {
+     "nome": "Troy Parrott",
+     "posicao": "Atacante",
+     "numero": 19
+    },
+    {
+     "nome": "Aitor Ruibal",
+     "posicao": "Atacante",
+     "numero": 24
+    },
+    {
+     "nome": "J. Morante",
+     "posicao": "Atacante",
+     "numero": 27
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+   "historia": [
+    "O Real Betis Balompié foi fundado em 12 de setembro de 1907, em Sevilha, dois anos depois do rival Sevilla. Em 1914 o rei Alfonso XIII deu ao clube o título de \"Real\". O nome usa só palavras de origem espanhola: Balompié é a tradução local de football, e o clube se orgulha de ter o nome assim mais antigo da Espanha.",
+    "O Betis foi o primeiro time da Andaluzia a jogar a primeira divisão espanhola e conquistou o único título nacional na temporada 1934/35. As Copas do Rei vieram em 1977, 2005 e 2022: a de 2005 teve gol do brasileiro Ricardo Oliveira na vitória por 2 a 1 sobre o Osasuna, no Vicente Calderón; meses depois, o time eliminou o Monaco, com dois gols de Oliveira, e entrou na Champions de 2005/06.",
+    "Sob o comando do chileno Manuel Pellegrini, que chegou em 2020, o clube voltou a ganhar a Copa do Rei em 2022 e chegou à primeira final europeia da história, a da Conference League de 2024/25. Desde a temporada 2025/26 o Betis manda os jogos no Estádio La Cartuja enquanto reforma o Benito Villamarín.",
+    "Para o torcedor brasileiro, o Betis tem um elo forte com o futebol paulista: Denílson saiu do São Paulo para Sevilha em 1998, e o elenco atual tem Antony, revelado pelo São Paulo, e o zagueiro Natan, nascido em Itapecerica da Serra e com passagem pelo Red Bull Bragantino."
+   ],
+   "curiosidades": [
+    "O dérbi com mais gols da história da LaLiga é um Sevilla 3 x 5 Betis, em janeiro de 2018, no Sánchez-Pizjuán.",
+    "No primeiro campeonato da segunda divisão espanhola, em 1928/29, o Betis venceu o Sevilla nos dois jogos: 3 a 0 fora e 2 a 1 em casa.",
+    "Joaquín se despediu em 4 de junho de 2023, aos 41 anos, contra o Valencia: foi o segundo jogador mais velho a entrar em campo na liga espanhola.",
+    "Javi López fez os dois gols da final da Copa do Rei de 1977, e o goleiro Esnaola foi o herói da disputa de pênaltis.",
+    "O Betis tem mais de 50 mil sócios, segundo o clube."
+   ],
+   "faq": [
+    [
+     "Quantos títulos tem o Betis?",
+     "Os principais títulos do Betis são um Campeonato Espanhol (1934/35) e três Copas do Rei (1977, 2005 e 2022). O clube também foi vice da Conference League em 2024/25, a primeira final europeia da sua história."
+    ],
+    [
+     "Quem é o técnico do Betis?",
+     "O técnico é o chileno Manuel Pellegrini, no cargo desde 2020. Com ele, o Betis ganhou a Copa do Rei de 2022 e chegou à final da Conference League de 2024/25. Pellegrini é o técnico com mais vitórias na história do clube, segundo o Betis."
+    ],
+    [
+     "Onde o Betis joga? Qual é o estádio?",
+     "Desde a temporada 2025/26 o Betis joga provisoriamente no Estádio La Cartuja, em Sevilha, com capacidade para 70 mil torcedores, enquanto o Estádio Benito Villamarín, que é do clube e fica no bairro de Heliópolis, passa por reforma."
+    ],
+    [
+     "Qual é o maior rival do Betis?",
+     "O maior rival é o Sevilla, da mesma cidade. O confronto é o Grande Dérbi de Sevilha (El Gran Derbi). O Sevilla foi fundado em 1905, e o Betis, dois anos depois. Em janeiro de 2018, o Betis venceu por 5 a 3, o dérbi com mais gols da LaLiga."
+    ],
+    [
+     "Tem brasileiro no Betis?",
+     "Sim. O elenco de 2026/27 tem dois brasileiros ligados ao futebol paulista: o atacante Antony, revelado pelo São Paulo e contratado em definitivo em 2025, e o zagueiro Natan, ex-Red Bull Bragantino, que chegou em 2024 e foi comprado do Napoli em 2025."
+    ],
+    [
+     "Quais brasileiros marcaram época no Betis?",
+     "Denílson chegou do São Paulo em 1998 na contratação mais cara do mundo na época. Ricardo Oliveira marcou na final da Copa do Rei de 2005 e fez os gols que levaram o Betis à Champions, num time que também tinha Edu e Marcos Assunção."
+    ],
+    [
+     "Quem é o maior ídolo do Betis?",
+     "O nome mais lembrado é Joaquín, recordista de jogos pelo clube (528) e campeão da Copa do Rei em 2005 e 2022. O maior artilheiro é Rubén Castro, com 147 gols. Rafael Gordillo, com 411 jogos, também é ídolo e foi presidente do clube."
+    ],
+    [
+     "Quando o Betis foi fundado?",
+     "O Real Betis Balompié foi fundado em 12 de setembro de 1907, em Sevilha. Recebeu do rei Alfonso XIII o título de \"Real\" em 1914 e foi o primeiro clube da Andaluzia a disputar a primeira divisão espanhola."
+    ]
+   ],
+   "palavras_chave": [
+    "elenco do Betis 2026/27",
+    "títulos do Betis",
+    "estádio do Betis",
+    "Betis La Cartuja",
+    "técnico do Betis",
+    "rival do Betis",
+    "brasileiros no Betis",
+    "Antony Betis",
+    "Natan Betis",
+    "Real Betis fundação"
+   ],
+   "site_oficial": "https://www.realbetisbalompie.es",
+   "redes": {
+    "instagram": "https://www.instagram.com/realbetisbalompie/",
+    "x": "https://x.com/RealBetis"
+   },
+   "fontes": [
+    {
+     "nome": "Site oficial do Betis - elenco do time principal",
+     "url": "https://www.realbetisbalompie.es/primer-equipo/plantilla"
+    },
+    {
+     "nome": "Site oficial do Betis - o clube (fundação, títulos, estádio)",
+     "url": "https://en.realbetisbalompie.es/club/"
+    },
+    {
+     "nome": "Site oficial do Betis - Estádio La Cartuja",
+     "url": "https://en.realbetisbalompie.es/club/la-cartuja"
+    },
+    {
+     "nome": "Site oficial do Betis - Pellegrini renova até 2027",
+     "url": "https://en.realbetisbalompie.es/news/first_team/manuel-pellegrini-extends-his-contract-with-real-betis-31941"
+    },
+    {
+     "nome": "Site oficial do Betis - conselho de administração",
+     "url": "https://en.realbetisbalompie.es/club/board-of-directors"
+    },
+    {
+     "nome": "Emol - presidente do Betis fala de Pellegrini (novembro de 2026)",
+     "url": "https://www.emol.com/noticias/Deportes/2026/11/03/1215963/presidente-betis-pellegrini-futuro-elogio.html"
+    },
+    {
+     "nome": "RFEF - terceira Copa do Rei do Betis (2022)",
+     "url": "https://rfef.es/es/node/80942"
+    },
+    {
+     "nome": "ESPN - Betis campeão da Copa do Rei nos pênaltis (2022)",
+     "url": "https://espndeportes.espn.com/futbol/reporte/_/juegoId/632712"
+    },
+    {
+     "nome": "Ultima Hora - final da Copa do Rei de 2005",
+     "url": "https://www.ultimahora.es/deportes/otros-deportes/2005/06/12/597493/betis-levanta-copa.html"
+    },
+    {
+     "nome": "LaLiga - a história do Gran Derbi",
+     "url": "https://www.laliga.com/en-US/news/elgran-derbi-a-history-of-real-betis-vs-sevilla-fc"
+    },
+    {
+     "nome": "LaLiga - jogadores históricos do Betis",
+     "url": "https://www.laliga.com/es-EG/noticias/jugadores-historicos-real-betis"
+    },
+    {
+     "nome": "Ultima Hora - despedida de Joaquín",
+     "url": "https://www.ultimahora.es/deportes/futbol/2023/06/04/1950497/joaquin-iguala-622-partidos-zubizarreta-cuelga-botas-como-segundo-jugador-mas-longevo-primera.html"
+    },
+    {
+     "nome": "Site oficial do Betis - a magia de Ricardo Oliveira",
+     "url": "https://en.realbetisbalompie.es/news/first_team/history-ricardo-oliveira-rsquo-s-magic-21694"
+    },
+    {
+     "nome": "RPP - Denílson, a contratação mais cara do mundo",
+     "url": "https://rpp.pe/capital/deportes/denilson-que-fue-del-brasileno-que-en-su-momento-fue-el-mas-caro-de-la-historia-noticias-1427132"
+    },
+    {
+     "nome": "Site oficial do Betis - acordo com o Manchester United por Antony",
+     "url": "https://en.realbetisbalompie.es/news/first_team/real-betis-and-manchester-united-reach-agreement-for-the-transfer-of-antony-31699"
+    },
+    {
+     "nome": "Site oficial do Betis - empréstimo de Natan",
+     "url": "https://en.realbetisbalompie.es/news/first_team/real-betis-and-ssc-napoli-agree-on-natan-s-loan-30416"
+    },
+    {
+     "nome": "Site oficial do Betis - compra de Natan",
+     "url": "https://en.realbetisbalompie.es/news/first_team/real-betis-exercises-buy-option-for-natan-31462"
+    }
+   ],
+   "atualizado": "2026-12-01"
+  },
+  "athletic-bilbao": {
+   "slug": "athletic-bilbao",
+   "nome": "Athletic Bilbao",
+   "nome_completo": "Athletic Club",
+   "apelidos": [
+    "Leones (Leões)",
+    "Athletic Club"
+   ],
+   "tipo": "clube",
+   "pais": "Espanha",
+   "cidade": "Bilbao",
+   "fundacao": "1898",
+   "cores": [
+    "vermelho",
+    "branco"
+   ],
+   "liga": "LaLiga (Campeonato Espanhol)",
+   "estadio": {
+    "nome": "San Mamés",
+    "capacidade": 53280,
+    "inauguracao": "2013-09-16",
+    "cidade": "Bilbao",
+    "obs": "O novo San Mamés foi construído ao lado do antigo, que era a casa do clube desde 21 de agosto de 1913 e ficou conhecido como \"A Catedral\". A capacidade é a oficial informada no dossiê da candidatura à Euro 2020, segundo a Federação Espanhola."
+   },
+   "tecnico": {
+    "nome": "Edin Terzić",
+    "desde": "2026-07",
+    "contrato_ate": "2028-06-30",
+    "nacionalidade": "Alemanha"
+   },
+   "presidente": "Jon Uriarte",
+   "titulos": [
+    {
+     "nome": "Campeonato Espanhol (LaLiga)",
+     "qtd": 8,
+     "ultimo": "1983/84"
+    },
+    {
+     "nome": "Copa do Rei",
+     "qtd": 24,
+     "ultimo": "2023/24",
+     "obs": "número reconhecido pela Federação Espanhola (RFEF); o site do clube lista 25"
+    },
+    {
+     "nome": "Supercopa da Espanha",
+     "qtd": 3,
+     "ultimo": "2020/21",
+     "obs": "a final da edição 2020/21 foi disputada em janeiro de 2021, contra o Barcelona"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Real Sociedad",
+     "classico": "Dérbi Basco (El Derbi Vasco)",
+     "slug": "real-sociedad"
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Telmo Zarra",
+     "obs": "maior artilheiro da história do clube, com 251 gols em 277 jogos de liga (1940-1955); seis vezes artilheiro do Espanhol"
+    },
+    {
+     "nome": "José Ángel Iribar",
+     "obs": "goleiro recordista de jogos pelo clube: 641, segundo o Athletic"
+    },
+    {
+     "nome": "Pichichi (Rafael Moreno)",
+     "obs": "84 gols em 91 jogos (1911-1921); o prêmio de artilheiro do Espanhol leva o apelido dele"
+    },
+    {
+     "nome": "Aritz Aduriz",
+     "obs": "172 gols em 407 jogos em três passagens; parou em 2020"
+    },
+    {
+     "nome": "Iñaki Williams",
+     "obs": "capitão atual, formado em Lezama; campeão da Copa do Rei de 2024"
+    },
+    {
+     "nome": "Óscar de Marcos",
+     "obs": "mais de 570 jogos pelo clube desde 2009; campeão da Copa do Rei de 2024"
+    }
+   ],
+   "brasileiros": [],
+   "brasileiros_historia": [],
+   "elenco": [],
+   "elenco_temporada": "",
+   "elenco_fonte": "",
+   "historia": [
+    "O Athletic Club foi fundado em 1898, em Bilbao, quatro anos depois da Sociedad Gimnástica Zamacois, considerada sua antecessora. O futebol chegou à cidade com operários britânicos e com jovens bascos que tinham estudado na Grã-Bretanha.",
+    "Em 1911 o clube decidiu disputar as competições só com jogadores formados em casa, filosofia que mantém até hoje e que o torna um caso único na elite do futebol. Boa parte do elenco sai da academia de Lezama, como o capitão Iñaki Williams.",
+    "Mesmo assim, o Athletic é um dos clubes mais vitoriosos da Espanha: oito títulos espanhóis, o último em 1983/84, decidido na última rodada com dois gols de Liceranzu contra a Real Sociedad, e 24 Copas do Rei pela contagem da Federação Espanhola. A Copa de 2024, vencida nos pênaltis em La Cartuja, encerrou um jejum de 40 anos no torneio.",
+    "Em 2013 o clube deixou o centenário San Mamés, a \"Catedral\", e passou a jogar no novo San Mamés, erguido ao lado. Em julho de 2026, o alemão Edin Terzić, ex-técnico do Borussia Dortmund, assumiu o time no lugar de Ernesto Valverde, com contrato até junho de 2028. O presidente é Jon Uriarte, reeleito em 2026 para um mandato até 2030."
+   ],
+   "curiosidades": [
+    "O prêmio de artilheiro do Campeonato Espanhol se chama Pichichi em homenagem a Rafael Moreno, atacante do Athletic que parou de jogar aos 28 anos e morreu meses depois; um busto dele fica no San Mamés.",
+    "O primeiro Dérbi Basco foi em fevereiro de 1914: Athletic 3 x 2 Real Sociedad, com o primeiro gol marcado por Pichichi.",
+    "O primeiro jogo oficial do novo San Mamés foi em 16 de setembro de 2013: vitória por 3 a 2 sobre o Celta. O primeiro gol do estádio foi de Charles, atacante do Celta.",
+    "Telmo Zarra é também o maior artilheiro do Dérbi Basco, com 14 gols, cinco deles numa goleada por 7 a 1 sobre a Real Sociedad em 1951.",
+    "O gol de Liceranzu que garantiu o título de 1983/84 foi o gol de número 3.000 do Athletic em campeonatos espanhóis, segundo o clube."
+   ],
+   "faq": [
+    [
+     "Quantos títulos tem o Athletic Bilbao?",
+     "O Athletic tem oito títulos do Campeonato Espanhol (o último em 1983/84), 24 Copas do Rei pela contagem da Federação Espanhola (o clube lista 25) e três Supercopas da Espanha. A Copa mais recente foi a de 2023/24, conquistada nos pênaltis."
+    ],
+    [
+     "Por que o Athletic Bilbao só joga com bascos?",
+     "Desde 1911 o clube decidiu competir apenas com jogadores formados em casa, ligados ao futebol basco. Boa parte do elenco sai da academia de Lezama, como o capitão Iñaki Williams. Segundo o próprio clube, é uma política que o diferencia de toda a elite do futebol."
+    ],
+    [
+     "Quem é o técnico do Athletic Bilbao?",
+     "O técnico é o alemão Edin Terzić, ex-Borussia Dortmund, que substituiu Ernesto Valverde. Ele comandou o primeiro treino em 8 de julho de 2026 e tem contrato até 30 de junho de 2028."
+    ],
+    [
+     "Qual é o estádio do Athletic Bilbao?",
+     "O Athletic joga no San Mamés, em Bilbao, inaugurado em 16 de setembro de 2013 ao lado do antigo estádio, a \"Catedral\", que era a casa do clube desde 1913. A capacidade oficial é de 53.280 lugares, segundo a Federação Espanhola."
+    ],
+    [
+     "Qual é o maior rival do Athletic Bilbao?",
+     "O grande rival é a Real Sociedad, de San Sebastián, adversária do Dérbi Basco. O primeiro duelo foi em 1914, com vitória do Athletic por 3 a 2. Na LaLiga, o primeiro dérbi foi em 10 de fevereiro de 1929, empate por 1 a 1."
+    ],
+    [
+     "Quem é o maior artilheiro da história do Athletic?",
+     "É Telmo Zarra, com 251 gols em 277 jogos de campeonato entre 1940 e 1955. Ele foi seis vezes artilheiro do Espanhol e também é o maior goleador do Dérbi Basco, com 14 gols."
+    ],
+    [
+     "Quando o Athletic Bilbao foi fundado?",
+     "O Athletic Club foi fundado em 1898, em Bilbao, com influência de operários britânicos e de jovens bascos que estudaram na Grã-Bretanha. A Sociedad Gimnástica Zamacois, de 1894, é considerada sua antecessora."
+    ]
+   ],
+   "palavras_chave": [
+    "títulos do Athletic Bilbao",
+    "Athletic Bilbao só joga com bascos",
+    "estádio do Athletic Bilbao",
+    "San Mamés capacidade",
+    "técnico do Athletic Bilbao",
+    "rival do Athletic Bilbao",
+    "Dérbi Basco",
+    "maior artilheiro do Athletic Bilbao",
+    "elenco do Athletic Bilbao 2026/27",
+    "Athletic Bilbao fundação"
+   ],
+   "site_oficial": "https://www.athletic-club.eus",
+   "redes": {
+    "instagram": "https://www.instagram.com/athleticclub/",
+    "x": "https://x.com/AthleticClub"
+   },
+   "fontes": [
+    {
+     "nome": "Site oficial do Athletic - história",
+     "url": "https://www.athletic-club.eus/en/club/history"
+    },
+    {
+     "nome": "Site oficial do Athletic - títulos",
+     "url": "https://www.athletic-club.eus/en/honours"
+    },
+    {
+     "nome": "Site oficial do Athletic - Liceranzu e o oitavo título espanhol",
+     "url": "https://www.athletic-club.eus/en/news/2020/04/29/rocky-liceranzu-and-the-eighth-league"
+    },
+    {
+     "nome": "RFEF - 24ª Copa do Rei do Athletic",
+     "url": "https://rfef.es/es/noticias/palmares-24o-trofeo-para-los-leones-primero-del-siglo-xxi"
+    },
+    {
+     "nome": "RFEF - Athletic conquista a Supercopa de 2021",
+     "url": "https://rfef.es/es/noticias/cronica-athletic-remonta-prorroga-conquistar-supercopa-2-3"
+    },
+    {
+     "nome": "Teleamazonas - a terceira Supercopa do Athletic",
+     "url": "https://www.teleamazonas.com/el-athletic-logra-su-tercera-supercopa-de-espana/"
+    },
+    {
+     "nome": "RFEF - San Mamés, a Catedral, e a Euro",
+     "url": "https://rfef.es/es/noticias/la-catedral-del-futbol-mira-al-futuro-con-la-euro"
+    },
+    {
+     "nome": "LaLiga - dez coisas sobre o novo San Mamés",
+     "url": "https://www.laliga.com/en-GB/news/ten-things-you-may-not-know-about-nuevo-san-mames"
+    },
+    {
+     "nome": "El Español - Edin Terzić é o novo técnico do Athletic",
+     "url": "https://www.elespanol.com/deportes/futbol/20260505/edin-terzic-nuevo-entrenador-athletic-adios-ernesto-valverde-contrato/1003744233759_0.html"
+    },
+    {
+     "nome": "Site oficial do Athletic - primeiro treino com Terzić",
+     "url": "https://www.athletic-club.eus/en/news/2026/07/08/first-training-session-under-terzic/"
+    },
+    {
+     "nome": "Site oficial do Athletic - estreia de Terzić em 2026/27",
+     "url": "https://www.athletic-club.eus/en/teams/athletic-club/2026-27/matches/1_8567/"
+    },
+    {
+     "nome": "EITB - Jon Uriarte segue presidente até 2030",
+     "url": "https://kirolakeitb.eus/en/football/teams/athletic-club/2026/04/18/jon-uriarte-will-remain-president-of-athletic-until-2030/"
+    },
+    {
+     "nome": "LaLiga - jogadores históricos do Athletic",
+     "url": "https://www.laliga.com/noticias/jugadores-historicos-del-athletic-club"
+    },
+    {
+     "nome": "LaLiga - a história do Dérbi Basco",
+     "url": "https://www.laliga.com/noticias/la-historia-de-el-derbi-vasco-athletic-club-vs-real-sociedad"
+    }
+   ],
+   "atualizado": "2026-12-01"
+  }
+ }
 }
