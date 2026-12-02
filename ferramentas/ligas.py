@@ -13,6 +13,9 @@ Uso:
        ARQ: [{"data":"2026-11-29","hora":"12:00","casa":"Arsenal","fora":"Chelsea","placar":[2,1],
               "estadio":"Emirates","tv":"ESPN","fontes":["https://..."]}]   (sem "placar" = jogo futuro)
        Placar: 2 fontes aceitas, ou 1 fonte confiável (CLAUDE.md regras 2 e 3) ou o site oficial da liga.
+       Números do jogo (02/12/2026, opcionais, para a aba "Números"): "intervalo":[1,0] (placar do 1º tempo),
+       "escanteios":[6,3], "cartoes":[2,1] (amarelos + vermelhos de cada time), com "fontes_stats":["https://..."]
+       (súmula/página do jogo no site oficial da liga ou do clube, ou matéria aceita). Nunca Sofascore/FotMob/APIs.
   python3 ferramentas/ligas.py lideres --liga L --json ARQ.json  (artilharia, assistências, cartões, do site oficial da liga ou matéria)
        ARQ: {"ate":"2026-12-01","fonte":"https://...","gols":[["Haaland","Manchester City",15]],"assistencias":[...],
              "amarelos":[...],"vermelhos":[...]}
@@ -93,6 +96,16 @@ def cmd_rodada(a):
         if pl is not None and not (isinstance(pl, list) and len(pl) == 2):
             sys.exit("placar = [gols_casa, gols_fora]")
         checar_fontes(j.get("fontes", []), pl)
+        for k in ("intervalo", "escanteios", "cartoes"):
+            v = j.get(k)
+            if v is not None and not (isinstance(v, list) and len(v) == 2 and all(isinstance(n, int) and n >= 0 for n in v)):
+                sys.exit(f"{k} = [casa, fora] com números inteiros")
+        if any(j.get(k) is not None for k in ("intervalo", "escanteios", "cartoes")):
+            if not j.get("fontes_stats") and not j.get("fontes"):
+                sys.exit("números do jogo sem fonte: use fontes_stats")
+            checar_fontes(j.get("fontes_stats", []), None)
+            if j.get("intervalo") and pl and (j["intervalo"][0] > pl[0] or j["intervalo"][1] > pl[1]):
+                sys.exit(f"intervalo maior que o placar final em {j['casa']} x {j['fora']}")
         velho = atual.get((j["casa"], j["fora"]), {})
         velho.update({k: v for k, v in j.items() if v not in (None, "", [])})
         atual[(j["casa"], j["fora"])] = velho
@@ -171,6 +184,93 @@ def cmd_faltam(a):
     print("times sem escudo (wiki/escudo vazio):", ", ".join(n for n, t in l["times"].items() if not (t.get("wiki") or t.get("escudo"))) or "nenhum")
 
 
+LINHAS = {"ft": (0.5, 1.5, 2.5), "ht": (0.5, 1.5, 2.5), "esc": tuple(x + 0.5 for x in range(7, 15)), "car": tuple(x + 0.5 for x in range(1, 6))}
+
+
+def numeros(l):
+    """Números dos jogos registrados (02/12/2026): gols (FT e 1º tempo), ambas marcam, escanteios, cartões e resultado.
+    Só estatística, sem recomendação. Sempre recorte dos jogos registrados pelo TSP (regra 16)."""
+    jogos = [j for js in l["rodadas"].values() for j in js if j.get("placar")]
+    t = {}
+
+    def reg(nome):
+        return t.setdefault(nome, {"j": 0, "casa": {"j": 0, "v": 0, "e": 0, "d": 0}, "fora": {"j": 0, "v": 0, "e": 0, "d": 0},
+                                   "ft": {str(x): 0 for x in LINHAS["ft"]}, "btts": 0,
+                                   "ht_n": 0, "ht": {str(x): 0 for x in LINHAS["ht"]},
+                                   "esc_n": 0, "esc": {str(x): 0 for x in LINHAS["esc"]}, "esc_soma": 0,
+                                   "car_n": 0, "car": {str(x): 0 for x in LINHAS["car"]}, "car_soma": 0})
+    for j in jogos:
+        gc, gf = j["placar"]
+        for lado, nome, gp, gs in (("casa", j["casa"], gc, gf), ("fora", j["fora"], gf, gc)):
+            r = reg(nome)
+            r["j"] += 1
+            r[lado]["j"] += 1
+            r[lado]["v" if gp > gs else "e" if gp == gs else "d"] += 1
+            for x in LINHAS["ft"]:
+                r["ft"][str(x)] += (gc + gf) > x
+            r["btts"] += gc > 0 and gf > 0
+            if j.get("intervalo"):
+                r["ht_n"] += 1
+                for x in LINHAS["ht"]:
+                    r["ht"][str(x)] += sum(j["intervalo"]) > x
+            if j.get("escanteios"):
+                r["esc_n"] += 1
+                r["esc_soma"] += sum(j["escanteios"])
+                for x in LINHAS["esc"]:
+                    r["esc"][str(x)] += sum(j["escanteios"]) > x
+            if j.get("cartoes"):
+                r["car_n"] += 1
+                r["car_soma"] += sum(j["cartoes"])
+                for x in LINHAS["car"]:
+                    r["car"][str(x)] += sum(j["cartoes"]) > x
+
+    def pct(a, b):
+        return round(100 * a / b) if b else None
+
+    times = {}
+    for nome, r in t.items():
+        times[nome] = {"jogos": r["j"],
+                       "ft": {k: pct(v, r["j"]) for k, v in r["ft"].items()}, "ambas_sim": pct(r["btts"], r["j"]),
+                       "ht": {k: pct(v, r["ht_n"]) for k, v in r["ht"].items()}, "ht_jogos": r["ht_n"],
+                       "esc": {k: pct(v, r["esc_n"]) for k, v in r["esc"].items()}, "esc_jogos": r["esc_n"],
+                       "esc_media": round(r["esc_soma"] / r["esc_n"], 1) if r["esc_n"] else None,
+                       "car": {k: pct(v, r["car_n"]) for k, v in r["car"].items()}, "car_jogos": r["car_n"],
+                       "car_media": round(r["car_soma"] / r["car_n"], 1) if r["car_n"] else None,
+                       "casa": r["casa"], "fora": r["fora"]}
+        times[nome]["ft"] = {k: pct(v, r["j"]) for k, v in r["ft"].items()}
+    # Próximos jogos: média simples dos números das duas equipes; resultado pela campanha do mandante em casa e do visitante fora
+    prox = []
+    futuros = sorted((j for js in l["rodadas"].values() for j in js if not j.get("placar")), key=lambda j: (j["data"], j.get("hora", "")))
+    for j in futuros[:30]:
+        a, b = times.get(j["casa"]), times.get(j["fora"])
+        if not a or not b:
+            continue
+
+        def med(x, y):
+            return round((x + y) / 2) if x is not None and y is not None else None
+        hc, af = a["casa"], b["fora"]
+        res = None
+        if hc["j"] and af["j"]:
+            v = (hc["v"] / hc["j"] + af["d"] / af["j"]) / 2
+            e = (hc["e"] / hc["j"] + af["e"] / af["j"]) / 2
+            d_ = (hc["d"] / hc["j"] + af["v"] / af["j"]) / 2
+            tot = v + e + d_ or 1
+            res = {"casa": round(100 * v / tot), "empate": round(100 * e / tot)}
+            res["fora"] = 100 - res["casa"] - res["empate"]
+            res["amostra"] = [hc["j"], af["j"]]
+        prox.append({"data": j["data"], "hora": j.get("hora", ""), "casa": j["casa"], "fora": j["fora"], "resultado": res,
+                     "ft": {k: med(a["ft"][k], b["ft"][k]) for k in a["ft"]}, "ambas_sim": med(a["ambas_sim"], b["ambas_sim"]),
+                     "ht": {k: med(a["ht"][k], b["ht"][k]) for k in a["ht"]},
+                     "esc": {k: med(a["esc"][k], b["esc"][k]) for k in a["esc"]},
+                     "car": {k: med(a["car"][k], b["car"][k]) for k in a["car"]},
+                     "amostra": {"jogos": [a["jogos"], b["jogos"]], "ht": [a["ht_jogos"], b["ht_jogos"]],
+                                 "esc": [a["esc_jogos"], b["esc_jogos"]], "car": [a["car_jogos"], b["car_jogos"]]}})
+    datas = sorted(j["data"] for j in jogos)
+    return {"times": times, "proximos": prox, "jogos": len(jogos), "de": datas[0] if datas else "", "ate": datas[-1] if datas else "",
+            "com_intervalo": sum(1 for j in jogos if j.get("intervalo")), "com_escanteios": sum(1 for j in jogos if j.get("escanteios")),
+            "com_cartoes": sum(1 for j in jogos if j.get("cartoes"))}
+
+
 def cmd_gerar(a=None):
     d = base()
     out = {"_leia": "Gerado por ferramentas/ligas.py. Não edite.",
@@ -183,6 +283,7 @@ def cmd_gerar(a=None):
         jogadas = [int(r) for r, js in l["rodadas"].items() if any(j.get("placar") for j in js)]
         x["ultima_rodada"] = max(jogadas) if jogadas else 0
         x["completa"] = bool(jogadas) and comp == list(range(1, max(jogadas) + 1))
+        x["numeros"] = numeros(l)
         out["ligas"][s] = x
     salvar(tsp.API / "ligas.json", out)
     print("api/ligas.json:", ", ".join(f"{s} ({len(l['rodadas'])} rodadas)" for s, l in d["ligas"].items()))
