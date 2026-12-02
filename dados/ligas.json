@@ -1,0 +1,581 @@
+{
+ "_leia": "Ligas do mundo (rodadas, jogos, líderes). Use ferramentas/ligas.py.",
+ "ligas": {
+  "campeonato-ingles": {
+   "times": {
+    "Arsenal": {
+     "wiki": "Arsenal Football Club",
+     "slug": "arsenal",
+     "escudo": ""
+    },
+    "Aston Villa": {
+     "wiki": "Aston Villa Football Club",
+     "slug": "aston-villa",
+     "escudo": ""
+    },
+    "Bournemouth": {
+     "wiki": "Association Football Club Bournemouth",
+     "slug": "bournemouth",
+     "escudo": ""
+    },
+    "Brentford": {
+     "wiki": "Brentford Football Club",
+     "slug": "brentford",
+     "escudo": ""
+    },
+    "Brighton": {
+     "wiki": "Brighton & Hove Albion Football Club",
+     "slug": "brighton",
+     "escudo": ""
+    },
+    "Chelsea": {
+     "wiki": "Chelsea Football Club",
+     "slug": "chelsea",
+     "escudo": ""
+    },
+    "Coventry City": {
+     "wiki": "Coventry City Football Club",
+     "slug": "coventry-city",
+     "escudo": ""
+    },
+    "Crystal Palace": {
+     "wiki": "Crystal Palace Football Club",
+     "slug": "crystal-palace",
+     "escudo": ""
+    },
+    "Everton": {
+     "wiki": "Everton Football Club",
+     "slug": "everton",
+     "escudo": ""
+    },
+    "Fulham": {
+     "wiki": "Fulham Football Club",
+     "slug": "fulham",
+     "escudo": ""
+    },
+    "Hull City": {
+     "wiki": "Hull City Association Football Club",
+     "slug": "hull-city",
+     "escudo": ""
+    },
+    "Ipswich Town": {
+     "wiki": "Ipswich Town Football Club",
+     "slug": "ipswich-town",
+     "escudo": ""
+    },
+    "Leeds United": {
+     "wiki": "Leeds United Football Club",
+     "slug": "leeds-united",
+     "escudo": ""
+    },
+    "Liverpool": {
+     "wiki": "Liverpool Football Club",
+     "slug": "liverpool",
+     "escudo": ""
+    },
+    "Manchester City": {
+     "wiki": "Manchester City Football Club",
+     "slug": "manchester-city",
+     "escudo": ""
+    },
+    "Manchester United": {
+     "wiki": "Manchester United Football Club",
+     "slug": "manchester-united",
+     "escudo": ""
+    },
+    "Newcastle": {
+     "wiki": "Newcastle United Football Club",
+     "slug": "newcastle",
+     "escudo": ""
+    },
+    "Nottingham Forest": {
+     "wiki": "Nottingham Forest Football Club",
+     "slug": "nottingham-forest",
+     "escudo": ""
+    },
+    "Sunderland": {
+     "wiki": "Sunderland Association Football Club",
+     "slug": "sunderland",
+     "escudo": ""
+    },
+    "Tottenham": {
+     "wiki": "Tottenham Hotspur Football Club",
+     "slug": "tottenham",
+     "escudo": ""
+    }
+   },
+   "rodadas": {
+    "12": [
+     {
+      "data": "2026-11-27",
+      "hora": "17:00",
+      "casa": "Nottingham Forest",
+      "fora": "Chelsea",
+      "placar": [
+       3,
+       2
+      ],
+      "estadio": "City Ground",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-28",
+      "hora": "12:00",
+      "casa": "Leeds United",
+      "fora": "Coventry City",
+      "placar": [
+       3,
+       0
+      ],
+      "estadio": "Elland Road",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-28",
+      "hora": "12:00",
+      "casa": "Manchester United",
+      "fora": "Brentford",
+      "placar": [
+       0,
+       4
+      ],
+      "estadio": "Old Trafford",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-28",
+      "hora": "14:30",
+      "casa": "Ipswich Town",
+      "fora": "Aston Villa",
+      "placar": [
+       2,
+       2
+      ],
+      "estadio": "Portman Road",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "09:00",
+      "casa": "Everton",
+      "fora": "Liverpool",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Hill Dickinson Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "11:05",
+      "casa": "Brighton",
+      "fora": "Newcastle",
+      "placar": [
+       0,
+       1
+      ],
+      "estadio": "American Express Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "11:05",
+      "casa": "Crystal Palace",
+      "fora": "Hull City",
+      "placar": [
+       2,
+       3
+      ],
+      "estadio": "Selhurst Park",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650",
+       "https://www.cpfc.co.uk/matches/results/first-team/all/2026-27/",
+       "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153484/crystal-palace_hull-city/blitztabelle"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "11:05",
+      "casa": "Fulham",
+      "fora": "Bournemouth",
+      "placar": [
+       1,
+       2
+      ],
+      "estadio": "Craven Cottage",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "11:05",
+      "casa": "Sunderland",
+      "fora": "Tottenham",
+      "placar": [
+       0,
+       2
+      ],
+      "estadio": "Stadium of Light",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-29",
+      "hora": "13:30",
+      "casa": "Arsenal",
+      "fora": "Manchester City",
+      "placar": [
+       2,
+       2
+      ],
+      "estadio": "Emirates Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-tras-la-12-jornada-de-la-premier-league-LA25168650"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     }
+    ],
+    "11": [
+     {
+      "data": "2026-11-21",
+      "hora": "09:30",
+      "casa": "Manchester City",
+      "fora": "Fulham",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Etihad Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "12:00",
+      "casa": "Bournemouth",
+      "fora": "Nottingham Forest",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "Vitality Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "12:00",
+      "casa": "Aston Villa",
+      "fora": "Sunderland",
+      "placar": [
+       0,
+       0
+      ],
+      "estadio": "Villa Park",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "12:00",
+      "casa": "Chelsea",
+      "fora": "Leeds United",
+      "placar": [
+       1,
+       4
+      ],
+      "estadio": "Stamford Bridge",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "12:00",
+      "casa": "Coventry City",
+      "fora": "Crystal Palace",
+      "placar": [
+       3,
+       2
+      ],
+      "estadio": "Coventry Building Society Arena",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864",
+       "https://www.cpfc.co.uk/matches/results/first-team/all/2026-27/"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "12:00",
+      "casa": "Tottenham",
+      "fora": "Ipswich Town",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "Tottenham Hotspur Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-21",
+      "hora": "14:30",
+      "casa": "Newcastle",
+      "fora": "Arsenal",
+      "placar": [
+       2,
+       2
+      ],
+      "estadio": "St James' Park",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-22",
+      "hora": "11:00",
+      "casa": "Hull City",
+      "fora": "Brighton",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "MKM Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-22",
+      "hora": "13:30",
+      "casa": "Liverpool",
+      "fora": "Manchester United",
+      "placar": [
+       4,
+       0
+      ],
+      "estadio": "Anfield",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-23",
+      "hora": "17:00",
+      "casa": "Brentford",
+      "fora": "Everton",
+      "placar": [
+       4,
+       0
+      ],
+      "estadio": "Gtech Community Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-inglesa-OG25014864"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     }
+    ],
+    "10": [
+     {
+      "data": "2026-11-06",
+      "hora": "17:00",
+      "casa": "Everton",
+      "fora": "Coventry City",
+      "placar": [
+       3,
+       1
+      ],
+      "estadio": "Hill Dickinson Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-07",
+      "hora": "09:30",
+      "casa": "Leeds United",
+      "fora": "Tottenham",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Elland Road",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-07",
+      "hora": "12:00",
+      "casa": "Arsenal",
+      "fora": "Hull City",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Emirates Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-07",
+      "hora": "12:00",
+      "casa": "Fulham",
+      "fora": "Newcastle",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Craven Cottage",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-07",
+      "hora": "14:30",
+      "casa": "Nottingham Forest",
+      "fora": "Manchester City",
+      "placar": [
+       3,
+       1
+      ],
+      "estadio": "City Ground",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "11:00",
+      "casa": "Brighton",
+      "fora": "Brentford",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "American Express Stadium",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "11:00",
+      "casa": "Crystal Palace",
+      "fora": "Liverpool",
+      "placar": [
+       1,
+       3
+      ],
+      "estadio": "Selhurst Park",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847",
+       "https://www.cpfc.co.uk/matches/results/first-team/all/2026-27/"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "11:00",
+      "casa": "Ipswich Town",
+      "fora": "Bournemouth",
+      "placar": [
+       1,
+       2
+      ],
+      "estadio": "Portman Road",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "11:00",
+      "casa": "Sunderland",
+      "fora": "Chelsea",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Stadium of Light",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "13:30",
+      "casa": "Manchester United",
+      "fora": "Aston Villa",
+      "placar": [
+       4,
+       4
+      ],
+      "estadio": "Old Trafford",
+      "fontes": [
+       "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-LH24670847"
+      ],
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+     }
+    ]
+   },
+   "nome": "Premier League 2026/27",
+   "temporada": "2026/27",
+   "n_rodadas": 38,
+   "fonte_oficial": "https://www.premierleague.com",
+   "zonas": {
+    "1-4": "Champions League",
+    "5": "Liga Europa",
+    "6": "Conference League (depende dos campeões das copas)",
+    "18-20": "Rebaixamento"
+   }
+  }
+ }
+}
