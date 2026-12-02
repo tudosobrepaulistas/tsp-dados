@@ -474,6 +474,32 @@ def cmd_fila(a):
     print("%d no radar · %d completos · meta do dia: %s conferências + novos até somar 20" % (len(ativos), sum(1 for j in ativos if completo(j)), a.n))
 
 
+def cmd_perfil(a):
+    """perfil --json ARQ: ficha pessoal e características (02/12/2026, página dedicada do jogador).
+    ARQ: {"id": "...", "nome_completo": "...", "posicao": "Ponta", "nascimento": "AAAA-MM-DD",
+          "perfil": {"naturalidade": "Aracaju (SE)", "pe": "Canhoto", "altura": "1,71 m", "contrato": "junho de 2031",
+                     "caracteristicas": ["frases nossas sobre o estilo, tiradas de matérias e do clube"],
+                     "fontes": ["https://site-oficial-ou-materia"]}}
+    Fontes: site oficial do clube/federação e imprensa aceita (CLAUDE.md). oGol e Transfermarkt não valem para o perfil."""
+    x = json.loads(Path(a.json).read_text(encoding="utf-8"))
+    d = base()
+    por_id = {j["id"]: j for j in d["jogadores"]}
+    for n in (x if isinstance(x, list) else [x]):
+        j = por_id.get(n["id"]) or sys.exit(f"id não encontrado: {n['id']}")
+        pf = n.get("perfil") or {}
+        if pf and not pf.get("fontes"):
+            sys.exit(f"{n['id']}: perfil sem fontes")
+        if any(re.search(r"ogol\.|transfermarkt|sofascore|fotmob", u, re.I) for u in pf.get("fontes", [])):
+            sys.exit(f"{n['id']}: oGol/Transfermarkt/Sofascore não valem para o perfil")
+        for k in ("nome_completo", "posicao", "nascimento"):
+            if n.get(k):
+                j[k] = n[k]
+        if pf:
+            j["perfil"] = {**j.get("perfil", {}), **pf}
+        print("OK:", j["nome"])
+    salvar(ARQ, d)
+
+
 def cmd_numeros(a):
     """Números da temporada e carreira, lidos à mão na página do jogador no oGol (regra de 15/11 e pedido do
     Thiago em 28/11). Só números: clube atual, transferência e títulos continuam exigindo as fontes de sempre."""
@@ -533,6 +559,7 @@ def main():
     x = s.add_parser("voltou"); x.add_argument("id"); x.add_argument("--obs"); x.set_defaults(f=cmd_voltou)
     x = s.add_parser("destaque"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_destaque)
     x = s.add_parser("jogos"); x.add_argument("--data", required=True); x.add_argument("--json", required=True); x.set_defaults(f=cmd_jogos)
+    x = s.add_parser("perfil", help="nome completo, posição, pé, altura, contrato e características"); x.add_argument("--json", required=True); x.set_defaults(f=cmd_perfil)
     x = s.add_parser("destacar", help="marca os 10 a 20 jogos da página Futebol internacional"); x.add_argument("--data", required=True); x.add_argument("--jogos", nargs="+", required=True); x.set_defaults(f=cmd_destacar)
     s.add_parser("materias", help="pré e pós-jogo que faltam dos jogos em destaque").set_defaults(f=cmd_materias)
     x = s.add_parser("agenda-materia", help="rascunho da matéria AGENDA DE JOGOS PELO MUNDO (0h04)"); x.add_argument("--data", required=True); x.set_defaults(f=cmd_agenda_materia)

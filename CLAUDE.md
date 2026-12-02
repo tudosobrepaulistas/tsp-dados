@@ -87,3 +87,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 23. **Página pilar dos clubes do mundo (01/12/2026, regra do Thiago):** /clube-mundo/<slug>/ com ficha, elenco (site oficial), títulos, rivais,
     estádio, história, brasileiros, estatísticas (recorte do TSP), FAQ e jogos, para ser indexada nas buscas sobre o clube. Só com fonte;
     oGol e Transfermarkt nunca. Como fazer: `diretrizes/clubes-mundo.md` e `ferramentas/clubes_mundo.py`.
+24. **Central das ligas e jogador completo (02/12/2026, regra do Thiago):** cada liga do mundo (começando pela Premier League) tem rodada a rodada
+    com placar e fontes, classificação, próximos jogos com onde assistir e artilharia/assistências/cartões (`ferramentas/ligas.py`). A página do
+    jogador tem nome completo, nascimento, pé, altura, contrato, características e soma da carreira (`pelo_mundo.py perfil`). Só com fonte.
