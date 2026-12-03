@@ -61,3 +61,13 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   caixa "Check de compliance" no editor. Enquanto não instalar: a Máquina tira a foto da matéria sensível, e o plugin antigo a deixa como
   rascunho "esperando foto" (risco: um redator pôr foto e publicar). **Pendência: instalar o 1.9.4.**
 - Fora do check: matérias dos redatores humanos, páginas de dados, Mercado da Bola, versão por clube.
+
+## 03/12/2026 (tarde)
+- Matéria do Mirassol corrigida no mesmo endereço (ficou na Série A pelos PONTOS, 44 x 43 do Botafogo; cartões só decidiram 15º x 16º com o Grêmio), com nota de correção.
+- Tabela: `competicoes[].desempate_oficial` (ordem oficial quando pontos, vitórias, saldo e gols empatam). Série A: Mirassol 15º, Grêmio 16º.
+- Série A 2026 completa: 380 jogos na base, batendo com a tabela oficial nos 20 times. Fechamento em `ferramentas/fechamento.py serie_a`
+  (12 seções na página /campeonato/brasileiro-serie-a/; cartões com fonte em dados/fechamento/serie_a.json — ranking final completo de cartões
+  ainda sem fonte que bata).
+- Especial Copa do Brasil (api/especial.json): de 04/12 12h a 07/12 12h, Palmeiras x Grêmio (final 06/12 16h, Mané Garrincha). Grêmio virou
+  clube de fora acompanhado (página /times/gremio/). A partir de 04/12 12h a home troca o bloco da Série A pelo Paulistão A1: 4 grandes +
+  "Demais clubes" (os outros 12). Tema 1.20.1 (atualiza sozinho; se não, instalar o zip). Plugin Máquina 1.9.4 também pendente de instalação.
