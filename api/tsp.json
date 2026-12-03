@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T01:53:00-03:00",
+ "gerado": "2026-12-03T03:39:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -651,6 +651,30 @@
      0
     ],
     [
+     900009,
+     900002,
+     0,
+     1
+    ],
+    [
+     900005,
+     900006,
+     1,
+     0
+    ],
+    [
+     900010,
+     900011,
+     1,
+     2
+    ],
+    [
+     900014,
+     900015,
+     1,
+     0
+    ],
+    [
      900004,
      900012,
      2,
@@ -661,6 +685,18 @@
      900007,
      4,
      1
+    ],
+    [
+     900003,
+     900008,
+     0,
+     0
+    ],
+    [
+     900016,
+     900020,
+     2,
+     0
     ],
     [
      900004,
@@ -8705,6 +8741,241 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://ohoje.com/2026/03/22/resultados-do-brasileirao-rodada-de-sabado-21-tem-classico-decisivo-e-vitoria-suada-no-maracana/",
+    "https://www.lance.com.br/futebol-nacional/com-gol-de-arias-palmeiras-vence-o-sao-paulo-e-se-isola-na-lideranca-do-brasileirao.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000792,
+    "timestamp": 1774105200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "MorumBIS",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Arias"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://ohoje.com/2026/03/22/resultados-do-brasileirao-rodada-de-sabado-21-tem-classico-decisivo-e-vitoria-suada-no-maracana/",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/fluminense-vence-atletico-mg-e-dorme-no-g4-do-brasileiro/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000793,
+    "timestamp": 1774105200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Maracanã",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900005,
+     "name": "Fluminense"
+    },
+    "away": {
+     "id": 900006,
+     "name": "Atlético-MG"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 29,
+      "extra": null,
+      "texto": "29"
+     },
+     "team": {
+      "id": 900005,
+      "name": "Fluminense"
+     },
+     "player": {
+      "name": "Castillo"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/red-bull-bragantino-x-botafogo/237713/",
+    "https://diariodopara.com.br/noticias/botafogo-vence-o-bragantino-por-2-x-1-e-alivia-pressao-sobre-anselmi/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000794,
+    "timestamp": 1774105200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    },
+    "away": {
+     "id": 900011,
+     "name": "Botafogo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.correio24horas.com.br/esportes/vitoria-supera-mirassol-no-barradao-por-1x0-com-golaco-de-baralhas-0326",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/vitoria-vence-mirassol-e-se-afasta-da-zona-de-rebaixamento/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000797,
+    "timestamp": 1774191600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Barradão",
+     "city": "Salvador"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900014,
+     "name": "Vitória"
+    },
+    "away": {
+     "id": 900015,
+     "name": "Mirassol"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900014,
+      "name": "Vitória"
+     },
+     "player": {
+      "name": "Baralhas"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/athletico-vence-classico-contra-o-coritiba-pelo-brasileiro-e-encerra-jejum/",
     "https://www.umdoisesportes.com.br/atletiba/athletico-coritiba-resultado-ficha-tecnica-brasileirao/"
    ],
@@ -8903,6 +9174,131 @@
      },
      "type": "Goal",
      "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://gazetaesportiva.com/times/santos/santos-empata-cruzeiro-reestreia-cuca-brasileirao-2026/",
+    "https://www.oliberal.com/esportes/santos-sem-neymar-e-gabigol-empata-sem-gols-com-o-lanterna-cruzeiro-no-mineirao-1.1100428"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000795,
+    "timestamp": 1774206000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Mineirão",
+     "city": "Belo Horizonte"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900003,
+     "name": "Cruzeiro"
+    },
+    "away": {
+     "id": 900008,
+     "name": "Santos"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://gazetaesportiva.com/times/internacional/inter-vence-a-chapecoense-e-sai-do-z4-do-brasileirao/",
+    "https://www.jornaldocomercio.com/esportes/2026/03/1241788-inter-vence-chapecoense-vence-primeira-no-beira-rio-e-se-distancia-do-z-4.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000796,
+    "timestamp": 1774215000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Beira-Rio",
+     "city": "Porto Alegre"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900016,
+     "name": "Internacional"
+    },
+    "away": {
+     "id": 900020,
+     "name": "Chapecoense"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 27,
+      "extra": null,
+      "texto": "27"
+     },
+     "team": {
+      "id": 900016,
+      "name": "Internacional"
+     },
+     "player": {
+      "name": "Gabriel Mercado"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 50,
+      "extra": null,
+      "texto": "50"
+     },
+     "team": {
+      "id": 900016,
+      "name": "Internacional"
+     },
+     "player": {
+      "name": "Alan Patrick"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
     }
    ]
   },
@@ -38597,6 +38993,101 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.oliberal.com/esportes/operario-pr-se-impoe-e-vence-o-londrina-por-3-a-0-no-classico-do-cafe-pela-serie-b-1.1116951",
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/operario-x-londrina-saf/832945"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000785,
+    "timestamp": 1777834800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Germano Krüger",
+     "city": "Ponta Grossa"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900029,
+     "name": "Operário-PR"
+    },
+    "away": {
+     "id": 900038,
+     "name": "Londrina"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 4,
+      "extra": null,
+      "texto": "4"
+     },
+     "team": {
+      "id": 900029,
+      "name": "Operário-PR"
+     },
+     "player": {
+      "name": "Boschilia"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 29,
+      "extra": null,
+      "texto": "29"
+     },
+     "team": {
+      "id": 900029,
+      "name": "Operário-PR"
+     },
+     "player": {
+      "name": "Aylon"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900029,
+      "name": "Operário-PR"
+     },
+     "player": {
+      "name": "Boschilia"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.diariodepernambuco.com.br/esportes-dp/sport/2026/05/11713462-sport-vence-confronto-direto-contra-ceara-e-pega-elevador-na-serie-b.html",
     "https://diariodonordeste.verdesmares.com.br/jogada/sport-x-ceara-na-serie-b-do-brasileirao-veja-onde-assistir-horario-e-escalacoes-1.3760958"
    ],
@@ -38861,6 +39352,211 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-vira-vice-l%C3%ADder-da-s%C3%A9rie-b-e-cear%C3%A1-cai-para-14%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3763181",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-a-classificacao-apos-os-jogos-da-8-rodada/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000786,
+    "timestamp": 1778338800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Sicredi",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900034,
+     "name": "Athletic"
+    },
+    "away": {
+     "id": 900033,
+     "name": "Cuiabá"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-vira-vice-l%C3%ADder-da-s%C3%A9rie-b-e-cear%C3%A1-cai-para-14%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3763181",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-a-classificacao-apos-os-jogos-da-8-rodada/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000787,
+    "timestamp": 1778338800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Rei Pelé",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900026,
+     "name": "CRB"
+    },
+    "away": {
+     "id": 900029,
+     "name": "Operário-PR"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900026,
+      "name": "CRB"
+     },
+     "player": {
+      "name": "Pedro Castro"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900026,
+      "name": "CRB"
+     },
+     "player": {
+      "name": "Pedro Castro"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900026,
+      "name": "CRB"
+     },
+     "player": {
+      "name": "Mikael"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/goias/com-um-a-menos-goias-supera-o-vila-nova-e-volta-a-vencer-pela-serie-b/",
+    "https://www.oliberal.com/esportes/goias-bate-vila-nova-quebra-invencibilidade-do-rival-e-deixa-zona-de-rebaixamento-da-serie-b-1.1119346",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-a-classificacao-apos-os-jogos-da-8-rodada/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000790,
+    "timestamp": 1778353200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio da Serrinha",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900030,
+     "name": "Goiás"
+    },
+    "away": {
+     "id": 900023,
+     "name": "Vila Nova"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 79,
+      "extra": null,
+      "texto": "79"
+     },
+     "team": {
+      "id": 900030,
+      "name": "Goiás"
+     },
+     "player": {
+      "name": "Anselmo Ramon"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.diariodepernambuco.com.br/esportes-dp/sport/2026/05/11713900-sport-vira-sobre-a-ponte-preta-assume-a-lideranca-provisoria-e-segue-invicto-na-serie-b.html",
     "https://www.oliberal.com/esportes/sport-bate-a-ponte-preta-de-virada-em-campinas-mantem-tabu-e-invencibilidade-na-serie-b-1.1119422"
    ],
@@ -39081,6 +39777,98 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-vira-vice-l%C3%ADder-da-s%C3%A9rie-b-e-cear%C3%A1-cai-para-14%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3763181",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-a-classificacao-apos-os-jogos-da-8-rodada/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000788,
+    "timestamp": 1778425200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Aflitos",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900036,
+     "name": "Náutico"
+    },
+    "away": {
+     "id": 900039,
+     "name": "América-MG"
+    }
+   },
+   "goals": {
+    "home": 4,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/fortaleza-vira-vice-l%C3%ADder-da-s%C3%A9rie-b-e-cear%C3%A1-cai-para-14%C2%AA-posi%C3%A7%C3%A3o-veja-classifica%C3%A7%C3%A3o-1.3763181",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-a-classificacao-apos-os-jogos-da-8-rodada/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000789,
+    "timestamp": 1778425200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Jorge Ismael de Biasi",
+     "city": "Novo Horizonte"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900021,
+     "name": "Novorizontino"
+    },
+    "away": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/avai-x-fortaleza-saf/832958",
     "https://diariodonordeste.verdesmares.com.br/jogada/avai-x-fortaleza-veja-horario-onde-assistir-palpites-e-provaveis-escalacoes-1.3762835"
    ],
@@ -39115,6 +39903,52 @@
    "goals": {
     "home": 0,
     "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/sao-bernardo-fc/sao-bernardo-vence-londrina-serie-b/",
+    "https://www.dgabc.com.br/Noticia/4318862/sao-bernardo-fc-domina-londrina-e-agarra-lideranca-da-serie-b"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000791,
+    "timestamp": 1778625000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Vitorino Gonçalves Dias",
+     "city": "Londrina"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900038,
+     "name": "Londrina"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 3
    },
    "penaltis": "",
    "prejogo": {},
@@ -54669,12 +55503,12 @@
     "fora": 46,
     "placar": "1x1",
     "gols_esperados": [
-     1.03,
-     1.43
+     1.02,
+     1.41
     ],
     "base": [
      38,
-     37
+     38
     ]
    },
    "events": []
@@ -70173,6 +71007,12 @@
     "gols": 5
    },
    {
+    "jogador": "Alan Patrick",
+    "time": "Internacional",
+    "time_id": 900016,
+    "gols": 4
+   },
+   {
     "jogador": "Alerrandro",
     "time": "Internacional",
     "time_id": 900016,
@@ -70251,15 +71091,15 @@
     "gols": 4
    },
    {
-    "jogador": "Alan Patrick",
-    "time": "Internacional",
-    "time_id": 900016,
-    "gols": 3
-   },
-   {
     "jogador": "Alejo Véliz",
     "time": "Bahia",
     "time_id": 900007,
+    "gols": 3
+   },
+   {
+    "jogador": "Baralhas",
+    "time": "Vitória",
+    "time_id": 900014,
     "gols": 3
    },
    {
@@ -70401,12 +71241,6 @@
     "gols": 2
    },
    {
-    "jogador": "Baralhas",
-    "time": "Vitória",
-    "time_id": 900014,
-    "gols": 2
-   },
-   {
     "jogador": "Bernabei",
     "time": "Internacional",
     "time_id": 900016,
@@ -70440,6 +71274,12 @@
     "jogador": "Bruno Santos",
     "time": "Mirassol",
     "time_id": 900015,
+    "gols": 2
+   },
+   {
+    "jogador": "Castillo",
+    "time": "Fluminense",
+    "time_id": 900005,
     "gols": 2
    },
    {
@@ -70767,6 +71607,12 @@
     "gols": 1
    },
    {
+    "jogador": "Arias",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
+   },
+   {
     "jogador": "Arthur Dias",
     "time": "Athletico-PR",
     "time_id": 900004,
@@ -70822,12 +71668,6 @@
    },
    {
     "jogador": "Cano",
-    "time": "Fluminense",
-    "time_id": 900005,
-    "gols": 1
-   },
-   {
-    "jogador": "Castillo",
     "time": "Fluminense",
     "time_id": 900005,
     "gols": 1
@@ -70974,6 +71814,12 @@
     "jogador": "Gabriel Justino",
     "time": "Botafogo",
     "time_id": 900011,
+    "gols": 1
+   },
+   {
+    "jogador": "Gabriel Mercado",
+    "time": "Internacional",
+    "time_id": 900016,
     "gols": 1
    },
    {
@@ -71567,6 +72413,12 @@
     "gols": 6
    },
    {
+    "jogador": "Anselmo Ramon",
+    "time": "Goiás",
+    "time_id": 900030,
+    "gols": 5
+   },
+   {
     "jogador": "Raí Silva",
     "time": "Juventude",
     "time_id": 900022,
@@ -71577,12 +72429,6 @@
     "time": "Athletic",
     "time_id": 900034,
     "gols": 5
-   },
-   {
-    "jogador": "Anselmo Ramon",
-    "time": "Goiás",
-    "time_id": 900030,
-    "gols": 4
    },
    {
     "jogador": "Bruno Santos",
@@ -71607,6 +72453,18 @@
     "time": "Botafogo-SP",
     "time_id": 900032,
     "gols": 4
+   },
+   {
+    "jogador": "Mikael",
+    "time": "CRB",
+    "time_id": 900026,
+    "gols": 4
+   },
+   {
+    "jogador": "Boschilia",
+    "time": "Operário-PR",
+    "time_id": 900029,
+    "gols": 3
    },
    {
     "jogador": "Chrystian Barletta",
@@ -71651,15 +72509,15 @@
     "gols": 3
    },
    {
-    "jogador": "Mikael",
-    "time": "CRB",
-    "time_id": 900026,
-    "gols": 3
-   },
-   {
     "jogador": "Pablo",
     "time": "Operário-PR",
     "time_id": 900029,
+    "gols": 3
+   },
+   {
+    "jogador": "Pedro Castro",
+    "time": "CRB",
+    "time_id": 900026,
     "gols": 3
    },
    {
@@ -71933,6 +72791,12 @@
     "gols": 1
    },
    {
+    "jogador": "Aylon",
+    "time": "Operário-PR",
+    "time_id": 900029,
+    "gols": 1
+   },
+   {
     "jogador": "Badaró",
     "time": "Botafogo-SP",
     "time_id": 900032,
@@ -71942,12 +72806,6 @@
     "jogador": "Biel",
     "time": "Sport",
     "time_id": 900027,
-    "gols": 1
-   },
-   {
-    "jogador": "Boschilia",
-    "time": "Operário-PR",
-    "time_id": 900029,
     "gols": 1
    },
    {
@@ -72458,12 +73316,6 @@
     "jogador": "Patrick Brey",
     "time": "Botafogo-SP",
     "time_id": 900032,
-    "gols": 1
-   },
-   {
-    "jogador": "Pedro Castro",
-    "time": "CRB",
-    "time_id": 900026,
     "gols": 1
    },
    {
