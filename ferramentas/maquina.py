@@ -876,8 +876,24 @@ def cmd_adicionar(a):
         slot = it.get("publish_at") or proximo_slot()
         if slot in {i["publish_at"] for i in h if i.get("tipo") != "posjogo"}:
             erros.append(f"horário {slot} já ocupado; use `proximo`")
+    # 03/12/2026: Manual de Compliance (diretrizes/compliance.md). Falha fechada; tema sensível = rascunho para o Thiago.
+    sys.path.insert(0, str(RAIZ / "ferramentas"))
+    import compliance as _comp  # noqa: E402
+    erros_c, reg_c = _comp.avaliar(it, texto_todo, foto, fontes, extra_ok=not any("fonte" in e for e in erros))
+    erros += erros_c
+    if "--teste" in a:
+        print(json.dumps({"decisao": "BLOQUEADO" if erros else reg_c["decisao"], "erros": erros, "motivos_revisao": reg_c["motivos_revisao"],
+                          "checks": {c_["id"]: c_["ok"] for c_ in reg_c["checks"]}}, ensure_ascii=False))
+        return
     if erros:
         raise SystemExit("ERRO:\n" + "\n".join(erros))
+    it["compliance"] = reg_c
+    if reg_c["decisao"] == "REVISAO_HUMANA":
+        it["revisao_humana"] = reg_c["motivos_revisao"]
+        # Plugin até 1.9.3 não conhece revisao_humana: sem 'foto' ele já deixa em rascunho. O 1.9.4 devolve a foto (foto_analise).
+        if it.get("foto"):
+            it["foto_analise"] = it.pop("foto")
+        it["foto_pendente"] = "⚖️ ANÁLISE HUMANA (só o Thiago publica): " + "; ".join(reg_c["motivos_revisao"])[:500]
     it["publish_at"] = slot
     it["fase"] = clubes().get("fase", 1)
     it["id"] = "m" + hashlib.md5((c["slug"] + it["titulo"]).encode()).hexdigest()[:12]
@@ -887,11 +903,13 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo")})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):
         marcar_pauta_ev(it["pauta_evergreen"], str(slot))
+    if it.get("revisao_humana"):
+        print("⚖️  ANÁLISE HUMANA: vai como RASCUNHO e só o Thiago publica. Motivos: " + "; ".join(it["revisao_humana"]))
     print(f"OK: {nome} na fila para {slot} ({'com foto' if foto or it.get('foto_do_jogo') else 'SEM foto: vai como rascunho para um redator pôr a foto e publicar'})")
     if posjogo:
         print("Agora: commit + push e depois `python3 ferramentas/maquina.py avisar-site` (publica em ~1 minuto).")

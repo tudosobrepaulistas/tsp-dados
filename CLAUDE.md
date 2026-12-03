@@ -101,4 +101,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     não vira matéria: troque de pauta (`maquina.py adicionar` recusa "foto_pendente"). **"Neste dia"/efeméride:** nada de derrota de
     clube paulista para time de fora do estado (o item leva `efemeride.resultado` e `efemeride.adversario_paulista`).
     Matéria da Máquina publicada que precisa sair do ar: `maquina.py despublicar ID --motivo "..."` (plugin Máquina 1.9.3+).
-
+27. **Manual de Compliance (03/12/2026, regra do Thiago):** toda matéria da Máquina passa pelo check de compliance (C00–C12) com parecer
+    do Chefe de Redação e selo do texto revisado: `python3 ferramentas/aplicar_revisao.py PASTA` (nunca monte `revisao` à mão). Acusação,
+    polícia, Justiça, violência, racismo, morte, saúde sensível, doping, fraude, menor, crise de salário, protesto e STJD vão como RASCUNHO
+    para o Thiago analisar (plugin Máquina 1.9.4+; só administrador publica). Testes: `python3 ferramentas/teste_compliance.py`. Manual: `diretrizes/compliance.md`.

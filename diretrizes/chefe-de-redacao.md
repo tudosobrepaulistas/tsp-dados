@@ -12,14 +12,31 @@ Use a ferramenta Agent (subagente geral) com este pedido, colando o JSON inteiro
 > Você é o Chefe de Redação do Tudo Sobre Paulista. Leia `diretrizes/chefe-de-redacao.md` (seção "O que conferir") e confira esta
 > matéria contra as fontes listadas nela (abra cada link com WebFetch; não use Sofascore, Flashscore, oGol, Transfermarkt,
 > FotMob nem placar do Google). Para cada nome, cargo, número, data, placar, divisão e citação, diga se a fonte confirma.
-> Responda só em JSON: {"veredito": "aprovado" | "corrigir" | "barrar", "conferidos": [{"fato": "...", "fonte": "url"}],
-> "correcoes": [{"trecho": "texto atual", "certo": "texto corrigido", "fonte": "url"}], "motivo": "..."}.
+> Responda só em JSON: {"veredito": "aprovado" | "corrigir" | "barrar", "conferidos": [{"fato": "...", "fonte": "url", "status": "CONFIRMADO|ATRIBUIDO"}],
+> "correcoes": [{"trecho": "texto atual", "certo": "texto corrigido", "fonte": "url"}], "motivo": "...",
+> "compliance": {"status": "APROVADO|REVISAO_HUMANA|BLOQUEADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true,
+> "foto_direitos": true, "data_correta": true, "riscos": [], "motivo": ""}} (seção "Parecer de compliance" abaixo).
 
-- `aprovado`: grave o retorno no campo `revisao` do JSON e rode `adicionar`.
-- `corrigir`: aplique todas as correções, grave `revisao` com `"veredito": "aprovado"` e as `correcoes` aplicadas, e rode `adicionar`.
-- `barrar`: não publique. Rode `sem-pauta` com o motivo.
+**Como aplicar (03/12/2026, obrigatório):** grave o retorno do Chefe em `PASTA/revisao.json` ({"01.json": {...}}) e rode
+`python3 ferramentas/aplicar_revisao.py PASTA`. Ele aplica as correções, grava o selo do texto revisado (`revisao.hash`) e roda o `adicionar`.
+Não monte o campo `revisao` à mão: sem o selo, o `adicionar` recusa (texto mudou depois da revisão = nova revisão, R58).
 
-O campo `revisao` é obrigatório: o `adicionar` recusa matéria sem ele, ou com `veredito` diferente de `aprovado`, ou sem fatos conferidos.
+- `aprovado`/`corrigir`: o aplicador cuida de tudo. `barrar` ou compliance `BLOQUEADO`: não publica; rode `sem-pauta` com o motivo.
+- No máximo 2 rodadas de Chefe por matéria. Recusou de novo: `sem-pauta` com o motivo (R59).
+
+O campo `revisao` é obrigatório: o `adicionar` recusa matéria sem ele, sem o parecer `compliance`, sem o selo, com `veredito` diferente de `aprovado` ou sem fatos conferidos.
+
+## Parecer de compliance (03/12/2026, Manual de Compliance, `diretrizes/compliance.md`)
+O Chefe responde 5 perguntas com true/false e dá o status:
+- **originalidade**: o texto é do TSP? Abra as fontes: frase copiada, paráfrase frase a frase, mesma ordem de parágrafos, mesmo título ou análise de outro veículo = false.
+- **atribuicoes**: informação exclusiva de um veículo (ex.: "o ge apurou") está atribuída a ele, com link nas fontes? Não diz "apurou o TSP" sem apuração própria?
+- **aspas_conferidas**: toda frase entre aspas está igual na fonte (vídeo ou matéria), dita por quem a matéria diz?
+- **foto_direitos**: foto oficial do clube/federação, da redação, miniatura de vídeo oficial ou Commons/Flickr com licença livre no crédito? Agência, jornal ou rede social de terceiros = false.
+- **data_correta**: o fato é desta semana (ou a matéria deixa claro que é antigo)? Não há "hoje/amanhã" que fique errado no publish_at?
+- **status**: `APROVADO` (tudo true e nada sensível); `REVISAO_HUMANA` (conflito de fontes, exclusiva controvertida, dúvida de foto, tema delicado — vai para o Thiago); `BLOQUEADO` (cópia, aspas inventadas, rumor como oficial, fonte acessada por contorno de paywall/login).
+- **riscos**: lista curta do que o Thiago deve olhar (vai no painel dele). Qualquer item false com status APROVADO = o programa bloqueia.
+
+Tema sensível (acusação, polícia, Justiça, violência, racismo, morte, saúde, doping, fraude, menor, crise de salário, protesto, STJD) vai para o Thiago **automaticamente**, mesmo com o Chefe aprovando: não precisa forçar o status, mas escreva com presunção de inocência, a versão de cada parte atribuída e sem adjetivo.
 
 ## O que conferir (o chefe recusa se faltar qualquer item)
 1. **Toda pessoa citada** tem nome e cargo iguais aos da fonte. Treinador, auxiliar, presidente: grafia exata.

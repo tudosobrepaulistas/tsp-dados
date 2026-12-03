@@ -52,3 +52,12 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Guia/intenções de busca do torneio (resumo, fórmula, regras, datas, 15 perguntas com resposta de até 55 palavras) em
   dados/competicoes.json → paulistao_a2.guia (sai em api/tsp.json). O tema ainda não lê esse campo (pendente).
 - Mata-mata (quartas 7 e 14/4, semi 21 e 28/4, final 5 e 12/5): cadastrar com `--fase` e `--grupo` quando os classificados saírem.
+
+## 03/12/2026: Manual de Compliance (enviado pelo Thiago, v1.1 em diretrizes/compliance.md)
+- `ferramentas/compliance.py`: check C00–C12 em toda matéria da Máquina; detector de temas sensíveis (3,2% da fila iria para análise).
+- `ferramentas/aplicar_revisao.py`: aplica a revisão do Chefe, grava o parecer de compliance e o selo do texto. Substitui o /tmp/plantao/aplicar.py.
+- `ferramentas/teste_compliance.py`: T01–T15 do manual (18/18 passaram).
+- Plugin TSP Máquina 1.9.4: tema sensível fica rascunho, só administrador publica, aviso "⚖️ Análise humana" no painel, registro de decisões,
+  caixa "Check de compliance" no editor. Enquanto não instalar: a Máquina tira a foto da matéria sensível, e o plugin antigo a deixa como
+  rascunho "esperando foto" (risco: um redator pôr foto e publicar). **Pendência: instalar o 1.9.4.**
+- Fora do check: matérias dos redatores humanos, páginas de dados, Mercado da Bola, versão por clube.
