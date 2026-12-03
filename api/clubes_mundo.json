@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/clubes_mundo.py. Não edite.",
- "gerado": "2026-12-02T10:48-03:00",
+ "gerado": "2026-12-03T10:54-03:00",
  "clubes": {
   "bayern-de-munique": {
    "slug": "bayern-de-munique",
@@ -2612,6 +2612,938 @@
     }
    ],
    "atualizado": "2026-12-02"
+  },
+  "stuttgart": {
+   "slug": "stuttgart",
+   "nome": "Stuttgart",
+   "nome_completo": "Verein für Bewegungsspiele Stuttgart 1893 e. V.",
+   "apelidos": [
+    "VfB",
+    "Die Roten"
+   ],
+   "tipo": "clube",
+   "pais": "Alemanha",
+   "cidade": "Stuttgart",
+   "fundacao": "1893-09-09",
+   "cores": [
+    "Branco",
+    "Vermelho"
+   ],
+   "liga": "Bundesliga",
+   "estadio": {
+    "nome": "MHPArena",
+    "capacidade": 60058,
+    "inauguracao": "",
+    "cidade": "Stuttgart",
+    "endereco": "",
+    "obs": "Estádio do clube em Stuttgart; já teve o nome de Mercedes-Benz Arena. Capacidade segundo o Echo24."
+   },
+   "tecnico": {
+    "nome": "Sebastian Hoeneß",
+    "desde": "2023-04",
+    "contrato_ate": "2028",
+    "nacionalidade": "Alemanha"
+   },
+   "presidente": "Dietmar Allgaier",
+   "titulos": [
+    {
+     "nome": "Campeonato Alemão",
+     "qtd": 5,
+     "ultimo": "2007",
+     "obs": "1950, 1952, 1984, 1992 e 2007"
+    },
+    {
+     "nome": "Copa da Alemanha (DFB-Pokal)",
+     "qtd": 4,
+     "ultimo": "2025",
+     "obs": "1954, 1958, 1997 e 2025"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "Stuttgarter Kickers",
+     "classico": "Clássico da cidade de Stuttgart",
+     "slug": ""
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Robert Schlienz",
+     "obs": "Craque dos títulos alemães da década de 1950."
+    },
+    {
+     "nome": "Karlheinz Förster",
+     "obs": "Zagueiro, uma das lendas do clube."
+    },
+    {
+     "nome": "Guido Buchwald",
+     "obs": "Lenda do clube, campeão alemão em 1984 e 1992."
+    },
+    {
+     "nome": "Krassimir Balakov",
+     "obs": "Meia búlgaro, ídolo da década de 1990."
+    },
+    {
+     "nome": "Fredi Bobic",
+     "obs": "Atacante, parte do 'Triângulo Mágico' dos anos 1990."
+    },
+    {
+     "nome": "Mario Gómez",
+     "obs": "Artilheiro do time campeão alemão de 2007."
+    },
+    {
+     "nome": "Sami Khedira",
+     "obs": "Marcou o gol decisivo na última rodada do título de 2007."
+    }
+   ],
+   "brasileiros": [],
+   "brasileiros_historia": [
+    {
+     "nome": "Giovane Élber",
+     "periodo": "",
+     "obs": "Atacante brasileiro, integrante do 'Triângulo Mágico' do clube nos anos 1990, segundo o Echo24."
+    },
+    {
+     "nome": "Cacau",
+     "periodo": "2003-",
+     "obs": "Atacante, fez 13 gols na campanha do título alemão de 2006/07, com dois contra o Bayern. Hoje é embaixador do clube e fala sobre a parceria do VfB com o São Paulo."
+    },
+    {
+     "nome": "Antônio da Silva",
+     "periodo": "",
+     "obs": "Meia brasileiro do time campeão alemão de 2007, pouco conhecido no Brasil, mas importante no esquema."
+    }
+   ],
+   "elenco": [
+    {
+     "nome": "Fabian Bredlow",
+     "posicao": "Goleiro",
+     "numero": 1,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Marius Funk",
+     "posicao": "Goleiro",
+     "numero": 33,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Dennis Seimen",
+     "posicao": "Goleiro",
+     "numero": 41,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Stefan Drljaca",
+     "posicao": "Goleiro",
+     "numero": 46,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Ameen Al-Dakhil",
+     "posicao": "Defensor",
+     "numero": 2,
+     "nacionalidade": "Bélgica"
+    },
+    {
+     "nome": "Ramon Hendriks",
+     "posicao": "Defensor",
+     "numero": 3,
+     "nacionalidade": "Holanda"
+    },
+    {
+     "nome": "Josha Vagnoman",
+     "posicao": "Defensor",
+     "numero": 4,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Maximilian Mittelstädt",
+     "posicao": "Defensor",
+     "numero": 7,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Luca Jaquez",
+     "posicao": "Defensor",
+     "numero": 14,
+     "nacionalidade": "Suíça"
+    },
+    {
+     "nome": "Leonidas Stergiou",
+     "posicao": "Defensor",
+     "numero": 20,
+     "nacionalidade": "Suíça"
+    },
+    {
+     "nome": "Lorenz Assignon",
+     "posicao": "Defensor",
+     "numero": 22,
+     "nacionalidade": "França"
+    },
+    {
+     "nome": "Dan-Axel Zagadou",
+     "posicao": "Defensor",
+     "numero": 23,
+     "nacionalidade": "França"
+    },
+    {
+     "nome": "Jeff Chabot",
+     "posicao": "Defensor",
+     "numero": 24,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Finn Jeltsch",
+     "posicao": "Defensor",
+     "numero": 29,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Angelo Stiller",
+     "posicao": "Meio-campista",
+     "numero": 6,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Chris Führich",
+     "posicao": "Meio-campista",
+     "numero": 10,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Bilal El Khannouss",
+     "posicao": "Meio-campista",
+     "numero": 11,
+     "nacionalidade": "Marrocos"
+    },
+    {
+     "nome": "Atakan Karazor",
+     "posicao": "Meio-campista",
+     "numero": 16,
+     "nacionalidade": "Turquia"
+    },
+    {
+     "nome": "Grischa Prömel",
+     "posicao": "Meio-campista",
+     "numero": 21,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Nikolas Nartey",
+     "posicao": "Meio-campista",
+     "numero": 28,
+     "nacionalidade": "Dinamarca"
+    },
+    {
+     "nome": "Ertugrul Yigit",
+     "posicao": "Meio-campista",
+     "numero": 39,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Jarzinho Malanga",
+     "posicao": "Meio-campista",
+     "numero": 43,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Yanik Spalt",
+     "posicao": "Meio-campista",
+     "numero": 47,
+     "nacionalidade": "Áustria"
+    },
+    {
+     "nome": "Tiago Tomás",
+     "posicao": "Atacante",
+     "numero": 8,
+     "nacionalidade": "Portugal"
+    },
+    {
+     "nome": "Ermedin Demirovic",
+     "posicao": "Atacante",
+     "numero": 9,
+     "nacionalidade": "Bósnia e Herzegovina"
+    },
+    {
+     "nome": "Dzenan Pejcinovic",
+     "posicao": "Atacante",
+     "numero": 17,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Jamie Leweling",
+     "posicao": "Atacante",
+     "numero": 18,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Deniz Undav",
+     "posicao": "Atacante",
+     "numero": 26,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Justin Diehl",
+     "posicao": "Atacante",
+     "numero": 31,
+     "nacionalidade": "Alemanha"
+    },
+    {
+     "nome": "Leo Sauer",
+     "posicao": "Atacante",
+     "numero": 44,
+     "nacionalidade": "Eslováquia"
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://www.vfb.de/de/1893/profis/kader/saisonen/2026-2027/listenansicht/",
+   "historia": [
+    "O VfB Stuttgart foi fundado em 9 de setembro de 1893, na cidade de Stuttgart, no sudoeste da Alemanha. O clube nasceu com o nome de FV Stuttgart e, em 1912, se fundiu com o Kronenklub, dando origem à base do VfB atual.",
+    "Os primeiros grandes títulos vieram no começo dos anos 1950, com os campeonatos alemães de 1950 e 1952, e as Copas da Alemanha de 1954 e 1958. Depois, o clube foi campeão nacional de novo em 1984 e 1992.",
+    "Na Europa, o Stuttgart chegou a duas finais: a da Copa da UEFA em 1989 e a da Recopa em 1998. Perdeu as duas decisões, mas ficou marcado como um clube que sempre brigou entre os grandes.",
+    "A conquista mais lembrada pelos torcedores recentes é o quinto título alemão, na temporada 2006/07, com Armin Veh como técnico. O time venceu os oito últimos jogos do campeonato, ultrapassou o Schalke 04 e fechou a rodada final com 2 a 1 sobre o Energie Cottbus, com gol decisivo de Sami Khedira.",
+    "Com Sebastian Hoeneß, no comando desde abril de 2023, o clube voltou ao topo, e em 2025 levantou a quarta Copa da Alemanha, com goleada de 4 a 2 sobre o Arminia Bielefeld na final. A temporada 2026/27 marca o retorno do time à Liga dos Campeões."
+   ],
+   "curiosidades": [
+    "O clube foi fundado no Gasthaus 'Zum Becher', em Stuttgart, em 1893.",
+    "O Stuttgart fez, em 1992, a dobradinha de títulos de campeão alemão e Supercopa da Alemanha, segundo o Echo24.",
+    "O time de 2007 foi formado em grande parte por jogadores revelados pelo próprio clube.",
+    "Em 2025, a final da Copa da Alemanha foi contra o Arminia Bielefeld, então time de divisão inferior, e terminou 4 a 2 para o Stuttgart.",
+    "O VfB mantém parceria com o São Paulo, explicada pelo embaixador Cacau, ex-atacante brasileiro do clube.",
+    "Deniz Undav é o capitão do time na temporada 2026/27, segundo a Bundesliga."
+   ],
+   "faq": [
+    [
+     "Quantos títulos alemães o Stuttgart tem?",
+     "Cinco: 1950, 1952, 1984, 1992 e 2007. O clube também venceu a Copa da Alemanha quatro vezes: 1954, 1958, 1997 e 2025, a última confirmada pela DFB."
+    ],
+    [
+     "Onde joga o Stuttgart?",
+     "Na MHPArena, em Stuttgart, com capacidade para 60.058 torcedores, de acordo com o Echo24. O estádio já se chamou Mercedes-Benz Arena."
+    ],
+    [
+     "Quem é o técnico do Stuttgart?",
+     "Sebastian Hoeneß, no cargo desde abril de 2023. Ele renovou até 30 de junho de 2028, sem cláusula de saída, segundo a Schwäbische Zeitung."
+    ],
+    [
+     "Quem é o presidente do Stuttgart?",
+     "Dietmar Allgaier, eleito em 22 de março de 2025 para um mandato de cinco anos, até 2030, segundo a Schwäbische Zeitung."
+    ],
+    [
+     "Qual o maior rival do Stuttgart?",
+     "O Echo24 cita o Stuttgarter Kickers como rival da própria cidade. Não achamos uma fonte confirmando outros clássicos."
+    ],
+    [
+     "Quais brasileiros marcaram história no Stuttgart?",
+     "Giovane Élber, do 'Triângulo Mágico' dos anos 1990, Cacau, que fez 13 gols no título de 2006/07, e Antônio da Silva, meia do time campeão de 2007. No elenco de 2026/27 não há brasileiro."
+    ],
+    [
+     "Quando o Stuttgart foi fundado?",
+     "Em 9 de setembro de 1893, em Stuttgart, na Alemanha. Inicialmente se chamava FV Stuttgart e se uniu ao Kronenklub em 1912."
+    ]
+   ],
+   "palavras_chave": [
+    "elenco do Stuttgart 2026/27",
+    "títulos do Stuttgart",
+    "técnico do Stuttgart",
+    "estádio do Stuttgart",
+    "brasileiros no Stuttgart",
+    "história do Stuttgart",
+    "Stuttgart Bundesliga",
+    "Cacau Stuttgart",
+    "Giovane Élber Stuttgart",
+    "Stuttgart Liga dos Campeões 2026/27"
+   ],
+   "site_oficial": "https://www.vfb.de",
+   "redes": {
+    "instagram": "",
+    "x": "",
+    "youtube": ""
+   },
+   "fontes": [
+    {
+     "nome": "Bundesliga - renovação de Hoeneß",
+     "url": "https://www.bundesliga.com/de/bundesliga/news/vfb-stuttgart-sebastian-hoeness-trainer-vertrag-verlangerung-26484"
+    },
+    {
+     "nome": "Schwäbische Zeitung - Hoeneß e Allgaier",
+     "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/hoeness-bleibt-vfb-trainer-allgaier-ist-praesident-3434452"
+    },
+    {
+     "nome": "Bundesliga - prévia 2026/27 do Stuttgart",
+     "url": "https://bundesliga.com/en/bundesliga/news/stuttgart-2026-27-season-preview-undav-hoeness-champions-league-38831"
+    },
+    {
+     "nome": "Echo24 - história do VfB",
+     "url": "https://www.echo24.de/sport/fussball/vfb-stuttgart-fussball-bundesliga-verein-geschichte-spieler-trainer-sebastian-hoeness-abstieg-aufstieg-dfb-pokal-90183351.html"
+    },
+    {
+     "nome": "Stuttgarter Zeitung - parceria com o São Paulo",
+     "url": "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart/nachwuchs-des-vfb-stuttgart-das-steckt-hinter-der-partnerschaft-mit-dem-fc-s-o-paulo-79029846.html"
+    },
+    {
+     "nome": "DFB - Stuttgart conquista a quarta Copa",
+     "url": "https://www.dfb.de/news/stuttgart-clinch-fourth-dfb-pokal-title-with-4-2-win-over-bielefeld"
+    },
+    {
+     "nome": "VfB - lista da Champions 2026/27",
+     "url": "https://www.vfb.de/en/vfb/latest/news/professionals/2627/vfb-kader-fuer-uefa-champions-league-ligaphase-01-/"
+    },
+    {
+     "nome": "VfB Stuttgart - elenco 2026/27 (site oficial)",
+     "url": "https://www.vfb.de/de/1893/profis/kader/saisonen/2026-2027/listenansicht/"
+    }
+   ],
+   "atualizado": "2026-12-03"
+  },
+  "dynamo-dresden": {
+   "slug": "dynamo-dresden",
+   "nome": "Dynamo Dresden",
+   "nome_completo": "SG Dynamo Dresden e.V.",
+   "apelidos": [
+    "Schwarz-Gelben (os aurinegros)",
+    "Kultverein (clube cult)"
+   ],
+   "tipo": "clube",
+   "pais": "Alemanha",
+   "cidade": "Dresden",
+   "fundacao": "1953-04-12",
+   "cores": [
+    "preto",
+    "amarelo"
+   ],
+   "liga": "2. Bundesliga (segunda divisão alemã)",
+   "estadio": {
+    "nome": "Rudolf-Harbig-Stadion",
+    "capacidade": 32249,
+    "cidade": "Dresden",
+    "obs": "Estádio reconstruído em 2009; mesmo na terceira divisão teve vários jogos com casa cheia, segundo a crônica do clube."
+   },
+   "tecnico": {
+    "nome": "Thomas Stamm",
+    "desde": "2024-05",
+    "nacionalidade": ""
+   },
+   "presidente": "",
+   "titulos": [
+    {
+     "nome": "Campeonato da Alemanha Oriental (DDR-Oberliga)",
+     "qtd": 8,
+     "ultimo": "1989/90",
+     "obs": "1953, cinco títulos nos anos 1970, 1989 e 1990, segundo a crônica oficial do clube"
+    }
+   ],
+   "rivais": [
+    {
+     "nome": "1. FC Magdeburg",
+     "classico": "Elbclásico (clássico do rio Elba)",
+     "slug": ""
+    },
+    {
+     "nome": "BFC Dynamo",
+     "classico": "Duelo histórico da antiga Alemanha Oriental",
+     "slug": ""
+    }
+   ],
+   "idolos": [
+    {
+     "nome": "Hans-Jürgen 'Dixie' Dörner",
+     "obs": "citado entre os grandes nomes da história na crônica oficial do clube"
+    },
+    {
+     "nome": "Matthias Sammer",
+     "obs": "citado entre os grandes nomes da história na crônica oficial do clube"
+    },
+    {
+     "nome": "Ulf Kirsten",
+     "obs": "citado entre os grandes nomes da história na crônica oficial do clube"
+    },
+    {
+     "nome": "Hans-Jürgen Kreische",
+     "obs": "citado entre os grandes nomes da história na crônica oficial do clube"
+    },
+    {
+     "nome": "Ralf Minge",
+     "obs": "chamado de lenda do clube pela própria crônica"
+    },
+    {
+     "nome": "Walter Fritzsch",
+     "obs": "técnico dos anos 1970, formou 15 jogadores de seleção"
+    }
+   ],
+   "brasileiros": [],
+   "brasileiros_historia": [],
+   "elenco": [
+    {
+     "nome": "Tim Schreiber",
+     "posicao": "Goleiro",
+     "numero": 1,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Lennart Grill",
+     "posicao": "Goleiro",
+     "numero": 22,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Daniel Mesenhöler",
+     "posicao": "Goleiro",
+     "numero": 37,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Elias Bethke",
+     "posicao": "Goleiro",
+     "numero": 40,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Kenneth Schmidt",
+     "posicao": "Defensor",
+     "numero": 4,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Brooklyn Ezeh",
+     "posicao": "Defensor",
+     "numero": 14,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Ahmet Muhamedbegovic",
+     "posicao": "Defensor",
+     "numero": 17,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Alexander Rossipal",
+     "posicao": "Defensor",
+     "numero": 19,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Lars Bünning",
+     "posicao": "Defensor",
+     "numero": 23,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Lukas Boeder",
+     "posicao": "Defensor",
+     "numero": 29,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Jonas Sterner",
+     "posicao": "Defensor",
+     "numero": 32,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Till Neininger",
+     "posicao": "Defensor",
+     "numero": 34,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Thomas Keller",
+     "posicao": "Defensor",
+     "numero": 39,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Friedrich Müller",
+     "posicao": "Defensor",
+     "numero": 42,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Simon Straudi",
+     "posicao": "Defensor",
+     "numero": 44,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Nicolai Rapp",
+     "posicao": "Meio-campista",
+     "numero": 6,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Luca Herrmann",
+     "posicao": "Meio-campista",
+     "numero": 8,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Jakob Lemmer",
+     "posicao": "Meio-campista",
+     "numero": 10,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Robert Wagner",
+     "posicao": "Meio-campista",
+     "numero": 18,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Ben Bobzien",
+     "posicao": "Meio-campista",
+     "numero": 20,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Tobias Raschl",
+     "posicao": "Meio-campista",
+     "numero": 21,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Patrice Čović",
+     "posicao": "Meio-campista",
+     "numero": 24,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Niklas Hauptmann",
+     "posicao": "Meio-campista",
+     "numero": 27,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Quentin Enold",
+     "posicao": "Meio-campista",
+     "numero": 41,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Niklas Kristian Remus",
+     "posicao": "Meio-campista",
+     "numero": 43,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Kennedy Okpala",
+     "posicao": "Atacante",
+     "numero": 7,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Vincent Vermeij",
+     "posicao": "Atacante",
+     "numero": 9,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Kaan İnanoğlu",
+     "posicao": "Atacante",
+     "numero": 11,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Nils Fröling",
+     "posicao": "Atacante",
+     "numero": 16,
+     "nacionalidade": ""
+    },
+    {
+     "nome": "Christoph Daferner",
+     "posicao": "Atacante",
+     "numero": 33,
+     "nacionalidade": ""
+    }
+   ],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "https://www.dynamo-dresden.de/sport/profis/spieler/",
+   "historia": [
+    "O Dynamo Dresden foi fundado em 12 de abril de 1953, no cinema Schauburg, em Dresden, no leste da Alemanha. No mesmo ano conquistou o primeiro título da Alemanha Oriental, numa final extra em Berlim contra o Wismut Aue, vencida por 3 a 2 na prorrogação.",
+    "A era de ouro veio nos anos 1970, sob o técnico Walter Fritzsch: cinco títulos nacionais, dobradinhas de liga e copa em 1971 e 1977 e um estilo de toque de bola que ficou conhecido como 'Dresdner Kreisel'. O clube também colecionou noites europeias: até 1991, perdeu só 3 de 49 jogos internacionais em casa.",
+    "Depois de anos à sombra do BFC Dynamo, que ganhou dez títulos seguidos entre 1979 e 1988, o Dresden voltou a ser campeão em 1989 e fechou a história da Alemanha Oriental com a dobradinha de 1990. Em 1988/89 chegou à semifinal da Copa da UEFA, eliminado justamente pelo Stuttgart.",
+    "Depois da reunificação alemã, o clube passou a disputar o futebol unificado e virou associação registrada em 28 de maio de 1990. Na temporada 2026/27 disputa a 2. Bundesliga, sob o comando de Thomas Stamm, técnico desde maio de 2024."
+   ],
+   "curiosidades": [
+    "O clube nasceu numa sala de cinema: a fundação foi no Schauburg, em Dresden, em 1953.",
+    "A primeira partida europeia foi em 1967, contra o Rangers, da Escócia, pela Copa das Feiras.",
+    "Na semifinal da Copa da UEFA de 1988/89, o Dynamo caiu diante do Stuttgart (0 a 1 e 1 a 1).",
+    "Em 1991, um jogo contra o Estrela Vermelha foi abandonado aos 78 minutos por violência, e o clube pegou dois anos de suspensão europeia.",
+    "Em 31 de outubro de 2015, antes do jogo contra o Magdeburg, a torcida abriu um bandeirão gigante no Rudolf-Harbig-Stadion; em 2019, a invasão amarela em Berlim, na Copa da Alemanha contra o Hertha, ficou conhecida como 'Yellow Madness'."
+   ],
+   "faq": [
+    [
+     "Quantos títulos o Dynamo Dresden tem?",
+     "Oito campeonatos da Alemanha Oriental: 1953, cinco nos anos 1970, 1989 e 1990, segundo a crônica oficial do clube. Também venceu várias vezes a Copa da Alemanha Oriental (FDGB-Pokal), como em 1971, 1977, 1982, 1984, 1985 e 1990."
+    ],
+    [
+     "Qual é o estádio do Dynamo Dresden?",
+     "O Rudolf-Harbig-Stadion, em Dresden, com capacidade para 32.249 pessoas, segundo a Bundesliga. Foi reconstruído e reaberto em 2009."
+    ],
+    [
+     "Quem é o técnico do Dynamo Dresden?",
+     "Thomas Stamm, no cargo desde 19 de maio de 2024 e confirmado pela Bundesliga como técnico na temporada 2026/27."
+    ],
+    [
+     "Em que divisão joga o Dynamo Dresden?",
+     "Na 2. Bundesliga, a segunda divisão alemã, na temporada 2026/27."
+    ],
+    [
+     "Qual é o maior rival do Dynamo Dresden?",
+     "O 1. FC Magdeburg, com quem disputa o Elbclásico, e o BFC Dynamo, de Berlim, rival histórico dos tempos da Alemanha Oriental."
+    ],
+    [
+     "Quando o Dynamo Dresden foi fundado?",
+     "Em 12 de abril de 1953, no cinema Schauburg, em Dresden. O primeiro presidente foi Heinz Tülch."
+    ],
+    [
+     "Onde fica o Dynamo Dresden?",
+     "Em Dresden, capital do estado da Saxônia, no leste da Alemanha, às margens do rio Elba."
+    ]
+   ],
+   "palavras_chave": [
+    "Dynamo Dresden",
+    "elenco do Dynamo Dresden 2026/27",
+    "títulos do Dynamo Dresden",
+    "estádio do Dynamo Dresden",
+    "técnico do Dynamo Dresden",
+    "Dynamo Dresden Alemanha Oriental",
+    "Dynamo Dresden 2. Bundesliga",
+    "rival do Dynamo Dresden"
+   ],
+   "site_oficial": "https://www.dynamo-dresden.de",
+   "redes": {
+    "instagram": "https://www.instagram.com/sgdynamodresden/",
+    "x": "https://x.com/dynamodresden",
+    "facebook": "https://www.facebook.com/dynamodresden.de"
+   },
+   "fontes": [
+    {
+     "nome": "Dynamo Dresden - crônica oficial",
+     "url": "https://www.dynamo-dresden.de/verein/historie/chronik/"
+    },
+    {
+     "nome": "Dynamo Dresden - elenco profissional (site oficial)",
+     "url": "https://www.dynamo-dresden.de/sport/profis/spieler/"
+    },
+    {
+     "nome": "Bundesliga - perfil do SG Dynamo Dresden",
+     "url": "https://www.bundesliga.com/de/2bundesliga/clubs/sg-dynamo-dresden"
+    },
+    {
+     "nome": "Bundesliga - técnicos da 2. Bundesliga 2026/27",
+     "url": "https://www.bundesliga.com/en/2bundesliga/news/second-division-coaches-2026-27-klose-rosler-37996"
+    }
+   ],
+   "atualizado": "2026-12-03"
+  },
+  "antequera": {
+   "slug": "antequera",
+   "nome": "Antequera",
+   "nome_completo": "Antequera Club de Fútbol",
+   "apelidos": [],
+   "tipo": "clube",
+   "pais": "Espanha",
+   "cidade": "Antequera",
+   "fundacao": "",
+   "cores": [],
+   "liga": "Primera Federación (3ª divisão da Espanha), Grupo 2",
+   "estadio": {
+    "nome": "El Maulí",
+    "cidade": "Antequera"
+   },
+   "tecnico": {
+    "nome": "Abraham Paz",
+    "desde": "2025-11",
+    "contrato_ate": "2027-06",
+    "nacionalidade": "Espanha"
+   },
+   "presidente": "",
+   "titulos": [
+    {
+     "nome": "Campeão do Grupo 4 da Segunda Federación (subida à Primera Federación)",
+     "qtd": 1,
+     "ultimo": "2022/23",
+     "obs": "2022/23, título garantido em 15/04/2023 com a vitória sobre o Yeclano no El Maulí, com quatro rodadas de antecedência"
+    }
+   ],
+   "rivais": [],
+   "idolos": [],
+   "brasileiros": [],
+   "brasileiros_historia": [],
+   "elenco": [],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "",
+   "historia": [
+    "O Antequera CF é o principal clube da cidade de Antequera, na província de Málaga, na Andaluzia, sul da Espanha, e manda seus jogos no estádio El Maulí.",
+    "Nas últimas décadas o clube foi subindo degraus do futebol espanhol e, em 2022/23, foi campeão do seu grupo na Segunda Federación, sob o comando de Abel Segovia, garantindo o acesso à Primera Federación. A RFEF registrou que o time tinha o melhor ataque e mais vitórias do grupo e liderava desde a 5ª rodada.",
+    "Desde então o Antequera disputa a terceira divisão espanhola. Em maio de 2026 confirmou a permanência com 1 a 0 no Teruel, e renovou o técnico Abraham Paz até junho de 2027. Paz chegou em 30/11/2025, vindo do St. Joseph's, de Gibraltar, e estreou com vitória por 2 a 1 sobre o Betis Deportivo.",
+    "Em 2026/27 o clube está de novo na Copa do Rei. Em 01/12/2026 recebeu o Levante, da primeira divisão, na competição. Na temporada anterior havia sido eliminado pelo Real Murcia nos pênaltis."
+   ],
+   "curiosidades": [
+    "Em 2022/23 o Antequera igualou a marca de título antecipado do Córdoba na temporada anterior, na Segunda Federación, segundo a RFEF.",
+    "Na Copa do Rei 2025/26, o Antequera empatou em 1 a 1 com o Real Murcia no tempo normal e perdeu por 2 a 1 nos pênaltis.",
+    "Abraham Paz vinha de quatro temporadas no St. Joseph's, de Gibraltar, antes de assumir o Antequera."
+   ],
+   "faq": [
+    [
+     "Onde fica o Antequera CF?",
+     "Na cidade de Antequera, na província de Málaga, na região da Andaluzia, no sul da Espanha."
+    ],
+    [
+     "Em que divisão joga o Antequera em 2026/27?",
+     "Na Primera Federación, a terceira divisão do futebol espanhol, no Grupo 2, segundo a imprensa local de Antequera."
+    ],
+    [
+     "Quem é o técnico do Antequera?",
+     "Abraham Paz, anunciado em 30/11/2025. Em maio de 2026 o clube renovou o contrato dele até junho de 2027."
+    ],
+    [
+     "Qual é o estádio do Antequera?",
+     "O El Maulí, em Antequera, onde o time joga como mandante, inclusive na Copa do Rei."
+    ],
+    [
+     "O Antequera jogou a Copa do Rei 2026/27?",
+     "Sim. Em 01/12/2026 enfrentou o Levante, da primeira divisão, na Copa do Rei. O TSP não confirmou o placar com fontes aceitas."
+    ],
+    [
+     "Quando o Antequera subiu para a terceira divisão?",
+     "Em 2022/23, quando foi campeão do grupo na Segunda Federación e garantiu o acesso à Primera Federación em 15/04/2023."
+    ]
+   ],
+   "palavras_chave": [
+    "Antequera CF",
+    "elenco do Antequera",
+    "Antequera x Levante Copa do Rei",
+    "Antequera Espanha time",
+    "Antequera CF Primera Federación",
+    "estádio El Maulí",
+    "técnico do Antequera",
+    "Abraham Paz Antequera",
+    "Antequera Copa do Rei 2026"
+   ],
+   "site_oficial": "https://www.antequeracf.es",
+   "redes": {
+    "instagram": "",
+    "x": ""
+   },
+   "fontes": [
+    {
+     "nome": "RFEF - O Antequera CF é time de Primera Federación",
+     "url": "https://rfef.es/es/noticias/el-antequera-cf-es-equipo-de-primera-federacion"
+    },
+    {
+     "nome": "RFEF - Resumos da Copa do Rei, 1ª eliminatória",
+     "url": "https://rfef.es/es/noticias/resumenes-entre-gestas-y-suenos-cumplidos"
+    },
+    {
+     "nome": "101tv - Antequera CF renova Abraham Paz até junho de 2027",
+     "url": "https://www.101tv.es/antequera/el-antequera-cf-renueva-a-abraham-paz-hasta-junio-de-2027/"
+    },
+    {
+     "nome": "El Sol de Antequera - Abraham Paz",
+     "url": "https://elsoldeantequera.com/deportes/abraham-paz-quiero-que-este-ano-sea-algo-especial-para-la-ciudad-de-antequera/"
+    },
+    {
+     "nome": "ESPN Deportes - Antequera CF",
+     "url": "https://espndeportes.espn.com/futbol/equipo/_/id/9449/antequera-cf"
+    }
+   ],
+   "atualizado": "2026-12-03"
+  },
+  "levante": {
+   "slug": "levante",
+   "nome": "Levante",
+   "nome_completo": "Levante Unión Deportiva",
+   "apelidos": [],
+   "tipo": "clube",
+   "pais": "Espanha",
+   "cidade": "Valência",
+   "fundacao": "1909",
+   "cores": [],
+   "liga": "LaLiga (primeira divisão espanhola)",
+   "estadio": {
+    "nome": "Estadi Ciutat de València",
+    "capacidade": 24700,
+    "inauguracao": "1969",
+    "cidade": "Valência (bairro de Orriols)",
+    "obs": "Inaugurado em 6 de setembro de 1969, na gestão de Antonio Román, com pouco mais de 30 mil lugares. Já se chamou Estadio Antonio Román (1969-1972) e Nuevo Estadio; ganhou o nome atual em 1999. Com as reformas e a exigência de cadeiras, a capacidade caiu para cerca de 24.700, segundo a LaLiga."
+   },
+   "tecnico": {},
+   "presidente": "Pablo Sánchez",
+   "titulos": [],
+   "rivais": [
+    {
+     "nome": "Valencia",
+     "classico": "Dérbi de Valência",
+     "slug": ""
+    }
+   ],
+   "idolos": [],
+   "brasileiros": [],
+   "brasileiros_historia": [],
+   "elenco": [],
+   "elenco_temporada": "2026/27",
+   "elenco_fonte": "",
+   "historia": [
+    "O Levante foi fundado em 1909, em Valência, e tem como casa o Estadi Ciutat de València, no bairro de Orriols.",
+    "O clube atual é fruto da fusão, em 1939, entre o Gimnástico FC e o Levante FC; o nome oficial Levante Unión Deportiva foi adotado em 1941. A primeira subida à Primera División aconteceu em 1963.",
+    "O ponto alto internacional foi a Liga Europa de 2012/13, com seis jogos do clube no torneio. Em 2026/27, o Levante disputa a LaLiga, a primeira divisão espanhola, e divide a cidade com o Valencia no dérbi local."
+   ],
+   "curiosidades": [
+    "O estádio foi inaugurado em 1969 com o nome do então presidente, Antonio Román, e só passou a se chamar Ciutat de València em 1999.",
+    "Na abertura, o estádio recebia mais de 30 mil pessoas; hoje, só com cadeiras, cabem cerca de 24.700.",
+    "O dérbi contra o Valencia em 2026/27 está marcado para 3 de janeiro de 2027, no Ciutat de València, e o returno para 7 de março, segundo o calendário da LaLiga."
+   ],
+   "faq": [
+    [
+     "Em que divisão joga o Levante em 2026/27?",
+     "Na LaLiga, a primeira divisão do futebol espanhol, segundo o calendário oficial da liga."
+    ],
+    [
+     "Qual é o estádio do Levante?",
+     "O Estadi Ciutat de València, no bairro de Orriols, em Valência. Foi inaugurado em 1969 e tem capacidade para cerca de 24.700 torcedores, segundo a LaLiga."
+    ],
+    [
+     "Quando o Levante foi fundado?",
+     "Em 1909, em Valência. O nome Levante Unión Deportiva veio em 1941, após a fusão de 1939 com o Gimnástico FC."
+    ],
+    [
+     "Quem é o presidente do Levante?",
+     "Pablo Sánchez, segundo a página oficial do clube na LaLiga."
+    ],
+    [
+     "Qual é o maior rival do Levante?",
+     "O Valencia, vizinho de cidade, com quem faz o dérbi valenciano. Em 2026/27 o clássico está marcado para 3 de janeiro e 7 de março de 2027."
+    ],
+    [
+     "Quando o Levante chegou à primeira divisão pela primeira vez?",
+     "Em 1963, segundo a LaLiga."
+    ]
+   ],
+   "palavras_chave": [
+    "Levante",
+    "Levante UD",
+    "estádio do Levante",
+    "Ciutat de València",
+    "Levante x Valencia dérbi",
+    "Levante LaLiga 2026/27",
+    "presidente do Levante",
+    "história do Levante"
+   ],
+   "site_oficial": "https://www.levanteud.com",
+   "redes": {},
+   "fontes": [
+    {
+     "nome": "LaLiga - história do Estadio Ciutat de València",
+     "url": "https://www.laliga.com/noticias/historia-estadio-ciutat-de-valencia-levante-ud"
+    },
+    {
+     "nome": "LaLiga - calendário e ficha do Levante UD",
+     "url": "https://www.laliga.com/en-GB/clubs/levante-ud/next-matches"
+    }
+   ],
+   "atualizado": "2026-12-03"
   }
  }
 }
