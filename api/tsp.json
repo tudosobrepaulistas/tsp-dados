@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T00:12:00-03:00",
+ "gerado": "2026-12-03T00:26:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -56,46 +56,46 @@
     {
      "id": 900003,
      "nome": "Cruzeiro",
-     "pts": 69,
-     "j": 37,
-     "v": 21,
+     "pts": 72,
+     "j": 38,
+     "v": 22,
      "e": 6,
      "d": 10,
-     "gp": 60,
-     "gc": 50
+     "gp": 63,
+     "gc": 52
     },
     {
      "id": 900005,
      "nome": "Fluminense",
      "pts": 63,
-     "j": 37,
+     "j": 38,
      "v": 18,
      "e": 9,
-     "d": 10,
-     "gp": 57,
-     "gc": 43
-    },
-    {
-     "id": 900004,
-     "nome": "Athletico-PR",
-     "pts": 57,
-     "j": 37,
-     "v": 16,
-     "e": 9,
-     "d": 12,
-     "gp": 56,
-     "gc": 50
+     "d": 11,
+     "gp": 58,
+     "gc": 45
     },
     {
      "id": 900007,
      "nome": "Bahia",
-     "pts": 57,
-     "j": 37,
-     "v": 15,
+     "pts": 60,
+     "j": 38,
+     "v": 16,
      "e": 12,
      "d": 10,
-     "gp": 52,
-     "gc": 47
+     "gp": 54,
+     "gc": 48
+    },
+    {
+     "id": 900004,
+     "nome": "Athletico-PR",
+     "pts": 58,
+     "j": 38,
+     "v": 16,
+     "e": 10,
+     "d": 12,
+     "gp": 57,
+     "gc": 51
     },
     {
      "id": 900008,
@@ -107,6 +107,17 @@
      "d": 12,
      "gp": 58,
      "gc": 53
+    },
+    {
+     "id": 900010,
+     "nome": "Red Bull Bragantino",
+     "pts": 53,
+     "j": 38,
+     "v": 15,
+     "e": 8,
+     "d": 15,
+     "gp": 48,
+     "gc": 43
     },
     {
      "id": 900013,
@@ -123,34 +134,34 @@
      "id": 900006,
      "nome": "Atlético-MG",
      "pts": 52,
-     "j": 37,
+     "j": 38,
      "v": 14,
      "e": 10,
-     "d": 13,
-     "gp": 45,
-     "gc": 43
-    },
-    {
-     "id": 900010,
-     "nome": "Red Bull Bragantino",
-     "pts": 50,
-     "j": 37,
-     "v": 14,
-     "e": 8,
-     "d": 15,
+     "d": 14,
      "gp": 46,
-     "gc": 42
+     "gc": 45
     },
     {
      "id": 900009,
      "nome": "São Paulo",
-     "pts": 48,
-     "j": 37,
+     "pts": 49,
+     "j": 38,
      "v": 13,
-     "e": 9,
+     "e": 10,
      "d": 15,
-     "gp": 43,
-     "gc": 42
+     "gp": 44,
+     "gc": 43
+    },
+    {
+     "id": 900018,
+     "nome": "Corinthians",
+     "pts": 47,
+     "j": 38,
+     "v": 12,
+     "e": 11,
+     "d": 15,
+     "gp": 47,
+     "gc": 44
     },
     {
      "id": 900012,
@@ -175,26 +186,26 @@
      "gc": 60
     },
     {
-     "id": 900018,
-     "nome": "Corinthians",
+     "id": 900017,
+     "nome": "Grêmio",
      "pts": 44,
-     "j": 37,
+     "j": 38,
      "v": 11,
      "e": 11,
-     "d": 15,
-     "gp": 44,
-     "gc": 44
+     "d": 16,
+     "gp": 42,
+     "gc": 50
     },
     {
      "id": 900015,
      "nome": "Mirassol",
      "pts": 44,
-     "j": 37,
+     "j": 38,
      "v": 11,
      "e": 11,
-     "d": 15,
+     "d": 16,
      "gp": 42,
-     "gc": 49
+     "gc": 50
     },
     {
      "id": 900011,
@@ -211,34 +222,23 @@
      "id": 900016,
      "nome": "Internacional",
      "pts": 41,
-     "j": 37,
+     "j": 38,
      "v": 10,
      "e": 11,
-     "d": 16,
-     "gp": 42,
-     "gc": 49
-    },
-    {
-     "id": 900017,
-     "nome": "Grêmio",
-     "pts": 41,
-     "j": 37,
-     "v": 10,
-     "e": 11,
-     "d": 16,
-     "gp": 41,
-     "gc": 50
+     "d": 17,
+     "gp": 44,
+     "gc": 52
     },
     {
      "id": 900019,
      "nome": "Remo",
      "pts": 32,
-     "j": 37,
+     "j": 38,
      "v": 7,
      "e": 11,
-     "d": 19,
+     "d": 20,
      "gp": 42,
-     "gc": 64
+     "gc": 67
     },
     {
      "id": 900020,
@@ -252,56 +252,7 @@
      "gc": 74
     }
    ],
-   "jogos": [
-    {
-     "id": 91000564,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900010,
-     "fora": 900005,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000565,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900003,
-     "fora": 900016,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000566,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900017,
-     "fora": 900015,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000567,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900004,
-     "fora": 900009,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000568,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900007,
-     "fora": 900006,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000569,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900019,
-     "fora": 900018,
-     "a_confirmar": false
-    }
-   ],
+   "jogos": [],
    "feitos": [
     [
      900006,
@@ -2066,6 +2017,42 @@
      900012,
      1,
      1
+    ],
+    [
+     900010,
+     900005,
+     2,
+     1
+    ],
+    [
+     900003,
+     900016,
+     3,
+     2
+    ],
+    [
+     900017,
+     900015,
+     1,
+     0
+    ],
+    [
+     900004,
+     900009,
+     1,
+     1
+    ],
+    [
+     900007,
+     900006,
+     2,
+     1
+    ],
+    [
+     900019,
+     900018,
+     0,
+     3
     ]
    ]
   }
@@ -32723,7 +32710,9 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.redbullbragantino.com/br-pt/noticias/red-bull-bragantino-encerra-a-temporada-de-2026-com-vitoria-no-brasileirao",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/bragantino-ganha-do-fluminense-mas-ve-vaga-na-libertadores-escapar/"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -32731,8 +32720,8 @@
     "id": 91000564,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Cícero de Souza Marques",
@@ -32754,8 +32743,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {
@@ -32822,28 +32811,66 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 45,
-    "empate": 25,
-    "fora": 30,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.53,
-     1.2
-    ],
-    "base": [
-     30,
-     33
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 56,
+      "extra": null,
+      "texto": "56"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Juninho Capixaba"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Lucas Barbosa"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900005,
+      "name": "Fluminense"
+     },
+     "player": {
+      "name": "Hércules"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/internacional/inter-sai-na-frente-mas-perde-para-o-cruzeiro-e-volta-a-cair-no-brasileirao/",
+    "https://www.metropoles.com/esportes/internacional-perde-para-o-cruzeiro-e-esta-rebaixado-para-a-serie-b"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -32851,8 +32878,8 @@
     "id": 91000565,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Mineirão",
@@ -32874,8 +32901,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -32982,28 +33009,98 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 53,
-    "empate": 23,
-    "fora": 24,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.79,
-     1.12
-    ],
-    "base": [
-     46,
-     44
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900016,
+      "name": "Internacional"
+     },
+     "player": {
+      "name": "Alerrandro"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900003,
+      "name": "Cruzeiro"
+     },
+     "player": {
+      "name": "Gabriel Rojas"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900003,
+      "name": "Cruzeiro"
+     },
+     "player": {
+      "name": "Kaio Jorge"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900016,
+      "name": "Internacional"
+     },
+     "player": {
+      "name": "Carbonero"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 90,
+      "extra": null,
+      "texto": "90+2"
+     },
+     "team": {
+      "id": 900003,
+      "name": "Cruzeiro"
+     },
+     "player": {
+      "name": "Wesley"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.lance.com.br/futebol-nacional/gremio-bate-o-mirassol-e-os-dois-se-mantem-na-serie-a.html",
+    "https://www.metropoles.com/esportes/brasileirao-gremio-vence-o-mirassol-e-se-salva-do-rebaixamento-na-arena"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -33011,8 +33108,8 @@
     "id": 91000566,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Arena do Grêmio",
@@ -33034,8 +33131,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -33164,28 +33261,34 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 42,
-    "empate": 27,
-    "fora": 30,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.33,
-     1.08
-    ],
-    "base": [
-     37,
-     39
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Gustavo Martins"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.oliberal.com/esportes/sao-paulo-tem-dorival-expulso-em-despedida-do-treinador-e-empata-com-athletico-pr-1.1200750",
+    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/athletico-pr-empata-com-sao-paulo-em-casa-e-perde-vaga-direta-para-libertadores/"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -33193,8 +33296,8 @@
     "id": 91000567,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Arena da Baixada",
@@ -33216,8 +33319,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {
@@ -33333,28 +33436,50 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 52,
-    "empate": 25,
-    "fora": 23,
-    "placar": "1x0",
-    "gols_esperados": [
-     1.61,
-     1.0
-    ],
-    "base": [
-     42,
-     30
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900004,
+      "name": "Athletico-PR"
+     },
+     "player": {
+      "name": "Kerwin Vargas"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900009,
+      "name": "São Paulo"
+     },
+     "player": {
+      "name": "Benavídez"
+     },
+     "type": "Goal",
+     "detail": "Own Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/atletico-mg/bahia-2-x-1-atletico-mg-assista-aos-melhores-momentos-do-jogo-pelo-brasileiro/",
+    "https://placar.com.br/brasileirao/bahia-vence-o-atletico-mg-na-despedida-de-everton-ribeiro-pelo-brasileirao/"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -33362,8 +33487,8 @@
     "id": 91000568,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Arena Fonte Nova",
@@ -33385,8 +33510,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {
@@ -33500,20 +33625,7 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 52,
-    "empate": 26,
-    "fora": 22,
-    "placar": "1x0",
-    "gols_esperados": [
-     1.54,
-     0.91
-    ],
-    "base": [
-     35,
-     38
-    ]
-   },
+   "previsao": null,
    "events": []
   },
   {
@@ -33521,7 +33633,9 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.terra.com.br/esportes/corinthians/trio-de-artilheiros-brilha-corinthians-vence-remo-e-vai-a-sul-americana,edbeb9fdb34fad406d7bc371046ac723hl2yt2fg.html",
+    "https://www.metropoles.com/esportes/corinthians-vence-remo-fora-de-casa-e-se-classifica-para-a-sul-americana"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -33529,8 +33643,8 @@
     "id": 91000569,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Mangueirão",
@@ -33552,8 +33666,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 3
    },
    "penaltis": "",
    "prejogo": {
@@ -33667,21 +33781,57 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 41,
-    "empate": 25,
-    "fora": 34,
-    "placar": "1x1",
-    "gols_esperados": [
-     1.51,
-     1.37
-    ],
-    "base": [
-     39,
-     34
-    ]
-   },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 67,
+      "extra": null,
+      "texto": "67"
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Matheus Bidu"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 72,
+      "extra": null,
+      "texto": "72"
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Yuri Alberto"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Kaio César"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_b",
@@ -54515,15 +54665,15 @@
    "escalacoes": {},
    "previsao": {
     "casa": 27,
-    "empate": 26,
-    "fora": 47,
+    "empate": 27,
+    "fora": 46,
     "placar": "1x1",
     "gols_esperados": [
-     1.04,
-     1.46
+     1.03,
+     1.43
     ],
     "base": [
-     37,
+     38,
      37
     ]
    },
@@ -69235,57 +69385,57 @@
       3,
       900003,
       "Cruzeiro",
-      69,
-      37,
-      21,
+      72,
+      38,
+      22,
       6,
       10,
-      10,
+      11,
       "",
-      60,
-      50
+      63,
+      52
      ],
      [
       4,
       900005,
       "Fluminense",
       63,
-      37,
+      38,
       18,
       9,
-      10,
-      14,
+      11,
+      13,
       "",
-      57,
-      43
+      58,
+      45
      ],
      [
       5,
-      900004,
-      "Athletico-PR",
-      57,
-      37,
-      16,
-      9,
-      12,
-      6,
-      "",
-      56,
-      50
-     ],
-     [
-      6,
       900007,
       "Bahia",
-      57,
-      37,
-      15,
+      60,
+      38,
+      16,
       12,
       10,
-      5,
+      6,
       "",
-      52,
-      47
+      54,
+      48
+     ],
+     [
+      6,
+      900004,
+      "Athletico-PR",
+      58,
+      38,
+      16,
+      10,
+      12,
+      6,
+      "",
+      57,
+      51
      ],
      [
       7,
@@ -69303,6 +69453,20 @@
      ],
      [
       8,
+      900010,
+      "Red Bull Bragantino",
+      53,
+      38,
+      15,
+      8,
+      15,
+      5,
+      "",
+      48,
+      43
+     ],
+     [
+      9,
       900013,
       "Vasco",
       53,
@@ -69316,49 +69480,49 @@
       52
      ],
      [
-      9,
+      10,
       900006,
       "Atlético-MG",
       52,
-      37,
+      38,
       14,
       10,
-      13,
-      2,
-      "",
-      45,
-      43
-     ],
-     [
-      10,
-      900010,
-      "Red Bull Bragantino",
-      50,
-      37,
       14,
-      8,
-      15,
-      4,
+      1,
       "",
       46,
-      42
+      45
      ],
      [
       11,
       900009,
       "São Paulo",
-      48,
-      37,
+      49,
+      38,
       13,
-      9,
+      10,
       15,
       1,
       "",
-      43,
-      42
+      44,
+      43
      ],
      [
       12,
+      900018,
+      "Corinthians",
+      47,
+      38,
+      12,
+      11,
+      15,
+      3,
+      "",
+      47,
+      44
+     ],
+     [
+      13,
       900012,
       "Coritiba",
       47,
@@ -69372,7 +69536,7 @@
       55
      ],
      [
-      13,
+      14,
       900014,
       "Vitória",
       44,
@@ -69386,35 +69550,35 @@
       60
      ],
      [
-      14,
-      900018,
-      "Corinthians",
-      44,
-      37,
-      11,
-      11,
       15,
-      0,
-      "",
+      900017,
+      "Grêmio",
       44,
-      44
-     ],
-     [
-      15,
-      900015,
-      "Mirassol",
-      44,
-      37,
+      38,
       11,
       11,
-      15,
-      -7,
+      16,
+      -8,
       "",
       42,
-      49
+      50
      ],
      [
       16,
+      900015,
+      "Mirassol",
+      44,
+      38,
+      11,
+      11,
+      16,
+      -8,
+      "",
+      42,
+      50
+     ],
+     [
+      17,
       900011,
       "Botafogo",
       43,
@@ -69428,46 +69592,32 @@
       64
      ],
      [
-      17,
+      18,
       900016,
       "Internacional",
       41,
-      37,
+      38,
       10,
       11,
-      16,
-      -7,
+      17,
+      -8,
       "",
-      42,
-      49
-     ],
-     [
-      18,
-      900017,
-      "Grêmio",
-      41,
-      37,
-      10,
-      11,
-      16,
-      -9,
-      "",
-      41,
-      50
+      44,
+      52
      ],
      [
       19,
       900019,
       "Remo",
       32,
-      37,
+      38,
       7,
       11,
-      19,
-      -22,
+      20,
+      -25,
       "",
       42,
-      64
+      67
      ],
      [
       20,
@@ -69824,6 +69974,12 @@
     "gols": 7
    },
    {
+    "jogador": "Kaio Jorge",
+    "time": "Cruzeiro",
+    "time_id": 900003,
+    "gols": 7
+   },
+   {
     "jogador": "Pedro Rocha",
     "time": "Coritiba",
     "time_id": 900012,
@@ -69839,12 +69995,6 @@
     "jogador": "Calleri",
     "time": "São Paulo",
     "time_id": 900009,
-    "gols": 6
-   },
-   {
-    "jogador": "Kaio Jorge",
-    "time": "Cruzeiro",
-    "time_id": 900003,
     "gols": 6
    },
    {
@@ -69872,6 +70022,12 @@
     "gols": 5
    },
    {
+    "jogador": "Carbonero",
+    "time": "Internacional",
+    "time_id": 900016,
+    "gols": 5
+   },
+   {
     "jogador": "Carrascal",
     "time": "Flamengo",
     "time_id": 900001,
@@ -69884,10 +70040,34 @@
     "gols": 5
    },
    {
+    "jogador": "Hércules",
+    "time": "Fluminense",
+    "time_id": 900005,
+    "gols": 5
+   },
+   {
+    "jogador": "Kaio César",
+    "time": "Corinthians",
+    "time_id": 900018,
+    "gols": 5
+   },
+   {
     "jogador": "Luciano Juba",
     "time": "Bahia",
     "time_id": 900007,
     "gols": 5
+   },
+   {
+    "jogador": "Matheus Bidu",
+    "time": "Corinthians",
+    "time_id": 900018,
+    "gols": 5
+   },
+   {
+    "jogador": "Alerrandro",
+    "time": "Internacional",
+    "time_id": 900016,
+    "gols": 4
    },
    {
     "jogador": "Amuzu",
@@ -69905,12 +70085,6 @@
     "jogador": "Bruno Duarte",
     "time": "Vasco",
     "time_id": 900013,
-    "gols": 4
-   },
-   {
-    "jogador": "Carbonero",
-    "time": "Internacional",
-    "time_id": 900016,
     "gols": 4
    },
    {
@@ -69932,21 +70106,9 @@
     "gols": 4
    },
    {
-    "jogador": "Hércules",
-    "time": "Fluminense",
-    "time_id": 900005,
-    "gols": 4
-   },
-   {
     "jogador": "Jhon Arias",
     "time": "Palmeiras",
     "time_id": 900002,
-    "gols": 4
-   },
-   {
-    "jogador": "Kaio César",
-    "time": "Corinthians",
-    "time_id": 900018,
     "gols": 4
    },
    {
@@ -69962,12 +70124,6 @@
     "gols": 4
    },
    {
-    "jogador": "Matheus Bidu",
-    "time": "Corinthians",
-    "time_id": 900018,
-    "gols": 4
-   },
-   {
     "jogador": "Vitor Bueno",
     "time": "Remo",
     "time_id": 900019,
@@ -69980,6 +70136,12 @@
     "gols": 4
    },
    {
+    "jogador": "Yuri Alberto",
+    "time": "Corinthians",
+    "time_id": 900018,
+    "gols": 4
+   },
+   {
     "jogador": "Alan Patrick",
     "time": "Internacional",
     "time_id": 900016,
@@ -69989,12 +70151,6 @@
     "jogador": "Alejo Véliz",
     "time": "Bahia",
     "time_id": 900007,
-    "gols": 3
-   },
-   {
-    "jogador": "Alerrandro",
-    "time": "Internacional",
-    "time_id": 900016,
     "gols": 3
    },
    {
@@ -70035,6 +70191,12 @@
    },
    {
     "jogador": "Isidro Pitta",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
+    "gols": 3
+   },
+   {
+    "jogador": "Juninho Capixaba",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
     "gols": 3
@@ -70097,12 +70259,6 @@
     "jogador": "Yago Pikachu",
     "time": "Remo",
     "time_id": 900019,
-    "gols": 3
-   },
-   {
-    "jogador": "Yuri Alberto",
-    "time": "Corinthians",
-    "time_id": 900018,
     "gols": 3
    },
    {
@@ -70268,12 +70424,6 @@
     "gols": 2
    },
    {
-    "jogador": "Juninho Capixaba",
-    "time": "Red Bull Bragantino",
-    "time_id": 900010,
-    "gols": 2
-   },
-   {
     "jogador": "Kauan",
     "time": "Chapecoense",
     "time_id": 900020,
@@ -70289,6 +70439,12 @@
     "jogador": "Lescano",
     "time": "Vasco",
     "time_id": 900013,
+    "gols": 2
+   },
+   {
+    "jogador": "Lucas Barbosa",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 2
    },
    {
@@ -70443,6 +70599,12 @@
    },
    {
     "jogador": "Wanderson",
+    "time": "Cruzeiro",
+    "time_id": 900003,
+    "gols": 2
+   },
+   {
+    "jogador": "Wesley",
     "time": "Cruzeiro",
     "time_id": 900003,
     "gols": 2
@@ -70724,6 +70886,12 @@
     "gols": 1
    },
    {
+    "jogador": "Gabriel Rojas",
+    "time": "Cruzeiro",
+    "time_id": 900003,
+    "gols": 1
+   },
+   {
     "jogador": "Garcez",
     "time": "Chapecoense",
     "time_id": 900020,
@@ -70763,6 +70931,12 @@
     "jogador": "Gustavo Marques",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
+    "gols": 1
+   },
+   {
+    "jogador": "Gustavo Martins",
+    "time": "Grêmio",
+    "time_id": 900017,
     "gols": 1
    },
    {
@@ -70868,6 +71042,12 @@
     "gols": 1
    },
    {
+    "jogador": "Kerwin Vargas",
+    "time": "Athletico-PR",
+    "time_id": 900004,
+    "gols": 1
+   },
+   {
     "jogador": "Kevin Serna",
     "time": "Fluminense",
     "time_id": 900005,
@@ -70895,12 +71075,6 @@
     "jogador": "Lucas",
     "time": "São Paulo",
     "time_id": 900009,
-    "gols": 1
-   },
-   {
-    "jogador": "Lucas Barbosa",
-    "time": "Red Bull Bragantino",
-    "time_id": 900010,
     "gols": 1
    },
    {
@@ -71213,12 +71387,6 @@
     "jogador": "Vitão",
     "time": "Atlético-MG",
     "time_id": 900006,
-    "gols": 1
-   },
-   {
-    "jogador": "Wesley",
-    "time": "Cruzeiro",
-    "time_id": 900003,
     "gols": 1
    },
    {
