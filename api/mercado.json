@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T07:02:00-03:00",
+ "gerado": "2026-12-03T06:57:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,329 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-02-wesley-dias-portuguesa",
+   "data": "2026-12-02",
+   "jogador": "Wesley Dias",
+   "posicao": "Volante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Contrato até o fim da Série D 2027; em 2026 jogou por Água Santa e Cuiabá",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa",
+    "slug": "portuguesa",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/portuguesa-contrata-ex-agua-santa/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Água Santa",
+     "Cuiabá"
+    ],
+    "obs": "recorte: a matéria cita 4 jogos pelo Água Santa e 7 jogos (1 gol) pelo Cuiabá, sem dizer que é a temporada inteira",
+    "fonte": "https://www.futebolinterior.com.br/portuguesa-contrata-ex-agua-santa/",
+    "escudos": {
+     "Cuiabá": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/cuiaba.png"
+    }
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 31,
+    "idade_em": "2026-12-02",
+    "contrato": "até o fim da Série D 2027"
+   },
+   "comissao": false,
+   "dono": "portuguesa"
+  },
+  {
+   "id": "2026-12-02-lucas-vargas-itapirense",
+   "data": "2026-12-02",
+   "jogador": "Lucas Vargas",
+   "posicao": "Preparador físico",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Preparador físico para 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Itapirense",
+    "slug": "itapirense",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-02-jorge-castilho-agua-santa",
+   "data": "2026-12-02",
+   "jogador": "Jorge Castilho",
+   "posicao": "Treinador",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Permanece como técnico em 2027 (anúncio nas redes do clube); chegou em junho de 2026; prazo não divulgado",
+   "de": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.dgabc.com.br/Noticia/4371978/agua-santa-confirma-tecnico-para-a-temporada-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "aguasanta"
+  },
+  {
+   "id": "2026-12-02-foguinho-sao-bernardo",
+   "data": "2026-12-02",
+   "jogador": "Foguinho",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Contrato até novembro de 2027; primeira permanência anunciada para 2027",
+   "de": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/caua-de-almeida-assume-o-sao-bernardo/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 43,
+    "clubes": [
+     "São Bernardo"
+    ],
+    "obs": "recorte: 43 dos 55 jogos do São Bernardo em 2026, segundo a matéria",
+    "fonte": "https://www.futebolinterior.com.br/caua-de-almeida-assume-o-sao-bernardo/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 34,
+    "idade_em": "2026-12-02",
+    "no_clube": "desde 2025, 62 jogos",
+    "contrato": "até novembro de 2027"
+   },
+   "comissao": false,
+   "dono": "saobernardo"
+  },
+  {
+   "id": "2026-12-02-cauan-de-almeida-sao-bernardo",
+   "data": "2026-12-02",
+   "jogador": "Cauan de Almeida",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Novo técnico do São Bernardo FC para 2027; contrato não divulgado",
+   "de": {
+    "nome": "Avaí",
+    "slug": "",
+    "id": 900037,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.dgabc.com.br/Noticia/4372031/sao-bernardo-fc-anuncia-cauan-de-almeida-como-novo-tecnico-para-2027",
+    "https://www.futebolinterior.com.br/caua-de-almeida-assume-o-sao-bernardo/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "natural": "São Bernardo do Campo (SP)",
+    "idade": 37,
+    "idade_em": "2026-12-02",
+    "clubes_anteriores": [
+     "Avaí",
+     "Portuguesa",
+     "América-MG"
+    ],
+    "titulos": [
+     "Recopa Catarinense (Avaí)",
+     "Copa Sul-Sudeste (Avaí)"
+    ]
+   },
+   "comissao": true,
+   "dono": "saobernardo"
+  },
+  {
+   "id": "2026-12-02-bruno-jose-botafogo-sp",
+   "data": "2026-12-02",
+   "jogador": "Bruno José",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta ao Botafogo-SP sete anos depois (em 2019 fez 24 jogos e 3 gols); contrato não divulgado",
+   "de": {
+    "nome": "Atlético-GO",
+    "slug": "",
+    "id": 900028,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Botafogo-SP",
+    "slug": "botafogosp",
+    "id": 900032,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://cbnribeirao.com.br/botafogo-sp-anuncia-o-retorno-do-atacante-bruno-jose-apos-sete-anos/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 40,
+    "gols": 2,
+    "assistencias": 5,
+    "clubes": [
+     "Atlético-GO"
+    ],
+    "obs": "recorte: pelo Atlético Goianiense, segundo a matéria",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-anuncia-o-retorno-do-atacante-bruno-jose-apos-sete-anos/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 28,
+    "idade_em": "2026-12-02"
+   },
+   "comissao": false,
+   "dono": "botafogosp"
+  },
+  {
+   "id": "2026-12-02-anderson-marcio-itapirense",
+   "data": "2026-12-02",
+   "jogador": "Anderson Márcio",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Técnico para 2027; vinha do sub-20 do Brusque; primeiro trabalho no profissional",
+   "de": {
+    "nome": "Brusque",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Itapirense",
+    "slug": "itapirense",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "itapirense"
+  },
   {
    "id": "2026-12-01-patrick-allan-sao-jose",
    "data": "2026-12-01",
@@ -62,6 +385,101 @@
    },
    "comissao": false,
    "dono": "saojose"
+  },
+  {
+   "id": "2026-12-01-igor-morais-ferroviaria",
+   "data": "2026-12-01",
+   "jogador": "Igor Morais",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Primeiro reforço da Ferroviária para 2027; contrato até o fim da Série B 2027",
+   "de": {
+    "nome": "Botafogo-PB",
+    "slug": "",
+    "id": 0,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/botafogo-pb.png"
+   },
+   "para": {
+    "nome": "Ferroviária",
+    "slug": "ferroviaria",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ferroviaria-primeiro-reforco-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 28,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Botafogo-PB",
+     "Rio Branco-PR",
+     "Remo",
+     "Cianorte",
+     "Brasiliense",
+     "Ypiranga-RS",
+     "Volta Redonda"
+    ],
+    "contrato": "até o fim da Série B 2027"
+   },
+   "comissao": false,
+   "dono": "ferroviaria"
+  },
+  {
+   "id": "2026-12-01-cesar-michelon-guarani",
+   "data": "2026-12-01",
+   "jogador": "Cesar Michelon",
+   "posicao": "Auxiliar técnico",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Auxiliar da comissão permanente em 2027; o Guarani ainda não definiu o treinador",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://cbncampinas.com.br/2026/12/guarani-anuncia-novo-auxiliar-tecnico-do-clube-para-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "clubes_anteriores": [
+     "Portuguesa",
+     "Betim",
+     "Inter de Limeira"
+    ]
+   },
+   "comissao": true,
+   "dono": "guarani"
   },
   {
    "id": "2026-11-30-ze-vitor-ferroviaria",
@@ -890,8 +1308,8 @@
    "feminino": false,
    "obs": "Para a Série A3 2027; em 2026 jogou a A3 pelo Paulista de Jundiaí",
    "de": {
-    "nome": "",
-    "slug": "",
+    "nome": "Paulista",
+    "slug": "paulista-jundiai",
     "id": 0,
     "escudo": ""
    },
@@ -3175,7 +3593,11 @@
    "carreira_fonte": "",
    "ficha": {
     "idade": 36,
-    "idade_em": "2026-11-23"
+    "idade_em": "2026-11-23",
+    "clubes_anteriores": [
+     "Goiás",
+     "Sport"
+    ]
    },
    "comissao": false,
    "dono": "novorizontino"
