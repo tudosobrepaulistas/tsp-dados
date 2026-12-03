@@ -1395,6 +1395,18 @@
      2
     ],
     [
+     900004,
+     900016,
+     2,
+     0
+    ],
+    [
+     900013,
+     900015,
+     1,
+     1
+    ],
+    [
      900002,
      900006,
      1,
@@ -1407,6 +1419,12 @@
      1
     ],
     [
+     900010,
+     900012,
+     0,
+     0
+    ],
+    [
      900003,
      900011,
      0,
@@ -1415,6 +1433,12 @@
     [
      900007,
      900018,
+     1,
+     1
+    ],
+    [
+     900017,
+     900005,
      1,
      1
     ],
@@ -1821,6 +1845,12 @@
      1
     ],
     [
+     900011,
+     900017,
+     3,
+     2
+    ],
+    [
      900006,
      900020,
      1,
@@ -1879,6 +1909,18 @@
      900007,
      2,
      1
+    ],
+    [
+     900009,
+     900008,
+     1,
+     2
+    ],
+    [
+     900006,
+     900010,
+     1,
+     0
     ],
     [
      900011,
@@ -18564,6 +18606,131 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/athletico-paranaense-x-internacional/832087",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/athletico-pr-x-internacional/237801/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000864,
+    "timestamp": 1784991600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 20"
+   },
+   "teams": {
+    "home": {
+     "id": 900004,
+     "name": "Athletico-PR"
+    },
+    "away": {
+     "id": 900016,
+     "name": "Internacional"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.opovo.com.br/agencia/jogada10/2026/07/25/golaco-de-andres-gomez-evita-a-derrota-do-vasco-para-o-mirassol.html",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/brasileirao-com-golaco-vasco-busca-empate-com-mirassol-mas-segue-no-z4/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000865,
+    "timestamp": 1784991600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "São Januário",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 20"
+   },
+   "teams": {
+    "home": {
+     "id": 900013,
+     "name": "Vasco"
+    },
+    "away": {
+     "id": 900015,
+     "name": "Mirassol"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 29,
+      "extra": null,
+      "texto": "29"
+     },
+     "team": {
+      "id": 900015,
+      "name": "Mirassol"
+     },
+     "player": {
+      "name": "Igor Formiga"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Andrés Gómez"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://ohoje.com/2026/07/27/palmeiras-e-flamengo-tropecam-e-disputa-pelo-titulo-do-brasileirao-segue-aberta/",
     "https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-07/palmeiras-perde-e-flamengo-empata-no-fim-de-semana-do-brasileirao"
    ],
@@ -18738,6 +18905,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/red-bull-bragantino-x-coritiba-saf/832084",
+    "https://www.gazetaesportiva.com/todas-as-noticias/rb-bragantino-x-coritiba-empate-sem-gols-brasileirao/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000866,
+    "timestamp": 1785078000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 20"
+   },
+   "teams": {
+    "home": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    },
+    "away": {
+     "id": 900012,
+     "name": "Coritiba"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-07/palmeiras-perde-e-flamengo-empata-no-fim-de-semana-do-brasileirao",
     "https://www.gazetaesportiva.com/times/botafogo/botafogo-vence-cruzeiro-fora-de-casa-e-sobe-na-tabela-do-brasileirao/"
    ],
@@ -18869,6 +19082,85 @@
      },
      "player": {
       "name": "David Duarte"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/gremio-x-fluminense/832086",
+    "https://www.cnnbrasil.com.br/esportes/brasileirao/gremio-reage-no-fim-e-empata-com-o-fluminense-no-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000867,
+    "timestamp": 1785101400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena do Grêmio",
+     "city": "Porto Alegre"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 20"
+   },
+   "teams": {
+    "home": {
+     "id": 900017,
+     "name": "Grêmio"
+    },
+    "away": {
+     "id": 900005,
+     "name": "Fluminense"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 62,
+      "extra": null,
+      "texto": "62"
+     },
+     "team": {
+      "id": 900005,
+      "name": "Fluminense"
+     },
+     "player": {
+      "name": "Hulk"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 88,
+      "extra": null,
+      "texto": "88"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Diego Caito"
      },
      "type": "Goal",
      "detail": "Normal Goal"
@@ -24102,6 +24394,133 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/botafogo-x-gremio/832091",
+    "https://www.gazetaesportiva.com/times/botafogo/botafogo-x-gremio-pelo-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000868,
+    "timestamp": 1789597800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Nilton Santos",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900011,
+     "name": "Botafogo"
+    },
+    "away": {
+     "id": 900017,
+     "name": "Grêmio"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 28,
+      "extra": null,
+      "texto": "28"
+     },
+     "team": {
+      "id": 900011,
+      "name": "Botafogo"
+     },
+     "player": {
+      "name": "Danilo"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 35,
+      "extra": null,
+      "texto": "35"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Jovane Cabral"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 52,
+      "extra": null,
+      "texto": "52"
+     },
+     "team": {
+      "id": 900011,
+      "name": "Botafogo"
+     },
+     "player": {
+      "name": "Montoro"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 79,
+      "extra": null,
+      "texto": "79"
+     },
+     "team": {
+      "id": 900011,
+      "name": "Botafogo"
+     },
+     "player": {
+      "name": "Danilo"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 88,
+      "extra": null,
+      "texto": "88"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Gustavo Martins"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.cnnbrasil.com.br/esportes/brasileirao/atletico-mg-tropeca-e-empata-com-chapecoense-em-casa/",
     "https://www.lance.com.br/futebol-nacional/atletico-pressiona-mas-fica-apenas-no-empate-com-a-chapecoense-na-arena-mrv.html"
    ],
@@ -24556,6 +24975,164 @@
    "escalacoes": {},
    "previsao": null,
    "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/sao-paulo-x-santos-fc/832092",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/sao-paulo-x-santos-brasileirao-2026/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000869,
+    "timestamp": 1790982000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Morumbis",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900008,
+     "name": "Santos"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 33,
+      "extra": null,
+      "texto": "33"
+     },
+     "team": {
+      "id": 900009,
+      "name": "São Paulo"
+     },
+     "player": {
+      "name": "Luciano"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 35,
+      "extra": null,
+      "texto": "35"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Gabigol"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 52,
+      "extra": null,
+      "texto": "52"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Gabigol"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/atletico-mineiro-x-red-bull-bragantino/832095",
+    "https://www.gazetaesportiva.com/times/atletico-mg/atletico-mg-x-bragantino-brasileirao-03-10-2026/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000870,
+    "timestamp": 1791063000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena MRV",
+     "city": "Belo Horizonte"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900006,
+     "name": "Atlético-MG"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900006,
+      "name": "Atlético-MG"
+     },
+     "player": {
+      "name": "Bernard"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -61112,11 +61689,11 @@
     "fora": 48,
     "placar": "0x1",
     "gols_esperados": [
-     0.84,
-     1.31
+     0.85,
+     1.35
     ],
     "base": [
-     45,
+     47,
      45
     ]
    },
@@ -76490,6 +77067,12 @@
     "gols": 12
    },
    {
+    "jogador": "Gabigol",
+    "time": "Santos",
+    "time_id": 900008,
+    "gols": 10
+   },
+   {
     "jogador": "Jajá",
     "time": "Remo",
     "time_id": 900019,
@@ -76500,12 +77083,6 @@
     "time": "Athletico-PR",
     "time_id": 900004,
     "gols": 9
-   },
-   {
-    "jogador": "Gabigol",
-    "time": "Santos",
-    "time_id": 900008,
-    "gols": 8
    },
    {
     "jogador": "Luciano Juba",
@@ -76535,6 +77112,12 @@
     "jogador": "Calleri",
     "time": "São Paulo",
     "time_id": 900009,
+    "gols": 7
+   },
+   {
+    "jogador": "Danilo",
+    "time": "Botafogo",
+    "time_id": 900011,
     "gols": 7
    },
    {
@@ -76616,12 +77199,6 @@
     "gols": 5
    },
    {
-    "jogador": "Danilo",
-    "time": "Botafogo",
-    "time_id": 900011,
-    "gols": 5
-   },
-   {
     "jogador": "Hércules",
     "time": "Fluminense",
     "time_id": 900005,
@@ -76661,6 +77238,12 @@
     "jogador": "Barreal",
     "time": "Santos",
     "time_id": 900008,
+    "gols": 4
+   },
+   {
+    "jogador": "Bernard",
+    "time": "Atlético-MG",
+    "time_id": 900006,
     "gols": 4
    },
    {
@@ -76736,15 +77319,15 @@
     "gols": 3
    },
    {
-    "jogador": "Baralhas",
-    "time": "Vitória",
-    "time_id": 900014,
+    "jogador": "Andrés Gómez",
+    "time": "Vasco",
+    "time_id": 900013,
     "gols": 3
    },
    {
-    "jogador": "Bernard",
-    "time": "Atlético-MG",
-    "time_id": 900006,
+    "jogador": "Baralhas",
+    "time": "Vitória",
+    "time_id": 900014,
     "gols": 3
    },
    {
@@ -76784,6 +77367,18 @@
     "gols": 3
    },
    {
+    "jogador": "Hulk",
+    "time": "Fluminense",
+    "time_id": 900005,
+    "gols": 3
+   },
+   {
+    "jogador": "Igor Formiga",
+    "time": "Mirassol",
+    "time_id": 900015,
+    "gols": 3
+   },
+   {
     "jogador": "Juninho Capixaba",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
@@ -76799,6 +77394,12 @@
     "jogador": "Leonel Picco",
     "time": "Remo",
     "time_id": 900019,
+    "gols": 3
+   },
+   {
+    "jogador": "Luciano",
+    "time": "São Paulo",
+    "time_id": 900009,
     "gols": 3
    },
    {
@@ -76859,12 +77460,6 @@
     "jogador": "Andreas Pereira",
     "time": "Palmeiras",
     "time_id": 900002,
-    "gols": 2
-   },
-   {
-    "jogador": "Andrés Gómez",
-    "time": "Vasco",
-    "time_id": 900013,
     "gols": 2
    },
    {
@@ -76982,15 +77577,9 @@
     "gols": 2
    },
    {
-    "jogador": "Hulk",
-    "time": "Fluminense",
-    "time_id": 900005,
-    "gols": 2
-   },
-   {
-    "jogador": "Igor Formiga",
-    "time": "Mirassol",
-    "time_id": 900015,
+    "jogador": "Gustavo Martins",
+    "time": "Grêmio",
+    "time_id": 900017,
     "gols": 2
    },
    {
@@ -77051,12 +77640,6 @@
     "jogador": "Lucas Paquetá",
     "time": "Flamengo",
     "time_id": 900001,
-    "gols": 2
-   },
-   {
-    "jogador": "Luciano",
-    "time": "São Paulo",
-    "time_id": 900009,
     "gols": 2
    },
    {
@@ -77414,6 +77997,12 @@
     "gols": 1
    },
    {
+    "jogador": "Diego Caito",
+    "time": "Grêmio",
+    "time_id": 900017,
+    "gols": 1
+   },
+   {
     "jogador": "Diego Tarzia",
     "time": "Vitória",
     "time_id": 900014,
@@ -77600,12 +78189,6 @@
     "gols": 1
    },
    {
-    "jogador": "Gustavo Martins",
-    "time": "Grêmio",
-    "time_id": 900017,
-    "gols": 1
-   },
-   {
     "jogador": "Gustavo Mosquito",
     "time": "Mirassol",
     "time_id": 900015,
@@ -77681,6 +78264,12 @@
     "jogador": "Josué",
     "time": "Coritiba",
     "time_id": 900012,
+    "gols": 1
+   },
+   {
+    "jogador": "Jovane Cabral",
+    "time": "Grêmio",
+    "time_id": 900017,
     "gols": 1
    },
    {
@@ -77867,6 +78456,12 @@
     "jogador": "Moisés",
     "time": "Santos",
     "time_id": 900008,
+    "gols": 1
+   },
+   {
+    "jogador": "Montoro",
+    "time": "Botafogo",
+    "time_id": 900011,
     "gols": 1
    },
    {
