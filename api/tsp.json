@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T00:00:00-03:00",
+ "gerado": "2026-12-03T00:12:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -34,10 +34,10 @@
     {
      "id": 900001,
      "nome": "Flamengo",
-     "pts": 81,
-     "j": 37,
+     "pts": 82,
+     "j": 38,
      "v": 24,
-     "e": 9,
+     "e": 10,
      "d": 4,
      "gp": 76,
      "gc": 33
@@ -45,13 +45,13 @@
     {
      "id": 900002,
      "nome": "Palmeiras",
-     "pts": 74,
-     "j": 37,
+     "pts": 75,
+     "j": 38,
      "v": 21,
-     "e": 11,
+     "e": 12,
      "d": 5,
-     "gp": 64,
-     "gc": 29
+     "gp": 65,
+     "gc": 30
     },
     {
      "id": 900003,
@@ -100,13 +100,24 @@
     {
      "id": 900008,
      "nome": "Santos",
-     "pts": 53,
-     "j": 37,
-     "v": 14,
+     "pts": 56,
+     "j": 38,
+     "v": 15,
      "e": 11,
      "d": 12,
-     "gp": 54,
+     "gp": 58,
      "gc": 53
+    },
+    {
+     "id": 900013,
+     "nome": "Vasco",
+     "pts": 53,
+     "j": 38,
+     "v": 15,
+     "e": 8,
+     "d": 15,
+     "gp": 52,
+     "gc": 52
     },
     {
      "id": 900006,
@@ -131,17 +142,6 @@
      "gc": 42
     },
     {
-     "id": 900013,
-     "nome": "Vasco",
-     "pts": 50,
-     "j": 37,
-     "v": 14,
-     "e": 8,
-     "d": 15,
-     "gp": 49,
-     "gc": 52
-    },
-    {
      "id": 900009,
      "nome": "São Paulo",
      "pts": 48,
@@ -155,24 +155,24 @@
     {
      "id": 900012,
      "nome": "Coritiba",
-     "pts": 46,
-     "j": 37,
+     "pts": 47,
+     "j": 38,
      "v": 12,
-     "e": 10,
+     "e": 11,
      "d": 15,
-     "gp": 43,
-     "gc": 54
+     "gp": 44,
+     "gc": 55
     },
     {
      "id": 900014,
      "nome": "Vitória",
      "pts": 44,
-     "j": 37,
+     "j": 38,
      "v": 12,
      "e": 8,
-     "d": 17,
+     "d": 18,
      "gp": 44,
-     "gc": 57
+     "gc": 60
     },
     {
      "id": 900018,
@@ -200,12 +200,12 @@
      "id": 900011,
      "nome": "Botafogo",
      "pts": 43,
-     "j": 37,
+     "j": 38,
      "v": 11,
      "e": 10,
-     "d": 16,
+     "d": 17,
      "gp": 48,
-     "gc": 60
+     "gc": 64
     },
     {
      "id": 900016,
@@ -243,48 +243,16 @@
     {
      "id": 900020,
      "nome": "Chapecoense",
-     "pts": 24,
-     "j": 37,
+     "pts": 25,
+     "j": 38,
      "v": 5,
-     "e": 9,
+     "e": 10,
      "d": 23,
      "gp": 37,
      "gc": 74
     }
    ],
    "jogos": [
-    {
-     "id": 91000560,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900001,
-     "fora": 900020,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000561,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900013,
-     "fora": 900014,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000562,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900008,
-     "fora": 900011,
-     "a_confirmar": false
-    },
-    {
-     "id": 91000563,
-     "rodada": "38",
-     "data": "2026-12-02T21:30",
-     "casa": 900002,
-     "fora": 900012,
-     "a_confirmar": false
-    },
     {
      "id": 91000564,
      "rodada": "38",
@@ -2074,6 +2042,30 @@
      900013,
      0,
      2
+    ],
+    [
+     900001,
+     900020,
+     0,
+     0
+    ],
+    [
+     900013,
+     900014,
+     3,
+     0
+    ],
+    [
+     900008,
+     900011,
+     4,
+     0
+    ],
+    [
+     900002,
+     900012,
+     1,
+     1
     ]
    ]
   }
@@ -31742,7 +31734,9 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.terra.com.br/esportes/flamengo/flamengo-empata-com-a-chapecoense-no-maracana-em-noite-de-festa-pelo-titulo-brasileiro,fa2d730884195ee45e2d9674158f305clv3b9zjd.html",
+    "https://www.terra.com.br/esportes/flamengo/brasileirao-flamengo-empata-com-a-chapecoense-em-jogo-da-taca,febbaf3cd5d83361e7f61c4bb1bbf5213qdemzn4.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -31750,8 +31744,8 @@
     "id": 91000560,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Maracanã",
@@ -31773,8 +31767,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -31856,21 +31850,75 @@
      ]
     }
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 89,
-    "empate": 8,
-    "fora": 3,
-    "placar": "3x0",
-    "gols_esperados": [
-     3.42,
-     0.54
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Leonardo Jardim",
+     "time": "Rossi; Varela, Léo Ortiz, Danilo, Alex Sandro; Jorginho, Evertton Araújo, Arrascaeta; Samuel Lino, Pedro, Bruno Henrique",
+     "entraram": [
+      {
+       "jogador": "Dyogo Alves",
+       "saiu": "Rossi",
+       "minuto": ""
+      },
+      {
+       "jogador": "De La Cruz",
+       "saiu": "Jorginho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Erick Pulgar",
+       "saiu": "Evertton Araújo",
+       "minuto": ""
+      },
+      {
+       "jogador": "Joaquín Freitas",
+       "saiu": "Arrascaeta",
+       "minuto": ""
+      },
+      {
+       "jogador": "Carrascal",
+       "saiu": "Bruno Henrique",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Vinícius Bergantin",
+     "time": "Matheus Aurélio; Heitor, Victor Caetano, Eduardo Doma, Kauan, Fernando; David, Yago Felipe, Bruno Tubarão, Max; Túlio Eduardo",
+     "entraram": [
+      {
+       "jogador": "Miguel Carvalho",
+       "saiu": "David",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rosivan",
+       "saiu": "Yago Felipe",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rubens",
+       "saiu": "Bruno Tubarão",
+       "minuto": ""
+      },
+      {
+       "jogador": "Mancha",
+       "saiu": "Max",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rodrigo",
+       "saiu": "Túlio Eduardo",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.terra.com.br/esportes/flamengo/brasileirao-flamengo-empata-com-a-chapecoense-em-jogo-da-taca,febbaf3cd5d83361e7f61c4bb1bbf5213qdemzn4.html"
     ],
-    "base": [
-     32,
-     31
-    ]
+    "atualizado": "2026-12-03T00:12:00-03:00"
    },
+   "previsao": null,
    "events": []
   },
   {
@@ -31878,7 +31926,10 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/vasco/vasco-faz-tres-no-vitoria-e-disputara-a-copa-sul-americana-em-2027/",
+    "https://www.lance.com.br/vasco/veja-gol-em-vasco-x-vitoria-alan-lescano-balanca-as-redes.html",
+    "https://placar.com.br/brasileirao/vasco-domina-o-vitoria-em-sao-januario-e-fecha-o-brasileirao-com-triunfo/"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -31886,8 +31937,8 @@
     "id": 91000561,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "São Januário",
@@ -31909,8 +31960,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -32006,29 +32057,134 @@
      ]
     }
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 59,
-    "empate": 21,
-    "fora": 20,
-    "placar": "2x1",
-    "gols_esperados": [
-     2.04,
-     1.08
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Pedro Emanuel",
+     "time": "Léo Jardim; Puma Rodríguez, Gabriel Pereira, Robert Renan, Cuiabano; Santiago Sosa, Alan Lescano, Thiago Mendes; Marino Hinestroza, Brenner, Bruno Duarte",
+     "entraram": [
+      {
+       "jogador": "Paulo Henrique",
+       "saiu": "Puma Rodríguez",
+       "minuto": ""
+      },
+      {
+       "jogador": "Saldivia",
+       "saiu": "Santiago Sosa",
+       "minuto": ""
+      },
+      {
+       "jogador": "Mateus Carvalho",
+       "saiu": "Thiago Mendes",
+       "minuto": ""
+      },
+      {
+       "jogador": "Loide Augusto",
+       "saiu": "Marino Hinestroza",
+       "minuto": ""
+      },
+      {
+       "jogador": "Andrey",
+       "saiu": "Brenner",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Rafael Lacerda",
+     "time": "Lucas Arcanjo; Mateusinho, Cacá, Brítez, Jamerson; Baralhas, Emmanuel Martínez, Matheuzinho; Erick, Renê, Tarzia",
+     "entraram": [
+      {
+       "jogador": "Gean",
+       "saiu": "Mateusinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Luan Cândido",
+       "saiu": "Brítez",
+       "minuto": ""
+      },
+      {
+       "jogador": "Renato Kayzer",
+       "saiu": "Matheuzinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Ismael",
+       "saiu": "Erick",
+       "minuto": ""
+      },
+      {
+       "jogador": "Caique",
+       "saiu": "Tarzia",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/vasco/vasco-faz-tres-no-vitoria-e-disputara-a-copa-sul-americana-em-2027/"
     ],
-    "base": [
-     31,
-     32
-    ]
+    "atualizado": "2026-12-03T00:12:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 9,
+      "extra": null,
+      "texto": "9"
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Alan Lescano"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 43,
+      "extra": null,
+      "texto": "43"
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Thiago Mendes"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900013,
+      "name": "Vasco"
+     },
+     "player": {
+      "name": "Santiago Sosa"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/",
+    "https://www.metropoles.com/esportes/botafogo-perde-para-o-santos-e-esta-rebaixado-para-a-serie-b-do-brasileirao"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -32036,8 +32192,8 @@
     "id": 91000562,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Vila Belmiro",
@@ -32059,8 +32215,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -32173,29 +32329,145 @@
      "atualizado": "2026-12-02T18:25:00-03:00"
     }
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 59,
-    "empate": 21,
-    "fora": 20,
-    "placar": "2x1",
-    "gols_esperados": [
-     2.04,
-     1.11
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Cuca",
+     "time": "Diógenes; Rodinei, Willian Arão, João Ananias, Luan Peres; Gustavo Henrique, Arthur; Gabriel Bontempo, Neymar, Everton Cebolinha; Gabigol",
+     "entraram": [
+      {
+       "jogador": "Davizinho",
+       "saiu": "Rodinei",
+       "minuto": ""
+      },
+      {
+       "jogador": "Oliva",
+       "saiu": "Arthur",
+       "minuto": ""
+      },
+      {
+       "jogador": "Barreal",
+       "saiu": "Gabriel Bontempo",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rollheiser",
+       "saiu": "Neymar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Coutinho",
+       "saiu": "Everton Cebolinha",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Tite",
+     "time": "Gabriel Batista; Vitinho, Kaio Pantaleão, Ferraresi, Alex Telles; Huguinho, Medina, Danilo; Montoro, Júnior Santos, Tiquinho Soares",
+     "entraram": [
+      {
+       "jogador": "Arthur Chaves",
+       "saiu": "Huguinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Ziyech",
+       "saiu": "Montoro",
+       "minuto": ""
+      },
+      {
+       "jogador": "Matheus Martins",
+       "saiu": "Júnior Santos",
+       "minuto": ""
+      },
+      {
+       "jogador": "Arthur Cabral",
+       "saiu": "Tiquinho Soares",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/"
     ],
-    "base": [
-     38,
-     45
-    ]
+    "atualizado": "2026-12-03T00:12:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 4,
+      "extra": null,
+      "texto": "4"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Everton Cebolinha"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 17,
+      "extra": null,
+      "texto": "17"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Everton Cebolinha"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Everton Cebolinha"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Rollheiser"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-coritiba-38-rodada-brasileirao-02-11-2026/",
+    "https://www.terra.com.br/esportes/futebol/palmeiras-se-despede-do-brasileirao-com-empate-em-casa-com-o-coritiba,3bdbec61dad7e3043cff35dee4d300291h81qh1z.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -32203,8 +32475,8 @@
     "id": 91000563,
     "timestamp": 1796257800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Nubank Parque",
@@ -32226,8 +32498,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {
@@ -32347,22 +32619,104 @@
      "atualizado": "2026-12-02T00:58:00-03:00"
     }
    },
-   "escalacoes": {},
-   "previsao": {
-    "casa": 72,
-    "empate": 17,
-    "fora": 10,
-    "placar": "2x0",
-    "gols_esperados": [
-     2.24,
-     0.7
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Abel Ferreira",
+     "time": "Marcelo Lomba; Bruno Fuchs, Emiliano Martínez, Benedetti; Khellven, Andreas Pereira, Larson, Felipe Anderson; Erick Belé, Mauricio, Vitor Roque",
+     "entraram": [
+      {
+       "jogador": "Fabiano",
+       "saiu": "Larson",
+       "minuto": ""
+      },
+      {
+       "jogador": "Victor Gabriel",
+       "saiu": "Felipe Anderson",
+       "minuto": ""
+      },
+      {
+       "jogador": "Heittor",
+       "saiu": "Erick Belé",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rafael Coutinho",
+       "saiu": "Mauricio",
+       "minuto": ""
+      },
+      {
+       "jogador": "Miguel Bilong",
+       "saiu": "Vitor Roque",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Guila Bossle",
+     "time": "Pedro Morisco; Tinga, Jacy, Tiago Cóser, Felipe Jonatan; Thiago Santos, Nicolás Fonseca, Vini Paulista, Josué; Pedro Rocha, Breno Lopes",
+     "entraram": [
+      {
+       "jogador": "Rodrigo Gelado",
+       "saiu": "Felipe Jonatan",
+       "minuto": ""
+      },
+      {
+       "jogador": "Maicon",
+       "saiu": "Nicolás Fonseca",
+       "minuto": ""
+      },
+      {
+       "jogador": "Lavega",
+       "saiu": "Vini Paulista",
+       "minuto": ""
+      },
+      {
+       "jogador": "Paulo Roberto",
+       "saiu": "Pedro Rocha",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-coritiba-38-rodada-brasileirao-02-11-2026/"
     ],
-    "base": [
-     36,
-     35
-    ]
+    "atualizado": "2026-12-03T00:12:00-03:00"
    },
-   "events": []
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 82,
+      "extra": null,
+      "texto": "82"
+     },
+     "team": {
+      "id": 900012,
+      "name": "Coritiba"
+     },
+     "player": {
+      "name": "Breno Lopes"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Andreas Pereira"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -32469,13 +32823,13 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 44,
+    "casa": 45,
     "empate": 25,
     "fora": 30,
     "placar": "1x1",
     "gols_esperados": [
-     1.52,
-     1.21
+     1.53,
+     1.2
     ],
     "base": [
      30,
@@ -32634,8 +32988,8 @@
     "fora": 24,
     "placar": "1x1",
     "gols_esperados": [
-     1.78,
-     1.13
+     1.79,
+     1.12
     ],
     "base": [
      46,
@@ -32816,7 +33170,7 @@
     "fora": 30,
     "placar": "1x1",
     "gols_esperados": [
-     1.32,
+     1.33,
      1.08
     ],
     "base": [
@@ -32980,10 +33334,10 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 51,
+    "casa": 52,
     "empate": 25,
-    "fora": 24,
-    "placar": "1x1",
+    "fora": 23,
+    "placar": "1x0",
     "gols_esperados": [
      1.61,
      1.0
@@ -33149,11 +33503,11 @@
    "previsao": {
     "casa": 52,
     "empate": 26,
-    "fora": 23,
+    "fora": 22,
     "placar": "1x0",
     "gols_esperados": [
-     1.53,
-     0.92
+     1.54,
+     0.91
     ],
     "base": [
      35,
@@ -33314,13 +33668,13 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 40,
+    "casa": 41,
     "empate": 25,
-    "fora": 35,
+    "fora": 34,
     "placar": "1x1",
     "gols_esperados": [
      1.51,
-     1.38
+     1.37
     ],
     "base": [
      39,
@@ -54160,17 +54514,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 26,
+    "casa": 27,
     "empate": 26,
-    "fora": 48,
+    "fora": 47,
     "placar": "1x1",
     "gols_esperados": [
-     1.03,
-     1.49
+     1.04,
+     1.46
     ],
     "base": [
      37,
-     36
+     37
     ]
    },
    "events": []
@@ -68853,10 +69207,10 @@
       1,
       900001,
       "Flamengo",
-      81,
-      37,
+      82,
+      38,
       24,
-      9,
+      10,
       4,
       43,
       "",
@@ -68867,15 +69221,15 @@
       2,
       900002,
       "Palmeiras",
-      74,
-      37,
+      75,
+      38,
       21,
-      11,
+      12,
       5,
       35,
       "",
-      64,
-      29
+      65,
+      30
      ],
      [
       3,
@@ -68937,18 +69291,32 @@
       7,
       900008,
       "Santos",
-      53,
-      37,
-      14,
+      56,
+      38,
+      15,
       11,
       12,
-      1,
+      5,
       "",
-      54,
+      58,
       53
      ],
      [
       8,
+      900013,
+      "Vasco",
+      53,
+      38,
+      15,
+      8,
+      15,
+      0,
+      "",
+      52,
+      52
+     ],
+     [
+      9,
       900006,
       "Atlético-MG",
       52,
@@ -68962,7 +69330,7 @@
       43
      ],
      [
-      9,
+      10,
       900010,
       "Red Bull Bragantino",
       50,
@@ -68974,20 +69342,6 @@
       "",
       46,
       42
-     ],
-     [
-      10,
-      900013,
-      "Vasco",
-      50,
-      37,
-      14,
-      8,
-      15,
-      -3,
-      "",
-      49,
-      52
      ],
      [
       11,
@@ -69007,29 +69361,29 @@
       12,
       900012,
       "Coritiba",
-      46,
-      37,
+      47,
+      38,
       12,
-      10,
+      11,
       15,
       -11,
       "",
-      43,
-      54
+      44,
+      55
      ],
      [
       13,
       900014,
       "Vitória",
       44,
-      37,
+      38,
       12,
       8,
-      17,
-      -13,
+      18,
+      -16,
       "",
       44,
-      57
+      60
      ],
      [
       14,
@@ -69064,14 +69418,14 @@
       900011,
       "Botafogo",
       43,
-      37,
+      38,
       11,
       10,
-      16,
-      -12,
+      17,
+      -16,
       "",
       48,
-      60
+      64
      ],
      [
       17,
@@ -69119,10 +69473,10 @@
       20,
       900020,
       "Chapecoense",
-      24,
-      37,
+      25,
+      38,
       5,
-      9,
+      10,
       23,
       -37,
       "",
@@ -69458,6 +69812,12 @@
     "gols": 8
    },
    {
+    "jogador": "Breno Lopes",
+    "time": "Coritiba",
+    "time_id": 900012,
+    "gols": 7
+   },
+   {
     "jogador": "John Kennedy",
     "time": "Fluminense",
     "time_id": 900005,
@@ -69474,12 +69834,6 @@
     "time": "Vitória",
     "time_id": 900014,
     "gols": 7
-   },
-   {
-    "jogador": "Breno Lopes",
-    "time": "Coritiba",
-    "time_id": 900012,
-    "gols": 6
    },
    {
     "jogador": "Calleri",
@@ -69662,6 +70016,12 @@
     "gols": 3
    },
    {
+    "jogador": "Everton Cebolinha",
+    "time": "Santos",
+    "time_id": 900008,
+    "gols": 3
+   },
+   {
     "jogador": "Felipe Anderson",
     "time": "Palmeiras",
     "time_id": 900002,
@@ -69747,6 +70107,12 @@
    },
    {
     "jogador": "Allan",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 2
+   },
+   {
+    "jogador": "Andreas Pereira",
     "time": "Palmeiras",
     "time_id": 900002,
     "gols": 2
@@ -70052,6 +70418,12 @@
     "gols": 2
    },
    {
+    "jogador": "Thiago Mendes",
+    "time": "Vasco",
+    "time_id": 900013,
+    "gols": 2
+   },
+   {
     "jogador": "Tiago Cóser",
     "time": "Coritiba",
     "time_id": 900012,
@@ -70100,15 +70472,15 @@
     "gols": 1
    },
    {
-    "jogador": "Alex Telles",
-    "time": "Botafogo",
-    "time_id": 900011,
+    "jogador": "Alan Lescano",
+    "time": "Vasco",
+    "time_id": 900013,
     "gols": 1
    },
    {
-    "jogador": "Andreas Pereira",
-    "time": "Palmeiras",
-    "time_id": 900002,
+    "jogador": "Alex Telles",
+    "time": "Botafogo",
+    "time_id": 900011,
     "gols": 1
    },
    {
@@ -70736,6 +71108,12 @@
     "gols": 1
    },
    {
+    "jogador": "Rollheiser",
+    "time": "Santos",
+    "time_id": 900008,
+    "gols": 1
+   },
+   {
     "jogador": "Román Gómez",
     "time": "Bahia",
     "time_id": 900007,
@@ -70766,6 +71144,12 @@
     "gols": 1
    },
    {
+    "jogador": "Santiago Sosa",
+    "time": "Vasco",
+    "time_id": 900013,
+    "gols": 1
+   },
+   {
     "jogador": "Serna",
     "time": "Fluminense",
     "time_id": 900005,
@@ -70793,12 +71177,6 @@
     "jogador": "Thiago Borbas",
     "time": "Atlético-MG",
     "time_id": 900006,
-    "gols": 1
-   },
-   {
-    "jogador": "Thiago Mendes",
-    "time": "Vasco",
-    "time_id": 900013,
     "gols": 1
    },
    {

@@ -21315,22 +21315,24 @@
    "data": "2026-12-02T21:30:00-03:00",
    "casa": "flamengo",
    "fora": "chapecoense",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "38",
    "fase": "",
    "grupo": "",
    "estadio": "Maracanã",
    "cidade": "Rio de Janeiro",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 0,
+   "gols_fora": 0,
    "penaltis": "",
-   "minuto": 0,
+   "minuto": 90,
    "gols": [],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.terra.com.br/esportes/flamengo/flamengo-empata-com-a-chapecoense-no-maracana-em-noite-de-festa-pelo-titulo-brasileiro,fa2d730884195ee45e2d9674158f305clv3b9zjd.html",
+    "https://www.terra.com.br/esportes/flamengo/brasileirao-flamengo-empata-com-a-chapecoense-em-jogo-da-taca,febbaf3cd5d83361e7f61c4bb1bbf5213qdemzn4.html"
    ],
-   "atualizado": "2026-11-26T01:54:00-03:00",
+   "atualizado": "2026-12-03T00:11:00-03:00",
    "prejogo": {
     "confronto": {
      "times": [
@@ -21409,6 +21411,74 @@
       "https://tribunadejundiai.com.br/mais/esportes/brasileirao-veja-os-arbitros-da-ultima-rodada/"
      ]
     }
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Leonardo Jardim",
+     "time": "Rossi; Varela, Léo Ortiz, Danilo, Alex Sandro; Jorginho, Evertton Araújo, Arrascaeta; Samuel Lino, Pedro, Bruno Henrique",
+     "entraram": [
+      {
+       "jogador": "Dyogo Alves",
+       "saiu": "Rossi",
+       "minuto": ""
+      },
+      {
+       "jogador": "De La Cruz",
+       "saiu": "Jorginho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Erick Pulgar",
+       "saiu": "Evertton Araújo",
+       "minuto": ""
+      },
+      {
+       "jogador": "Joaquín Freitas",
+       "saiu": "Arrascaeta",
+       "minuto": ""
+      },
+      {
+       "jogador": "Carrascal",
+       "saiu": "Bruno Henrique",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Vinícius Bergantin",
+     "time": "Matheus Aurélio; Heitor, Victor Caetano, Eduardo Doma, Kauan, Fernando; David, Yago Felipe, Bruno Tubarão, Max; Túlio Eduardo",
+     "entraram": [
+      {
+       "jogador": "Miguel Carvalho",
+       "saiu": "David",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rosivan",
+       "saiu": "Yago Felipe",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rubens",
+       "saiu": "Bruno Tubarão",
+       "minuto": ""
+      },
+      {
+       "jogador": "Mancha",
+       "saiu": "Max",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rodrigo",
+       "saiu": "Túlio Eduardo",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.terra.com.br/esportes/flamengo/brasileirao-flamengo-empata-com-a-chapecoense-em-jogo-da-taca,febbaf3cd5d83361e7f61c4bb1bbf5213qdemzn4.html"
+    ],
+    "atualizado": "2026-12-03T00:12:00-03:00"
    }
   },
   {
@@ -21416,22 +21486,44 @@
    "data": "2026-12-02T21:30:00-03:00",
    "casa": "vasco",
    "fora": "vitoria",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "38",
    "fase": "",
    "grupo": "",
    "estadio": "São Januário",
    "cidade": "Rio de Janeiro",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 3,
+   "gols_fora": 0,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Alan Lescano",
+     "minuto": "9",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Thiago Mendes",
+     "minuto": "43",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Santiago Sosa",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/vasco/vasco-faz-tres-no-vitoria-e-disputara-a-copa-sul-americana-em-2027/",
+    "https://www.lance.com.br/vasco/veja-gol-em-vasco-x-vitoria-alan-lescano-balanca-as-redes.html",
+    "https://placar.com.br/brasileirao/vasco-domina-o-vitoria-em-sao-januario-e-fecha-o-brasileirao-com-triunfo/"
    ],
-   "atualizado": "2026-11-26T01:54:00-03:00",
+   "atualizado": "2026-12-03T00:11:00-03:00",
    "prejogo": {
     "confronto": {
      "times": [
@@ -21524,6 +21616,74 @@
       "https://tribunadejundiai.com.br/mais/esportes/brasileirao-veja-os-arbitros-da-ultima-rodada/"
      ]
     }
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Pedro Emanuel",
+     "time": "Léo Jardim; Puma Rodríguez, Gabriel Pereira, Robert Renan, Cuiabano; Santiago Sosa, Alan Lescano, Thiago Mendes; Marino Hinestroza, Brenner, Bruno Duarte",
+     "entraram": [
+      {
+       "jogador": "Paulo Henrique",
+       "saiu": "Puma Rodríguez",
+       "minuto": ""
+      },
+      {
+       "jogador": "Saldivia",
+       "saiu": "Santiago Sosa",
+       "minuto": ""
+      },
+      {
+       "jogador": "Mateus Carvalho",
+       "saiu": "Thiago Mendes",
+       "minuto": ""
+      },
+      {
+       "jogador": "Loide Augusto",
+       "saiu": "Marino Hinestroza",
+       "minuto": ""
+      },
+      {
+       "jogador": "Andrey",
+       "saiu": "Brenner",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Rafael Lacerda",
+     "time": "Lucas Arcanjo; Mateusinho, Cacá, Brítez, Jamerson; Baralhas, Emmanuel Martínez, Matheuzinho; Erick, Renê, Tarzia",
+     "entraram": [
+      {
+       "jogador": "Gean",
+       "saiu": "Mateusinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Luan Cândido",
+       "saiu": "Brítez",
+       "minuto": ""
+      },
+      {
+       "jogador": "Renato Kayzer",
+       "saiu": "Matheuzinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Ismael",
+       "saiu": "Erick",
+       "minuto": ""
+      },
+      {
+       "jogador": "Caique",
+       "saiu": "Tarzia",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/vasco/vasco-faz-tres-no-vitoria-e-disputara-a-copa-sul-americana-em-2027/"
+    ],
+    "atualizado": "2026-12-03T00:12:00-03:00"
    }
   },
   {
@@ -21531,22 +21691,49 @@
    "data": "2026-12-02T21:30:00-03:00",
    "casa": "santos",
    "fora": "botafogo",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "38",
    "fase": "",
    "grupo": "",
    "estadio": "Vila Belmiro",
    "cidade": "Santos",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 4,
+   "gols_fora": 0,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Everton Cebolinha",
+     "minuto": "4",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Everton Cebolinha",
+     "minuto": "17",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Everton Cebolinha",
+     "minuto": "",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Rollheiser",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/",
+    "https://www.metropoles.com/esportes/botafogo-perde-para-o-santos-e-esta-rebaixado-para-a-serie-b-do-brasileirao"
    ],
-   "atualizado": "2026-11-26T01:54:00-03:00",
+   "atualizado": "2026-12-03T00:10:00-03:00",
    "prejogo": {
     "confronto": {
      "times": [
@@ -21656,6 +21843,69 @@
      ],
      "atualizado": "2026-12-02T18:25:00-03:00"
     }
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Cuca",
+     "time": "Diógenes; Rodinei, Willian Arão, João Ananias, Luan Peres; Gustavo Henrique, Arthur; Gabriel Bontempo, Neymar, Everton Cebolinha; Gabigol",
+     "entraram": [
+      {
+       "jogador": "Davizinho",
+       "saiu": "Rodinei",
+       "minuto": ""
+      },
+      {
+       "jogador": "Oliva",
+       "saiu": "Arthur",
+       "minuto": ""
+      },
+      {
+       "jogador": "Barreal",
+       "saiu": "Gabriel Bontempo",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rollheiser",
+       "saiu": "Neymar",
+       "minuto": ""
+      },
+      {
+       "jogador": "Coutinho",
+       "saiu": "Everton Cebolinha",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Tite",
+     "time": "Gabriel Batista; Vitinho, Kaio Pantaleão, Ferraresi, Alex Telles; Huguinho, Medina, Danilo; Montoro, Júnior Santos, Tiquinho Soares",
+     "entraram": [
+      {
+       "jogador": "Arthur Chaves",
+       "saiu": "Huguinho",
+       "minuto": ""
+      },
+      {
+       "jogador": "Ziyech",
+       "saiu": "Montoro",
+       "minuto": ""
+      },
+      {
+       "jogador": "Matheus Martins",
+       "saiu": "Júnior Santos",
+       "minuto": ""
+      },
+      {
+       "jogador": "Arthur Cabral",
+       "saiu": "Tiquinho Soares",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/"
+    ],
+    "atualizado": "2026-12-03T00:12:00-03:00"
    }
   },
   {
@@ -21663,22 +21913,37 @@
    "data": "2026-12-02T21:30:00-03:00",
    "casa": "palmeiras",
    "fora": "coritiba",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "38",
    "fase": "",
    "grupo": "",
    "estadio": "Nubank Parque",
    "cidade": "São Paulo",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 1,
+   "gols_fora": 1,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "fora",
+     "jogador": "Breno Lopes",
+     "minuto": "82",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Andreas Pereira",
+     "minuto": "",
+     "tipo": "penalti"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/"
+    "https://diariodopara.com.br/bola/cbf-tabela-rodadas-finais-brasileirao-datas-horarios-locais/",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-coritiba-38-rodada-brasileirao-02-11-2026/",
+    "https://www.terra.com.br/esportes/futebol/palmeiras-se-despede-do-brasileirao-com-empate-em-casa-com-o-coritiba,3bdbec61dad7e3043cff35dee4d300291h81qh1z.html"
    ],
-   "atualizado": "2026-11-26T01:54:00-03:00",
+   "atualizado": "2026-12-03T00:10:00-03:00",
    "prejogo": {
     "confronto": {
      "times": [
@@ -21795,6 +22060,69 @@
      ],
      "atualizado": "2026-12-02T00:58:00-03:00"
     }
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Abel Ferreira",
+     "time": "Marcelo Lomba; Bruno Fuchs, Emiliano Martínez, Benedetti; Khellven, Andreas Pereira, Larson, Felipe Anderson; Erick Belé, Mauricio, Vitor Roque",
+     "entraram": [
+      {
+       "jogador": "Fabiano",
+       "saiu": "Larson",
+       "minuto": ""
+      },
+      {
+       "jogador": "Victor Gabriel",
+       "saiu": "Felipe Anderson",
+       "minuto": ""
+      },
+      {
+       "jogador": "Heittor",
+       "saiu": "Erick Belé",
+       "minuto": ""
+      },
+      {
+       "jogador": "Rafael Coutinho",
+       "saiu": "Mauricio",
+       "minuto": ""
+      },
+      {
+       "jogador": "Miguel Bilong",
+       "saiu": "Vitor Roque",
+       "minuto": ""
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Guila Bossle",
+     "time": "Pedro Morisco; Tinga, Jacy, Tiago Cóser, Felipe Jonatan; Thiago Santos, Nicolás Fonseca, Vini Paulista, Josué; Pedro Rocha, Breno Lopes",
+     "entraram": [
+      {
+       "jogador": "Rodrigo Gelado",
+       "saiu": "Felipe Jonatan",
+       "minuto": ""
+      },
+      {
+       "jogador": "Maicon",
+       "saiu": "Nicolás Fonseca",
+       "minuto": ""
+      },
+      {
+       "jogador": "Lavega",
+       "saiu": "Vini Paulista",
+       "minuto": ""
+      },
+      {
+       "jogador": "Paulo Roberto",
+       "saiu": "Pedro Rocha",
+       "minuto": ""
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-coritiba-38-rodada-brasileirao-02-11-2026/"
+    ],
+    "atualizado": "2026-12-03T00:12:00-03:00"
    }
   },
   {
