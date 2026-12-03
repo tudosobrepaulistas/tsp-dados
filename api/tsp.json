@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T00:26:00-03:00",
+ "gerado": "2026-12-03T01:53:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -69347,6 +69347,115 @@
    "escalacoes": {},
    "previsao": null,
    "events": []
+  },
+  {
+   "liga": "fem_copa_paulista",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/futebol-feminino/corinthians-e-santos-vencem-semifinais-e-decidem-titulo-da-copa-paulista-feminina/",
+    "https://www.futebolinterior.com.br/corinthians-santos-final-copa-paulista/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000783,
+    "timestamp": 1796234400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Distrital do Inamar",
+     "city": "Diadema"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal"
+   },
+   "teams": {
+    "home": {
+     "id": 900008,
+     "name": "Santos"
+    },
+    "away": {
+     "id": 900091,
+     "name": "Realidade Jovem"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "fem_copa_paulista",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/futebol-feminino/corinthians-e-santos-vencem-semifinais-e-decidem-titulo-da-copa-paulista-feminina/",
+    "https://www.futebolinterior.com.br/corinthians-santos-final-copa-paulista/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000784,
+    "timestamp": 1796241600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Fazendinha",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal"
+   },
+   "teams": {
+    "home": {
+     "id": 900018,
+     "name": "Corinthians"
+    },
+    "away": {
+     "id": 900093,
+     "name": "Taubaté"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900018,
+      "name": "Corinthians"
+     },
+     "player": {
+      "name": "Jaqueline"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   }
  ],
  "classificacao": {
@@ -73940,6 +74049,12 @@
     "gols": 1
    },
    {
+    "jogador": "Jaqueline",
+    "time": "Corinthians",
+    "time_id": 900018,
+    "gols": 1
+   },
+   {
     "jogador": "Larhy",
     "time": "Santos",
     "time_id": 900008,
@@ -75886,6 +76001,71 @@
      ]
     },
     {
+     "nome": "Semifinal",
+     "confrontos": [
+      {
+       "times": [
+        900008,
+        900091
+       ],
+       "nomes": [
+        "Santos",
+        "Realidade Jovem"
+       ],
+       "agregado": [
+        3,
+        2
+       ],
+       "penaltis": null,
+       "vencedor": 900008,
+       "jogos": [
+        {
+         "id": 91000783,
+         "data": "2026-12-02T15:00",
+         "casa": 900008,
+         "fora": 900091,
+         "gc": 3,
+         "gf": 2,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "Distrital do Inamar",
+         "cidade": "Diadema"
+        }
+       ]
+      },
+      {
+       "times": [
+        900018,
+        900093
+       ],
+       "nomes": [
+        "Corinthians",
+        "Taubaté"
+       ],
+       "agregado": [
+        1,
+        0
+       ],
+       "penaltis": null,
+       "vencedor": 900018,
+       "jogos": [
+        {
+         "id": 91000784,
+         "data": "2026-12-02T17:00",
+         "casa": 900018,
+         "fora": 900093,
+         "gc": 1,
+         "gf": 0,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "Fazendinha",
+         "cidade": "São Paulo"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "nome": "Final",
      "prevista": true,
      "info": {
@@ -75899,15 +76079,11 @@
      "confrontos": [
       {
        "times": [
-        900091,
         900008,
-        900093,
         900018
        ],
        "nomes": [
-        "Realidade Jovem",
         "Santos",
-        "Taubaté",
         "Corinthians"
        ],
        "agregado": null,
