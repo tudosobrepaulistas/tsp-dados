@@ -1197,10 +1197,40 @@
      1
     ],
     [
+     900017,
+     900008,
+     3,
+     2
+    ],
+    [
+     900009,
+     900011,
+     1,
+     1
+    ],
+    [
+     900014,
+     900016,
+     2,
+     0
+    ],
+    [
      900015,
      900005,
      1,
      0
+    ],
+    [
+     900001,
+     900002,
+     0,
+     3
+    ],
+    [
+     900003,
+     900020,
+     2,
+     1
     ],
     [
      900019,
@@ -1213,6 +1243,18 @@
      900006,
      1,
      0
+    ],
+    [
+     900013,
+     900010,
+     0,
+     3
+    ],
+    [
+     900012,
+     900007,
+     3,
+     2
     ],
     [
      900001,
@@ -1255,6 +1297,12 @@
      900006,
      0,
      1
+    ],
+    [
+     900002,
+     900020,
+     1,
+     0
     ],
     [
      900019,
@@ -16208,6 +16256,177 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/gremio-x-santos-fc/832056",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/gremio-x-santos/237707/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000856,
+    "timestamp": 1779548400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900017,
+     "name": "Grêmio"
+    },
+    "away": {
+     "id": 900008,
+     "name": "Santos"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/sao-paulo-x-botafogo/832052",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/sao-paulo-cede-empate-ao-botafogo-pelo-brasileiro-e-ve-jejum-aumentar/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000857,
+    "timestamp": 1779566400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Morumbi",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900011,
+     "name": "Botafogo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vitoria-x-internacional/832058",
+    "https://www.correio24horas.com.br/esportes/com-brilho-de-rene-e-erick-vitoria-supera-internacional-e-da-salto-na-tabela-do-brasileirao-0526"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000858,
+    "timestamp": 1779566400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Barradão",
+     "city": "Salvador"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900014,
+     "name": "Vitória"
+    },
+    "away": {
+     "id": 900016,
+     "name": "Internacional"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900014,
+      "name": "Vitória"
+     },
+     "player": {
+      "name": "Renê"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900014,
+      "name": "Vitória"
+     },
+     "player": {
+      "name": "Diego Tarzia"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/fluminense-perde-mirassol-brasileiro-serie-vitorias-interrompida/",
     "https://www.terra.com.br/esportes/fluminense/fluminense-joga-mal-e-perde-para-o-mirassol-no-maiao,21138f12eabce6ea60f1d3315fbc710eb9v22hr8.html"
    ],
@@ -16265,6 +16484,147 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-palmeiras/832050",
+    "https://www.gazetaesportiva.com/times/palmeiras/flamengo-palmeiras-brasileirao-17-rodada-23-05-2026/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000859,
+    "timestamp": 1779580800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Maracanã",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900001,
+     "name": "Flamengo"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 37,
+      "extra": null,
+      "texto": "37"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Flaco López"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 56,
+      "extra": null,
+      "texto": "56"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Allan"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 90,
+      "extra": null,
+      "texto": "90+4"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Paulinho"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/cruzeiro-x-chapecoense/832055",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/cruzeiro-x-chapecoense/237589/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000860,
+    "timestamp": 1779634800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900003,
+     "name": "Cruzeiro"
+    },
+    "away": {
+     "id": 900020,
+     "name": "Chapecoense"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_a",
@@ -16423,6 +16783,147 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vasco-da-gama-saf-x-red-bull-bragantino/832051",
+    "https://www.gazetaesportiva.com/times/vasco/vasco-toma-tres-do-bragantino-e-fica-perto-do-z4-do-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000861,
+    "timestamp": 1779665400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "São Januário",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900013,
+     "name": "Vasco"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 45,
+      "extra": null,
+      "texto": "45"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Rodriguinho"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 59,
+      "extra": null,
+      "texto": "59"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Isidro Pitta"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 75,
+      "extra": null,
+      "texto": "75"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Fernando"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-bahia/832057",
+    "https://gazetaesportiva.com/times/bahia/coritiba-vence-bahia-cola-no-g5-e-ultrapassa-o-sao-paulo-no-brasileiro/?amp="
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000862,
+    "timestamp": 1779750000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Couto Pereira",
+     "city": "Curitiba"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 17"
+   },
+   "teams": {
+    "home": {
+     "id": 900012,
+     "name": "Coritiba"
+    },
+    "away": {
+     "id": 900007,
+     "name": "Bahia"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_a",
@@ -16927,6 +17428,69 @@
    "escalacoes": {},
    "previsao": null,
    "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/palmeiras-x-chapecoense/832063",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/com-fim-surreal-palmeiras-bate-chape-e-retoma-vantagem-na-lideranca/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000863,
+    "timestamp": 1780254000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Allianz Parque",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 18"
+   },
+   "teams": {
+    "home": {
+     "id": 900002,
+     "name": "Palmeiras"
+    },
+    "away": {
+     "id": 900020,
+     "name": "Chapecoense"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 64,
+      "extra": null,
+      "texto": "64"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Paulinho"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "serie_a",
@@ -60543,17 +61107,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 25,
-    "empate": 29,
-    "fora": 46,
+    "casa": 24,
+    "empate": 28,
+    "fora": 48,
     "placar": "0x1",
     "gols_esperados": [
-     0.85,
-     1.28
+     0.84,
+     1.31
     ],
     "base": [
-     44,
-     43
+     45,
+     45
     ]
    },
    "events": []
@@ -75956,6 +76520,12 @@
     "gols": 8
    },
    {
+    "jogador": "Renê",
+    "time": "Vitória",
+    "time_id": 900014,
+    "gols": 8
+   },
+   {
     "jogador": "Breno Lopes",
     "time": "Coritiba",
     "time_id": 900012,
@@ -75992,12 +76562,6 @@
     "gols": 7
    },
    {
-    "jogador": "Renê",
-    "time": "Vitória",
-    "time_id": 900014,
-    "gols": 7
-   },
-   {
     "jogador": "Arthur Cabral",
     "time": "Botafogo",
     "time_id": 900011,
@@ -76007,6 +76571,12 @@
     "jogador": "Carrascal",
     "time": "Flamengo",
     "time_id": 900001,
+    "gols": 6
+   },
+   {
+    "jogador": "Flaco López",
+    "time": "Palmeiras",
+    "time_id": 900002,
     "gols": 6
    },
    {
@@ -76052,15 +76622,15 @@
     "gols": 5
    },
    {
-    "jogador": "Flaco López",
-    "time": "Palmeiras",
-    "time_id": 900002,
-    "gols": 5
-   },
-   {
     "jogador": "Hércules",
     "time": "Fluminense",
     "time_id": 900005,
+    "gols": 5
+   },
+   {
+    "jogador": "Isidro Pitta",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 5
    },
    {
@@ -76112,12 +76682,6 @@
     "gols": 4
    },
    {
-    "jogador": "Isidro Pitta",
-    "time": "Red Bull Bragantino",
-    "time_id": 900010,
-    "gols": 4
-   },
-   {
     "jogador": "Jhon Arias",
     "time": "Palmeiras",
     "time_id": 900002,
@@ -76163,6 +76727,12 @@
     "jogador": "Alejo Véliz",
     "time": "Bahia",
     "time_id": 900007,
+    "gols": 3
+   },
+   {
+    "jogador": "Allan",
+    "time": "Palmeiras",
+    "time_id": 900002,
     "gols": 3
    },
    {
@@ -76286,12 +76856,6 @@
     "gols": 3
    },
    {
-    "jogador": "Allan",
-    "time": "Palmeiras",
-    "time_id": 900002,
-    "gols": 2
-   },
-   {
     "jogador": "Andreas Pereira",
     "time": "Palmeiras",
     "time_id": 900002,
@@ -76403,6 +76967,12 @@
     "jogador": "Erick",
     "time": "Vitória",
     "time_id": 900014,
+    "gols": 2
+   },
+   {
+    "jogador": "Fernando",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 2
    },
    {
@@ -76565,6 +77135,12 @@
     "jogador": "Negueba",
     "time": "Mirassol",
     "time_id": 900015,
+    "gols": 2
+   },
+   {
+    "jogador": "Paulinho",
+    "time": "Palmeiras",
+    "time_id": 900002,
     "gols": 2
    },
    {
@@ -76838,6 +77414,12 @@
     "gols": 1
    },
    {
+    "jogador": "Diego Tarzia",
+    "time": "Vitória",
+    "time_id": 900014,
+    "gols": 1
+   },
+   {
     "jogador": "Dudu",
     "time": "Vitória",
     "time_id": 900014,
@@ -76913,12 +77495,6 @@
     "jogador": "Felipe Morais",
     "time": "Cruzeiro",
     "time_id": 900003,
-    "gols": 1
-   },
-   {
-    "jogador": "Fernando",
-    "time": "Red Bull Bragantino",
-    "time_id": 900010,
     "gols": 1
    },
    {
@@ -77375,6 +77951,12 @@
     "jogador": "Rodrigo Garro",
     "time": "Corinthians",
     "time_id": 900018,
+    "gols": 1
+   },
+   {
+    "jogador": "Rodriguinho",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 1
    },
    {
