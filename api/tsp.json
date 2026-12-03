@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T16:54:00-03:00",
+ "gerado": "2026-12-03T16:55:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -1017,8 +1017,80 @@
      1
     ],
     [
+     900003,
+     900006,
+     1,
+     3
+    ],
+    [
+     900002,
+     900008,
+     1,
+     1
+    ],
+    [
+     900014,
+     900012,
+     4,
+     1
+    ],
+    [
      900011,
      900019,
+     1,
+     2
+    ],
+    [
+     900004,
+     900017,
+     0,
+     0
+    ],
+    [
+     900016,
+     900005,
+     2,
+     0
+    ],
+    [
+     900001,
+     900013,
+     2,
+     2
+    ],
+    [
+     900009,
+     900007,
+     2,
+     2
+    ],
+    [
+     900020,
+     900010,
+     1,
+     2
+    ],
+    [
+     900015,
+     900018,
+     2,
+     1
+    ],
+    [
+     900012,
+     900016,
+     2,
+     2
+    ],
+    [
+     900005,
+     900014,
+     2,
+     2
+    ],
+    [
+     900007,
+     900003,
      1,
      2
     ],
@@ -1027,6 +1099,42 @@
      900002,
      1,
      1
+    ],
+    [
+     900006,
+     900011,
+     1,
+     1
+    ],
+    [
+     900018,
+     900009,
+     3,
+     2
+    ],
+    [
+     900015,
+     900020,
+     1,
+     1
+    ],
+    [
+     900008,
+     900010,
+     2,
+     0
+    ],
+    [
+     900017,
+     900001,
+     0,
+     1
+    ],
+    [
+     900013,
+     900004,
+     1,
+     0
     ],
     [
      900002,
@@ -14008,6 +14116,144 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/cruzeiro-x-atletico-mineiro/832025",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/cruzeiro-x-atletico-mg/237586/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000838,
+    "timestamp": 1777734000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900003,
+     "name": "Cruzeiro"
+    },
+    "away": {
+     "id": 900006,
+     "name": "Atlético-MG"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/palmeiras-x-santos-fc/832023",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/palmeiras-x-santos/237555/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000839,
+    "timestamp": 1777734000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900002,
+     "name": "Palmeiras"
+    },
+    "away": {
+     "id": 900008,
+     "name": "Santos"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vitoria-x-coritiba-saf/832028",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/vitoria-x-coritiba/237911/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000840,
+    "timestamp": 1777734000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900014,
+     "name": "Vitória"
+    },
+    "away": {
+     "id": 900012,
+     "name": "Coritiba"
+    }
+   },
+   "goals": {
+    "home": 4,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/times/botafogo/botafogo-toma-virada-do-remo-e-perde-a-primeira-com-franclim/",
     "https://dol.com.br/esporte/remo/940631/de-virada-remo-supera-o-botafogo-e-vence-a-1-fora-de-belem"
    ],
@@ -14103,6 +14349,583 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/athletico-paranaense-x-gremio/832027",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/athletico-pr-empata-com-gremio-e-pode-deixar-o-g5-do-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000841,
+    "timestamp": 1777764600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena da Baixada",
+     "city": "Curitiba"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900004,
+     "name": "Athletico-PR"
+    },
+    "away": {
+     "id": 900017,
+     "name": "Grêmio"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/internacional-x-fluminense/832026",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/internacional-x-fluminense/237867/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000842,
+    "timestamp": 1777820400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900016,
+     "name": "Internacional"
+    },
+    "away": {
+     "id": 900005,
+     "name": "Fluminense"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/flamengo-x-vasco-da-gama-saf/832020",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/flamengo-x-vasco/237572/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000843,
+    "timestamp": 1777834800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Maracanã",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900001,
+     "name": "Flamengo"
+    },
+    "away": {
+     "id": 900013,
+     "name": "Vasco"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/sao-paulo-x-bahia/832022",
+    "https://gazetaesportiva.com/times/sao-paulo/sao-paulo-leva-gol-no-fim-e-cede-empate-ao-bahia-pelo-brasileirao/?amp="
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000844,
+    "timestamp": 1777834800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Cícero de Souza Marques",
+     "city": "Bragança Paulista"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900007,
+     "name": "Bahia"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 17,
+      "extra": null,
+      "texto": "17"
+     },
+     "team": {
+      "id": 900009,
+      "name": "São Paulo"
+     },
+     "player": {
+      "name": "Artur"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 61,
+      "extra": null,
+      "texto": "61"
+     },
+     "team": {
+      "id": 900007,
+      "name": "Bahia"
+     },
+     "player": {
+      "name": "Luciano Juba"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 72,
+      "extra": null,
+      "texto": "72"
+     },
+     "team": {
+      "id": 900009,
+      "name": "São Paulo"
+     },
+     "player": {
+      "name": "Ferreira"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 90,
+      "extra": null,
+      "texto": "90+5"
+     },
+     "team": {
+      "id": 900007,
+      "name": "Bahia"
+     },
+     "player": {
+      "name": "Erik"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/chapecoense-x-red-bull-bragantino/832029",
+    "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/chapecoense-perde-bragantino-12-jogos-sem-vencer/?amp="
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000845,
+    "timestamp": 1777843800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Condá",
+     "city": "Chapecó"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900020,
+     "name": "Chapecoense"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 23,
+      "extra": null,
+      "texto": "23"
+     },
+     "team": {
+      "id": 900020,
+      "name": "Chapecoense"
+     },
+     "player": {
+      "name": "Yannick Bolasie"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 41,
+      "extra": null,
+      "texto": "41"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Gabriel Girotto"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 73,
+      "extra": null,
+      "texto": "73"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Lucas Barbosa"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/mirassol-x-corinthians/832024",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/mirassol-x-corinthians/237604/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000846,
+    "timestamp": 1777851000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "José Maria de Campos Maia",
+     "city": "Mirassol"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900015,
+     "name": "Mirassol"
+    },
+    "away": {
+     "id": 900018,
+     "name": "Corinthians"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/coritiba-saf-x-internacional/832037",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/coritiba-x-internacional/237782/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000847,
+    "timestamp": 1778338800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900012,
+     "name": "Coritiba"
+    },
+    "away": {
+     "id": 900016,
+     "name": "Internacional"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/fluminense-x-vitoria/832030",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/fluminense-x-vitoria/237670/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000848,
+    "timestamp": 1778338800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900005,
+     "name": "Fluminense"
+    },
+    "away": {
+     "id": 900014,
+     "name": "Vitória"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/bahia-x-cruzeiro/832038",
+    "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/cruzeiro-vence-bahia-virada-brasileirao/?amp="
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000849,
+    "timestamp": 1778371200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Fonte Nova",
+     "city": "Salvador"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900007,
+     "name": "Bahia"
+    },
+    "away": {
+     "id": 900003,
+     "name": "Cruzeiro"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 27,
+      "extra": null,
+      "texto": "27"
+     },
+     "team": {
+      "id": 900007,
+      "name": "Bahia"
+     },
+     "player": {
+      "name": "Luciano Juba"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 42,
+      "extra": null,
+      "texto": "42"
+     },
+     "team": {
+      "id": 900003,
+      "name": "Cruzeiro"
+     },
+     "player": {
+      "name": "Kauã Moraes"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 86,
+      "extra": null,
+      "texto": "86"
+     },
+     "team": {
+      "id": 900003,
+      "name": "Cruzeiro"
+     },
+     "player": {
+      "name": "Kaique Kenji"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/palmeiras-tem-gol-anulado-no-fim-e-fica-no-empate-com-o-remo-pela-serie-a/",
     "https://www.palmeiras.com.br/noticias/palmeiras-empata-com-remo-no-mangueirao-e-alcanca-dez-jogos-de-invencibilidade-no-brasileirao/"
    ],
@@ -14176,6 +14999,365 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/atletico-mineiro-x-botafogo/832035",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/arthur-cabral-marca-e-botafogo-arranca-empate-do-atletico-mg-pelo-brasileiro/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000850,
+    "timestamp": 1778439600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena MRV",
+     "city": "Belo Horizonte"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900006,
+     "name": "Atlético-MG"
+    },
+    "away": {
+     "id": 900011,
+     "name": "Botafogo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 23,
+      "extra": null,
+      "texto": "23"
+     },
+     "team": {
+      "id": 900006,
+      "name": "Atlético-MG"
+     },
+     "player": {
+      "name": "Mateo Cassierra"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900011,
+      "name": "Botafogo"
+     },
+     "player": {
+      "name": "Arthur Cabral"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/corinthians-x-sao-paulo/832033",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/em-majestoso-quente-corinthians-ganha-do-sao-paulo-pelo-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000851,
+    "timestamp": 1778448600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Neo Química Arena",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900018,
+     "name": "Corinthians"
+    },
+    "away": {
+     "id": 900009,
+     "name": "São Paulo"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/mirassol-x-chapecoense/832034",
+    "https://www.gazetaesportiva.com/times/chapecoense/mirassol-sai-na-frente-mas-cede-empate-a-chapecoense-pelo-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000852,
+    "timestamp": 1778448600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "José Maria de Campos Maia",
+     "city": "Mirassol"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900015,
+     "name": "Mirassol"
+    },
+    "away": {
+     "id": 900020,
+     "name": "Chapecoense"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/santos-fc-x-red-bull-bragantino/832032",
+    "https://www.gazetaesportiva.com/times/santos/neymar-marca-santos-bate-bragantino-e-finda-jejum-de-vitorias/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000853,
+    "timestamp": 1778448600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Vila Belmiro",
+     "city": "Santos"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900008,
+     "name": "Santos"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 45,
+      "extra": null,
+      "texto": "45+5"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Neymar"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 75,
+      "extra": null,
+      "texto": "75"
+     },
+     "team": {
+      "id": 900008,
+      "name": "Santos"
+     },
+     "player": {
+      "name": "Adonis Frías"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/gremio-x-flamengo/832036",
+    "https://www.gazetaesportiva.com/times/flamengo/flamengo-vence-o-gremio-e-reduz-vantagem-do-palmeiras-no-brasileirao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000854,
+    "timestamp": 1778452200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena do Grêmio",
+     "city": "Porto Alegre"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900017,
+     "name": "Grêmio"
+    },
+    "away": {
+     "id": 900001,
+     "name": "Flamengo"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 67,
+      "extra": null,
+      "texto": "67"
+     },
+     "team": {
+      "id": 900001,
+      "name": "Flamengo"
+     },
+     "player": {
+      "name": "Carrascal"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vasco-da-gama-saf-x-athletico-paranaense/832031",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-a-2026/vasco-x-athletico-pr/237855/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000855,
+    "timestamp": 1778455800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "São Januário",
+     "city": "Rio de Janeiro"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900013,
+     "name": "Vasco"
+    },
+    "away": {
+     "id": 900004,
+     "name": "Athletico-PR"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_a",
@@ -59362,16 +60544,16 @@
    "escalacoes": {},
    "previsao": {
     "casa": 25,
-    "empate": 28,
-    "fora": 47,
+    "empate": 29,
+    "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.89,
-     1.33
+     0.85,
+     1.28
     ],
     "base": [
-     42,
-     42
+     44,
+     43
     ]
    },
    "events": []
@@ -74762,6 +75944,12 @@
     "gols": 8
    },
    {
+    "jogador": "Luciano Juba",
+    "time": "Bahia",
+    "time_id": 900007,
+    "gols": 8
+   },
+   {
     "jogador": "Matheus Pereira",
     "time": "Cruzeiro",
     "time_id": 900003,
@@ -74792,6 +75980,12 @@
     "gols": 7
    },
    {
+    "jogador": "Neymar",
+    "time": "Santos",
+    "time_id": 900008,
+    "gols": 7
+   },
+   {
     "jogador": "Pedro Rocha",
     "time": "Coritiba",
     "time_id": 900012,
@@ -74804,21 +75998,21 @@
     "gols": 7
    },
    {
-    "jogador": "Luciano Juba",
-    "time": "Bahia",
-    "time_id": 900007,
+    "jogador": "Arthur Cabral",
+    "time": "Botafogo",
+    "time_id": 900011,
+    "gols": 6
+   },
+   {
+    "jogador": "Carrascal",
+    "time": "Flamengo",
+    "time_id": 900001,
     "gols": 6
    },
    {
     "jogador": "Mauricio",
     "time": "Palmeiras",
     "time_id": 900002,
-    "gols": 6
-   },
-   {
-    "jogador": "Neymar",
-    "time": "Santos",
-    "time_id": 900008,
     "gols": 6
    },
    {
@@ -74840,12 +76034,6 @@
     "gols": 5
    },
    {
-    "jogador": "Arthur Cabral",
-    "time": "Botafogo",
-    "time_id": 900011,
-    "gols": 5
-   },
-   {
     "jogador": "Carbonero",
     "time": "Internacional",
     "time_id": 900016,
@@ -74855,12 +76043,6 @@
     "jogador": "Carlos Vinícius",
     "time": "Grêmio",
     "time_id": 900017,
-    "gols": 5
-   },
-   {
-    "jogador": "Carrascal",
-    "time": "Flamengo",
-    "time_id": 900001,
     "gols": 5
    },
    {
@@ -74939,6 +76121,12 @@
     "jogador": "Jhon Arias",
     "time": "Palmeiras",
     "time_id": 900002,
+    "gols": 4
+   },
+   {
+    "jogador": "Lucas Barbosa",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 4
    },
    {
@@ -75041,12 +76229,6 @@
     "jogador": "Leonel Picco",
     "time": "Remo",
     "time_id": 900019,
-    "gols": 3
-   },
-   {
-    "jogador": "Lucas Barbosa",
-    "time": "Red Bull Bragantino",
-    "time_id": 900010,
     "gols": 3
    },
    {
@@ -75476,6 +76658,12 @@
     "gols": 1
    },
    {
+    "jogador": "Adonis Frías",
+    "time": "Santos",
+    "time_id": 900008,
+    "gols": 1
+   },
+   {
     "jogador": "Aguirre",
     "time": "Athletico-PR",
     "time_id": 900004,
@@ -75545,6 +76733,12 @@
     "jogador": "Artur",
     "time": "Botafogo",
     "time_id": 900011,
+    "gols": 1
+   },
+   {
+    "jogador": "Artur",
+    "time": "São Paulo",
+    "time_id": 900009,
     "gols": 1
    },
    {
@@ -75680,6 +76874,12 @@
     "gols": 1
    },
    {
+    "jogador": "Erik",
+    "time": "Bahia",
+    "time_id": 900007,
+    "gols": 1
+   },
+   {
     "jogador": "Esquivel",
     "time": "Athletico-PR",
     "time_id": 900004,
@@ -75728,7 +76928,19 @@
     "gols": 1
    },
    {
+    "jogador": "Ferreira",
+    "time": "São Paulo",
+    "time_id": 900009,
+    "gols": 1
+   },
+   {
     "jogador": "Gabriel",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
+    "gols": 1
+   },
+   {
+    "jogador": "Gabriel Girotto",
     "time": "Red Bull Bragantino",
     "time_id": 900010,
     "gols": 1
@@ -75914,6 +77126,18 @@
     "gols": 1
    },
    {
+    "jogador": "Kaique Kenji",
+    "time": "Cruzeiro",
+    "time_id": 900003,
+    "gols": 1
+   },
+   {
+    "jogador": "Kauã Moraes",
+    "time": "Cruzeiro",
+    "time_id": 900003,
+    "gols": 1
+   },
+   {
     "jogador": "Keny Arroyo",
     "time": "Cruzeiro",
     "time_id": 900003,
@@ -76007,6 +77231,12 @@
     "jogador": "Marlon",
     "time": "Grêmio",
     "time_id": 900017,
+    "gols": 1
+   },
+   {
+    "jogador": "Mateo Cassierra",
+    "time": "Atlético-MG",
+    "time_id": 900006,
     "gols": 1
    },
    {
@@ -76271,6 +77501,12 @@
     "jogador": "Willian Machado",
     "time": "Mirassol",
     "time_id": 900015,
+    "gols": 1
+   },
+   {
+    "jogador": "Yannick Bolasie",
+    "time": "Chapecoense",
+    "time_id": 900020,
     "gols": 1
    },
    {
