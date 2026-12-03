@@ -414,7 +414,11 @@ def classificar(chave, tm):
         grupos.setdefault(g, []).append(r)
     saida = []
     for g in sorted(grupos):
-        lst = sorted(grupos[g], key=lambda r: (-r["p"], -r["v"], -(r["gp"] - r["gc"]), -r["gp"], tm.get(r["time"], {}).get("nome", r["time"])))
+        # 03/12/2026: empate em todos os critérios que a base conhece (pontos, vitórias, saldo, gols) → ordem oficial da CBF/FPF
+        # (confronto direto, cartões, sorteio), registrada com fonte em competicoes.json: "desempate_oficial": {"ordem": [...], "fontes": [...]}
+        oficial = (next((c for c in competicoes() if c["chave"] == chave), {}).get("desempate_oficial") or {}).get("ordem", [])
+        lst = sorted(grupos[g], key=lambda r: (-r["p"], -r["v"], -(r["gp"] - r["gc"]), -r["gp"],
+                                               oficial.index(r["time"]) if r["time"] in oficial else 999, tm.get(r["time"], {}).get("nome", r["time"])))
         saida.append([[i + 1, tm[r["time"]]["id"], tm[r["time"]]["nome"], r["p"], r["j"], r["v"], r["e"], r["d"], r["gp"] - r["gc"], g, r["gp"], r["gc"]] for i, r in enumerate(lst)])
     return saida
 

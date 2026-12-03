@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T15:25:00-03:00",
+ "gerado": "2026-12-03T16:34:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -186,8 +186,8 @@
      "gc": 60
     },
     {
-     "id": 900017,
-     "nome": "Grêmio",
+     "id": 900015,
+     "nome": "Mirassol",
      "pts": 44,
      "j": 38,
      "v": 11,
@@ -197,8 +197,8 @@
      "gc": 50
     },
     {
-     "id": 900015,
-     "nome": "Mirassol",
+     "id": 900017,
+     "nome": "Grêmio",
      "pts": 44,
      "j": 38,
      "v": 11,
@@ -2099,7 +2099,19 @@
    "nome": "Brasileirão Série A",
    "temporada": 2026,
    "formato": "pontos",
-   "status": "ativa"
+   "status": "ativa",
+   "desempate_oficial": {
+    "ordem": [
+     "mirassol",
+     "gremio"
+    ],
+    "criterio": "Mirassol e Grêmio iguais em pontos, vitórias, saldo, gols, confronto direto e cartões vermelhos; Mirassol com menos amarelos (96 x 97)",
+    "fontes": [
+     "https://www.terra.com.br/esportes/gremio/gremio-vence-mirassol-e-fica-na-serie-a-em-jogo-com-choro-de-renato-e-troca-de-passes-de-10-minutos,12bd9ff49633369b30d991f114078e8e54z2gc36.html",
+     "https://www.oliberal.com/esportes/gremio-vence-mirassol-conta-com-tropeco-do-botafogo-e-se-salva-da-serie-b-1.1200754",
+     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/quem-e-quem-veja-classificados-as-copas-e-rebaixados-no-brasileirao/"
+    ]
+   }
   },
   {
    "chave": "serie_b",
@@ -70875,8 +70887,8 @@
      ],
      [
       15,
-      900017,
-      "Grêmio",
+      900015,
+      "Mirassol",
       44,
       38,
       11,
@@ -70889,8 +70901,8 @@
      ],
      [
       16,
-      900015,
-      "Mirassol",
+      900017,
+      "Grêmio",
       44,
       38,
       11,
