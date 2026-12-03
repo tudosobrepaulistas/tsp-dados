@@ -1551,6 +1551,12 @@
      2
     ],
     [
+     900004,
+     900010,
+     1,
+     1
+    ],
+    [
      900009,
      900012,
      1,
@@ -20333,6 +20339,85 @@
      },
      "player": {
       "name": "Cano"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_a",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/athletico-paranaense-x-red-bull-bragantino/832117",
+    "https://www.gazetaesportiva.com/times/athletico-paranaense/athletico-pr-x-rb-bragantino-brasileirao-rodada-23/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000871,
+    "timestamp": 1786829400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena da Baixada",
+     "city": "Curitiba"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 23"
+   },
+   "teams": {
+    "home": {
+     "id": 900004,
+     "name": "Athletico-PR"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 67,
+      "extra": null,
+      "texto": "67"
+     },
+     "team": {
+      "id": 900010,
+      "name": "Red Bull Bragantino"
+     },
+     "player": {
+      "name": "Pedro Henrique"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 75,
+      "extra": null,
+      "texto": "75"
+     },
+     "team": {
+      "id": 900004,
+      "name": "Athletico-PR"
+     },
+     "player": {
+      "name": "Kerwin Vargas"
      },
      "type": "Goal",
      "detail": "Normal Goal"
@@ -77619,6 +77704,12 @@
     "gols": 2
    },
    {
+    "jogador": "Kerwin Vargas",
+    "time": "Athletico-PR",
+    "time_id": 900004,
+    "gols": 2
+   },
+   {
     "jogador": "Kevin Viveros",
     "time": "Athletico-PR",
     "time_id": 900004,
@@ -78309,12 +78400,6 @@
     "gols": 1
    },
    {
-    "jogador": "Kerwin Vargas",
-    "time": "Athletico-PR",
-    "time_id": 900004,
-    "gols": 1
-   },
-   {
     "jogador": "Kevin Serna",
     "time": "Fluminense",
     "time_id": 900005,
@@ -78480,6 +78565,12 @@
     "jogador": "Patrick",
     "time": "Remo",
     "time_id": 900019,
+    "gols": 1
+   },
+   {
+    "jogador": "Pedro Henrique",
+    "time": "Red Bull Bragantino",
+    "time_id": 900010,
     "gols": 1
    },
    {
