@@ -322,7 +322,7 @@ def _sem_acento(t):
     return "".join(ch for ch in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(ch) != "Mn")
 
 
-def checar_mostra(foto, titulo, nome_clube):
+def checar_mostra(foto, titulo, nome_clube, tipo=""):
     """Critério de foto (08/11/2026): a foto tem que mostrar exatamente o assunto da matéria."""
     m = _sem_acento(foto.get("mostra", ""))
     t = _sem_acento(titulo)
@@ -336,8 +336,9 @@ def checar_mostra(foto, titulo, nome_clube):
         e.append("matéria de título/acesso/conquista: a foto tem que ser da conquista (taça, comemoração), não foto genérica")
     if re.search(r" x |contra |decide|enfrenta|duelo|jogo|partida|rodada", t) and not re.search(r" x |jogo|partida|lance|disputa|gol|rodada|campo|treino|escala", m) and not re.search(r"titulo|campe|comemor", m):
         e.append("matéria de jogo: a foto tem que ser de jogo (de preferência entre os mesmos times), não retrato, estádio vazio ou arte")
-    if re.search(r"\barte\b|logo|escudo|montagem|card |banner", m):
-        e.append("arte, escudo, logo ou montagem não servem como foto principal")
+    # 04/12/2026: em história de clube o escudo vale (regra 20); arte, montagem e card continuam proibidos em tudo
+    if re.search(r"\barte\b|montagem|card |banner", m) or (tipo != "historia" and re.search(r"logo|escudo", m)):
+        e.append("arte, escudo, logo ou montagem não servem como foto principal (escudo só em história de clube)")
     return e
 
 
@@ -807,7 +808,7 @@ def cmd_adicionar(a):
         if not foto.get("credito") or not foto.get("fonte"):
             erros.append("foto precisa de credito e fonte (página de onde veio)")
         if not foto.get("arquivo"):  # foto de arquivo do clube: crédito original, sem exigir que mostre o assunto exato
-            erros += checar_mostra(foto, it.get("titulo", ""), c.get("nome", ""))
+            erros += checar_mostra(foto, it.get("titulo", ""), c.get("nome", ""), it.get("tipo", ""))
     if PROIBIDO.search(json.dumps(it, ensure_ascii=False)):
         erros.append("conteúdo de aposta não pode")
     h = historico()["itens"]

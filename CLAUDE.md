@@ -94,7 +94,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Vale: foto do site ou rede oficial do clube/federação/liga (com o crédito que eles publicam), foto da redação ou enviada pelo
     Thiago, miniatura dos vídeos do próprio TSP e foto com licença livre do Wikimedia Commons (autor + licença no crédito).
     Pré-jogo / onde assistir: pode usar sempre a foto do ESTÁDIO onde o jogo acontece.
-    Também vale Flickr com licença livre (CC0, domínio público, CC BY, CC BY-SA; nunca NC/ND). Toda foto autorizada achada vai
+    Também vale Flickr com licença livre (CC0, domínio público, CC BY, CC BY-SA; nunca NC/ND). **04/12/2026 (Thiago):** foto oficial do
+    clube com crédito "Divulgação/Clube" vale mesmo republicada num portal (ex.: Futebol Interior); o crédito vai para o clube. Foto do
+    repórter/fotógrafo do próprio portal continua proibida. Em história de clube, foto de escudo vale (regra 20). Toda foto autorizada achada vai
     para o BANCO DE IMAGENS (`python3 ferramentas/banco_imagens.py`, `dados/banco_imagens.json`): antes de procurar foto, `buscar`.
 26. **Pauta → foto → matéria (02/12/2026, regra do Thiago):** antes de escrever, ache a foto autorizada (regra 25) que MOSTRA o fato
     da pauta (jogo histórico = foto daquele jogo ou do clube na época; nunca foto genérica que não representa o fato). Pauta sem foto
