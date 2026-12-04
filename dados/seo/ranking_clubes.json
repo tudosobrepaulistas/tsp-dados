@@ -1028,6 +1028,118 @@
     "acoes": [],
     "obs": "sem pauta (Edson Vieira no DGABC é de 25/08/2026, antigo)"
    }
+  ],
+  "tanabi": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do Tanabi",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "biblioteca.ibge.gov.br",
+     "extension.wikiwand.com",
+     "tanabi.sp.gov.br",
+     "gironews.com",
+     "wikiwand.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta (sem notícia confirmada nas últimas 48h); busca dominada pela cidade"
+   }
+  ],
+  "taquaritinga": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do Taquaritinga",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "arpensp.org.br",
+     "odefensor.com.br",
+     "biblioteca.ibge.gov.br",
+     "band.com.br",
+     "en.wikipedia.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; busca dominada pela cidade"
+   }
+  ],
+  "uniao-suzano": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do União Suzano",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "es.soccerway.com",
+     "dgabc.com.br",
+     "exame.com",
+     "band.com.br",
+     "sofascore.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; última matéria há 57 dias"
+   }
+  ],
+  "vocem": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do VOCEM",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "oabrs.org.br",
+     "oabrs.org.br",
+     "tribunaonline.com.br",
+     "tribunaonline.com.br",
+     "namidia.fapesp.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; busca não entende VOCEM como clube"
+   }
+  ],
+  "santos": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do Santos",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "cnnbrasil.com.br",
+     "cnnbrasil.com.br",
+     "band.com.br",
+     "exame.com",
+     "90min.com"
+    ],
+    "acoes": [
+     "ficha: cidade, estádio, fundação, cores"
+    ],
+    "obs": "frescor ok (10h)"
+   }
+  ],
+  "saopaulo": [
+   {
+    "data": "2026-12-04T04:20-03:00",
+    "busca": "notícias do São Paulo",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "cnnbrasil.com.br",
+     "cnnbrasil.com.br",
+     "band.com.br",
+     "cnnbrasil.com.br",
+     "cnnbrasil.com.br"
+    ],
+    "acoes": [
+     "ficha: cidade, estádio"
+    ],
+    "obs": "frescor ok (8h)"
+   }
   ]
  }
 }
