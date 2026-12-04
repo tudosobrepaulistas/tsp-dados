@@ -870,8 +870,11 @@ def cmd_adicionar(a):
         slot = (agora() + datetime.timedelta(minutes=3)).strftime("%Y-%m-%d %H:%M")
     elif posjogo:
         slot = agora().strftime("%Y-%m-%d %H:%M")
-        if any(i.get("jogo") == it["jogo"] for i in h):
-            erros.append("este jogo já tem matéria pós-jogo")
+        # 04/12/2026: "substitui": id da matéria antiga deste jogo que foi para a lixeira (troca de versão, sem duplicar)
+        if any(i.get("jogo") == it["jogo"] and i.get("id") != it.get("substitui") for i in h):
+            erros.append("este jogo já tem matéria pós-jogo (se for troca de versão, mande a antiga para a lixeira e use \"substitui\": ID)")
+        elif it.get("substitui") and not any((M / "fila").glob(f"*-lixeira-{it['substitui']}.json")):
+                erros.append("\"substitui\": rode antes `maquina.py lixeira ID` da matéria antiga")
     else:
         slot = it.get("publish_at") or proximo_slot()
         if slot in {i["publish_at"] for i in h if i.get("tipo") != "posjogo"}:
