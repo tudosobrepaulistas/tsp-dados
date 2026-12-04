@@ -71,3 +71,7 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Especial Copa do Brasil (api/especial.json): de 04/12 12h a 07/12 12h, Palmeiras x Grêmio (final 06/12 16h, Mané Garrincha). Grêmio virou
   clube de fora acompanhado (página /times/gremio/). A partir de 04/12 12h a home troca o bloco da Série A pelo Paulistão A1: 4 grandes +
   "Demais clubes" (os outros 12). Tema 1.20.1 (atualiza sozinho; se não, instalar o zip). Plugin Máquina 1.9.4 também pendente de instalação.
+- 04/12 11h40: tema 1.20.2 instalado. Home SEM tabelas do Brasileirão, "Jogos de hoje no mundo" e "Paulistas pelo mundo" (pedido do Thiago);
+  essas páginas ficam ligadas pelo rodapé de todo o site (coluna "Pelo mundo": futebol internacional, paulistas pelo mundo, cada liga, Libertadores)
+  e pelos sitemaps (tsp-mapa-pelo-mundo.xml cobre jogadores e /clube-mundo/). Plugin Máquina 1.9.4 já está instalado (13 matérias seguradas em 04/12,
+  quase todas por "riscos" leves apontados pelo Chefe — avaliar se só riscos graves devem segurar).
