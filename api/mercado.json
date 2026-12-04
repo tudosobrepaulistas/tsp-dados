@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T06:57:00-03:00",
+ "gerado": "2026-12-04T06:57:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,235 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-03-renato-marola-sao-caetano",
+   "data": "2026-12-03",
+   "jogador": "Renato Marola",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Lateral-direito que também atua como zagueiro; primeiro reforço do São Caetano para 2027. Eleito melhor lateral-direito da Série A4 de 2025, pelo Paulista.",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Caetano",
+    "slug": "saocaetano",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://dgabc.com.br/Noticia/4372267/sao-caetano-anuncia-renato-marola-como-primeiro-reforco-para-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 23,
+    "idade_em": "2026-12-03"
+   },
+   "comissao": false,
+   "dono": "saocaetano"
+  },
+  {
+   "id": "2026-12-03-rafael-guanaes",
+   "data": "2026-12-03",
+   "jogador": "Rafael Guanaes",
+   "posicao": "Treinador",
+   "tipo": "saida",
+   "tipo_nome": "Saída",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Deixa o Mirassol ao fim do contrato (dezembro de 2026), sem renovar, depois da permanência na Série A. Saem com ele Marcelo Mendes e Rainer Oliveira, da comissão. Destino não informado.",
+   "de": {
+    "nome": "Mirassol",
+    "slug": "mirassol",
+    "id": 900015,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "a",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/mirassol/mirassol-anuncia-saida-de-rafael-guanaes-apos-permanencia-no-brasileirao/",
+    "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17588751/rafael-guanaes-deixa-comando-mirassol-apos-permanencia-brasileirao"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "mirassol"
+  },
+  {
+   "id": "2026-12-03-marquinhos-santos-guarani",
+   "data": "2026-12-03",
+   "jogador": "Marquinhos Santos",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Contratado para comandar o time principal em 2027; chega com o auxiliar Lucas Zanella. Trabalhava na Indonésia em 2025/2026. Prazo de contrato não divulgado.",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://tododia.com.br/esportes/guarani-anuncia-marquinhos-santos-como-tecnico-para-2027/",
+    "https://cbncampinas.com.br/2026/12/guarani-anuncia-contratacao-do-tecnico-marquinhos-santos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "natural": "Santos (SP)",
+    "idade": 47,
+    "idade_em": "2026-12-03",
+    "clubes_anteriores": [
+     "Coritiba",
+     "Bahia",
+     "Fortaleza",
+     "Ceará",
+     "Chapecoense",
+     "América-MG",
+     "Paysandu",
+     "Juventude",
+     "Vila Nova",
+     "Londrina",
+     "Figueirense",
+     "América-RN",
+     "Náutico"
+    ]
+   },
+   "comissao": true,
+   "dono": "guarani"
+  },
+  {
+   "id": "2026-12-03-lucas-zanella-guarani",
+   "data": "2026-12-03",
+   "jogador": "Lucas Zanella",
+   "posicao": "Auxiliar técnico",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Auxiliar que chega com o técnico Marquinhos Santos para 2027.",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://tododia.com.br/esportes/guarani-anuncia-marquinhos-santos-como-tecnico-para-2027/",
+    "https://cbncampinas.com.br/2026/12/guarani-anuncia-contratacao-do-tecnico-marquinhos-santos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "guarani"
+  },
+  {
+   "id": "2026-12-03-joao-victor-paulista",
+   "data": "2026-12-03",
+   "jogador": "João Victor",
+   "posicao": "Goleiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "João Victor Barbosa Ferreira; contratado para a Série A3 de 2027.",
+   "de": {
+    "nome": "Bonsucesso-RJ",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Paulista",
+    "slug": "paulista-jundiai",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/paulista-anuncia-goleiro-ex-sertaozinho-e-bonsucesso-rj/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 20,
+    "minutos": 1745,
+    "clubes": [
+     "Sertãozinho",
+     "Bonsucesso-RJ"
+    ],
+    "obs": "total de 2026 segundo a matéria: 13 jogos pelo Sertãozinho na Série A2 e 7 pelo Bonsucesso (Copa Rio e Segunda Divisão do Carioca)",
+    "fonte": "https://www.futebolinterior.com.br/paulista-anuncia-goleiro-ex-sertaozinho-e-bonsucesso-rj/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 26,
+    "idade_em": "2026-12-03"
+   },
+   "comissao": false,
+   "dono": "paulista-jundiai"
+  },
   {
    "id": "2026-12-02-wesley-dias-portuguesa",
    "data": "2026-12-02",
@@ -5966,6 +6195,196 @@
    "dono": "ituano"
   },
   {
+   "id": "2026-11-20-warlei-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Warlei",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-tallys-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Tallys",
+   "posicao": "Lateral",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-ruan-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Ruan",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-ronaldo-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Ronaldo",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-rafael-costa-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Rafael Costa",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
    "id": "2026-11-20-nathan-sao-bento",
    "data": "2026-11-20",
    "jogador": "Nathan Girotto",
@@ -6068,6 +6487,82 @@
    },
    "comissao": false,
    "dono": "saobento"
+  },
+  {
+   "id": "2026-11-20-miguel-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Miguel",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-maycon-lucas-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Maycon Lucas",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
   },
   {
    "id": "2026-11-20-matheus-carvalho-sao-bento",
@@ -6477,6 +6972,44 @@
    "dono": "saobento"
   },
   {
+   "id": "2026-11-20-maikinho-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Maikinho",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
    "id": "2026-11-20-luis-gustavo-paulista",
    "data": "2026-11-20",
    "jogador": "Luis Gustavo",
@@ -6586,6 +7119,82 @@
    },
    "comissao": false,
    "dono": "saobento"
+  },
+  {
+   "id": "2026-11-20-leo-souza-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Léo Souza",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
+   "id": "2026-11-20-leo-machado-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Léo Machado",
+   "posicao": "Lateral",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
   },
   {
    "id": "2026-11-20-leo-lopes-sao-bento",
@@ -7104,6 +7713,44 @@
    "dono": "votuporanguense"
   },
   {
+   "id": "2026-11-20-felipe-torres-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Felipe Torres",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
+  },
+  {
    "id": "2026-11-20-fabio-bahia-sao-bento",
    "data": "2026-11-20",
    "jogador": "Fábio Bahia",
@@ -7356,6 +8003,44 @@
    },
    "comissao": false,
    "dono": "saobento"
+  },
+  {
+   "id": "2026-11-20-eliel-silva-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Eliel Silva",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
   },
   {
    "id": "2026-11-20-deivid-sao-bento",
@@ -7653,6 +8338,44 @@
    },
    "comissao": false,
    "dono": "saobento"
+  },
+  {
+   "id": "2026-11-20-bruno-re-uniao-sao-joao",
+   "data": "2026-11-20",
+   "jogador": "Bruno Ré",
+   "posicao": "",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para a Série A3 de 2027 (pacote de 13 renovações anunciado pelo clube); prazo não divulgado.",
+   "de": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "União São João",
+    "slug": "uniao-sao-joao",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "uniao-sao-joao"
   },
   {
    "id": "2026-11-20-arthur-silveira-sao-bento",
@@ -9078,14 +9801,22 @@
     "em": "2026-11-18T02:25:56-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/uniaosaojoaooficial/"
+    "https://www.instagram.com/uniaosaojoaooficial/",
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
    ],
    "nascimento": "",
    "numeros": {},
    "selos": [],
    "carreira": [],
    "carreira_fonte": "",
-   "ficha": {},
+   "ficha": {
+    "idade": 22,
+    "idade_em": "2026-11-20",
+    "clubes_anteriores": [
+     "Bandeirante de Birigui",
+     "Tanabi"
+    ]
+   },
    "comissao": false,
    "dono": "uniao-sao-joao"
   },
@@ -23301,14 +24032,26 @@
     "em": "2026-11-18T02:25:56-03:00"
    },
    "fontes": [
-    "https://www.futebolinterior.com.br/uniao-sao-joao-traz-reynaldo-ex-ponte/"
+    "https://www.futebolinterior.com.br/uniao-sao-joao-traz-reynaldo-ex-ponte/",
+    "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/"
    ],
    "nascimento": "",
-   "numeros": {},
+   "numeros": {
+    "clubes": [
+     "Valeriodoce-MG",
+     "North-AM"
+    ],
+    "obs": "só os clubes de 2026, segundo a matéria (sem números)",
+    "fonte": "https://www.futebolinterior.com.br/uniao-anuncia-pacotao-de-reforcos/",
+    "escudos": {}
+   },
    "selos": [],
    "carreira": [],
    "carreira_fonte": "",
-   "ficha": {},
+   "ficha": {
+    "idade": 35,
+    "idade_em": "2026-11-20"
+   },
    "comissao": false,
    "dono": "uniao-sao-joao"
   },
