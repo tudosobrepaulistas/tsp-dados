@@ -1,0 +1,60 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Sporting x Marítimo, sexta 4/12/2026, 20h15 de Lisboa (17h15 de Brasília), Estádio José Alvalade, jornada 13",
+    "fonte": "https://sporting.pt/pt/node/105061",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo abre a rodada; Sporting 3º com 24 pontos; Marítimo 15º com 8, em posição de play-off",
+    "fonte": "https://www.rtp.pt/noticias/futebol-nacional/tecnico-do-maritimo-acredita-em-reacao-da-equipa-frente-ao-sporting_d1782964",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulo Fonseca técnico; derrota no Clássico; Suárez primeiro capitão e Altimira no grupo; Ioannidis fora; Nuno Santos em recuperação; aspas 'um jogo diferente'",
+    "fonte": "https://www.abola.pt/noticias/a-nova-hierarquia-de-capitaes-o-sporting-a-minha-imagem-e-o-mercado-tudo-o-que-disse-paulo-fonseca-2026120313034822421",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dores na perna esquerda de Ioannidis; Eduardo Quaresma deve voltar ao onze",
+    "fonte": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-prepara-rececao-ao-maritimo-ainda-com-uma-dor-de-cabeca-para-paulo-fonseca",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Van der Gaag, holandês; nove rodadas sem vencer; 2x1 para o Nacional com expulsões de Correia e Guzzo; desfalques; Szalai único zagueiro; aspas 'Não posso desistir'",
+    "fonte": "https://www.rtp.pt/noticias/futebol-nacional/tecnico-do-maritimo-acredita-em-reacao-da-equipa-frente-ao-sporting_d1782964",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marítimo busca pontos pela permanência",
+    "fonte": "https://www.rtp.pt/noticias/desporto/i-liga-maritimo-procura-pontos-em-alvalade-na-luta-pela-permanencia_v1783294",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acesso em 26/04/2026 (2x1 no Benfica B, Seixal); queda em 2023, 16º e play-off perdido nos pênaltis para o Estrela da Amadora",
+    "fonte": "https://observador.pt/2026/04/26/entre-dois-vermelhos-a-festa-foi-verde-rubra-maritimo-vence-benfica-b-no-seixal-e-volta-a-primeira-liga-tres-anos-depois/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o colombiano Luis Suárez passa a ser o primeiro capitão",
+    "certo": "Luis Suárez passa a ser o primeiro capitão",
+    "fonte": "https://www.abola.pt/noticias/a-nova-hierarquia-de-capitaes-o-sporting-a-minha-imagem-e-o-mercado-tudo-o-que-disse-paulo-fonseca-2026120313034822421"
+   }
+  ],
+  "motivo": "Fontes confirmam todos os fatos e aspas; sai só a nacionalidade de Luis Suárez, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, aspas conferidas em A Bola e RTP, tema não sensível, data explícita."
+  }
+ }
+}
