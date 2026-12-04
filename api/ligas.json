@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/ligas.py. Não edite.",
- "gerado": "2026-12-03T17:12-03:00",
+ "gerado": "2026-12-04T17:10-03:00",
  "ligas": {
   "campeonato-ingles": {
    "times": {
@@ -3118,7 +3118,27 @@
       "casa": "Tottenham",
       "fora": "Fulham",
       "estadio": "Tottenham Hotspur Stadium",
-      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "placar": [
+       1,
+       1
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       5,
+       1
+      ],
+      "fontes": [
+       "https://www.espn.co.uk/football/match/_/gameId/401878749",
+       "https://www.nbcsports.com/soccer/live/tottenham-hotspur-vs-fulham-live-updates-score-goals-highlights-stats-2026-december-3"
+      ],
+      "fontes_stats": [
+       "https://www.espn.co.uk/football/match/_/gameId/401878749",
+       "https://www.nbcsports.com/soccer/live/tottenham-hotspur-vs-fulham-live-updates-score-goals-highlights-stats-2026-december-3"
+      ]
      }
     ],
     "14": [
@@ -3436,8 +3456,8 @@
     "obs": "Assistências e cartões: sem fonte aceita com números atualizados até a 12ª rodada (página oficial de estatísticas não carrega sem JavaScript)."
    },
    "tabela_conferida": {
-    "data": "2026-12-02",
-    "fonte": "https://www.cpfc.co.uk/matches/tables/first-team/premier-league/2026-27/"
+    "data": "2026-12-04",
+    "fonte": "https://www.cpfc.co.uk/matches/tables/first-team/premier-league/"
    },
    "tabela": [
     {
@@ -3574,6 +3594,25 @@
      "pos": 7
     },
     {
+     "time": "Tottenham",
+     "j": 13,
+     "v": 5,
+     "e": 4,
+     "d": 4,
+     "gp": 15,
+     "gc": 12,
+     "ult": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "E"
+     ],
+     "pts": 19,
+     "sg": 3,
+     "pos": 8
+    },
+    {
      "time": "Chelsea",
      "j": 13,
      "v": 6,
@@ -3590,7 +3629,7 @@
      ],
      "pts": 19,
      "sg": 0,
-     "pos": 8
+     "pos": 9
     },
     {
      "time": "Newcastle",
@@ -3609,7 +3648,7 @@
      ],
      "pts": 19,
      "sg": -1,
-     "pos": 9
+     "pos": 10
     },
     {
      "time": "Hull City",
@@ -3625,25 +3664,6 @@
       "V",
       "V",
       "E"
-     ],
-     "pts": 18,
-     "sg": 3,
-     "pos": 10
-    },
-    {
-     "time": "Tottenham",
-     "j": 12,
-     "v": 5,
-     "e": 3,
-     "d": 4,
-     "gp": 14,
-     "gc": 11,
-     "ult": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
      ],
      "pts": 18,
      "sg": 3,
@@ -3726,6 +3746,25 @@
      "pos": 15
     },
     {
+     "time": "Fulham",
+     "j": 13,
+     "v": 2,
+     "e": 6,
+     "d": 5,
+     "gp": 13,
+     "gc": 16,
+     "ult": [
+      "E",
+      "E",
+      "E",
+      "D",
+      "E"
+     ],
+     "pts": 12,
+     "sg": -3,
+     "pos": 16
+    },
+    {
      "time": "Ipswich Town",
      "j": 13,
      "v": 3,
@@ -3742,25 +3781,6 @@
      ],
      "pts": 12,
      "sg": -9,
-     "pos": 16
-    },
-    {
-     "time": "Fulham",
-     "j": 12,
-     "v": 2,
-     "e": 5,
-     "d": 5,
-     "gp": 12,
-     "gc": 15,
-     "ult": [
-      "V",
-      "E",
-      "E",
-      "E",
-      "D"
-     ],
-     "pts": 11,
-     "sg": -3,
      "pos": 17
     },
     {
@@ -3833,10 +3853,11 @@
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
    "ultima_rodada": 13,
-   "completa": false,
+   "completa": true,
    "numeros": {
     "times": {
      "Nottingham Forest": {
@@ -4512,21 +4533,21 @@
       }
      },
      "Fulham": {
-      "jogos": 12,
+      "jogos": 13,
       "ft": {
        "0.5": 92,
-       "1.5": 67,
-       "2.5": 33
+       "1.5": 69,
+       "2.5": 31
       },
-      "ambas_sim": 67,
+      "ambas_sim": 69,
       "ht": {
-       "0.5": 50,
-       "1.5": 25,
-       "2.5": 17
+       "0.5": 54,
+       "1.5": 23,
+       "2.5": 15
       },
-      "ht_jogos": 12,
+      "ht_jogos": 13,
       "esc": {
-       "7.5": 100,
+       "7.5": 50,
        "8.5": 0,
        "9.5": 0,
        "10.5": 0,
@@ -4535,8 +4556,8 @@
        "13.5": 0,
        "14.5": 0
       },
-      "esc_jogos": 1,
-      "esc_media": 8.0,
+      "esc_jogos": 2,
+      "esc_media": 7.0,
       "car": {
        "1.5": null,
        "2.5": null,
@@ -4553,9 +4574,9 @@
        "d": 3
       },
       "fora": {
-       "j": 6,
+       "j": 7,
        "v": 1,
-       "e": 3,
+       "e": 4,
        "d": 2
       }
      },
@@ -4656,31 +4677,31 @@
       }
      },
      "Tottenham": {
-      "jogos": 12,
+      "jogos": 13,
       "ft": {
-       "0.5": 83,
-       "1.5": 75,
-       "2.5": 25
+       "0.5": 85,
+       "1.5": 77,
+       "2.5": 23
       },
-      "ambas_sim": 25,
+      "ambas_sim": 31,
       "ht": {
-       "0.5": 50,
+       "0.5": 54,
        "1.5": 8,
        "2.5": 0
       },
-      "ht_jogos": 12,
+      "ht_jogos": 13,
       "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
+       "7.5": 0,
+       "8.5": 0,
+       "9.5": 0,
+       "10.5": 0,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
       },
-      "esc_jogos": 0,
-      "esc_media": null,
+      "esc_jogos": 1,
+      "esc_media": 6.0,
       "car": {
        "1.5": null,
        "2.5": null,
@@ -4691,9 +4712,9 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 6,
+       "j": 7,
        "v": 3,
-       "e": 1,
+       "e": 2,
        "d": 2
       },
       "fora": {
@@ -4801,67 +4822,6 @@
      }
     },
     "proximos": [
-     {
-      "data": "2026-12-03",
-      "hora": "17:00",
-      "casa": "Tottenham",
-      "fora": "Fulham",
-      "resultado": {
-       "casa": 42,
-       "empate": 33,
-       "fora": 25,
-       "amostra": [
-        6,
-        6
-       ]
-      },
-      "ft": {
-       "0.5": 88,
-       "1.5": 71,
-       "2.5": 29
-      },
-      "ambas_sim": 46,
-      "ht": {
-       "0.5": 50,
-       "1.5": 16,
-       "2.5": 8
-      },
-      "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
-      },
-      "car": {
-       "1.5": null,
-       "2.5": null,
-       "3.5": null,
-       "4.5": null,
-       "5.5": null
-      },
-      "amostra": {
-       "jogos": [
-        12,
-        12
-       ],
-       "ht": [
-        12,
-        12
-       ],
-       "esc": [
-        0,
-        1
-       ],
-       "car": [
-        0,
-        0
-       ]
-      }
-     },
      {
       "data": "2026-12-05",
       "hora": "09:30",
@@ -5295,27 +5255,27 @@
       "casa": "Everton",
       "fora": "Fulham",
       "resultado": {
-       "casa": 42,
-       "empate": 42,
+       "casa": 39,
+       "empate": 45,
        "fora": 16,
        "amostra": [
         6,
-        6
+        7
        ]
       },
       "ft": {
        "0.5": 92,
-       "1.5": 72,
-       "2.5": 36
+       "1.5": 73,
+       "2.5": 34
       },
-      "ambas_sim": 56,
+      "ambas_sim": 58,
       "ht": {
-       "0.5": 50,
-       "1.5": 21,
+       "0.5": 52,
+       "1.5": 20,
        "2.5": 8
       },
       "esc": {
-       "7.5": 50,
+       "7.5": 25,
        "8.5": 0,
        "9.5": 0,
        "10.5": 0,
@@ -5334,15 +5294,15 @@
       "amostra": {
        "jogos": [
         13,
-        12
+        13
        ],
        "ht": [
         12,
-        12
+        13
        ],
        "esc": [
         1,
-        1
+        2
        ],
        "car": [
         1,
@@ -5417,34 +5377,34 @@
       "casa": "Tottenham",
       "fora": "Arsenal",
       "resultado": {
-       "casa": 32,
-       "empate": 23,
-       "fora": 45,
+       "casa": 29,
+       "empate": 29,
+       "fora": 42,
        "amostra": [
-        6,
+        7,
         7
        ]
       },
       "ft": {
        "0.5": 92,
-       "1.5": 72,
-       "2.5": 36
+       "1.5": 73,
+       "2.5": 34
       },
-      "ambas_sim": 32,
+      "ambas_sim": 34,
       "ht": {
-       "0.5": 56,
+       "0.5": 58,
        "1.5": 20,
        "2.5": 0
       },
       "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
+       "7.5": 0,
+       "8.5": 0,
+       "9.5": 0,
+       "10.5": 0,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
       },
       "car": {
        "1.5": null,
@@ -5455,15 +5415,15 @@
       },
       "amostra": {
        "jogos": [
-        12,
+        13,
         13
        ],
        "ht": [
-        12,
+        13,
         13
        ],
        "esc": [
-        0,
+        1,
         1
        ],
        "car": [
@@ -5489,16 +5449,16 @@
       "ft": {
        "0.5": 96,
        "1.5": 84,
-       "2.5": 44
+       "2.5": 42
       },
-      "ambas_sim": 60,
+      "ambas_sim": 62,
       "ht": {
-       "0.5": 68,
-       "1.5": 36,
+       "0.5": 70,
+       "1.5": 34,
        "2.5": 8
       },
       "esc": {
-       "7.5": 50,
+       "7.5": 25,
        "8.5": 0,
        "9.5": 0,
        "10.5": 0,
@@ -5516,15 +5476,15 @@
       },
       "amostra": {
        "jogos": [
-        12,
+        13,
         13
        ],
        "ht": [
-        12,
+        13,
         13
        ],
        "esc": [
-        1,
+        2,
         1
        ],
        "car": [
@@ -6037,24 +5997,24 @@
       },
       "ft": {
        "0.5": 88,
-       "1.5": 72,
-       "2.5": 32
+       "1.5": 73,
+       "2.5": 30
       },
-      "ambas_sim": 40,
+      "ambas_sim": 42,
       "ht": {
-       "0.5": 56,
+       "0.5": 58,
        "1.5": 20,
        "2.5": 4
       },
       "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
+       "7.5": 50,
+       "8.5": 50,
+       "9.5": 50,
+       "10.5": 0,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
       },
       "car": {
        "1.5": null,
@@ -6066,15 +6026,15 @@
       "amostra": {
        "jogos": [
         13,
-        12
+        13
        ],
        "ht": [
         13,
-        12
+        13
        ],
        "esc": [
         2,
-        0
+        1
        ],
        "car": [
         1,
@@ -6210,27 +6170,27 @@
       "casa": "Leeds United",
       "fora": "Fulham",
       "resultado": {
-       "casa": 42,
-       "empate": 50,
-       "fora": 8,
+       "casa": 39,
+       "empate": 54,
+       "fora": 7,
        "amostra": [
         6,
-        6
+        7
        ]
       },
       "ft": {
        "0.5": 88,
-       "1.5": 68,
-       "2.5": 32
+       "1.5": 69,
+       "2.5": 31
       },
-      "ambas_sim": 56,
+      "ambas_sim": 58,
       "ht": {
-       "0.5": 54,
-       "1.5": 25,
+       "0.5": 56,
+       "1.5": 24,
        "2.5": 12
       },
       "esc": {
-       "7.5": 50,
+       "7.5": 25,
        "8.5": 0,
        "9.5": 0,
        "10.5": 0,
@@ -6249,15 +6209,15 @@
       "amostra": {
        "jogos": [
         13,
-        12
+        13
        ],
        "ht": [
         12,
-        12
+        13
        ],
        "esc": [
         1,
-        1
+        2
        ],
        "car": [
         3,
@@ -6403,24 +6363,24 @@
       },
       "ft": {
        "0.5": 88,
-       "1.5": 76,
-       "2.5": 40
+       "1.5": 77,
+       "2.5": 38
       },
-      "ambas_sim": 36,
+      "ambas_sim": 38,
       "ht": {
-       "0.5": 64,
+       "0.5": 66,
        "1.5": 23,
        "2.5": 0
       },
       "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
+       "7.5": 50,
+       "8.5": 50,
+       "9.5": 50,
+       "10.5": 50,
+       "11.5": 25,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
       },
       "car": {
        "1.5": null,
@@ -6432,15 +6392,15 @@
       "amostra": {
        "jogos": [
         13,
-        12
+        13
        ],
        "ht": [
         13,
-        12
+        13
        ],
        "esc": [
         2,
-        0
+        1
        ],
        "car": [
         1,
@@ -6630,13 +6590,74 @@
         0
        ]
       }
+     },
+     {
+      "data": "2026-12-21",
+      "hora": "17:00",
+      "casa": "Chelsea",
+      "fora": "Aston Villa",
+      "resultado": {
+       "casa": 37,
+       "empate": 32,
+       "fora": 31,
+       "amostra": [
+        7,
+        6
+       ]
+      },
+      "ft": {
+       "0.5": 92,
+       "1.5": 80,
+       "2.5": 66
+      },
+      "ambas_sim": 62,
+      "ht": {
+       "0.5": 64,
+       "1.5": 40,
+       "2.5": 24
+      },
+      "esc": {
+       "7.5": null,
+       "8.5": null,
+       "9.5": null,
+       "10.5": null,
+       "11.5": null,
+       "12.5": null,
+       "13.5": null,
+       "14.5": null
+      },
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "amostra": {
+       "jogos": [
+        13,
+        13
+       ],
+       "ht": [
+        13,
+        12
+       ],
+       "esc": [
+        1,
+        0
+       ],
+       "car": [
+        0,
+        1
+       ]
+      }
      }
     ],
-    "jogos": 129,
+    "jogos": 130,
     "de": "2026-08-21",
-    "ate": "2026-12-02",
-    "com_intervalo": 127,
-    "com_escanteios": 15,
+    "ate": "2026-12-03",
+    "com_intervalo": 128,
+    "com_escanteios": 16,
     "com_cartoes": 12
    }
   },
@@ -8582,6 +8603,21 @@
       "estadio": "Coliseum",
       "fontes": [
        "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-rayo-vallecano-9"
+      ],
+      "placar": [
+       1,
+       1
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       8,
+       8
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-rayo-vallecano-9"
       ]
      }
     ],
@@ -9439,6 +9475,1476 @@
        "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-levante-ud-athletic-club-6"
       ]
      }
+    ],
+    "5": [
+     {
+      "data": "2026-09-11",
+      "hora": "16:00",
+      "casa": "Sevilla",
+      "fora": "Valencia",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Ramón Sánchez-Pizjuán",
+      "fontes": [
+       "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-valencia-cf-5",
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-valencia-cf-5"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "escanteios": [
+       6,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-valencia-cf-5",
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-valencia-cf-5"
+      ]
+     },
+     {
+      "data": "2026-09-12",
+      "hora": "09:00",
+      "casa": "Racing Santander",
+      "fora": "Alavés",
+      "placar": [
+       2,
+       1
+      ],
+      "estadio": "El Sardinero",
+      "fontes": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-r-racing-club-deportivo-alaves-5"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       3,
+       3
+      ],
+      "escanteios": [
+       4,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-r-racing-club-deportivo-alaves-5"
+      ]
+     },
+     {
+      "data": "2026-09-12",
+      "hora": "11:15",
+      "casa": "Osasuna",
+      "fora": "Espanyol",
+      "placar": [
+       0,
+       2
+      ],
+      "estadio": "El Sadar",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-rcd-espanyol-de-barcelona-5"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       2,
+       3
+      ],
+      "escanteios": [
+       3,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-rcd-espanyol-de-barcelona-5"
+      ]
+     },
+     {
+      "data": "2026-09-12",
+      "hora": "13:30",
+      "casa": "Athletic Bilbao",
+      "fora": "Elche",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "San Mamés",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-elche-cf-5"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       3,
+       3
+      ],
+      "escanteios": [
+       7,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-elche-cf-5"
+      ]
+     },
+     {
+      "data": "2026-09-12",
+      "hora": "16:00",
+      "casa": "Real Madrid",
+      "fora": "Rayo Vallecano",
+      "placar": [
+       4,
+       1
+      ],
+      "estadio": "Santiago Bernabéu",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-rayo-vallecano-5"
+      ],
+      "intervalo": [
+       3,
+       0
+      ],
+      "cartoes": [
+       0,
+       1
+      ],
+      "escanteios": [
+       11,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-rayo-vallecano-5"
+      ]
+     },
+     {
+      "data": "2026-09-13",
+      "hora": "09:00",
+      "casa": "Celta",
+      "fora": "Málaga",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Abanca-Balaídos",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-malaga-cf-5"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       1,
+       1
+      ],
+      "escanteios": [
+       1,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-malaga-cf-5"
+      ]
+     },
+     {
+      "data": "2026-09-13",
+      "hora": "11:15",
+      "casa": "Levante",
+      "fora": "Barcelona",
+      "placar": [
+       2,
+       4
+      ],
+      "estadio": "Ciutat de València",
+      "fontes": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-fc-barcelona-5"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       1,
+       1
+      ],
+      "escanteios": [
+       3,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-fc-barcelona-5"
+      ]
+     },
+     {
+      "data": "2026-09-13",
+      "hora": "13:30",
+      "casa": "Getafe",
+      "fora": "Deportivo La Coruña",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Coliseum",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-rc-deportivo-5"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       3,
+       1
+      ],
+      "escanteios": [
+       3,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-rc-deportivo-5"
+      ]
+     },
+     {
+      "data": "2026-09-13",
+      "hora": "16:00",
+      "casa": "Real Sociedad",
+      "fora": "Atlético de Madrid",
+      "placar": [
+       0,
+       3
+      ],
+      "estadio": "Anoeta",
+      "fontes": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-atletico-de-madrid-5"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       1
+      ],
+      "escanteios": [
+       9,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-atletico-de-madrid-5"
+      ]
+     },
+     {
+      "data": "2026-09-14",
+      "hora": "16:00",
+      "casa": "Villarreal",
+      "fora": "Betis",
+      "placar": [
+       1,
+       2
+      ],
+      "estadio": "Estadio de la Cerámica",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-betis-5"
+      ],
+      "intervalo": [
+       1,
+       2
+      ],
+      "cartoes": [
+       1,
+       0
+      ],
+      "escanteios": [
+       7,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-betis-5"
+      ]
+     }
+    ],
+    "4": [
+     {
+      "data": "2026-09-04",
+      "hora": "16:00",
+      "casa": "Betis",
+      "fora": "Real Madrid",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Estadio La Cartuja",
+      "fontes": [
+       "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-betis-real-madrid-04-09-2026",
+       "https://www.beinsports.com/en-us/soccer/la-liga/articles/live-blog-real-betis-vs-real-madrid-in-laliga-2026-09-04",
+       "https://www.laliga.com/es-DE/clubes/real-betis/resultados"
+      ]
+     },
+     {
+      "data": "2026-09-05",
+      "hora": "11:15",
+      "casa": "Athletic Bilbao",
+      "fora": "Atlético de Madrid",
+      "placar": [
+       3,
+       0
+      ],
+      "estadio": "Estadio San Mamés",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-atletico-de-madrid-4"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       0,
+       1
+      ],
+      "escanteios": [
+       3,
+       8
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-atletico-de-madrid-4"
+      ]
+     },
+     {
+      "data": "2026-09-05",
+      "hora": "13:30",
+      "casa": "Rayo Vallecano",
+      "fora": "Racing Santander",
+      "placar": [
+       3,
+       2
+      ],
+      "estadio": "Estadio Ontime Butarque",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-r-racing-club-4",
+       "https://www.laliga.com/es-AR/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-r-racing-club-4"
+      ],
+      "intervalo": [
+       2,
+       2
+      ],
+      "cartoes": [
+       5,
+       2
+      ],
+      "escanteios": [
+       9,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-r-racing-club-4",
+       "https://www.laliga.com/es-AR/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-r-racing-club-4"
+      ]
+     },
+     {
+      "data": "2026-09-05",
+      "hora": "16:00",
+      "casa": "Villarreal",
+      "fora": "Deportivo La Coruña",
+      "placar": [
+       2,
+       3
+      ],
+      "estadio": "Estadio de la Cerámica",
+      "fontes": [
+       "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rc-deportivo-4"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       2,
+       2
+      ],
+      "escanteios": [
+       7,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rc-deportivo-4"
+      ]
+     },
+     {
+      "data": "2026-09-06",
+      "hora": "11:15",
+      "casa": "Valencia",
+      "fora": "Barcelona",
+      "placar": [
+       0,
+       5
+      ],
+      "estadio": "Camp de Mestalla",
+      "fontes": [
+       "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-fc-barcelona-4",
+       "https://www.fcbarcelona.es/es/partidos/138319/valencia-cf-fc-barcelona-la-liga-2026-2027"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       1,
+       3
+      ],
+      "escanteios": [
+       1,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-fc-barcelona-4",
+       "https://www.fcbarcelona.es/es/partidos/138319/valencia-cf-fc-barcelona-la-liga-2026-2027"
+      ]
+     },
+     {
+      "data": "2026-09-06",
+      "hora": "13:30",
+      "casa": "Málaga",
+      "fora": "Levante",
+      "placar": [
+       0,
+       0
+      ],
+      "estadio": "La Rosaleda",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-levante-ud-4"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       4,
+       2
+      ],
+      "escanteios": [
+       6,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-levante-ud-4"
+      ]
+     },
+     {
+      "data": "2026-09-06",
+      "hora": "13:30",
+      "casa": "Alavés",
+      "fora": "Osasuna",
+      "placar": [
+       5,
+       2
+      ],
+      "estadio": "Mendizorroza",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-ca-osasuna-4"
+      ],
+      "intervalo": [
+       2,
+       0
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-ca-osasuna-4"
+      ]
+     },
+     {
+      "data": "2026-09-06",
+      "hora": "16:00",
+      "casa": "Espanyol",
+      "fora": "Sevilla",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "RCDE Stadium",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-sevilla-fc-4"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       4
+      ],
+      "escanteios": [
+       0,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-sevilla-fc-4"
+      ]
+     },
+     {
+      "data": "2026-09-07",
+      "hora": "14:00",
+      "casa": "Getafe",
+      "fora": "Celta",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Coliseum",
+      "fontes": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-rc-celta-4"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "escanteios": [
+       3,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-rc-celta-4"
+      ]
+     },
+     {
+      "data": "2026-09-07",
+      "hora": "16:30",
+      "casa": "Elche",
+      "fora": "Real Sociedad",
+      "placar": [
+       2,
+       3
+      ],
+      "estadio": "Estadio Martínez Valero",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-real-sociedad-4"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       4,
+       2
+      ],
+      "escanteios": [
+       6,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-real-sociedad-4"
+      ]
+     }
+    ],
+    "3": [
+     {
+      "data": "2026-08-28",
+      "hora": "14:00",
+      "casa": "Racing Santander",
+      "fora": "Elche",
+      "placar": [
+       3,
+       2
+      ],
+      "fontes": [
+       "https://www.laliga.com/clubes/elche-c-f/resultados",
+       "https://www.laliga.com/noticias/horarios-de-la-tercera-jornada-de-laliga-ea-sports-2026-27"
+      ]
+     },
+     {
+      "data": "2026-08-28",
+      "hora": "16:30",
+      "casa": "Alavés",
+      "fora": "Villarreal",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Mendizorroza",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-villarreal-cf-3"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "escanteios": [
+       5,
+       9
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-villarreal-cf-3"
+      ]
+     },
+     {
+      "data": "2026-08-29",
+      "hora": "10:00",
+      "casa": "Levante",
+      "fora": "Betis",
+      "placar": [
+       5,
+       2
+      ],
+      "estadio": "Estadio Ciutat de València",
+      "fontes": [
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-real-betis-3",
+       "https://www.laliga.com/es-NG/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-real-betis-3"
+      ],
+      "intervalo": [
+       2,
+       2
+      ],
+      "cartoes": [
+       1,
+       1
+      ],
+      "escanteios": [
+       5,
+       8
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-real-betis-3"
+      ]
+     },
+     {
+      "data": "2026-08-29",
+      "hora": "12:00",
+      "casa": "Real Sociedad",
+      "fora": "Espanyol",
+      "placar": [
+       2,
+       1
+      ],
+      "estadio": "Anoeta",
+      "fontes": [
+       "https://www.laliga.com/es-NG/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-rcd-espanyol-de-barcelona-3"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       2,
+       4
+      ],
+      "escanteios": [
+       7,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-NG/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-rcd-espanyol-de-barcelona-3"
+      ]
+     },
+     {
+      "data": "2026-08-29",
+      "hora": "14:30",
+      "casa": "Sevilla",
+      "fora": "Atlético de Madrid",
+      "placar": [
+       1,
+       3
+      ],
+      "estadio": "Ramón Sánchez-Pizjuán",
+      "fontes": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-atletico-de-madrid-3"
+      ],
+      "intervalo": [
+       0,
+       3
+      ],
+      "cartoes": [
+       2,
+       2
+      ],
+      "escanteios": [
+       4,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-atletico-de-madrid-3"
+      ]
+     },
+     {
+      "data": "2026-08-30",
+      "hora": "12:00",
+      "casa": "Real Madrid",
+      "fora": "Málaga",
+      "placar": [
+       4,
+       0
+      ],
+      "estadio": "Bernabéu",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-malaga-cf-3"
+      ],
+      "intervalo": [
+       3,
+       0
+      ],
+      "cartoes": [
+       0,
+       2
+      ],
+      "escanteios": [
+       9,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-malaga-cf-3"
+      ]
+     },
+     {
+      "data": "2026-08-30",
+      "hora": "12:30",
+      "casa": "Deportivo La Coruña",
+      "fora": "Valencia",
+      "placar": [
+       3,
+       1
+      ],
+      "estadio": "Estadio ABANCA-RIAZOR",
+      "fontes": [
+       "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-valencia-cf-3"
+      ],
+      "intervalo": [
+       2,
+       1
+      ],
+      "escanteios": [
+       5,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-valencia-cf-3"
+      ]
+     },
+     {
+      "data": "2026-08-30",
+      "hora": "14:30",
+      "casa": "Celta",
+      "fora": "Athletic Bilbao",
+      "placar": [
+       0,
+       2
+      ],
+      "estadio": "Estadio ABANCA Balaídos",
+      "fontes": [
+       "https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-athletic-club-3"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       0,
+       3
+      ],
+      "escanteios": [
+       4,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-athletic-club-3"
+      ]
+     },
+     {
+      "data": "2026-08-31",
+      "hora": "12:30",
+      "casa": "Osasuna",
+      "fora": "Getafe",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Estadio El Sadar",
+      "fontes": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-getafe-cf-3"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       5,
+       4
+      ],
+      "escanteios": [
+       1,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-getafe-cf-3"
+      ]
+     },
+     {
+      "data": "2026-08-31",
+      "hora": "16:30",
+      "casa": "Barcelona",
+      "fora": "Rayo Vallecano",
+      "placar": [
+       5,
+       2
+      ],
+      "estadio": "Spotify Camp Nou",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rayo-vallecano-3"
+      ],
+      "intervalo": [
+       2,
+       1
+      ],
+      "cartoes": [
+       0,
+       1
+      ],
+      "escanteios": [
+       9,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rayo-vallecano-3"
+      ]
+     }
+    ],
+    "2": [
+     {
+      "data": "2026-08-20",
+      "hora": "16:00",
+      "casa": "Rayo Vallecano",
+      "fora": "Alavés",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Estadio Ontime Butarque",
+      "fontes": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-deportivo-alaves-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "escanteios": [
+       9,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-deportivo-alaves-2"
+      ]
+     },
+     {
+      "data": "2026-08-21",
+      "hora": "16:00",
+      "casa": "Betis",
+      "fora": "Real Sociedad",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Estadio La Cartuja",
+      "fontes": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-betis-real-sociedad-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       3,
+       3
+      ],
+      "escanteios": [
+       4,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-betis-real-sociedad-2"
+      ]
+     },
+     {
+      "data": "2026-08-22",
+      "hora": "12:00",
+      "casa": "Athletic Bilbao",
+      "fora": "Sevilla",
+      "placar": [
+       1,
+       3
+      ],
+      "estadio": "Estadio San Mamés",
+      "fontes": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-sevilla-fc-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       10,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-sevilla-fc-2"
+      ]
+     },
+     {
+      "data": "2026-08-22",
+      "hora": "14:30",
+      "casa": "Valencia",
+      "fora": "Celta",
+      "placar": [
+       0,
+       0
+      ],
+      "estadio": "Camp de Mestalla",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-rc-celta-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       3
+      ],
+      "escanteios": [
+       1,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-valencia-cf-rc-celta-2"
+      ]
+     },
+     {
+      "data": "2026-08-22",
+      "hora": "16:30",
+      "casa": "Espanyol",
+      "fora": "Real Madrid",
+      "placar": [
+       1,
+       2
+      ],
+      "estadio": "RCDE Stadium",
+      "fontes": [
+       "https://www.laliga.com/en-NG/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-real-madrid-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       5,
+       1
+      ],
+      "escanteios": [
+       0,
+       8
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-NG/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-real-madrid-2"
+      ]
+     },
+     {
+      "data": "2026-08-23",
+      "hora": "12:00",
+      "casa": "Atlético de Madrid",
+      "fora": "Villarreal",
+      "placar": [
+       2,
+       2
+      ],
+      "estadio": "Riyadh Air Metropolitano",
+      "fontes": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-villarreal-cf-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       4,
+       2
+      ],
+      "escanteios": [
+       5,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-villarreal-cf-2"
+      ]
+     },
+     {
+      "data": "2026-08-23",
+      "hora": "14:30",
+      "casa": "Getafe",
+      "fora": "Racing Santander",
+      "placar": [
+       1,
+       0
+      ],
+      "estadio": "Coliseum",
+      "fontes": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-r-racing-club-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       1,
+       3
+      ],
+      "escanteios": [
+       8,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-r-racing-club-2"
+      ]
+     },
+     {
+      "data": "2026-08-23",
+      "hora": "16:30",
+      "casa": "Elche",
+      "fora": "Barcelona",
+      "placar": [
+       0,
+       5
+      ],
+      "estadio": "Estadio Martínez Valero",
+      "fontes": [
+       "https://www.laliga.com/en-CA/match/temporada-2026-2027-laliga-ea-sports-elche-cf-fc-barcelona-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "cartoes": [
+       1,
+       0
+      ],
+      "escanteios": [
+       3,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-CA/match/temporada-2026-2027-laliga-ea-sports-elche-cf-fc-barcelona-2"
+      ]
+     },
+     {
+      "data": "2026-08-24",
+      "hora": "14:30",
+      "casa": "Osasuna",
+      "fora": "Levante",
+      "placar": [
+       0,
+       0
+      ],
+      "estadio": "Estadio El Sadar",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-levante-ud-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       1
+      ],
+      "escanteios": [
+       9,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-levante-ud-2"
+      ]
+     },
+     {
+      "data": "2026-08-24",
+      "hora": "16:30",
+      "casa": "Málaga",
+      "fora": "Deportivo La Coruña",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "La Rosaleda",
+      "fontes": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-rc-deportivo-2",
+       "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-2"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       1,
+       4
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-rc-deportivo-2"
+      ]
+     }
+    ],
+    "1": [
+     {
+      "data": "2026-08-15",
+      "hora": "14:30",
+      "casa": "Alavés",
+      "fora": "Getafe",
+      "placar": [
+       3,
+       0
+      ],
+      "estadio": "Mendizorroza",
+      "fontes": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-getafe-cf-1"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "escanteios": [
+       5,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-getafe-cf-1"
+      ]
+     },
+     {
+      "data": "2026-08-15",
+      "hora": "16:30",
+      "casa": "Sevilla",
+      "fora": "Rayo Vallecano",
+      "placar": [
+       2,
+       1
+      ],
+      "estadio": "Ramón Sánchez-Pizjuán",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-rayo-vallecano-1"
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "cartoes": [
+       5,
+       4
+      ],
+      "escanteios": [
+       1,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-rayo-vallecano-1"
+      ]
+     },
+     {
+      "data": "2026-08-16",
+      "hora": "12:00",
+      "casa": "Racing Santander",
+      "fora": "Villarreal",
+      "placar": [
+       2,
+       2
+      ],
+      "estadio": "El Sardinero",
+      "fontes": [
+       "https://www.laliga.com/en-DE/match/temporada-2026-2027-laliga-ea-sports-r-racing-club-villarreal-cf-1"
+      ],
+      "intervalo": [
+       2,
+       2
+      ],
+      "escanteios": [
+       6,
+       10
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-DE/match/temporada-2026-2027-laliga-ea-sports-r-racing-club-villarreal-cf-1"
+      ]
+     },
+     {
+      "data": "2026-08-16",
+      "hora": "14:00",
+      "casa": "Espanyol",
+      "fora": "Levante",
+      "placar": [
+       3,
+       0
+      ],
+      "estadio": "RCDE Stadium",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-levante-ud-1"
+      ],
+      "intervalo": [
+       2,
+       0
+      ],
+      "cartoes": [
+       3,
+       0
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-levante-ud-1",
+       "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-levante-ud-1"
+      ]
+     },
+     {
+      "data": "2026-08-17",
+      "hora": "16:00",
+      "casa": "Deportivo La Coruña",
+      "fora": "Elche",
+      "placar": [
+       1,
+       1
+      ],
+      "estadio": "Estadio ABANCA-RIAZOR",
+      "fontes": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-elche-cf-1"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       2,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-elche-cf-1"
+      ]
+     },
+     {
+      "data": "2026-08-19",
+      "hora": "16:00",
+      "casa": "Atlético de Madrid",
+      "fora": "Málaga",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "Riyadh Air Metropolitano",
+      "fontes": [
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-malaga-cf-1"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       3
+      ],
+      "escanteios": [
+       6,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-malaga-cf-1"
+      ]
+     },
+     {
+      "data": "2026-08-25",
+      "hora": "16:00",
+      "casa": "Valencia",
+      "fora": "Betis",
+      "placar": [
+       0,
+       1
+      ],
+      "estadio": "Camp de Mestalla",
+      "fontes": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-real-betis-1",
+       "https://www.valenciacf.com/match-report-valencia-cf-lose-out-late-on-to-real-betis"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       2,
+       1
+      ],
+      "escanteios": [
+       8,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-real-betis-1"
+      ]
+     },
+     {
+      "data": "2026-08-26",
+      "hora": "16:00",
+      "casa": "Real Madrid",
+      "fora": "Real Sociedad",
+      "placar": [
+       4,
+       1
+      ],
+      "estadio": "Santiago Bernabéu",
+      "fontes": [
+       "https://www.laliga.com/es-AR/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-real-sociedad-1",
+       "https://www.aljazeera.com/amp/sports/liveblog/2026/8/26/live-real-madrid-vs-sociedad-la-liga"
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       3,
+       3
+      ],
+      "escanteios": [
+       4,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-AR/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-real-sociedad-1"
+      ]
+     },
+     {
+      "data": "2026-08-27",
+      "hora": "15:30",
+      "casa": "Celta",
+      "fora": "Osasuna",
+      "placar": [
+       1,
+       2
+      ],
+      "estadio": "Estadio ABANCA Balaídos",
+      "fontes": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-ca-osasuna-1"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "escanteios": [
+       5,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-ca-osasuna-1"
+      ]
+     },
+     {
+      "data": "2026-08-27",
+      "hora": "16:00",
+      "casa": "Barcelona",
+      "fora": "Athletic Bilbao",
+      "placar": [
+       2,
+       0
+      ],
+      "estadio": "Spotify Camp Nou",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-athletic-club-1",
+       "https://www.fcbarcelona.es/es/videos/4568461/partido-completo-fc-barcelona-2-0-athletic-club-liga-2627"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "escanteios": [
+       12,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-athletic-club-1"
+      ]
+     }
+    ],
+    "23": [
+     {
+      "data": "2026-12-02",
+      "hora": "15:00",
+      "casa": "Real Sociedad",
+      "fora": "Real Madrid",
+      "placar": [
+       0,
+       4
+      ],
+      "estadio": "Anoeta",
+      "fontes": [
+       "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-real-madrid-23"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "cartoes": [
+       3,
+       1
+      ],
+      "escanteios": [
+       4,
+       12
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-real-madrid-23"
+      ]
+     },
+     {
+      "data": "2026-12-02",
+      "hora": "17:30",
+      "casa": "Barcelona",
+      "fora": "Atlético de Madrid",
+      "placar": [
+       2,
+       1
+      ],
+      "estadio": "Spotify Camp Nou",
+      "fontes": [
+       "https://www.laliga.com/en-AR/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-atletico-de-madrid-23",
+       "https://www.fcbarcelona.es/es/partidos/138503/fc-barcelona-atletico-madrid-la-liga-2026-2027"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       3,
+       1
+      ],
+      "escanteios": [
+       5,
+       7
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-AR/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-atletico-de-madrid-23"
+      ]
+     }
     ]
    },
    "nome": "LaLiga 2026/27",
@@ -9451,129 +10957,133 @@
     "6": "Conference League (depende dos campeões das copas)",
     "18-20": "Rebaixamento"
    },
+   "tabela_conferida": {
+    "data": "2026-12-04",
+    "fonte": "https://www.laliga.com/es-CO/laliga-easports/clasificacion"
+   },
    "tabela": [
     {
      "time": "Barcelona",
-     "j": 9,
-     "v": 8,
+     "j": 15,
+     "v": 14,
      "e": 0,
      "d": 1,
-     "gp": 35,
-     "gc": 12,
+     "gp": 58,
+     "gc": 17,
      "ult": [
-      "D",
+      "V",
       "V",
       "V",
       "V",
       "V"
      ],
-     "pts": 24,
-     "sg": 23,
+     "pts": 42,
+     "sg": 41,
      "pos": 1
     },
     {
-     "time": "Atlético de Madrid",
-     "j": 9,
-     "v": 8,
+     "time": "Real Madrid",
+     "j": 15,
+     "v": 12,
      "e": 0,
-     "d": 1,
-     "gp": 19,
-     "gc": 6,
+     "d": 3,
+     "gp": 38,
+     "gc": 13,
      "ult": [
       "V",
       "V",
-      "D",
       "V",
+      "D",
       "V"
      ],
-     "pts": 24,
-     "sg": 13,
+     "pts": 36,
+     "sg": 25,
      "pos": 2
     },
     {
-     "time": "Real Madrid",
-     "j": 9,
-     "v": 7,
-     "e": 0,
-     "d": 2,
-     "gp": 20,
-     "gc": 9,
+     "time": "Atlético de Madrid",
+     "j": 15,
+     "v": 11,
+     "e": 1,
+     "d": 3,
+     "gp": 30,
+     "gc": 14,
      "ult": [
       "V",
-      "V",
+      "D",
       "V",
       "V",
       "D"
      ],
-     "pts": 21,
-     "sg": 11,
+     "pts": 34,
+     "sg": 16,
      "pos": 3
     },
     {
-     "time": "Villarreal",
-     "j": 9,
-     "v": 5,
-     "e": 1,
+     "time": "Betis",
+     "j": 14,
+     "v": 8,
+     "e": 3,
      "d": 3,
-     "gp": 14,
-     "gc": 9,
+     "gp": 21,
+     "gc": 17,
      "ult": [
+      "E",
       "V",
-      "D",
       "V",
-      "D",
-      "V"
+      "E",
+      "D"
      ],
-     "pts": 16,
-     "sg": 5,
+     "pts": 27,
+     "sg": 4,
      "pos": 4
     },
     {
-     "time": "Real Sociedad",
-     "j": 9,
-     "v": 5,
-     "e": 1,
-     "d": 3,
-     "gp": 19,
-     "gc": 16,
+     "time": "Sevilla",
+     "j": 14,
+     "v": 6,
+     "e": 4,
+     "d": 4,
+     "gp": 22,
+     "gc": 22,
      "ult": [
       "V",
       "D",
-      "V",
-      "D",
-      "D"
+      "E",
+      "E",
+      "V"
      ],
-     "pts": 16,
-     "sg": 3,
+     "pts": 22,
+     "sg": 0,
      "pos": 5
     },
     {
-     "time": "Betis",
-     "j": 9,
-     "v": 4,
-     "e": 3,
-     "d": 2,
-     "gp": 14,
-     "gc": 11,
+     "time": "Real Sociedad",
+     "j": 15,
+     "v": 7,
+     "e": 1,
+     "d": 7,
+     "gp": 25,
+     "gc": 31,
      "ult": [
-      "E",
+      "D",
       "V",
-      "V",
-      "E",
+      "D",
+      "D",
       "D"
      ],
-     "pts": 15,
-     "sg": 3,
+     "pts": 22,
+     "sg": -6,
      "pos": 6
     },
     {
      "time": "Racing Santander",
-     "j": 9,
-     "v": 4,
-     "e": 1,
-     "d": 4,
-     "gp": 14,
-     "gc": 24,
+     "j": 14,
+     "v": 6,
+     "e": 2,
+     "d": 6,
+     "gp": 23,
+     "gc": 33,
      "ult": [
       "V",
       "D",
@@ -9581,18 +11091,18 @@
       "V",
       "V"
      ],
-     "pts": 13,
+     "pts": 20,
      "sg": -10,
      "pos": 7
     },
     {
      "time": "Athletic Bilbao",
-     "j": 8,
-     "v": 3,
-     "e": 3,
-     "d": 2,
-     "gp": 12,
-     "gc": 9,
+     "j": 13,
+     "v": 5,
+     "e": 4,
+     "d": 4,
+     "gp": 19,
+     "gc": 15,
      "ult": [
       "V",
       "V",
@@ -9600,189 +11110,170 @@
       "D",
       "V"
      ],
-     "pts": 12,
-     "sg": 3,
+     "pts": 19,
+     "sg": 4,
      "pos": 8
     },
     {
-     "time": "Sevilla",
-     "j": 9,
-     "v": 3,
-     "e": 3,
-     "d": 3,
-     "gp": 14,
-     "gc": 16,
+     "time": "Alavés",
+     "j": 14,
+     "v": 5,
+     "e": 4,
+     "d": 5,
+     "gp": 20,
+     "gc": 19,
      "ult": [
-      "V",
+      "E",
       "D",
       "E",
-      "E",
+      "V",
       "V"
      ],
-     "pts": 12,
-     "sg": -2,
+     "pts": 19,
+     "sg": 1,
      "pos": 9
     },
     {
-     "time": "Valencia",
-     "j": 9,
-     "v": 3,
+     "time": "Villarreal",
+     "j": 14,
+     "v": 5,
      "e": 3,
-     "d": 3,
-     "gp": 9,
-     "gc": 11,
+     "d": 6,
+     "gp": 21,
+     "gc": 19,
      "ult": [
-      "D",
       "V",
       "D",
       "V",
-      "E"
+      "D",
+      "V"
      ],
-     "pts": 12,
-     "sg": -2,
+     "pts": 18,
+     "sg": 2,
      "pos": 10
     },
     {
-     "time": "Celta",
-     "j": 9,
-     "v": 2,
+     "time": "Espanyol",
+     "j": 14,
+     "v": 4,
      "e": 4,
-     "d": 3,
-     "gp": 9,
-     "gc": 8,
+     "d": 6,
+     "gp": 14,
+     "gc": 14,
      "ult": [
-      "E",
       "D",
+      "V",
       "E",
-      "D",
-      "D"
+      "V",
+      "E"
      ],
-     "pts": 10,
-     "sg": 1,
+     "pts": 16,
+     "sg": 0,
      "pos": 11
     },
     {
-     "time": "Rayo Vallecano",
-     "j": 7,
-     "v": 3,
-     "e": 1,
-     "d": 3,
-     "gp": 7,
-     "gc": 7,
+     "time": "Osasuna",
+     "j": 14,
+     "v": 4,
+     "e": 4,
+     "d": 6,
+     "gp": 14,
+     "gc": 24,
      "ult": [
       "D",
+      "D",
+      "E",
       "V",
-      "D",
-      "D",
-      "V"
+      "E"
      ],
-     "pts": 10,
-     "sg": 0,
+     "pts": 16,
+     "sg": -10,
      "pos": 12
     },
     {
-     "time": "Elche",
-     "j": 9,
-     "v": 2,
-     "e": 3,
-     "d": 4,
-     "gp": 11,
-     "gc": 11,
+     "time": "Deportivo La Coruña",
+     "j": 14,
+     "v": 3,
+     "e": 6,
+     "d": 5,
+     "gp": 17,
+     "gc": 22,
      "ult": [
+      "D",
       "V",
-      "D",
-      "D",
       "E",
+      "D",
       "D"
      ],
-     "pts": 9,
-     "sg": 0,
+     "pts": 15,
+     "sg": -5,
      "pos": 13
     },
     {
-     "time": "Espanyol",
-     "j": 9,
-     "v": 2,
+     "time": "Rayo Vallecano",
+     "j": 13,
+     "v": 4,
      "e": 3,
-     "d": 4,
-     "gp": 6,
-     "gc": 9,
+     "d": 6,
+     "gp": 16,
+     "gc": 22,
      "ult": [
       "D",
       "V",
-      "E",
-      "V",
-      "E"
+      "D",
+      "D",
+      "V"
      ],
-     "pts": 9,
-     "sg": -3,
+     "pts": 15,
+     "sg": -6,
      "pos": 14
     },
     {
-     "time": "Alavés",
-     "j": 9,
+     "time": "Celta",
+     "j": 14,
      "v": 2,
-     "e": 3,
-     "d": 4,
-     "gp": 9,
+     "e": 7,
+     "d": 5,
+     "gp": 12,
      "gc": 14,
      "ult": [
       "E",
       "D",
       "E",
-      "V",
-      "V"
+      "D",
+      "D"
      ],
-     "pts": 9,
-     "sg": -5,
+     "pts": 13,
+     "sg": -2,
      "pos": 15
     },
     {
-     "time": "Osasuna",
-     "j": 9,
-     "v": 2,
-     "e": 3,
-     "d": 4,
-     "gp": 9,
-     "gc": 16,
+     "time": "Valencia",
+     "j": 14,
+     "v": 3,
+     "e": 4,
+     "d": 7,
+     "gp": 10,
+     "gc": 21,
      "ult": [
       "D",
+      "V",
       "D",
-      "E",
       "V",
       "E"
      ],
-     "pts": 9,
-     "sg": -7,
+     "pts": 13,
+     "sg": -11,
      "pos": 16
     },
     {
-     "time": "Levante",
-     "j": 9,
-     "v": 1,
-     "e": 4,
-     "d": 4,
-     "gp": 11,
-     "gc": 16,
-     "ult": [
-      "D",
-      "D",
-      "E",
-      "E",
-      "D"
-     ],
-     "pts": 7,
-     "sg": -5,
-     "pos": 17
-    },
-    {
      "time": "Getafe",
-     "j": 8,
-     "v": 2,
-     "e": 1,
-     "d": 5,
-     "gp": 4,
-     "gc": 14,
+     "j": 14,
+     "v": 3,
+     "e": 4,
+     "d": 7,
+     "gp": 8,
+     "gc": 21,
      "ult": [
       "D",
       "V",
@@ -9790,37 +11281,56 @@
       "D",
       "E"
      ],
-     "pts": 7,
-     "sg": -10,
+     "pts": 13,
+     "sg": -13,
+     "pos": 17
+    },
+    {
+     "time": "Levante",
+     "j": 14,
+     "v": 2,
+     "e": 6,
+     "d": 6,
+     "gp": 18,
+     "gc": 25,
+     "ult": [
+      "D",
+      "D",
+      "E",
+      "E",
+      "D"
+     ],
+     "pts": 12,
+     "sg": -7,
      "pos": 18
     },
     {
-     "time": "Deportivo La Coruña",
-     "j": 9,
-     "v": 1,
-     "e": 3,
-     "d": 5,
-     "gp": 8,
-     "gc": 16,
+     "time": "Elche",
+     "j": 14,
+     "v": 2,
+     "e": 5,
+     "d": 7,
+     "gp": 17,
+     "gc": 24,
      "ult": [
-      "D",
       "V",
-      "E",
       "D",
+      "D",
+      "E",
       "D"
      ],
-     "pts": 6,
-     "sg": -8,
+     "pts": 11,
+     "sg": -7,
      "pos": 19
     },
     {
      "time": "Málaga",
-     "j": 9,
+     "j": 14,
      "v": 0,
-     "e": 2,
-     "d": 7,
-     "gp": 10,
-     "gc": 20,
+     "e": 5,
+     "d": 9,
+     "gp": 12,
+     "gc": 28,
      "ult": [
       "E",
       "D",
@@ -9828,1105 +11338,1050 @@
       "D",
       "D"
      ],
-     "pts": 2,
-     "sg": -10,
+     "pts": 5,
+     "sg": -16,
      "pos": 20
     }
    ],
    "rodadas_completas": [
+    1,
+    2,
+    3,
+    4,
+    5,
     6,
     7,
+    9,
     10,
     11,
     12,
     13,
     14
    ],
-   "ultima_rodada": 14,
+   "ultima_rodada": 23,
    "completa": false,
    "numeros": {
     "times": {
      "Levante": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 89,
-       "1.5": 89,
-       "2.5": 56
+       "0.5": 79,
+       "1.5": 79,
+       "2.5": 57
       },
-      "ambas_sim": 78,
+      "ambas_sim": 64,
       "ht": {
-       "0.5": 67,
-       "1.5": 33,
-       "2.5": 11
+       "0.5": 64,
+       "1.5": 43,
+       "2.5": 14
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 56,
-       "8.5": 22,
-       "9.5": 22,
-       "10.5": 22,
-       "11.5": 22,
-       "12.5": 11,
-       "13.5": 11,
+       "7.5": 69,
+       "8.5": 38,
+       "9.5": 38,
+       "10.5": 31,
+       "11.5": 31,
+       "12.5": 23,
+       "13.5": 8,
        "14.5": 0
       },
-      "esc_jogos": 9,
-      "esc_media": 8.3,
+      "esc_jogos": 13,
+      "esc_media": 9.2,
       "car": {
-       "1.5": 89,
-       "2.5": 78,
-       "3.5": 67,
-       "4.5": 44,
-       "5.5": 22
+       "1.5": 93,
+       "2.5": 71,
+       "3.5": 50,
+       "4.5": 36,
+       "5.5": 21
       },
-      "car_jogos": 9,
-      "car_media": 4.0,
+      "car_jogos": 14,
+      "car_media": 3.7,
       "casa": {
-       "j": 5,
-       "v": 1,
+       "j": 7,
+       "v": 2,
        "e": 2,
-       "d": 2
+       "d": 3
       },
       "fora": {
-       "j": 4,
+       "j": 7,
        "v": 0,
-       "e": 2,
-       "d": 2
-      }
-     },
-     "Racing Santander": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 100,
-       "1.5": 100,
-       "2.5": 89
-      },
-      "ambas_sim": 67,
-      "ht": {
-       "0.5": 89,
-       "1.5": 56,
-       "2.5": 33
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 88,
-       "8.5": 88,
-       "9.5": 88,
-       "10.5": 75,
-       "11.5": 50,
-       "12.5": 50,
-       "13.5": 38,
-       "14.5": 25
-      },
-      "esc_jogos": 8,
-      "esc_media": 13.0,
-      "car": {
-       "1.5": 100,
-       "2.5": 88,
-       "3.5": 88,
-       "4.5": 62,
-       "5.5": 38
-      },
-      "car_jogos": 8,
-      "car_media": 5.1,
-      "casa": {
-       "j": 4,
-       "v": 2,
-       "e": 1,
-       "d": 1
-      },
-      "fora": {
-       "j": 5,
-       "v": 2,
-       "e": 0,
+       "e": 4,
        "d": 3
       }
      },
-     "Betis": {
-      "jogos": 9,
+     "Racing Santander": {
+      "jogos": 14,
       "ft": {
-       "0.5": 89,
-       "1.5": 67,
-       "2.5": 33
+       "0.5": 100,
+       "1.5": 93,
+       "2.5": 86
       },
-      "ambas_sim": 56,
+      "ambas_sim": 71,
       "ht": {
-       "0.5": 56,
-       "1.5": 33,
-       "2.5": 11
+       "0.5": 85,
+       "1.5": 62,
+       "2.5": 38
       },
-      "ht_jogos": 9,
+      "ht_jogos": 13,
       "esc": {
-       "7.5": 62,
-       "8.5": 62,
-       "9.5": 50,
-       "10.5": 50,
-       "11.5": 50,
-       "12.5": 38,
-       "13.5": 25,
-       "14.5": 25
+       "7.5": 92,
+       "8.5": 92,
+       "9.5": 92,
+       "10.5": 75,
+       "11.5": 58,
+       "12.5": 58,
+       "13.5": 50,
+       "14.5": 33
       },
-      "esc_jogos": 8,
-      "esc_media": 11.0,
+      "esc_jogos": 12,
+      "esc_media": 13.2,
       "car": {
        "1.5": 100,
-       "2.5": 88,
-       "3.5": 75,
-       "4.5": 50,
-       "5.5": 38
+       "2.5": 91,
+       "3.5": 91,
+       "4.5": 64,
+       "5.5": 45
       },
-      "car_jogos": 8,
-      "car_media": 4.6,
+      "car_jogos": 11,
+      "car_media": 5.3,
       "casa": {
-       "j": 5,
-       "v": 3,
+       "j": 7,
+       "v": 4,
+       "e": 2,
+       "d": 1
+      },
+      "fora": {
+       "j": 7,
+       "v": 2,
+       "e": 0,
+       "d": 5
+      }
+     },
+     "Betis": {
+      "jogos": 14,
+      "ft": {
+       "0.5": 93,
+       "1.5": 57,
+       "2.5": 36
+      },
+      "ambas_sim": 50,
+      "ht": {
+       "0.5": 54,
+       "1.5": 38,
+       "2.5": 23
+      },
+      "ht_jogos": 13,
+      "esc": {
+       "7.5": 75,
+       "8.5": 75,
+       "9.5": 58,
+       "10.5": 50,
+       "11.5": 42,
+       "12.5": 33,
+       "13.5": 17,
+       "14.5": 17
+      },
+      "esc_jogos": 12,
+      "esc_media": 10.9,
+      "car": {
+       "1.5": 92,
+       "2.5": 75,
+       "3.5": 58,
+       "4.5": 42,
+       "5.5": 33
+      },
+      "car_jogos": 12,
+      "car_media": 4.1,
+      "casa": {
+       "j": 7,
+       "v": 5,
        "e": 0,
        "d": 2
       },
       "fora": {
-       "j": 4,
-       "v": 1,
+       "j": 7,
+       "v": 3,
        "e": 3,
-       "d": 0
+       "d": 1
       }
      },
      "Rayo Vallecano": {
-      "jogos": 7,
+      "jogos": 13,
       "ft": {
        "0.5": 100,
-       "1.5": 57,
+       "1.5": 77,
+       "2.5": 54
+      },
+      "ambas_sim": 62,
+      "ht": {
+       "0.5": 77,
+       "1.5": 38,
+       "2.5": 23
+      },
+      "ht_jogos": 13,
+      "esc": {
+       "7.5": 75,
+       "8.5": 58,
+       "9.5": 58,
+       "10.5": 58,
+       "11.5": 58,
+       "12.5": 58,
+       "13.5": 42,
+       "14.5": 33
+      },
+      "esc_jogos": 12,
+      "esc_media": 11.2,
+      "car": {
+       "1.5": 82,
+       "2.5": 82,
+       "3.5": 55,
+       "4.5": 45,
+       "5.5": 36
+      },
+      "car_jogos": 11,
+      "car_media": 4.4,
+      "casa": {
+       "j": 6,
+       "v": 3,
+       "e": 1,
+       "d": 2
+      },
+      "fora": {
+       "j": 7,
+       "v": 1,
+       "e": 2,
+       "d": 4
+      }
+     },
+     "Málaga": {
+      "jogos": 14,
+      "ft": {
+       "0.5": 93,
+       "1.5": 79,
        "2.5": 43
       },
-      "ambas_sim": 29,
+      "ambas_sim": 64,
       "ht": {
-       "0.5": 71,
-       "1.5": 29,
-       "2.5": 0
+       "0.5": 79,
+       "1.5": 43,
+       "2.5": 21
       },
-      "ht_jogos": 7,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 67,
-       "8.5": 33,
-       "9.5": 33,
-       "10.5": 33,
-       "11.5": 33,
+       "7.5": 75,
+       "8.5": 75,
+       "9.5": 58,
+       "10.5": 42,
+       "11.5": 42,
        "12.5": 33,
-       "13.5": 0,
-       "14.5": 0
+       "13.5": 25,
+       "14.5": 8
       },
-      "esc_jogos": 6,
-      "esc_media": 9.2,
+      "esc_jogos": 12,
+      "esc_media": 10.3,
       "car": {
        "1.5": 100,
-       "2.5": 100,
+       "2.5": 75,
        "3.5": 67,
        "4.5": 50,
        "5.5": 33
       },
-      "car_jogos": 6,
+      "car_jogos": 12,
       "car_media": 4.5,
       "casa": {
-       "j": 4,
-       "v": 2,
-       "e": 0,
-       "d": 2
-      },
-      "fora": {
-       "j": 3,
-       "v": 1,
-       "e": 1,
-       "d": 1
-      }
-     },
-     "Málaga": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 100,
-       "1.5": 78,
-       "2.5": 56
-      },
-      "ambas_sim": 78,
-      "ht": {
-       "0.5": 89,
-       "1.5": 44,
-       "2.5": 22
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 88,
-       "8.5": 88,
-       "9.5": 62,
-       "10.5": 50,
-       "11.5": 50,
-       "12.5": 38,
-       "13.5": 25,
-       "14.5": 0
-      },
-      "esc_jogos": 8,
-      "esc_media": 10.8,
-      "car": {
-       "1.5": 100,
-       "2.5": 86,
-       "3.5": 71,
-       "4.5": 43,
-       "5.5": 43
-      },
-      "car_jogos": 7,
-      "car_media": 4.9,
-      "casa": {
-       "j": 5,
+       "j": 7,
        "v": 0,
-       "e": 1,
+       "e": 3,
        "d": 4
       },
       "fora": {
-       "j": 4,
+       "j": 7,
        "v": 0,
-       "e": 1,
-       "d": 3
+       "e": 2,
+       "d": 5
       }
      },
      "Athletic Bilbao": {
-      "jogos": 8,
+      "jogos": 13,
       "ft": {
-       "0.5": 75,
-       "1.5": 62,
+       "0.5": 85,
+       "1.5": 77,
+       "2.5": 46
+      },
+      "ambas_sim": 46,
+      "ht": {
+       "0.5": 54,
+       "1.5": 38,
+       "2.5": 15
+      },
+      "ht_jogos": 13,
+      "esc": {
+       "7.5": 85,
+       "8.5": 69,
+       "9.5": 69,
+       "10.5": 62,
+       "11.5": 38,
+       "12.5": 31,
+       "13.5": 15,
+       "14.5": 8
+      },
+      "esc_jogos": 13,
+      "esc_media": 10.8,
+      "car": {
+       "1.5": 91,
+       "2.5": 82,
+       "3.5": 64,
+       "4.5": 36,
+       "5.5": 27
+      },
+      "car_jogos": 11,
+      "car_media": 4.0,
+      "casa": {
+       "j": 7,
+       "v": 3,
+       "e": 2,
+       "d": 2
+      },
+      "fora": {
+       "j": 6,
+       "v": 2,
+       "e": 2,
+       "d": 2
+      }
+     },
+     "Elche": {
+      "jogos": 14,
+      "ft": {
+       "0.5": 86,
+       "1.5": 79,
        "2.5": 50
       },
-      "ambas_sim": 50,
+      "ambas_sim": 57,
       "ht": {
-       "0.5": 50,
-       "1.5": 50,
-       "2.5": 25
+       "0.5": 54,
+       "1.5": 46,
+       "2.5": 8
       },
-      "ht_jogos": 8,
+      "ht_jogos": 13,
       "esc": {
-       "7.5": 75,
-       "8.5": 62,
-       "9.5": 62,
-       "10.5": 50,
-       "11.5": 38,
-       "12.5": 25,
-       "13.5": 12,
-       "14.5": 0
+       "7.5": 45,
+       "8.5": 27,
+       "9.5": 27,
+       "10.5": 27,
+       "11.5": 27,
+       "12.5": 27,
+       "13.5": 18,
+       "14.5": 18
       },
-      "esc_jogos": 8,
-      "esc_media": 10.0,
+      "esc_jogos": 11,
+      "esc_media": 8.8,
       "car": {
-       "1.5": 100,
+       "1.5": 92,
+       "2.5": 92,
+       "3.5": 92,
+       "4.5": 67,
+       "5.5": 50
+      },
+      "car_jogos": 12,
+      "car_media": 4.9,
+      "casa": {
+       "j": 7,
+       "v": 0,
+       "e": 1,
+       "d": 6
+      },
+      "fora": {
+       "j": 7,
+       "v": 2,
+       "e": 4,
+       "d": 1
+      }
+     },
+     "Atlético de Madrid": {
+      "jogos": 15,
+      "ft": {
+       "0.5": 100,
+       "1.5": 87,
+       "2.5": 73
+      },
+      "ambas_sim": 47,
+      "ht": {
+       "0.5": 53,
+       "1.5": 33,
+       "2.5": 13
+      },
+      "ht_jogos": 15,
+      "esc": {
+       "7.5": 64,
+       "8.5": 43,
+       "9.5": 36,
+       "10.5": 29,
+       "11.5": 21,
+       "12.5": 7,
+       "13.5": 7,
+       "14.5": 7
+      },
+      "esc_jogos": 14,
+      "esc_media": 9.0,
+      "car": {
+       "1.5": 86,
        "2.5": 86,
-       "3.5": 86,
-       "4.5": 43,
+       "3.5": 71,
+       "4.5": 50,
        "5.5": 29
       },
-      "car_jogos": 7,
-      "car_media": 4.4,
+      "car_jogos": 14,
+      "car_media": 4.3,
       "casa": {
-       "j": 4,
-       "v": 2,
+       "j": 6,
+       "v": 4,
        "e": 1,
        "d": 1
       },
       "fora": {
-       "j": 4,
-       "v": 1,
-       "e": 2,
-       "d": 1
+       "j": 9,
+       "v": 7,
+       "e": 0,
+       "d": 2
       }
      },
-     "Elche": {
-      "jogos": 9,
+     "Real Madrid": {
+      "jogos": 15,
       "ft": {
-       "0.5": 78,
-       "1.5": 67,
-       "2.5": 44
+       "0.5": 100,
+       "1.5": 87,
+       "2.5": 87
       },
-      "ambas_sim": 44,
+      "ambas_sim": 60,
       "ht": {
-       "0.5": 44,
-       "1.5": 44,
-       "2.5": 11
+       "0.5": 79,
+       "1.5": 57,
+       "2.5": 21
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 38,
-       "8.5": 25,
-       "9.5": 25,
+       "7.5": 75,
+       "8.5": 67,
+       "9.5": 67,
+       "10.5": 58,
+       "11.5": 42,
+       "12.5": 33,
+       "13.5": 33,
+       "14.5": 25
+      },
+      "esc_jogos": 12,
+      "esc_media": 10.8,
+      "car": {
+       "1.5": 91,
+       "2.5": 73,
+       "3.5": 64,
+       "4.5": 45,
+       "5.5": 45
+      },
+      "car_jogos": 11,
+      "car_media": 4.5,
+      "casa": {
+       "j": 7,
+       "v": 6,
+       "e": 0,
+       "d": 1
+      },
+      "fora": {
+       "j": 8,
+       "v": 6,
+       "e": 0,
+       "d": 2
+      }
+     },
+     "Alavés": {
+      "jogos": 14,
+      "ft": {
+       "0.5": 86,
+       "1.5": 71,
+       "2.5": 57
+      },
+      "ambas_sim": 64,
+      "ht": {
+       "0.5": 57,
+       "1.5": 36,
+       "2.5": 7
+      },
+      "ht_jogos": 14,
+      "esc": {
+       "7.5": 75,
+       "8.5": 67,
+       "9.5": 50,
        "10.5": 25,
        "11.5": 25,
        "12.5": 25,
        "13.5": 25,
-       "14.5": 25
+       "14.5": 8
       },
-      "esc_jogos": 8,
-      "esc_media": 9.0,
+      "esc_jogos": 12,
+      "esc_media": 9.8,
       "car": {
        "1.5": 100,
-       "2.5": 100,
-       "3.5": 100,
-       "4.5": 75,
-       "5.5": 50
+       "2.5": 82,
+       "3.5": 55,
+       "4.5": 36,
+       "5.5": 18
       },
-      "car_jogos": 8,
-      "car_media": 5.2,
-      "casa": {
-       "j": 5,
-       "v": 0,
-       "e": 1,
-       "d": 4
-      },
-      "fora": {
-       "j": 4,
-       "v": 2,
-       "e": 2,
-       "d": 0
-      }
-     },
-     "Atlético de Madrid": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 100,
-       "1.5": 78,
-       "2.5": 67
-      },
-      "ambas_sim": 44,
-      "ht": {
-       "0.5": 67,
-       "1.5": 44,
-       "2.5": 11
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 62,
-       "8.5": 38,
-       "9.5": 25,
-       "10.5": 12,
-       "11.5": 12,
-       "12.5": 12,
-       "13.5": 12,
-       "14.5": 12
-      },
-      "esc_jogos": 8,
-      "esc_media": 8.8,
-      "car": {
-       "1.5": 88,
-       "2.5": 88,
-       "3.5": 75,
-       "4.5": 62,
-       "5.5": 38
-      },
-      "car_jogos": 8,
-      "car_media": 4.6,
-      "casa": {
-       "j": 4,
-       "v": 3,
-       "e": 0,
-       "d": 1
-      },
-      "fora": {
-       "j": 5,
-       "v": 5,
-       "e": 0,
-       "d": 0
-      }
-     },
-     "Real Madrid": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 100,
-       "1.5": 89,
-       "2.5": 89
-      },
-      "ambas_sim": 67,
-      "ht": {
-       "0.5": 78,
-       "1.5": 44,
-       "2.5": 11
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 57,
-       "8.5": 57,
-       "9.5": 57,
-       "10.5": 43,
-       "11.5": 29,
-       "12.5": 14,
-       "13.5": 14,
-       "14.5": 0
-      },
-      "esc_jogos": 7,
-      "esc_media": 9.1,
-      "car": {
-       "1.5": 100,
-       "2.5": 83,
-       "3.5": 67,
-       "4.5": 50,
-       "5.5": 50
-      },
-      "car_jogos": 6,
-      "car_media": 5.2,
-      "casa": {
-       "j": 4,
-       "v": 3,
-       "e": 0,
-       "d": 1
-      },
-      "fora": {
-       "j": 5,
-       "v": 4,
-       "e": 0,
-       "d": 1
-      }
-     },
-     "Alavés": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 78,
-       "1.5": 67,
-       "2.5": 56
-      },
-      "ambas_sim": 67,
-      "ht": {
-       "0.5": 56,
-       "1.5": 33,
-       "2.5": 11
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 62,
-       "8.5": 62,
-       "9.5": 38,
-       "10.5": 12,
-       "11.5": 12,
-       "12.5": 12,
-       "13.5": 12,
-       "14.5": 0
-      },
-      "esc_jogos": 8,
-      "esc_media": 8.6,
-      "car": {
-       "1.5": 100,
-       "2.5": 75,
-       "3.5": 62,
-       "4.5": 38,
-       "5.5": 12
-      },
-      "car_jogos": 8,
+      "car_jogos": 11,
       "car_media": 4.1,
       "casa": {
-       "j": 4,
-       "v": 1,
+       "j": 7,
+       "v": 4,
        "e": 1,
        "d": 2
       },
       "fora": {
-       "j": 5,
+       "j": 7,
        "v": 1,
-       "e": 2,
-       "d": 2
+       "e": 3,
+       "d": 3
       }
      },
      "Valencia": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 89,
-       "1.5": 56,
-       "2.5": 44
+       "0.5": 86,
+       "1.5": 50,
+       "2.5": 43
       },
-      "ambas_sim": 44,
+      "ambas_sim": 36,
       "ht": {
-       "0.5": 56,
-       "1.5": 22,
-       "2.5": 0
+       "0.5": 50,
+       "1.5": 29,
+       "2.5": 7
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 78,
-       "8.5": 56,
-       "9.5": 56,
-       "10.5": 56,
-       "11.5": 33,
-       "12.5": 22,
-       "13.5": 11,
-       "14.5": 11
+       "7.5": 71,
+       "8.5": 57,
+       "9.5": 57,
+       "10.5": 36,
+       "11.5": 21,
+       "12.5": 14,
+       "13.5": 7,
+       "14.5": 7
       },
-      "esc_jogos": 9,
-      "esc_media": 10.2,
+      "esc_jogos": 14,
+      "esc_media": 9.3,
       "car": {
        "1.5": 100,
        "2.5": 100,
-       "3.5": 86,
-       "4.5": 86,
-       "5.5": 43
+       "3.5": 73,
+       "4.5": 64,
+       "5.5": 27
       },
-      "car_jogos": 7,
-      "car_media": 5.4,
+      "car_jogos": 11,
+      "car_media": 4.8,
       "casa": {
-       "j": 5,
+       "j": 8,
        "v": 0,
-       "e": 2,
-       "d": 3
+       "e": 3,
+       "d": 5
       },
       "fora": {
-       "j": 4,
+       "j": 6,
        "v": 3,
        "e": 1,
-       "d": 0
+       "d": 2
       }
      },
      "Osasuna": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 100,
-       "1.5": 89,
-       "2.5": 33
+       "0.5": 93,
+       "1.5": 79,
+       "2.5": 36
       },
-      "ambas_sim": 56,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 78,
-       "1.5": 11,
+       "0.5": 79,
+       "1.5": 21,
        "2.5": 0
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 89,
-       "8.5": 67,
-       "9.5": 67,
-       "10.5": 44,
-       "11.5": 11,
-       "12.5": 0,
+       "7.5": 77,
+       "8.5": 54,
+       "9.5": 54,
+       "10.5": 38,
+       "11.5": 15,
+       "12.5": 8,
        "13.5": 0,
        "14.5": 0
       },
-      "esc_jogos": 9,
-      "esc_media": 9.6,
+      "esc_jogos": 13,
+      "esc_media": 9.1,
       "car": {
        "1.5": 100,
        "2.5": 100,
-       "3.5": 86,
-       "4.5": 57,
-       "5.5": 14
+       "3.5": 73,
+       "4.5": 55,
+       "5.5": 18
       },
-      "car_jogos": 7,
-      "car_media": 4.7,
+      "car_jogos": 11,
+      "car_media": 4.8,
       "casa": {
-       "j": 4,
-       "v": 2,
-       "e": 2,
-       "d": 0
+       "j": 7,
+       "v": 3,
+       "e": 3,
+       "d": 1
       },
       "fora": {
-       "j": 5,
-       "v": 0,
+       "j": 7,
+       "v": 1,
        "e": 1,
-       "d": 4
+       "d": 5
       }
      },
      "Deportivo La Coruña": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 89,
-       "1.5": 67,
-       "2.5": 44
+       "0.5": 93,
+       "1.5": 79,
+       "2.5": 43
       },
-      "ambas_sim": 67,
+      "ambas_sim": 79,
       "ht": {
-       "0.5": 56,
-       "1.5": 33,
-       "2.5": 11
+       "0.5": 64,
+       "1.5": 43,
+       "2.5": 14
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 89,
+       "7.5": 92,
        "8.5": 67,
        "9.5": 67,
-       "10.5": 44,
-       "11.5": 44,
-       "12.5": 33,
-       "13.5": 33,
-       "14.5": 22
+       "10.5": 33,
+       "11.5": 33,
+       "12.5": 25,
+       "13.5": 25,
+       "14.5": 17
       },
-      "esc_jogos": 9,
-      "esc_media": 11.3,
+      "esc_jogos": 12,
+      "esc_media": 10.8,
       "car": {
        "1.5": 100,
-       "2.5": 89,
-       "3.5": 78,
-       "4.5": 67,
-       "5.5": 44
+       "2.5": 92,
+       "3.5": 85,
+       "4.5": 54,
+       "5.5": 31
       },
-      "car_jogos": 9,
-      "car_media": 5.3,
+      "car_jogos": 13,
+      "car_media": 5.0,
       "casa": {
-       "j": 5,
-       "v": 1,
-       "e": 2,
+       "j": 7,
+       "v": 2,
+       "e": 3,
        "d": 2
       },
       "fora": {
-       "j": 4,
-       "v": 0,
-       "e": 1,
+       "j": 7,
+       "v": 1,
+       "e": 3,
        "d": 3
       }
      },
      "Barcelona": {
-      "jogos": 9,
+      "jogos": 15,
       "ft": {
        "0.5": 100,
        "1.5": 100,
-       "2.5": 100
+       "2.5": 93
       },
-      "ambas_sim": 89,
+      "ambas_sim": 73,
       "ht": {
        "0.5": 100,
-       "1.5": 89,
-       "2.5": 44
+       "1.5": 80,
+       "2.5": 33
       },
-      "ht_jogos": 9,
+      "ht_jogos": 15,
       "esc": {
-       "7.5": 50,
+       "7.5": 58,
        "8.5": 50,
        "9.5": 50,
-       "10.5": 33,
-       "11.5": 33,
-       "12.5": 17,
-       "13.5": 17,
+       "10.5": 42,
+       "11.5": 42,
+       "12.5": 25,
+       "13.5": 25,
        "14.5": 17
       },
-      "esc_jogos": 6,
-      "esc_media": 9.5,
+      "esc_jogos": 12,
+      "esc_media": 9.8,
       "car": {
-       "1.5": 88,
-       "2.5": 88,
-       "3.5": 75,
-       "4.5": 75,
-       "5.5": 38
+       "1.5": 79,
+       "2.5": 71,
+       "3.5": 57,
+       "4.5": 43,
+       "5.5": 21
       },
-      "car_jogos": 8,
-      "car_media": 4.9,
+      "car_jogos": 14,
+      "car_media": 3.9,
       "casa": {
-       "j": 5,
-       "v": 4,
+       "j": 8,
+       "v": 7,
        "e": 0,
        "d": 1
       },
       "fora": {
-       "j": 4,
-       "v": 4,
+       "j": 7,
+       "v": 7,
        "e": 0,
        "d": 0
       }
      },
      "Celta": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 56,
-       "1.5": 56,
-       "2.5": 56
+       "0.5": 64,
+       "1.5": 64,
+       "2.5": 43
       },
-      "ambas_sim": 33,
+      "ambas_sim": 43,
       "ht": {
-       "0.5": 44,
-       "1.5": 22,
+       "0.5": 57,
+       "1.5": 21,
        "2.5": 0
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 22,
-       "8.5": 22,
-       "9.5": 22,
-       "10.5": 22,
-       "11.5": 11,
-       "12.5": 11,
-       "13.5": 11,
+       "7.5": 36,
+       "8.5": 21,
+       "9.5": 21,
+       "10.5": 21,
+       "11.5": 7,
+       "12.5": 7,
+       "13.5": 7,
        "14.5": 0
       },
-      "esc_jogos": 9,
-      "esc_media": 7.6,
+      "esc_jogos": 14,
+      "esc_media": 7.4,
       "car": {
        "1.5": 100,
-       "2.5": 89,
-       "3.5": 44,
+       "2.5": 83,
+       "3.5": 42,
        "4.5": 33,
-       "5.5": 22
+       "5.5": 17
       },
-      "car_jogos": 9,
-      "car_media": 4.1,
+      "car_jogos": 12,
+      "car_media": 3.9,
       "casa": {
-       "j": 5,
+       "j": 8,
        "v": 2,
-       "e": 2,
-       "d": 1
+       "e": 3,
+       "d": 3
       },
       "fora": {
-       "j": 4,
+       "j": 6,
        "v": 0,
-       "e": 2,
+       "e": 4,
        "d": 2
       }
      },
      "Villarreal": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 89,
-       "1.5": 67,
-       "2.5": 56
+       "0.5": 93,
+       "1.5": 71,
+       "2.5": 64
       },
-      "ambas_sim": 56,
+      "ambas_sim": 64,
       "ht": {
-       "0.5": 56,
-       "1.5": 44,
-       "2.5": 11
+       "0.5": 64,
+       "1.5": 50,
+       "2.5": 21
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 89,
-       "8.5": 78,
-       "9.5": 78,
-       "10.5": 56,
-       "11.5": 56,
-       "12.5": 33,
-       "13.5": 22,
-       "14.5": 22
+       "7.5": 93,
+       "8.5": 71,
+       "9.5": 71,
+       "10.5": 57,
+       "11.5": 50,
+       "12.5": 36,
+       "13.5": 29,
+       "14.5": 21
       },
-      "esc_jogos": 9,
-      "esc_media": 11.1,
+      "esc_jogos": 14,
+      "esc_media": 11.2,
       "car": {
-       "1.5": 100,
-       "2.5": 88,
-       "3.5": 88,
-       "4.5": 75,
-       "5.5": 75
+       "1.5": 91,
+       "2.5": 82,
+       "3.5": 82,
+       "4.5": 64,
+       "5.5": 64
       },
-      "car_jogos": 8,
-      "car_media": 5.9,
+      "car_jogos": 11,
+      "car_media": 5.3,
       "casa": {
-       "j": 4,
+       "j": 6,
        "v": 2,
        "e": 1,
-       "d": 1
+       "d": 3
       },
       "fora": {
-       "j": 5,
+       "j": 8,
        "v": 3,
-       "e": 0,
-       "d": 2
+       "e": 2,
+       "d": 3
       }
      },
      "Real Sociedad": {
-      "jogos": 9,
+      "jogos": 15,
       "ft": {
-       "0.5": 89,
-       "1.5": 78,
-       "2.5": 78
-      },
-      "ambas_sim": 78,
-      "ht": {
-       "0.5": 78,
-       "1.5": 67,
-       "2.5": 33
-      },
-      "ht_jogos": 9,
-      "esc": {
-       "7.5": 78,
-       "8.5": 78,
-       "9.5": 67,
-       "10.5": 67,
-       "11.5": 67,
-       "12.5": 56,
-       "13.5": 33,
-       "14.5": 22
-      },
-      "esc_jogos": 9,
-      "esc_media": 12.1,
-      "car": {
-       "1.5": 100,
-       "2.5": 86,
-       "3.5": 86,
-       "4.5": 43,
-       "5.5": 0
-      },
-      "car_jogos": 7,
-      "car_media": 4.1,
-      "casa": {
-       "j": 5,
-       "v": 3,
-       "e": 1,
-       "d": 1
-      },
-      "fora": {
-       "j": 4,
-       "v": 2,
-       "e": 0,
-       "d": 2
-      }
-     },
-     "Sevilla": {
-      "jogos": 9,
-      "ft": {
-       "0.5": 89,
-       "1.5": 78,
-       "2.5": 56
+       "0.5": 93,
+       "1.5": 80,
+       "2.5": 80
       },
       "ambas_sim": 67,
       "ht": {
        "0.5": 67,
-       "1.5": 33,
-       "2.5": 0
+       "1.5": 60,
+       "2.5": 20
       },
-      "ht_jogos": 9,
+      "ht_jogos": 15,
       "esc": {
-       "7.5": 44,
-       "8.5": 33,
-       "9.5": 11,
-       "10.5": 11,
-       "11.5": 0,
-       "12.5": 0,
+       "7.5": 87,
+       "8.5": 87,
+       "9.5": 73,
+       "10.5": 67,
+       "11.5": 60,
+       "12.5": 47,
+       "13.5": 27,
+       "14.5": 20
+      },
+      "esc_jogos": 15,
+      "esc_media": 12.0,
+      "car": {
+       "1.5": 100,
+       "2.5": 92,
+       "3.5": 85,
+       "4.5": 54,
+       "5.5": 31
+      },
+      "car_jogos": 13,
+      "car_media": 4.6,
+      "casa": {
+       "j": 8,
+       "v": 4,
+       "e": 1,
+       "d": 3
+      },
+      "fora": {
+       "j": 7,
+       "v": 3,
+       "e": 0,
+       "d": 4
+      }
+     },
+     "Sevilla": {
+      "jogos": 14,
+      "ft": {
+       "0.5": 93,
+       "1.5": 79,
+       "2.5": 57
+      },
+      "ambas_sim": 71,
+      "ht": {
+       "0.5": 64,
+       "1.5": 29,
+       "2.5": 7
+      },
+      "ht_jogos": 14,
+      "esc": {
+       "7.5": 43,
+       "8.5": 36,
+       "9.5": 21,
+       "10.5": 14,
+       "11.5": 7,
+       "12.5": 7,
        "13.5": 0,
        "14.5": 0
       },
-      "esc_jogos": 9,
-      "esc_media": 6.7,
+      "esc_jogos": 14,
+      "esc_media": 6.9,
       "car": {
-       "1.5": 83,
-       "2.5": 83,
-       "3.5": 83,
+       "1.5": 90,
+       "2.5": 90,
+       "3.5": 80,
        "4.5": 50,
-       "5.5": 33
+       "5.5": 40
       },
-      "car_jogos": 6,
-      "car_media": 4.5,
+      "car_jogos": 10,
+      "car_media": 4.9,
       "casa": {
-       "j": 4,
-       "v": 1,
+       "j": 7,
+       "v": 3,
        "e": 2,
-       "d": 1
+       "d": 2
       },
       "fora": {
-       "j": 5,
-       "v": 2,
-       "e": 1,
+       "j": 7,
+       "v": 3,
+       "e": 2,
        "d": 2
       }
      },
      "Espanyol": {
-      "jogos": 9,
+      "jogos": 14,
       "ft": {
-       "0.5": 78,
-       "1.5": 44,
-       "2.5": 33
+       "0.5": 86,
+       "1.5": 64,
+       "2.5": 43
       },
-      "ambas_sim": 44,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 33,
-       "1.5": 22,
+       "0.5": 50,
+       "1.5": 43,
        "2.5": 0
       },
-      "ht_jogos": 9,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 88,
-       "8.5": 75,
-       "9.5": 75,
-       "10.5": 50,
-       "11.5": 38,
-       "12.5": 38,
-       "13.5": 25,
-       "14.5": 12
+       "7.5": 75,
+       "8.5": 58,
+       "9.5": 58,
+       "10.5": 33,
+       "11.5": 25,
+       "12.5": 25,
+       "13.5": 17,
+       "14.5": 8
       },
-      "esc_jogos": 8,
-      "esc_media": 11.1,
+      "esc_jogos": 12,
+      "esc_media": 9.8,
       "car": {
        "1.5": 100,
        "2.5": 100,
-       "3.5": 100,
-       "4.5": 86,
-       "5.5": 71
+       "3.5": 92,
+       "4.5": 83,
+       "5.5": 67
       },
-      "car_jogos": 7,
-      "car_media": 6.7,
+      "car_jogos": 12,
+      "car_media": 6.1,
       "casa": {
-       "j": 4,
-       "v": 0,
-       "e": 2,
-       "d": 2
+       "j": 7,
+       "v": 1,
+       "e": 3,
+       "d": 3
       },
       "fora": {
-       "j": 5,
-       "v": 2,
+       "j": 7,
+       "v": 3,
        "e": 1,
-       "d": 2
+       "d": 3
       }
      },
      "Getafe": {
-      "jogos": 8,
+      "jogos": 14,
       "ft": {
-       "0.5": 88,
-       "1.5": 62,
-       "2.5": 50
+       "0.5": 93,
+       "1.5": 64,
+       "2.5": 36
       },
-      "ambas_sim": 12,
+      "ambas_sim": 29,
       "ht": {
-       "0.5": 62,
-       "1.5": 38,
+       "0.5": 57,
+       "1.5": 21,
        "2.5": 0
       },
-      "ht_jogos": 8,
+      "ht_jogos": 14,
       "esc": {
-       "7.5": 43,
-       "8.5": 43,
-       "9.5": 29,
-       "10.5": 29,
-       "11.5": 29,
-       "12.5": 29,
-       "13.5": 14,
-       "14.5": 0
+       "7.5": 62,
+       "8.5": 46,
+       "9.5": 38,
+       "10.5": 31,
+       "11.5": 31,
+       "12.5": 31,
+       "13.5": 23,
+       "14.5": 8
       },
-      "esc_jogos": 7,
-      "esc_media": 8.6,
+      "esc_jogos": 13,
+      "esc_media": 9.2,
       "car": {
        "1.5": 100,
        "2.5": 100,
        "3.5": 100,
-       "4.5": 86,
-       "5.5": 29
+       "4.5": 70,
+       "5.5": 30
       },
-      "car_jogos": 7,
-      "car_media": 5.1,
+      "car_jogos": 10,
+      "car_media": 5.3,
       "casa": {
-       "j": 3,
-       "v": 2,
-       "e": 0,
+       "j": 7,
+       "v": 3,
+       "e": 3,
        "d": 1
       },
       "fora": {
-       "j": 5,
+       "j": 7,
        "v": 0,
        "e": 1,
-       "d": 4
+       "d": 6
       }
      }
     },
     "proximos": [
-     {
-      "data": "2026-10-19",
-      "hora": "16:00",
-      "casa": "Getafe",
-      "fora": "Rayo Vallecano",
-      "resultado": {
-       "casa": 50,
-       "empate": 17,
-       "fora": 33,
-       "amostra": [
-        3,
-        3
-       ]
-      },
-      "ft": {
-       "0.5": 94,
-       "1.5": 60,
-       "2.5": 46
-      },
-      "ambas_sim": 20,
-      "ht": {
-       "0.5": 66,
-       "1.5": 34,
-       "2.5": 0
-      },
-      "esc": {
-       "7.5": 55,
-       "8.5": 38,
-       "9.5": 31,
-       "10.5": 31,
-       "11.5": 31,
-       "12.5": 31,
-       "13.5": 7,
-       "14.5": 0
-      },
-      "car": {
-       "1.5": 100,
-       "2.5": 100,
-       "3.5": 84,
-       "4.5": 68,
-       "5.5": 31
-      },
-      "amostra": {
-       "jogos": [
-        8,
-        7
-       ],
-       "ht": [
-        8,
-        7
-       ],
-       "esc": [
-        7,
-        6
-       ],
-       "car": [
-        7,
-        6
-       ]
-      }
-     },
      {
       "data": "2026-12-04",
       "hora": "17:00",
       "casa": "Alavés",
       "fora": "Espanyol",
       "resultado": {
-       "casa": 32,
-       "empate": 22,
-       "fora": 46,
+       "casa": 50,
+       "empate": 14,
+       "fora": 36,
        "amostra": [
-        4,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 78,
-       "1.5": 56,
-       "2.5": 44
+       "0.5": 86,
+       "1.5": 68,
+       "2.5": 50
       },
-      "ambas_sim": 56,
+      "ambas_sim": 57,
       "ht": {
-       "0.5": 44,
-       "1.5": 28,
-       "2.5": 6
+       "0.5": 54,
+       "1.5": 40,
+       "2.5": 4
       },
       "esc": {
        "7.5": 75,
-       "8.5": 68,
-       "9.5": 56,
-       "10.5": 31,
+       "8.5": 62,
+       "9.5": 54,
+       "10.5": 29,
        "11.5": 25,
        "12.5": 25,
-       "13.5": 18,
-       "14.5": 6
+       "13.5": 21,
+       "14.5": 8
       },
       "car": {
        "1.5": 100,
-       "2.5": 88,
-       "3.5": 81,
-       "4.5": 62,
+       "2.5": 91,
+       "3.5": 74,
+       "4.5": 60,
        "5.5": 42
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        8,
-        8
+        12,
+        12
        ],
        "car": [
-        8,
-        7
+        11,
+        12
        ]
       }
      },
@@ -10936,58 +12391,58 @@
       "casa": "Racing Santander",
       "fora": "Deportivo La Coruña",
       "resultado": {
-       "casa": 62,
-       "empate": 25,
-       "fora": 13,
+       "casa": 50,
+       "empate": 36,
+       "fora": 14,
        "amostra": [
-        4,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 84,
-       "2.5": 66
+       "0.5": 96,
+       "1.5": 86,
+       "2.5": 64
       },
-      "ambas_sim": 67,
+      "ambas_sim": 75,
       "ht": {
-       "0.5": 72,
-       "1.5": 44,
-       "2.5": 22
+       "0.5": 74,
+       "1.5": 52,
+       "2.5": 26
       },
       "esc": {
-       "7.5": 88,
-       "8.5": 78,
-       "9.5": 78,
-       "10.5": 60,
-       "11.5": 47,
+       "7.5": 92,
+       "8.5": 80,
+       "9.5": 80,
+       "10.5": 54,
+       "11.5": 46,
        "12.5": 42,
-       "13.5": 36,
-       "14.5": 24
+       "13.5": 38,
+       "14.5": 25
       },
       "car": {
        "1.5": 100,
-       "2.5": 88,
-       "3.5": 83,
-       "4.5": 64,
-       "5.5": 41
+       "2.5": 92,
+       "3.5": 88,
+       "4.5": 59,
+       "5.5": 38
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        13,
+        14
        ],
        "esc": [
-        8,
-        9
+        12,
+        12
        ],
        "car": [
-        8,
-        9
+        11,
+        13
        ]
       }
      },
@@ -10997,58 +12452,58 @@
       "casa": "Rayo Vallecano",
       "fora": "Levante",
       "resultado": {
-       "casa": 50,
-       "empate": 25,
-       "fora": 25,
+       "casa": 46,
+       "empate": 37,
+       "fora": 17,
        "amostra": [
-        4,
-        4
+        6,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 73,
-       "2.5": 50
+       "0.5": 90,
+       "1.5": 78,
+       "2.5": 56
       },
-      "ambas_sim": 54,
+      "ambas_sim": 63,
       "ht": {
-       "0.5": 69,
-       "1.5": 31,
-       "2.5": 6
+       "0.5": 70,
+       "1.5": 40,
+       "2.5": 18
       },
       "esc": {
-       "7.5": 62,
-       "8.5": 28,
-       "9.5": 28,
-       "10.5": 28,
-       "11.5": 28,
-       "12.5": 22,
-       "13.5": 6,
-       "14.5": 0
+       "7.5": 72,
+       "8.5": 48,
+       "9.5": 48,
+       "10.5": 44,
+       "11.5": 44,
+       "12.5": 40,
+       "13.5": 25,
+       "14.5": 16
       },
       "car": {
-       "1.5": 94,
-       "2.5": 89,
-       "3.5": 67,
-       "4.5": 47,
+       "1.5": 88,
+       "2.5": 76,
+       "3.5": 52,
+       "4.5": 40,
        "5.5": 28
       },
       "amostra": {
        "jogos": [
-        7,
-        9
+        13,
+        14
        ],
        "ht": [
-        7,
-        9
+        13,
+        14
        ],
        "esc": [
-        6,
-        9
+        12,
+        13
        ],
        "car": [
-        6,
-        9
+        11,
+        14
        ]
       }
      },
@@ -11058,58 +12513,58 @@
       "casa": "Villarreal",
       "fora": "Real Sociedad",
       "resultado": {
-       "casa": 50,
-       "empate": 12,
-       "fora": 38,
+       "casa": 45,
+       "empate": 8,
+       "fora": 47,
        "amostra": [
-        4,
-        4
+        6,
+        7
        ]
       },
       "ft": {
-       "0.5": 89,
-       "1.5": 72,
-       "2.5": 67
+       "0.5": 93,
+       "1.5": 76,
+       "2.5": 72
       },
-      "ambas_sim": 67,
+      "ambas_sim": 66,
       "ht": {
-       "0.5": 67,
-       "1.5": 56,
-       "2.5": 22
+       "0.5": 66,
+       "1.5": 55,
+       "2.5": 20
       },
       "esc": {
-       "7.5": 84,
-       "8.5": 78,
+       "7.5": 90,
+       "8.5": 79,
        "9.5": 72,
        "10.5": 62,
-       "11.5": 62,
-       "12.5": 44,
+       "11.5": 55,
+       "12.5": 42,
        "13.5": 28,
-       "14.5": 22
+       "14.5": 20
       },
       "car": {
-       "1.5": 100,
+       "1.5": 96,
        "2.5": 87,
-       "3.5": 87,
+       "3.5": 84,
        "4.5": 59,
-       "5.5": 38
+       "5.5": 48
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        15
        ],
        "ht": [
-        9,
-        9
+        14,
+        15
        ],
        "esc": [
-        9,
-        9
+        14,
+        15
        ],
        "car": [
-        8,
-        7
+        11,
+        13
        ]
       }
      },
@@ -11119,58 +12574,58 @@
       "casa": "Barcelona",
       "fora": "Celta",
       "resultado": {
-       "casa": 65,
-       "empate": 25,
-       "fora": 10,
+       "casa": 60,
+       "empate": 33,
+       "fora": 7,
        "amostra": [
-        5,
-        4
+        8,
+        6
        ]
       },
       "ft": {
-       "0.5": 78,
-       "1.5": 78,
-       "2.5": 78
+       "0.5": 82,
+       "1.5": 82,
+       "2.5": 68
       },
-      "ambas_sim": 61,
+      "ambas_sim": 58,
       "ht": {
-       "0.5": 72,
-       "1.5": 56,
-       "2.5": 22
+       "0.5": 78,
+       "1.5": 50,
+       "2.5": 16
       },
       "esc": {
-       "7.5": 36,
+       "7.5": 47,
        "8.5": 36,
        "9.5": 36,
-       "10.5": 28,
-       "11.5": 22,
-       "12.5": 14,
-       "13.5": 14,
+       "10.5": 32,
+       "11.5": 24,
+       "12.5": 16,
+       "13.5": 16,
        "14.5": 8
       },
       "car": {
-       "1.5": 94,
-       "2.5": 88,
-       "3.5": 60,
-       "4.5": 54,
-       "5.5": 30
+       "1.5": 90,
+       "2.5": 77,
+       "3.5": 50,
+       "4.5": 38,
+       "5.5": 19
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        15,
+        14
        ],
        "ht": [
-        9,
-        9
+        15,
+        14
        ],
        "esc": [
-        6,
-        9
+        12,
+        14
        ],
        "car": [
-        8,
-        9
+        14,
+        12
        ]
       }
      },
@@ -11180,58 +12635,58 @@
       "casa": "Osasuna",
       "fora": "Elche",
       "resultado": {
-       "casa": 25,
+       "casa": 29,
        "empate": 50,
-       "fora": 25,
+       "fora": 21,
        "amostra": [
-        4,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 89,
-       "1.5": 78,
-       "2.5": 38
+       "0.5": 90,
+       "1.5": 79,
+       "2.5": 43
       },
-      "ambas_sim": 50,
+      "ambas_sim": 54,
       "ht": {
-       "0.5": 61,
-       "1.5": 28,
-       "2.5": 6
+       "0.5": 66,
+       "1.5": 34,
+       "2.5": 4
       },
       "esc": {
-       "7.5": 64,
-       "8.5": 46,
-       "9.5": 46,
-       "10.5": 34,
-       "11.5": 18,
-       "12.5": 12,
-       "13.5": 12,
-       "14.5": 12
+       "7.5": 61,
+       "8.5": 40,
+       "9.5": 40,
+       "10.5": 32,
+       "11.5": 21,
+       "12.5": 18,
+       "13.5": 9,
+       "14.5": 9
       },
       "car": {
-       "1.5": 100,
-       "2.5": 100,
-       "3.5": 93,
-       "4.5": 66,
-       "5.5": 32
+       "1.5": 96,
+       "2.5": 96,
+       "3.5": 82,
+       "4.5": 61,
+       "5.5": 34
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        13
        ],
        "esc": [
-        9,
-        8
+        13,
+        11
        ],
        "car": [
-        7,
-        8
+        11,
+        12
        ]
       }
      },
@@ -11241,58 +12696,58 @@
       "casa": "Athletic Bilbao",
       "fora": "Real Madrid",
       "resultado": {
-       "casa": 35,
-       "empate": 12,
-       "fora": 53,
+       "casa": 34,
+       "empate": 14,
+       "fora": 52,
        "amostra": [
-        4,
-        5
+        7,
+        8
        ]
       },
       "ft": {
-       "0.5": 88,
-       "1.5": 76,
-       "2.5": 70
+       "0.5": 92,
+       "1.5": 82,
+       "2.5": 66
       },
-      "ambas_sim": 58,
+      "ambas_sim": 53,
       "ht": {
-       "0.5": 64,
-       "1.5": 47,
+       "0.5": 66,
+       "1.5": 48,
        "2.5": 18
       },
       "esc": {
-       "7.5": 66,
-       "8.5": 60,
-       "9.5": 60,
-       "10.5": 46,
-       "11.5": 34,
-       "12.5": 20,
-       "13.5": 13,
-       "14.5": 0
+       "7.5": 80,
+       "8.5": 68,
+       "9.5": 68,
+       "10.5": 60,
+       "11.5": 40,
+       "12.5": 32,
+       "13.5": 24,
+       "14.5": 16
       },
       "car": {
-       "1.5": 100,
-       "2.5": 84,
-       "3.5": 76,
-       "4.5": 46,
-       "5.5": 40
+       "1.5": 91,
+       "2.5": 78,
+       "3.5": 64,
+       "4.5": 40,
+       "5.5": 36
       },
       "amostra": {
        "jogos": [
-        8,
-        9
+        13,
+        15
        ],
        "ht": [
-        8,
-        9
+        13,
+        14
        ],
        "esc": [
-        8,
-        7
+        13,
+        12
        ],
        "car": [
-        7,
-        6
+        11,
+        11
        ]
       }
      },
@@ -11302,58 +12757,58 @@
       "casa": "Getafe",
       "fora": "Valencia",
       "resultado": {
-       "casa": 33,
-       "empate": 12,
-       "fora": 55,
+       "casa": 38,
+       "empate": 30,
+       "fora": 32,
        "amostra": [
-        3,
-        4
+        7,
+        6
        ]
       },
       "ft": {
-       "0.5": 88,
-       "1.5": 59,
-       "2.5": 47
+       "0.5": 90,
+       "1.5": 57,
+       "2.5": 40
       },
-      "ambas_sim": 28,
+      "ambas_sim": 32,
       "ht": {
-       "0.5": 59,
-       "1.5": 30,
-       "2.5": 0
+       "0.5": 54,
+       "1.5": 25,
+       "2.5": 4
       },
       "esc": {
-       "7.5": 60,
-       "8.5": 50,
-       "9.5": 42,
-       "10.5": 42,
-       "11.5": 31,
-       "12.5": 26,
-       "13.5": 12,
-       "14.5": 6
+       "7.5": 66,
+       "8.5": 52,
+       "9.5": 48,
+       "10.5": 34,
+       "11.5": 26,
+       "12.5": 22,
+       "13.5": 15,
+       "14.5": 8
       },
       "car": {
        "1.5": 100,
        "2.5": 100,
-       "3.5": 93,
-       "4.5": 86,
-       "5.5": 36
+       "3.5": 86,
+       "4.5": 67,
+       "5.5": 28
       },
       "amostra": {
        "jogos": [
-        8,
-        9
+        14,
+        14
        ],
        "ht": [
-        8,
-        9
+        14,
+        14
        ],
        "esc": [
-        7,
-        9
+        13,
+        14
        ],
        "car": [
-        7,
-        7
+        10,
+        11
        ]
       }
      },
@@ -11363,58 +12818,58 @@
       "casa": "Atlético de Madrid",
       "fora": "Betis",
       "resultado": {
-       "casa": 38,
-       "empate": 38,
-       "fora": 24,
+       "casa": 40,
+       "empate": 30,
+       "fora": 30,
        "amostra": [
-        4,
-        4
+        6,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
+       "0.5": 96,
        "1.5": 72,
-       "2.5": 50
+       "2.5": 54
       },
-      "ambas_sim": 50,
+      "ambas_sim": 48,
       "ht": {
-       "0.5": 62,
-       "1.5": 38,
-       "2.5": 11
+       "0.5": 54,
+       "1.5": 36,
+       "2.5": 18
       },
       "esc": {
-       "7.5": 62,
-       "8.5": 50,
-       "9.5": 38,
-       "10.5": 31,
-       "11.5": 31,
-       "12.5": 25,
-       "13.5": 18,
-       "14.5": 18
+       "7.5": 70,
+       "8.5": 59,
+       "9.5": 47,
+       "10.5": 40,
+       "11.5": 32,
+       "12.5": 20,
+       "13.5": 12,
+       "14.5": 12
       },
       "car": {
-       "1.5": 94,
-       "2.5": 88,
-       "3.5": 75,
-       "4.5": 56,
-       "5.5": 38
+       "1.5": 89,
+       "2.5": 80,
+       "3.5": 64,
+       "4.5": 46,
+       "5.5": 31
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        15,
+        14
        ],
        "ht": [
-        9,
-        9
+        15,
+        13
        ],
        "esc": [
-        8,
-        8
+        14,
+        12
        ],
        "car": [
-        8,
-        8
+        14,
+        12
        ]
       }
      },
@@ -11424,58 +12879,58 @@
       "casa": "Sevilla",
       "fora": "Málaga",
       "resultado": {
-       "casa": 50,
-       "empate": 38,
-       "fora": 12,
+       "casa": 57,
+       "empate": 29,
+       "fora": 14,
        "amostra": [
-        4,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 78,
-       "2.5": 56
+       "0.5": 93,
+       "1.5": 79,
+       "2.5": 50
       },
-      "ambas_sim": 72,
+      "ambas_sim": 68,
       "ht": {
-       "0.5": 78,
-       "1.5": 38,
-       "2.5": 11
+       "0.5": 72,
+       "1.5": 36,
+       "2.5": 14
       },
       "esc": {
-       "7.5": 66,
-       "8.5": 60,
-       "9.5": 36,
-       "10.5": 30,
-       "11.5": 25,
-       "12.5": 19,
+       "7.5": 59,
+       "8.5": 56,
+       "9.5": 40,
+       "10.5": 28,
+       "11.5": 24,
+       "12.5": 20,
        "13.5": 12,
-       "14.5": 0
+       "14.5": 4
       },
       "car": {
-       "1.5": 92,
-       "2.5": 84,
-       "3.5": 77,
-       "4.5": 46,
-       "5.5": 38
+       "1.5": 95,
+       "2.5": 82,
+       "3.5": 74,
+       "4.5": 50,
+       "5.5": 36
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        9,
-        8
+        14,
+        12
        ],
        "car": [
-        6,
-        7
+        10,
+        12
        ]
       }
      },
@@ -11485,58 +12940,58 @@
       "casa": "Rayo Vallecano",
       "fora": "Athletic Bilbao",
       "resultado": {
-       "casa": 38,
+       "casa": 42,
        "empate": 25,
-       "fora": 37,
+       "fora": 33,
        "amostra": [
-        4,
-        4
+        6,
+        6
        ]
       },
       "ft": {
-       "0.5": 88,
-       "1.5": 60,
-       "2.5": 46
+       "0.5": 92,
+       "1.5": 77,
+       "2.5": 50
       },
-      "ambas_sim": 40,
+      "ambas_sim": 54,
       "ht": {
-       "0.5": 60,
-       "1.5": 40,
-       "2.5": 12
+       "0.5": 66,
+       "1.5": 38,
+       "2.5": 19
       },
       "esc": {
-       "7.5": 71,
-       "8.5": 48,
-       "9.5": 48,
-       "10.5": 42,
-       "11.5": 36,
-       "12.5": 29,
-       "13.5": 6,
-       "14.5": 0
+       "7.5": 80,
+       "8.5": 64,
+       "9.5": 64,
+       "10.5": 60,
+       "11.5": 48,
+       "12.5": 44,
+       "13.5": 28,
+       "14.5": 20
       },
       "car": {
-       "1.5": 100,
-       "2.5": 93,
-       "3.5": 76,
-       "4.5": 46,
-       "5.5": 31
+       "1.5": 86,
+       "2.5": 82,
+       "3.5": 60,
+       "4.5": 40,
+       "5.5": 32
       },
       "amostra": {
        "jogos": [
-        7,
-        8
+        13,
+        13
        ],
        "ht": [
-        7,
-        8
+        13,
+        13
        ],
        "esc": [
-        6,
-        8
+        12,
+        13
        ],
        "car": [
-        6,
-        7
+        11,
+        11
        ]
       }
      },
@@ -11546,58 +13001,58 @@
       "casa": "Elche",
       "fora": "Sevilla",
       "resultado": {
-       "casa": 20,
-       "empate": 20,
-       "fora": 60,
+       "casa": 14,
+       "empate": 21,
+       "fora": 65,
        "amostra": [
-        5,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 84,
-       "1.5": 72,
-       "2.5": 50
+       "0.5": 90,
+       "1.5": 79,
+       "2.5": 54
       },
-      "ambas_sim": 56,
+      "ambas_sim": 64,
       "ht": {
-       "0.5": 56,
+       "0.5": 59,
        "1.5": 38,
-       "2.5": 6
+       "2.5": 8
       },
       "esc": {
-       "7.5": 41,
-       "8.5": 29,
-       "9.5": 18,
-       "10.5": 18,
-       "11.5": 12,
-       "12.5": 12,
-       "13.5": 12,
-       "14.5": 12
+       "7.5": 44,
+       "8.5": 32,
+       "9.5": 24,
+       "10.5": 20,
+       "11.5": 17,
+       "12.5": 17,
+       "13.5": 9,
+       "14.5": 9
       },
       "car": {
-       "1.5": 92,
-       "2.5": 92,
-       "3.5": 92,
-       "4.5": 62,
-       "5.5": 42
+       "1.5": 91,
+       "2.5": 91,
+       "3.5": 86,
+       "4.5": 58,
+       "5.5": 45
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        13,
+        14
        ],
        "esc": [
-        8,
-        9
+        11,
+        14
        ],
        "car": [
-        8,
-        6
+        12,
+        10
        ]
       }
      },
@@ -11607,58 +13062,58 @@
       "casa": "Levante",
       "fora": "Alavés",
       "resultado": {
-       "casa": 30,
-       "empate": 40,
-       "fora": 30,
+       "casa": 36,
+       "empate": 36,
+       "fora": 28,
        "amostra": [
-        5,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 84,
-       "1.5": 78,
-       "2.5": 56
+       "0.5": 82,
+       "1.5": 75,
+       "2.5": 57
       },
-      "ambas_sim": 72,
+      "ambas_sim": 64,
       "ht": {
-       "0.5": 62,
-       "1.5": 33,
-       "2.5": 11
+       "0.5": 60,
+       "1.5": 40,
+       "2.5": 10
       },
       "esc": {
-       "7.5": 59,
-       "8.5": 42,
-       "9.5": 30,
-       "10.5": 17,
-       "11.5": 17,
-       "12.5": 12,
-       "13.5": 12,
-       "14.5": 0
+       "7.5": 72,
+       "8.5": 52,
+       "9.5": 44,
+       "10.5": 28,
+       "11.5": 28,
+       "12.5": 24,
+       "13.5": 16,
+       "14.5": 4
       },
       "car": {
-       "1.5": 94,
+       "1.5": 96,
        "2.5": 76,
-       "3.5": 64,
-       "4.5": 41,
-       "5.5": 17
+       "3.5": 52,
+       "4.5": 36,
+       "5.5": 20
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        9,
-        8
+        13,
+        12
        ],
        "car": [
-        9,
-        8
+        14,
+        11
        ]
       }
      },
@@ -11669,57 +13124,57 @@
       "fora": "Barcelona",
       "resultado": {
        "casa": 0,
-       "empate": 10,
-       "fora": 90,
+       "empate": 21,
+       "fora": 79,
        "amostra": [
-        5,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 100,
-       "1.5": 89,
-       "2.5": 78
+       "0.5": 96,
+       "1.5": 90,
+       "2.5": 68
       },
-      "ambas_sim": 84,
+      "ambas_sim": 68,
       "ht": {
-       "0.5": 94,
-       "1.5": 66,
-       "2.5": 33
+       "0.5": 90,
+       "1.5": 62,
+       "2.5": 27
       },
       "esc": {
-       "7.5": 69,
-       "8.5": 69,
-       "9.5": 56,
+       "7.5": 66,
+       "8.5": 62,
+       "9.5": 54,
        "10.5": 42,
        "11.5": 42,
-       "12.5": 28,
-       "13.5": 21,
-       "14.5": 8
+       "12.5": 29,
+       "13.5": 25,
+       "14.5": 12
       },
       "car": {
-       "1.5": 94,
-       "2.5": 87,
-       "3.5": 73,
-       "4.5": 59,
-       "5.5": 40
+       "1.5": 90,
+       "2.5": 73,
+       "3.5": 62,
+       "4.5": 46,
+       "5.5": 27
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        15
        ],
        "ht": [
-        9,
-        9
+        14,
+        15
        ],
        "esc": [
-        8,
-        6
+        12,
+        12
        ],
        "car": [
-        7,
-        8
+        12,
+        14
        ]
       }
      },
@@ -11729,58 +13184,58 @@
       "casa": "Betis",
       "fora": "Racing Santander",
       "resultado": {
-       "casa": 60,
+       "casa": 71,
        "empate": 0,
-       "fora": 40,
+       "fora": 29,
        "amostra": [
-        5,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 84,
+       "0.5": 96,
+       "1.5": 75,
        "2.5": 61
       },
-      "ambas_sim": 62,
+      "ambas_sim": 60,
       "ht": {
-       "0.5": 72,
-       "1.5": 44,
-       "2.5": 22
+       "0.5": 70,
+       "1.5": 50,
+       "2.5": 30
       },
       "esc": {
-       "7.5": 75,
-       "8.5": 75,
-       "9.5": 69,
+       "7.5": 84,
+       "8.5": 84,
+       "9.5": 75,
        "10.5": 62,
        "11.5": 50,
-       "12.5": 44,
-       "13.5": 32,
+       "12.5": 46,
+       "13.5": 34,
        "14.5": 25
       },
       "car": {
-       "1.5": 100,
-       "2.5": 88,
-       "3.5": 82,
-       "4.5": 56,
-       "5.5": 38
+       "1.5": 96,
+       "2.5": 83,
+       "3.5": 74,
+       "4.5": 53,
+       "5.5": 39
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        13,
+        13
        ],
        "esc": [
-        8,
-        8
+        12,
+        12
        ],
        "car": [
-        8,
-        8
+        12,
+        11
        ]
       }
      },
@@ -11790,58 +13245,58 @@
       "casa": "Deportivo La Coruña",
       "fora": "Athletic Bilbao",
       "resultado": {
-       "casa": 22,
-       "empate": 45,
-       "fora": 33,
+       "casa": 31,
+       "empate": 38,
+       "fora": 31,
        "amostra": [
-        5,
-        4
+        7,
+        6
        ]
       },
       "ft": {
-       "0.5": 82,
-       "1.5": 64,
-       "2.5": 47
+       "0.5": 89,
+       "1.5": 78,
+       "2.5": 44
       },
-      "ambas_sim": 58,
+      "ambas_sim": 62,
       "ht": {
-       "0.5": 53,
-       "1.5": 42,
-       "2.5": 18
+       "0.5": 59,
+       "1.5": 40,
+       "2.5": 14
       },
       "esc": {
-       "7.5": 82,
-       "8.5": 64,
-       "9.5": 64,
-       "10.5": 47,
-       "11.5": 41,
-       "12.5": 29,
-       "13.5": 22,
-       "14.5": 11
+       "7.5": 88,
+       "8.5": 68,
+       "9.5": 68,
+       "10.5": 48,
+       "11.5": 36,
+       "12.5": 28,
+       "13.5": 20,
+       "14.5": 12
       },
       "car": {
-       "1.5": 100,
-       "2.5": 88,
-       "3.5": 82,
-       "4.5": 55,
-       "5.5": 36
+       "1.5": 96,
+       "2.5": 87,
+       "3.5": 74,
+       "4.5": 45,
+       "5.5": 29
       },
       "amostra": {
        "jogos": [
-        9,
-        8
+        14,
+        13
        ],
        "ht": [
-        9,
-        8
+        14,
+        13
        ],
        "esc": [
-        9,
-        8
+        12,
+        13
        ],
        "car": [
-        9,
-        7
+        13,
+        11
        ]
       }
      },
@@ -11851,58 +13306,58 @@
       "casa": "Real Madrid",
       "fora": "Osasuna",
       "resultado": {
-       "casa": 78,
-       "empate": 10,
-       "fora": 12,
+       "casa": 79,
+       "empate": 7,
+       "fora": 14,
        "amostra": [
-        4,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 100,
-       "1.5": 89,
-       "2.5": 61
+       "0.5": 96,
+       "1.5": 83,
+       "2.5": 62
       },
-      "ambas_sim": 62,
+      "ambas_sim": 55,
       "ht": {
-       "0.5": 78,
-       "1.5": 28,
-       "2.5": 6
+       "0.5": 79,
+       "1.5": 39,
+       "2.5": 10
       },
       "esc": {
-       "7.5": 73,
-       "8.5": 62,
-       "9.5": 62,
-       "10.5": 44,
-       "11.5": 20,
-       "12.5": 7,
-       "13.5": 7,
-       "14.5": 0
+       "7.5": 76,
+       "8.5": 60,
+       "9.5": 60,
+       "10.5": 48,
+       "11.5": 28,
+       "12.5": 20,
+       "13.5": 16,
+       "14.5": 12
       },
       "car": {
-       "1.5": 100,
-       "2.5": 92,
-       "3.5": 76,
-       "4.5": 54,
+       "1.5": 96,
+       "2.5": 86,
+       "3.5": 68,
+       "4.5": 50,
        "5.5": 32
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        15,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        7,
-        9
+        12,
+        13
        ],
        "car": [
-        6,
-        7
+        11,
+        11
        ]
       }
      },
@@ -11912,58 +13367,58 @@
       "casa": "Espanyol",
       "fora": "Celta",
       "resultado": {
-       "casa": 25,
-       "empate": 50,
-       "fora": 25,
+       "casa": 24,
+       "empate": 55,
+       "fora": 21,
        "amostra": [
-        4,
-        4
+        7,
+        6
        ]
       },
       "ft": {
-       "0.5": 67,
-       "1.5": 50,
-       "2.5": 44
+       "0.5": 75,
+       "1.5": 64,
+       "2.5": 43
       },
-      "ambas_sim": 38,
+      "ambas_sim": 46,
       "ht": {
-       "0.5": 38,
-       "1.5": 22,
+       "0.5": 54,
+       "1.5": 32,
        "2.5": 0
       },
       "esc": {
-       "7.5": 55,
-       "8.5": 48,
-       "9.5": 48,
-       "10.5": 36,
-       "11.5": 24,
-       "12.5": 24,
-       "13.5": 18,
-       "14.5": 6
+       "7.5": 56,
+       "8.5": 40,
+       "9.5": 40,
+       "10.5": 27,
+       "11.5": 16,
+       "12.5": 16,
+       "13.5": 12,
+       "14.5": 4
       },
       "car": {
        "1.5": 100,
-       "2.5": 94,
-       "3.5": 72,
-       "4.5": 60,
-       "5.5": 46
+       "2.5": 92,
+       "3.5": 67,
+       "4.5": 58,
+       "5.5": 42
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        8,
-        9
+        12,
+        14
        ],
        "car": [
-        7,
-        9
+        12,
+        12
        ]
       }
      },
@@ -11973,58 +13428,58 @@
       "casa": "Sevilla",
       "fora": "Racing Santander",
       "resultado": {
-       "casa": 42,
-       "empate": 25,
-       "fora": 33,
+       "casa": 57,
+       "empate": 14,
+       "fora": 29,
        "amostra": [
-        4,
-        5
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 89,
+       "0.5": 96,
+       "1.5": 86,
        "2.5": 72
       },
-      "ambas_sim": 67,
+      "ambas_sim": 71,
       "ht": {
-       "0.5": 78,
-       "1.5": 44,
-       "2.5": 16
+       "0.5": 74,
+       "1.5": 46,
+       "2.5": 22
       },
       "esc": {
-       "7.5": 66,
-       "8.5": 60,
-       "9.5": 50,
-       "10.5": 43,
-       "11.5": 25,
-       "12.5": 25,
-       "13.5": 19,
-       "14.5": 12
+       "7.5": 68,
+       "8.5": 64,
+       "9.5": 56,
+       "10.5": 44,
+       "11.5": 32,
+       "12.5": 32,
+       "13.5": 25,
+       "14.5": 16
       },
       "car": {
-       "1.5": 92,
-       "2.5": 86,
+       "1.5": 95,
+       "2.5": 90,
        "3.5": 86,
-       "4.5": 56,
-       "5.5": 36
+       "4.5": 57,
+       "5.5": 42
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        13
        ],
        "esc": [
-        9,
-        8
+        14,
+        12
        ],
        "car": [
-        6,
-        8
+        10,
+        11
        ]
       }
      },
@@ -12034,58 +13489,58 @@
       "casa": "Osasuna",
       "fora": "Villarreal",
       "resultado": {
-       "casa": 45,
-       "empate": 25,
-       "fora": 30,
+       "casa": 40,
+       "empate": 34,
+       "fora": 26,
        "amostra": [
-        4,
-        5
+        7,
+        8
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 78,
-       "2.5": 44
+       "0.5": 93,
+       "1.5": 75,
+       "2.5": 50
       },
-      "ambas_sim": 56,
+      "ambas_sim": 57,
       "ht": {
-       "0.5": 67,
-       "1.5": 28,
-       "2.5": 6
+       "0.5": 72,
+       "1.5": 36,
+       "2.5": 10
       },
       "esc": {
-       "7.5": 89,
-       "8.5": 72,
-       "9.5": 72,
-       "10.5": 50,
-       "11.5": 34,
-       "12.5": 16,
-       "13.5": 11,
-       "14.5": 11
+       "7.5": 85,
+       "8.5": 62,
+       "9.5": 62,
+       "10.5": 48,
+       "11.5": 32,
+       "12.5": 22,
+       "13.5": 14,
+       "14.5": 10
       },
       "car": {
-       "1.5": 100,
-       "2.5": 94,
-       "3.5": 87,
-       "4.5": 66,
-       "5.5": 44
+       "1.5": 96,
+       "2.5": 91,
+       "3.5": 78,
+       "4.5": 60,
+       "5.5": 41
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        9,
-        9
+        13,
+        14
        ],
        "car": [
-        7,
-        8
+        11,
+        11
        ]
       }
      },
@@ -12095,58 +13550,58 @@
       "casa": "Barcelona",
       "fora": "Real Sociedad",
       "resultado": {
-       "casa": 65,
+       "casa": 72,
        "empate": 0,
-       "fora": 35,
+       "fora": 28,
        "amostra": [
-        5,
-        4
+        8,
+        7
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 89,
-       "2.5": 89
+       "0.5": 96,
+       "1.5": 90,
+       "2.5": 86
       },
-      "ambas_sim": 84,
+      "ambas_sim": 70,
       "ht": {
-       "0.5": 89,
-       "1.5": 78,
-       "2.5": 38
+       "0.5": 84,
+       "1.5": 70,
+       "2.5": 26
       },
       "esc": {
-       "7.5": 64,
-       "8.5": 64,
-       "9.5": 58,
-       "10.5": 50,
-       "11.5": 50,
+       "7.5": 72,
+       "8.5": 68,
+       "9.5": 62,
+       "10.5": 54,
+       "11.5": 51,
        "12.5": 36,
-       "13.5": 25,
-       "14.5": 20
+       "13.5": 26,
+       "14.5": 18
       },
       "car": {
-       "1.5": 94,
-       "2.5": 87,
-       "3.5": 80,
-       "4.5": 59,
-       "5.5": 19
+       "1.5": 90,
+       "2.5": 82,
+       "3.5": 71,
+       "4.5": 48,
+       "5.5": 26
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        15,
+        15
        ],
        "ht": [
-        9,
-        9
+        15,
+        15
        ],
        "esc": [
-        6,
-        9
+        12,
+        15
        ],
        "car": [
-        8,
-        7
+        14,
+        13
        ]
       }
      },
@@ -12156,58 +13611,58 @@
       "casa": "Alavés",
       "fora": "Elche",
       "resultado": {
-       "casa": 12,
-       "empate": 38,
-       "fora": 50,
+       "casa": 36,
+       "empate": 36,
+       "fora": 28,
        "amostra": [
-        4,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 78,
-       "1.5": 67,
-       "2.5": 50
+       "0.5": 86,
+       "1.5": 75,
+       "2.5": 54
       },
-      "ambas_sim": 56,
+      "ambas_sim": 60,
       "ht": {
-       "0.5": 50,
-       "1.5": 38,
-       "2.5": 11
+       "0.5": 56,
+       "1.5": 41,
+       "2.5": 8
       },
       "esc": {
-       "7.5": 50,
-       "8.5": 44,
-       "9.5": 32,
-       "10.5": 18,
-       "11.5": 18,
-       "12.5": 18,
-       "13.5": 18,
-       "14.5": 12
+       "7.5": 60,
+       "8.5": 47,
+       "9.5": 38,
+       "10.5": 26,
+       "11.5": 26,
+       "12.5": 26,
+       "13.5": 22,
+       "14.5": 13
       },
       "car": {
-       "1.5": 100,
-       "2.5": 88,
-       "3.5": 81,
-       "4.5": 56,
-       "5.5": 31
+       "1.5": 96,
+       "2.5": 87,
+       "3.5": 74,
+       "4.5": 52,
+       "5.5": 34
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        14
        ],
        "ht": [
-        9,
-        9
+        14,
+        13
        ],
        "esc": [
-        8,
-        8
+        12,
+        11
        ],
        "car": [
-        8,
-        8
+        11,
+        12
        ]
       }
      },
@@ -12217,58 +13672,58 @@
       "casa": "Deportivo La Coruña",
       "fora": "Real Madrid",
       "resultado": {
-       "casa": 20,
-       "empate": 20,
-       "fora": 60,
+       "casa": 27,
+       "empate": 21,
+       "fora": 52,
        "amostra": [
-        5,
-        5
+        7,
+        8
        ]
       },
       "ft": {
-       "0.5": 94,
-       "1.5": 78,
-       "2.5": 66
+       "0.5": 96,
+       "1.5": 83,
+       "2.5": 65
       },
-      "ambas_sim": 67,
+      "ambas_sim": 70,
       "ht": {
-       "0.5": 67,
-       "1.5": 38,
-       "2.5": 11
+       "0.5": 72,
+       "1.5": 50,
+       "2.5": 18
       },
       "esc": {
-       "7.5": 73,
-       "8.5": 62,
-       "9.5": 62,
-       "10.5": 44,
-       "11.5": 36,
-       "12.5": 24,
-       "13.5": 24,
-       "14.5": 11
+       "7.5": 84,
+       "8.5": 67,
+       "9.5": 67,
+       "10.5": 46,
+       "11.5": 38,
+       "12.5": 29,
+       "13.5": 29,
+       "14.5": 21
       },
       "car": {
-       "1.5": 100,
-       "2.5": 86,
-       "3.5": 72,
-       "4.5": 58,
-       "5.5": 47
+       "1.5": 96,
+       "2.5": 82,
+       "3.5": 74,
+       "4.5": 50,
+       "5.5": 38
       },
       "amostra": {
        "jogos": [
-        9,
-        9
+        14,
+        15
        ],
        "ht": [
-        9,
-        9
+        14,
+        14
        ],
        "esc": [
-        9,
-        7
+        12,
+        12
        ],
        "car": [
-        9,
-        6
+        13,
+        11
        ]
       }
      },
@@ -12278,68 +13733,68 @@
       "casa": "Athletic Bilbao",
       "fora": "Betis",
       "resultado": {
-       "casa": 25,
-       "empate": 50,
-       "fora": 25,
+       "casa": 29,
+       "empate": 36,
+       "fora": 35,
        "amostra": [
-        4,
-        4
+        7,
+        7
        ]
       },
       "ft": {
-       "0.5": 82,
-       "1.5": 64,
-       "2.5": 42
+       "0.5": 89,
+       "1.5": 67,
+       "2.5": 41
       },
-      "ambas_sim": 53,
+      "ambas_sim": 48,
       "ht": {
-       "0.5": 53,
-       "1.5": 42,
-       "2.5": 18
+       "0.5": 54,
+       "1.5": 38,
+       "2.5": 19
       },
       "esc": {
-       "7.5": 68,
-       "8.5": 62,
-       "9.5": 56,
-       "10.5": 50,
-       "11.5": 44,
+       "7.5": 80,
+       "8.5": 72,
+       "9.5": 64,
+       "10.5": 56,
+       "11.5": 40,
        "12.5": 32,
-       "13.5": 18,
+       "13.5": 16,
        "14.5": 12
       },
       "car": {
-       "1.5": 100,
-       "2.5": 87,
-       "3.5": 80,
-       "4.5": 46,
-       "5.5": 34
+       "1.5": 92,
+       "2.5": 78,
+       "3.5": 61,
+       "4.5": 39,
+       "5.5": 30
       },
       "amostra": {
        "jogos": [
-        8,
-        9
+        13,
+        14
        ],
        "ht": [
-        8,
-        9
+        13,
+        13
        ],
        "esc": [
-        8,
-        8
+        13,
+        12
        ],
        "car": [
-        7,
-        8
+        11,
+        12
        ]
       }
      }
     ],
-    "jogos": 88,
-    "de": "2026-09-03",
-    "ate": "2026-11-30",
-    "com_intervalo": 88,
-    "com_escanteios": 81,
-    "com_cartoes": 75
+    "jogos": 141,
+    "de": "2026-08-15",
+    "ate": "2026-12-02",
+    "com_intervalo": 139,
+    "com_escanteios": 128,
+    "com_cartoes": 118
    }
   }
  }
