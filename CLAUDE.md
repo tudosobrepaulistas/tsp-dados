@@ -98,6 +98,12 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     clube com crédito "Divulgação/Clube" vale mesmo republicada num portal (ex.: Futebol Interior); o crédito vai para o clube. Foto do
     repórter/fotógrafo do próprio portal continua proibida. Em história de clube, foto de escudo vale (regra 20). Toda foto autorizada achada vai
     para o BANCO DE IMAGENS (`python3 ferramentas/banco_imagens.py`, `dados/banco_imagens.json`): antes de procurar foto, `buscar`.
+    **05/12/2026 (Thiago), imagem com IA:** (a) matéria de REDATOR HUMANO pode usar imagem gerada com IA: o redator se responsabiliza;
+    não apagar nem trocar (recomendação: legenda/crédito "Imagem gerada com IA"). A Máquina continua proibida de usar imagem de IA como foto.
+    (b) Figurinhas: retrato feito com IA a partir de foto oficial, com aviso transparente no rodapé ("Montagem com IA · ilustrativa").
+    (c) Estádio no pré-jogo/onde assistir (estádio de fora do Brasil ou foto ruim): pode melhorar a imagem com IA (luz, nitidez,
+    enquadramento) sem mudar o estádio, mas SÓ partindo de foto que já é autorizada (oficial do clube/estádio ou Commons/Flickr livre)
+    e com crédito "Autor/licença · tratada com IA". "Reprodução" não autoriza foto de terceiros, nem redesenhada.
 26. **Pauta → foto → matéria (02/12/2026, regra do Thiago):** antes de escrever, ache a foto autorizada (regra 25) que MOSTRA o fato
     da pauta (jogo histórico = foto daquele jogo ou do clube na época; nunca foto genérica que não representa o fato). Pauta sem foto
     não vira matéria: troque de pauta (`maquina.py adicionar` recusa "foto_pendente"). **"Neste dia"/efeméride:** nada de derrota de
