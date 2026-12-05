@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T04:58:00-03:00",
+ "gerado": "2026-12-05T07:01:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,62 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-04-jaderson-ferroviaria",
+   "data": "2026-12-04",
+   "jogador": "Jaderson",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Terceiro reforço da Ferroviária para 2027; contrato em definitivo até novembro de 2027",
+   "de": {
+    "nome": "Remo",
+    "slug": "",
+    "id": 900019,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Ferroviária",
+    "slug": "ferroviaria",
+    "id": 900110,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ferroviaria-acerta-com-jaderson/",
+    "https://diariodopara.com.br/bola/ex-camisa-10-do-remo-jaderson-e-anunciado-como-reforco-da-ferroviaria-ate-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 21,
+    "clubes": [
+     "Remo"
+    ],
+    "obs": "recorte: jogos pelo Remo em 2026, segundo a matéria",
+    "fonte": "https://www.futebolinterior.com.br/ferroviaria-acerta-com-jaderson/",
+    "escudos": {}
+   },
+   "selos": [
+    {
+     "texto": "Campeão da Supercopa Grão-Pará 2026",
+     "fonte": "https://diariodopara.com.br/bola/ex-camisa-10-do-remo-jaderson-e-anunciado-como-reforco-da-ferroviaria-ate-2027/"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 26,
+    "idade_em": "2026-12-04",
+    "contrato": "até novembro de 2027"
+   },
+   "comissao": false,
+   "dono": "ferroviaria"
+  },
   {
    "id": "2026-12-04-derek-botafogo-sp",
    "data": "2026-12-04",
@@ -132,6 +188,73 @@
    "ficha": {},
    "comissao": true,
    "dono": "mirassol"
+  },
+  {
+   "id": "2026-12-03-pedro-vitor-ferroviaria",
+   "data": "2026-12-03",
+   "jogador": "Pedro Vitor",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Contratado em definitivo; contrato até novembro de 2027",
+   "de": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Ferroviária",
+    "slug": "ferroviaria",
+    "id": 900110,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://ferroviariasaf.com/2026/12/03/ferroviaria-acerta-a-contratacao-do-atacante-pedro-vitor-para-a-temporada-2027/",
+    "https://portalmorada.com.br/ferroviaria-acerta-a-contratacao-de-atacante-para-a-temporada-2027"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "gols": 6,
+    "assistencias": 5,
+    "clubes": [
+     "São Bernardo"
+    ],
+    "obs": "recorte: Série B 2026 pelo São Bernardo, segundo o clube",
+    "fonte": "https://ferroviariasaf.com/2026/12/03/ferroviaria-acerta-a-contratacao-do-atacante-pedro-vitor-para-a-temporada-2027/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 28,
+    "idade_em": "2026-12-03",
+    "contrato": "até novembro de 2027",
+    "clubes_anteriores": [
+     "São Bernardo",
+     "Kups",
+     "FC Lviv",
+     "AEK",
+     "Chungbuk Cheongju",
+     "Remo",
+     "Fortaleza",
+     "Náutico",
+     "Sport"
+    ],
+    "titulos": [
+     "Campeão Pernambucano 2017 (Sport)",
+     "Campeão Pernambucano 2022 (Náutico)"
+    ]
+   },
+   "comissao": false,
+   "dono": "ferroviaria"
   },
   {
    "id": "2026-12-03-marquinhos-santos-guarani",
@@ -280,6 +403,102 @@
    },
    "comissao": false,
    "dono": "paulista-jundiai"
+  },
+  {
+   "id": "2026-12-03-gabriel-girotto",
+   "data": "2026-12-03",
+   "jogador": "Gabriel Girotto",
+   "posicao": "Volante",
+   "tipo": "saida",
+   "tipo_nome": "Saída",
+   "situacao": "acertado",
+   "feminino": false,
+   "obs": "Deixou o clube ao fim do contrato, sem acordo para renovar; 85 jogos e 3 gols pelo Bragantino desde janeiro de 2025",
+   "de": {
+    "nome": "Red Bull Bragantino",
+    "slug": "bragantino",
+    "id": 900010,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "a",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.terra.com.br/esportes/bragantino/campeao-brasileiro-por-corinthians-e-palmeiras-deixa-clube-da-serie-a,cde3c10346e0c76fe7f178e2466a70c7sbl49h20.html",
+    "https://www.lance.com.br/futebol-nacional/ex-corinthians-gabriel-girotto-deixa-o-bragantino-e-fica-livre-no-mercado.html"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 1,
+    "gols": 1,
+    "minutos": 22,
+    "minutos_estimados": true,
+    "clube": "Red Bull Bragantino",
+    "clubes": [
+     "Red Bull Bragantino"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 34,
+    "idade_em": "2026-12-03"
+   },
+   "comissao": false,
+   "dono": "bragantino"
+  },
+  {
+   "id": "2026-12-02-yasmim-sao-paulo",
+   "data": "2026-12-02",
+   "jogador": "Yasmim",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": true,
+   "obs": "Contrato de um ano para 2027, com opção de renovação; ex-Corinthians, rescindiu com o Real Madrid em junho",
+   "de": {
+    "nome": "Real Madrid",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Paulo",
+    "slug": "sao-paulo-feminino",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "fem"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-oficializa-contratacao-vinda-do-real-madrid-para-2027,13a9063c09b3d5afafd3180d60a0f9d1av88cfhz.html"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 30,
+    "idade_em": "2026-12-02",
+    "contrato": "2027, com opção de mais um ano"
+   },
+   "comissao": false,
+   "dono": "sao-paulo-feminino"
   },
   {
    "id": "2026-12-02-wesley-dias-portuguesa",
@@ -685,8 +904,23 @@
     "https://www.futebolinterior.com.br/ferroviaria-primeiro-reforco-2027/"
    ],
    "nascimento": "",
-   "numeros": {},
-   "selos": [],
+   "numeros": {
+    "jogos": 27,
+    "clubes": [
+     "Botafogo-PB"
+    ],
+    "obs": "total de 2026 segundo a matéria: 17 jogos na Série C, 8 no Paraibano e 2 na Copa do Nordeste pelo Botafogo-PB",
+    "fonte": "https://www.futebolinterior.com.br/ferroviaria-primeiro-reforco-2027/",
+    "escudos": {
+     "Botafogo-PB": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/botafogo-pb.png"
+    }
+   },
+   "selos": [
+    {
+     "texto": "Campeão Paraibano 2026",
+     "fonte": "https://www.futebolinterior.com.br/ferroviaria-primeiro-reforco-2027/"
+    }
+   ],
    "carreira": [],
    "carreira_fonte": "",
    "ficha": {
