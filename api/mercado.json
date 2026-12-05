@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T07:01:00-03:00",
+ "gerado": "2026-12-05T18:00:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -99,11 +99,115 @@
     "https://botafogofutebolsa.com.br/botafogo-contrata-o-atacante-derek/",
     "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-anuncia-atacante-derek-para-a-temporada-2027/"
    ],
-   "nascimento": "",
-   "numeros": {},
+   "nascimento": "1997-12-02",
+   "numeros": {
+    "fonte": "https://www.ogol.com.br/jogador/derek/568694",
+    "clubes": [
+     "Atlético-GO",
+     "Náutico"
+    ],
+    "jogos": 40,
+    "minutos": 2114,
+    "gols": 4,
+    "assistencias": 1,
+    "escudos": {
+     "Náutico": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+    }
+   },
    "selos": [],
-   "carreira": [],
-   "carreira_fonte": "",
+   "carreira": [
+    {
+     "temporada": 2026,
+     "clube": "Náutico",
+     "jogos": 30,
+     "gols": 3,
+     "assistencias": 1,
+     "emprestimo": true,
+     "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+    },
+    {
+     "temporada": 2026,
+     "clube": "Atlético-GO",
+     "jogos": 10,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": 2025,
+     "clube": "JEF United",
+     "jogos": 5,
+     "gols": 0,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2024,
+     "clube": "Atlético-GO",
+     "jogos": 28,
+     "gols": 3,
+     "assistencias": 1
+    },
+    {
+     "temporada": 2024,
+     "clube": "Guarani",
+     "jogos": 7,
+     "gols": 0,
+     "assistencias": 0
+    },
+    {
+     "temporada": 2023,
+     "clube": "Guarani",
+     "jogos": 38,
+     "gols": 10,
+     "assistencias": 1
+    },
+    {
+     "temporada": 2022,
+     "clube": "Chapecoense",
+     "jogos": 22,
+     "gols": 1,
+     "assistencias": 1,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2020,
+     "clube": "FC Kharkiv",
+     "jogos": 21,
+     "gols": 5,
+     "assistencias": 0
+    },
+    {
+     "temporada": 2019,
+     "clube": "FC Kharkiv",
+     "jogos": 14,
+     "gols": 7,
+     "assistencias": 0
+    },
+    {
+     "temporada": 2019,
+     "clube": "Madureira",
+     "jogos": 4,
+     "gols": 0,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2018,
+     "clube": "Madureira",
+     "jogos": 10,
+     "gols": 1,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2017,
+     "clube": "Univassouras Artsul",
+     "jogos": 12,
+     "gols": 3,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/derek/568694",
    "ficha": {},
    "comissao": false,
    "dono": "botafogosp"
@@ -763,25 +867,107 @@
    "fontes": [
     "https://cbnribeirao.com.br/botafogo-sp-anuncia-o-retorno-do-atacante-bruno-jose-apos-sete-anos/"
    ],
-   "nascimento": "",
+   "nascimento": "1998-03-31",
    "numeros": {
-    "jogos": 40,
-    "gols": 2,
-    "assistencias": 5,
+    "fonte": "https://www.ogol.com.br/jogador/bruno-jose/547811",
     "clubes": [
      "Atlético-GO"
     ],
-    "obs": "recorte: pelo Atlético Goianiense, segundo a matéria",
-    "fonte": "https://cbnribeirao.com.br/botafogo-sp-anuncia-o-retorno-do-atacante-bruno-jose-apos-sete-anos/",
+    "jogos": 40,
+    "minutos": 1548,
+    "gols": 2,
+    "assistencias": 5,
     "escudos": {}
    },
    "selos": [],
-   "carreira": [],
-   "carreira_fonte": "",
-   "ficha": {
-    "idade": 28,
-    "idade_em": "2026-12-02"
-   },
+   "carreira": [
+    {
+     "temporada": 2026,
+     "clube": "Atlético-GO",
+     "jogos": 40,
+     "gols": 2,
+     "assistencias": 5
+    },
+    {
+     "temporada": 2025,
+     "clube": "Novorizontino",
+     "jogos": 41,
+     "gols": 2,
+     "assistencias": 2,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2024,
+     "clube": "Júbilo Iwata",
+     "jogos": 23,
+     "gols": 1,
+     "assistencias": 0
+    },
+    {
+     "temporada": 2023,
+     "clube": "Guarani",
+     "jogos": 41,
+     "gols": 5,
+     "assistencias": 9,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2022,
+     "clube": "Guarani",
+     "jogos": 35,
+     "gols": 2,
+     "assistencias": 1,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2022,
+     "clube": "Cruzeiro",
+     "jogos": 9,
+     "gols": 1,
+     "assistencias": 2
+    },
+    {
+     "temporada": 2021,
+     "clube": "Cruzeiro",
+     "jogos": 45,
+     "gols": 3,
+     "assistencias": 4
+    },
+    {
+     "temporada": 2020,
+     "clube": "Brasil de Pelotas",
+     "jogos": 22,
+     "gols": 6,
+     "assistencias": 2,
+     "emprestimo": true,
+     "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/brasil-de-pelotas.png"
+    },
+    {
+     "temporada": 2020,
+     "clube": "CSA",
+     "jogos": 9,
+     "gols": 0,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2019,
+     "clube": "Botafogo-SP",
+     "jogos": 24,
+     "gols": 3,
+     "assistencias": 0,
+     "emprestimo": true
+    },
+    {
+     "temporada": 2019,
+     "clube": "Internacional",
+     "jogos": 2,
+     "gols": 0,
+     "assistencias": 0
+    }
+   ],
+   "carreira_fonte": "https://www.ogol.com.br/jogador/bruno-jose/547811",
+   "ficha": {},
    "comissao": false,
    "dono": "botafogosp"
   },
