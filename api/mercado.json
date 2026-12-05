@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T06:57:00-03:00",
+ "gerado": "2026-12-05T04:58:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,46 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-04-derek-botafogo-sp",
+   "data": "2026-12-04",
+   "jogador": "Derek",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Emprestado pelo Atlético-GO até o fim de 2027; os direitos econômicos seguem com o clube goiano",
+   "de": {
+    "nome": "Atlético-GO",
+    "slug": "",
+    "id": 900028,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Botafogo-SP",
+    "slug": "botafogosp",
+    "id": 900032,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://botafogofutebolsa.com.br/botafogo-contrata-o-atacante-derek/",
+    "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-anuncia-atacante-derek-para-a-temporada-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "botafogosp"
+  },
   {
    "id": "2026-12-03-renato-marola-sao-caetano",
    "data": "2026-12-03",
@@ -260,7 +300,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -634,7 +674,7 @@
    "para": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "blocos": [
@@ -723,13 +763,13 @@
    "de": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "para": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "blocos": [
@@ -883,13 +923,13 @@
    "de": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "para": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "blocos": [
@@ -1227,13 +1267,13 @@
    "de": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "para": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "blocos": [
@@ -1600,7 +1640,7 @@
    "de": {
     "nome": "Ferroviária",
     "slug": "ferroviaria",
-    "id": 0,
+    "id": 900110,
     "escudo": ""
    },
    "para": {
@@ -3216,6 +3256,55 @@
    "dono": "linense"
   },
   {
+   "id": "2026-11-25-ze-hugo-botafogo-sp",
+   "data": "2026-11-25",
+   "jogador": "Zé Hugo",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Estava emprestado pelo Azuriz e foi comprado em definitivo; contrato até dezembro de 2028",
+   "de": {
+    "nome": "Botafogo-SP",
+    "slug": "botafogosp",
+    "id": 900032,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Botafogo-SP",
+    "slug": "botafogosp",
+    "id": 900032,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://atarde.com.br/esportes/ecvitoria/xodo-e-campeao-brasileiro-ex-vitoria-define-futuro-para-2027-1410784"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 37,
+    "gols": 2,
+    "assistencias": 3,
+    "clubes": [
+     "Botafogo-SP"
+    ],
+    "obs": "pelo Botafogo-SP na temporada, segundo a matéria",
+    "fonte": "https://atarde.com.br/esportes/ecvitoria/xodo-e-campeao-brasileiro-ex-vitoria-define-futuro-para-2027-1410784",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "botafogosp"
+  },
+  {
    "id": "2026-11-25-ryan-rizardi-ecus",
    "data": "2026-11-25",
    "jogador": "Ryan Rizardi",
@@ -3606,7 +3695,7 @@
    "de": {
     "nome": "Juventus",
     "slug": "juventus",
-    "id": 0,
+    "id": 900108,
     "escudo": ""
    },
    "para": {
@@ -3745,7 +3834,7 @@
    "de": {
     "nome": "Juventus",
     "slug": "juventus",
-    "id": 0,
+    "id": 900108,
     "escudo": ""
    },
    "para": {
@@ -4042,7 +4131,7 @@
    "obs": "Contrato até o fim da Série D 2027",
    "de": {
     "nome": "Noroeste",
-    "slug": "",
+    "slug": "noroeste",
     "id": 900085,
     "escudo": ""
    },
@@ -10459,7 +10548,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -17042,7 +17131,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -17130,7 +17219,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -17168,7 +17257,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -18360,7 +18449,7 @@
    "para": {
     "nome": "Portuguesa",
     "slug": "portuguesa",
-    "id": 0,
+    "id": 900111,
     "escudo": ""
    },
    "blocos": [
@@ -23536,7 +23625,7 @@
    "obs": "Goleiro de 2,01 m, um dos mais altos do futebol brasileiro",
    "de": {
     "nome": "Noroeste",
-    "slug": "",
+    "slug": "noroeste",
     "id": 900085,
     "escudo": ""
    },
@@ -24196,7 +24285,7 @@
    "de": {
     "nome": "Capivariano",
     "slug": "capivariano",
-    "id": 0,
+    "id": 900109,
     "escudo": ""
    },
    "para": {
@@ -28601,7 +28690,7 @@
    "de": {
     "nome": "Juventus",
     "slug": "juventus",
-    "id": 0,
+    "id": 900108,
     "escudo": ""
    },
    "para": {
@@ -30481,7 +30570,7 @@
    "de": {
     "nome": "Juventus",
     "slug": "juventus",
-    "id": 0,
+    "id": 900108,
     "escudo": ""
    },
    "para": {
@@ -32178,7 +32267,7 @@
    "para": {
     "nome": "Capivariano",
     "slug": "capivariano",
-    "id": 0,
+    "id": 900109,
     "escudo": ""
    },
    "blocos": [

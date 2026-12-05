@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-04T06:57:00-03:00",
+ "gerado": "2026-12-05T04:58:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
-   "atualizado": "2026-12-02",
+   "atualizado": "2026-12-04",
    "fonte": "https://botafogofutebolsa.com.br/elenco-2023/",
    "jogadores": [
     {
@@ -330,7 +330,7 @@
      "posicao": "Atacante",
      "numeros": {
       "jogos": 8,
-      "gols": 4,
+      "gols": 6,
       "minutos": 588,
       "minutos_estimados": false,
       "clube": "Botafogo-SP",
@@ -374,16 +374,22 @@
      "nome": "Zé Hugo",
      "posicao": "Atacante",
      "numeros": {
-      "jogos": 10,
+      "jogos": 37,
       "gols": 2,
-      "minutos": 722,
-      "minutos_estimados": true,
-      "clube": "Botafogo-SP",
+      "assistencias": 3,
       "clubes": [
        "Botafogo-SP"
       ],
-      "fonte": "Base TSP (fichas técnicas conferidas)"
-     }
+      "obs": "pelo Botafogo-SP na temporada, segundo a matéria",
+      "fonte": "https://atarde.com.br/esportes/ecvitoria/xodo-e-campeao-brasileiro-ex-vitoria-define-futuro-para-2027-1410784",
+      "escudos": {}
+     },
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
     },
     {
      "nome": "Arthur Caíke",
@@ -555,6 +561,18 @@
      "comissao": false
     },
     {
+     "nome": "Derek",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Atlético-GO",
+     "ficha": {},
+     "comissao": false
+    },
+    {
      "nome": "Cláudio Tencati",
      "posicao": "Treinador",
      "foto": null,
@@ -595,6 +613,12 @@
      "de": "Atlético-GO",
      "tipo": "Contratação",
      "data": "2026-12-02"
+    },
+    {
+     "nome": "Derek",
+     "de": "Atlético-GO",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
     }
    ],
    "sairam": [
@@ -3604,6 +3628,485 @@
    "chegaram": [],
    "sairam": []
   },
+  "xvdepiracicaba": {
+   "atualizado": "2026-12-05T03:54:00-03:00",
+   "fonte": "https://xvpiracicaba.com.br/noticias/elenco-comeca-a-pre-temporada-visando-2027-primeiro-desafio-e-a-disputa-do-paulistao-a2/",
+   "jogadores": [
+    {
+     "nome": "Pedro Gaiotti",
+     "posicao": "Goleiro",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Marcelo",
+     "posicao": "Goleiro",
+     "novo": true
+    },
+    {
+     "nome": "Pedro Severino",
+     "posicao": "Goleiro",
+     "novo": true
+    },
+    {
+     "nome": "Gustavo Salles",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Roberto",
+     "posicao": "Lateral",
+     "novo": true
+    },
+    {
+     "nome": "Almir Luan",
+     "posicao": "Zagueiro",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Douglas Carvalho",
+     "posicao": "Zagueiro",
+     "novo": true
+    },
+    {
+     "nome": "Maurício Ribeiro",
+     "posicao": "Zagueiro",
+     "novo": true
+    },
+    {
+     "nome": "Lira",
+     "posicao": "Zagueiro",
+     "novo": true
+    },
+    {
+     "nome": "Dudu Vieira",
+     "posicao": "Volante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Gustavo Hebling",
+     "posicao": "Volante",
+     "renovou": true,
+     "segue": false,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gustavo-hebling-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-19T05:02:23-03:00"
+     },
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/gustavo-hebling/375081",
+      "clubes": [
+       "XV de Piracicaba"
+      ],
+      "jogos": 40,
+      "minutos": 3427,
+      "gols": 0,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Richard Almeida",
+     "posicao": "Volante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Richard Franco",
+     "posicao": "Volante",
+     "novo": true
+    },
+    {
+     "nome": "Júnior Caiçara",
+     "posicao": "Meia",
+     "renovou": true,
+     "segue": false,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-10-09-junior-caicara-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-19T05:02:23-03:00"
+     },
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/junior-caicara/97936",
+      "clubes": [
+       "XV de Piracicaba",
+       "Primavera"
+      ],
+      "jogos": 27,
+      "minutos": 2271,
+      "gols": 1,
+      "assistencias": 3,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Serginho",
+     "posicao": "Meia",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Keven",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Rafael Longuine",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Antônio Gabriel",
+     "posicao": "Atacante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Gustavo Cabral",
+     "posicao": "Atacante",
+     "novo": true
+    },
+    {
+     "nome": "Richard Alexandre",
+     "posicao": "Atacante",
+     "novo": true
+    },
+    {
+     "nome": "Roberto Padilha",
+     "posicao": "Treinador de goleiros",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Inter de Limeira",
+     "ficha": {
+      "natural": "Piracicaba (SP)",
+      "idade": 34,
+      "idade_em": "2026-11-04"
+     },
+     "comissao": true
+    },
+    {
+     "nome": "Gustavo Talles",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gustavo-talles-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-19T05:02:23-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Chapecoense",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Oliver",
+     "posicao": "Atacante",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-oliver-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-19T05:02:23-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Gabriel Silva",
+     "posicao": "Preparador físico",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-17-gabriel-silva-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-24T02:35:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Caxias",
+     "ficha": {
+      "clubes_anteriores": [
+       "Caxias (base e profissional)",
+       "Juventude (base)",
+       "Caxias"
+      ],
+      "titulos": [
+       "Acesso da Série D à Série C com o Caxias (2023)",
+       "Vice-campeão gaúcho com o Caxias (2023)",
+       "Campeão do Interior gaúcho com o Caxias (2024)"
+      ]
+     },
+     "comissao": true
+    },
+    {
+     "nome": "Rafael Silva",
+     "posicao": "Atacante",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-23-rafael-silva-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-24T02:33:00-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/rafael-silva/435771",
+      "clubes": [
+       "Noroeste"
+      ],
+      "jogos": 15,
+      "minutos": 509,
+      "gols": 2,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "1995-05-26",
+     "de": "Noroeste",
+     "ficha": {
+      "idade": 31,
+      "idade_em": "2026-11-23",
+      "clubes_anteriores": [
+       "Luverdense",
+       "Vila Nova",
+       "São Bento",
+       "Mirassol",
+       "Juventude",
+       "Paraná",
+       "Marcílio Dias",
+       "ABC",
+       "Remo",
+       "Inter de Limeira",
+       "Tombense",
+       "Noroeste"
+      ],
+      "redes": {
+       "instagram": "rasilva95"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Fábio",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-24-fabio-xv-de-piracicaba.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/xvpiracicaba/",
+      "ia": true,
+      "em": "2026-11-28T13:21:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Oeste",
+     "ficha": {
+      "idade": 27,
+      "idade_em": "2026-11-24",
+      "contrato": "até o fim do Paulistão A2 2027",
+      "clubes_anteriores": [
+       "Osasco FC (base)",
+       "Operário-MT",
+       "Osasco Audax",
+       "Audax Rio",
+       "Ponte Preta",
+       "Boa Esporte",
+       "Oeste"
+      ],
+      "redes": {
+       "instagram": "_fabiok"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Fernando Marchiori",
+     "posicao": "Treinador",
+     "foto": null,
+     "comissao": true,
+     "nascimento": "",
+     "ficha": {},
+     "selos": [],
+     "desde": ""
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Richard Alexandre",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-10-13"
+    },
+    {
+     "nome": "Roberto",
+     "de": "Caxias",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Roberto Padilha",
+     "de": "Inter de Limeira",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Richard Franco",
+     "de": "ASA",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Rafael Longuine",
+     "de": "Primavera",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Maurício Ribeiro",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Marcelo",
+     "de": "Caxias",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Keven",
+     "de": "Juventus",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Gustavo Talles",
+     "de": "Chapecoense",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Gustavo Cabral",
+     "de": "Csíkszereda (Romênia)",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Douglas Carvalho",
+     "de": "ABECAT Ouvidorense",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Oliver",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-09"
+    },
+    {
+     "nome": "Gabriel Silva",
+     "de": "Caxias",
+     "tipo": "Contratação",
+     "data": "2026-11-17"
+    },
+    {
+     "nome": "Rafael Silva",
+     "de": "Noroeste",
+     "tipo": "Contratação",
+     "data": "2026-11-23"
+    },
+    {
+     "nome": "Fábio",
+     "de": "Oeste",
+     "tipo": "Contratação",
+     "data": "2026-11-24"
+    },
+    {
+     "nome": "Pedro Severino",
+     "de": "",
+     "tipo": "Subiu da base",
+     "data": "2026-11-26"
+    },
+    {
+     "nome": "Lira",
+     "de": "",
+     "tipo": "Subiu da base",
+     "data": "2026-11-26"
+    }
+   ],
+   "sairam": [
+    {
+     "nome": "Maurício Oliveira",
+     "para": "Novo Hamburgo",
+     "tipo": "Empréstimo",
+     "data": "2026-11-26",
+     "estava_no_elenco": false
+    },
+    {
+     "nome": "Iago Toscano",
+     "para": "Ypiranga-RS",
+     "tipo": "Venda",
+     "data": "2026-11-26",
+     "estava_no_elenco": false
+    }
+   ]
+  },
   "taubate": {
    "atualizado": "2026-11-17",
    "fonte": "",
@@ -6474,677 +6977,6 @@
     }
    ],
    "sairam": []
-  },
-  "xvdepiracicaba": {
-   "atualizado": "2026-11-26",
-   "fonte": "",
-   "em_montagem": true,
-   "jogadores": [
-    {
-     "nome": "Júnior Caiçara",
-     "posicao": "Lateral",
-     "renovou": true,
-     "segue": false,
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-10-09-junior-caicara-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/junior-caicara/97936",
-      "clubes": [
-       "XV de Piracicaba",
-       "Primavera"
-      ],
-      "jogos": 27,
-      "minutos": 2271,
-      "gols": 1,
-      "assistencias": 3,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Richard Alexandre",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-10-13-richard-alexandre-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Roberto",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-roberto-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/roberto/100019",
-      "clubes": [
-       "Caxias"
-      ],
-      "jogos": 30,
-      "minutos": 2256,
-      "gols": 0,
-      "assistencias": 4,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1990-12-04",
-     "de": "Caxias",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Roberto Padilha",
-     "posicao": "Treinador de goleiros",
-     "foto": null,
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Inter de Limeira",
-     "ficha": {
-      "natural": "Piracicaba (SP)",
-      "idade": 34,
-      "idade_em": "2026-11-04"
-     },
-     "comissao": true
-    },
-    {
-     "nome": "Richard Franco",
-     "posicao": "Volante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-richard-franco-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/richard-franco/499350",
-      "clubes": [
-       "ASA"
-      ],
-      "jogos": 17,
-      "minutos": 432,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {
-       "ASA": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/asa.png"
-      }
-     },
-     "selos": [
-      {
-       "texto": "Acesso com o ASA em 2026",
-       "fonte": "https://www.futebolinterior.com.br/xv-de-piracicaba-keven-acerta-ex-timao/"
-      }
-     ],
-     "nascimento": "1992-07-16",
-     "de": "ASA",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Rafael Longuine",
-     "posicao": "Meia",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-rafael-longuine-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/rafael-longuine/251196",
-      "clubes": [
-       "Primavera",
-       "Brasiliense"
-      ],
-      "jogos": 7,
-      "minutos": 235,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {
-       "Brasiliense": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/brasiliense.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "1990-05-30",
-     "de": "Primavera",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Maurício Ribeiro",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-mauricio-ribeiro-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/mauricio-ribeiro/175402",
-      "clubes": [
-       "Caxias"
-      ],
-      "jogos": 28,
-      "minutos": 2259,
-      "gols": 1,
-      "assistencias": 1,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1991-05-04",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Marcelo",
-     "posicao": "Goleiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-marcelo-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Caxias",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Keven",
-     "posicao": "Meia",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-keven-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "jogos": 24,
-      "gols": 1,
-      "clubes": [
-       "Juventus"
-      ],
-      "fonte": "https://www.futebolinterior.com.br/xv-de-piracicaba-keven-acerta-ex-timao/",
-      "escudos": {}
-     },
-     "selos": [
-      {
-       "texto": "Campeão do Paulistão A2 2026 (Juventus)",
-       "tipo": "titulo",
-       "fonte": "https://www.instagram.com/xvpiracicaba/"
-      }
-     ],
-     "nascimento": "",
-     "de": "Juventus",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Gustavo Talles",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gustavo-talles-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Chapecoense",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Gustavo Hebling",
-     "posicao": "Volante",
-     "renovou": true,
-     "segue": false,
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gustavo-hebling-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/gustavo-hebling/375081",
-      "clubes": [
-       "XV de Piracicaba"
-      ],
-      "jogos": 40,
-      "minutos": 3427,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Gustavo Cabral",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gustavo-cabral-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Csíkszereda (Romênia)",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Douglas Carvalho",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-douglas-carvalho-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "ABECAT Ouvidorense",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Oliver",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-oliver-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-19T05:02:23-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Gabriel Silva",
-     "posicao": "Preparador físico",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-17-gabriel-silva-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-24T02:35:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Caxias",
-     "ficha": {
-      "clubes_anteriores": [
-       "Caxias (base e profissional)",
-       "Juventude (base)",
-       "Caxias"
-      ],
-      "titulos": [
-       "Acesso da Série D à Série C com o Caxias (2023)",
-       "Vice-campeão gaúcho com o Caxias (2023)",
-       "Campeão do Interior gaúcho com o Caxias (2024)"
-      ]
-     },
-     "comissao": true
-    },
-    {
-     "nome": "Rafael Silva",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-23-rafael-silva-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-24T02:33:00-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/rafael-silva/435771",
-      "clubes": [
-       "Noroeste"
-      ],
-      "jogos": 15,
-      "minutos": 509,
-      "gols": 2,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1995-05-26",
-     "de": "Noroeste",
-     "ficha": {
-      "idade": 31,
-      "idade_em": "2026-11-23",
-      "clubes_anteriores": [
-       "Luverdense",
-       "Vila Nova",
-       "São Bento",
-       "Mirassol",
-       "Juventude",
-       "Paraná",
-       "Marcílio Dias",
-       "ABC",
-       "Remo",
-       "Inter de Limeira",
-       "Tombense",
-       "Noroeste"
-      ],
-      "redes": {
-       "instagram": "rasilva95"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Serginho",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Richard Almeida",
-     "posicao": "Volante",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Pedro Gaiotti",
-     "posicao": "Goleiro",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Fábio",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-24-fabio-xv-de-piracicaba.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/xvpiracicaba/",
-      "ia": true,
-      "em": "2026-11-28T13:21:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Oeste",
-     "ficha": {
-      "idade": 27,
-      "idade_em": "2026-11-24",
-      "contrato": "até o fim do Paulistão A2 2027",
-      "clubes_anteriores": [
-       "Osasco FC (base)",
-       "Operário-MT",
-       "Osasco Audax",
-       "Audax Rio",
-       "Ponte Preta",
-       "Boa Esporte",
-       "Oeste"
-      ],
-      "redes": {
-       "instagram": "_fabiok"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Dudu Vieira",
-     "posicao": "Volante",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Antônio Gabriel",
-     "posicao": "Atacante",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Almir Luan",
-     "posicao": "Zagueiro",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Pedro Severino",
-     "posicao": "Goleiro",
-     "foto": null,
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Lira",
-     "posicao": "Zagueiro",
-     "foto": null,
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Fernando Marchiori",
-     "posicao": "Treinador",
-     "foto": null,
-     "comissao": true,
-     "nascimento": "",
-     "ficha": {},
-     "selos": [],
-     "desde": ""
-    }
-   ],
-   "chegaram": [
-    {
-     "nome": "Richard Alexandre",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-10-13"
-    },
-    {
-     "nome": "Roberto",
-     "de": "Caxias",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Roberto Padilha",
-     "de": "Inter de Limeira",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Richard Franco",
-     "de": "ASA",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Rafael Longuine",
-     "de": "Primavera",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Maurício Ribeiro",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Marcelo",
-     "de": "Caxias",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Keven",
-     "de": "Juventus",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Gustavo Talles",
-     "de": "Chapecoense",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Gustavo Cabral",
-     "de": "Csíkszereda (Romênia)",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Douglas Carvalho",
-     "de": "ABECAT Ouvidorense",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Oliver",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-09"
-    },
-    {
-     "nome": "Gabriel Silva",
-     "de": "Caxias",
-     "tipo": "Contratação",
-     "data": "2026-11-17"
-    },
-    {
-     "nome": "Rafael Silva",
-     "de": "Noroeste",
-     "tipo": "Contratação",
-     "data": "2026-11-23"
-    },
-    {
-     "nome": "Fábio",
-     "de": "Oeste",
-     "tipo": "Contratação",
-     "data": "2026-11-24"
-    },
-    {
-     "nome": "Pedro Severino",
-     "de": "",
-     "tipo": "Subiu da base",
-     "data": "2026-11-26"
-    },
-    {
-     "nome": "Lira",
-     "de": "",
-     "tipo": "Subiu da base",
-     "data": "2026-11-26"
-    }
-   ],
-   "sairam": [
-    {
-     "nome": "Maurício Oliveira",
-     "para": "Novo Hamburgo",
-     "tipo": "Empréstimo",
-     "data": "2026-11-26",
-     "estava_no_elenco": false
-    },
-    {
-     "nome": "Iago Toscano",
-     "para": "Ypiranga-RS",
-     "tipo": "Venda",
-     "data": "2026-11-26",
-     "estava_no_elenco": false
-    }
-   ]
   },
   "independente": {
    "atualizado": "2026-11-16",
