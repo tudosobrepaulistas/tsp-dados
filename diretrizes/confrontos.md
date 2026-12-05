@@ -50,8 +50,19 @@ Dado sem fonte = fica de fora ou aparece "Em atualização". Nunca estimar.
 - Também grave `retrospecto` (1 parágrafo), `analise`, `onde_assistir`, `arbitragem` ({"arbitro", "var", "fontes"}) e
   `ingressos` ({"texto", "fontes"}) — ver diretrizes/prejogo.md.
 
-## Rotina diária (tarefa agendada "Confrontos 72h")
-1. `python3 ferramentas/tsp.py agenda --horas 96` → jogos dos próximos 4 dias.
+## Modelo de 05/12/2026 (Thiago): uma página forte por jogo, aberta cedo e enriquecida dia a dia
+- Não criar uma matéria para cada palavra-chave da mesma busca ("onde assistir", "horário", "ao vivo" são a mesma intenção):
+  elas disputam entre si e o Google pune página feita em série. A página /confronto/ é a principal.
+- Páginas antecipadas: a parte que não muda (confronto, retrospecto, análise da temporada anterior) entra até 30 dias antes,
+  rodada por rodada, sempre com fonte. Nada de página só com "a definir".
+- Etapas: faltam 4 dias = onde assistir + confronto + análise; 2 dias = arbitragem, ingressos, desfalques; véspera = prováveis
+  escalações; dia do jogo = escalações confirmadas e onde assistir conferido; depois = placar e link do pós-jogo.
+- Matérias de apoio (Máquina, uma de cada, todas com link para a página do confronto): "onde assistir" 4 dias antes,
+  "prováveis escalações" na véspera, pré-jogo curto no dia. Prioridade: 4 grandes, clubes prioritários e feminino;
+  ampliar para A2, A3 e A4 conforme a cota e as fotos permitirem.
+
+## Rotina diária (tarefa agendada "Confrontos 96h + páginas antecipadas")
+1. `python3 ferramentas/tsp.py agenda --horas 96` → jogos dos próximos 4 dias (enriquecimento por etapa); com o tempo que sobrar, páginas antecipadas dos próximos 30 dias.
 2. Para cada jogo de competição acompanhada (prioridade: paulistas, depois Série A, depois Série B): se o prejogo não tem
    `confronto`, `analise` e `onde_assistir`, pesquisa (WebSearch "retrospecto X x Y", site oficial, ge) e grava.
 3. Na véspera: arbitragem (escala da CBF) e ingressos. No dia: prováveis escalações (diretrizes/prejogo.md).
