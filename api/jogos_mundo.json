@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.",
- "gerado": "2026-12-04T20:37-03:00",
+ "gerado": "2026-12-04T22:56-03:00",
  "dias": {
   "2026-12-01": [
    {
@@ -1362,6 +1362,14 @@
     "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-04-12-2026.html",
     "destaque": true,
     "home": false,
+    "placar": [
+     0,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.thefa.com/news/2026/dec/04/emirates-fa-cup-wimborne-bradford-20261204",
+     "https://www.espn.com/soccer/story/_/id/50686789/wimborne-fa-cup-bradford"
+    ],
     "paulistas": [],
     "slug_casa": "wimborne-town",
     "slug_fora": "bradford-city"
@@ -1419,6 +1427,14 @@
     "fonte": "https://www.goal.com/br/listas/futebol-programacao-jogos-tv-aberta-fechada-onde-assistir-online-app/bltc0a7361374657315",
     "destaque": true,
     "home": true,
+    "placar": [
+     2,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.lanacion.com.ar/deportes/canchallena/alaves-empato-2-2-con-espanyol-por-la-liga-de-espana-nid04122026/",
+     "https://www.infobae.com/espana/agencias/2026/12/04/2-2-el-var-evita-la-victoria-del-alaves-ante-el-espanyol/"
+    ],
     "paulistas": [
      "gabriel-moscardo"
     ],
@@ -1435,6 +1451,13 @@
     "fonte": "https://www.goal.com/br/listas/futebol-programacao-jogos-tv-aberta-fechada-onde-assistir-online-app/bltc0a7361374657315",
     "destaque": true,
     "home": true,
+    "placar": [
+     1,
+     1
+    ],
+    "fontes_resultado": [
+     "https://www.whufc.com/en/news/match-report-or-soucek-scores-in-feisty-draw-at-sheffield-united"
+    ],
     "paulistas": [],
     "slug_casa": "sheffield-united",
     "slug_fora": "west-ham"
@@ -1449,6 +1472,14 @@
     "fonte": "https://www.goal.com/br/listas/futebol-programacao-jogos-tv-aberta-fechada-onde-assistir-online-app/bltc0a7361374657315",
     "destaque": true,
     "home": true,
+    "placar": [
+     3,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.rtp.pt/noticias/desporto/reduzido-a-10-sporting-vence-maritimo-com-reviravolta_e1783429",
+     "https://www.abola.pt/noticias/sporting-maritimo-cronica-liga-portugal-3-2-2026120423012041514"
+    ],
     "paulistas": [
      "luis-guilherme"
     ],
@@ -1468,6 +1499,444 @@
     "paulistas": [],
     "slug_casa": "universitario",
     "slug_fora": "sport-huancayo"
+   }
+  ],
+  "2026-12-05": [
+   {
+    "hora": "09:30",
+    "liga": "campeonato-ingles",
+    "casa": "Chelsea",
+    "fora": "Liverpool",
+    "tv": "ESPN e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Chelsea Football Club",
+    "wiki_fora": "Liverpool Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "estevao"
+    ],
+    "slug_casa": "chelsea",
+    "slug_fora": "liverpool",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/chelsea.png",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/liverpool.png"
+   },
+   {
+    "hora": "10:00",
+    "liga": "campeonato-espanhol",
+    "casa": "Racing Santander",
+    "fora": "Deportivo La Coruña",
+    "tv": "YouTube (SportyNet Brasil) e SportyNet",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Real Racing Club de Santander",
+    "wiki_fora": "Real Club Deportivo de La Coruña",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "racing-santander",
+    "slug_fora": "deportivo-la-coruna"
+   },
+   {
+    "hora": "11:00",
+    "liga": "campeonato-italiano",
+    "casa": "Monza",
+    "fora": "Como",
+    "tv": "ESPN 2 e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Como 1907",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "monza",
+    "slug_fora": "como"
+   },
+   {
+    "hora": "11:30",
+    "liga": "campeonato-russo",
+    "casa": "Zenit",
+    "fora": "Baltika",
+    "tv": "YouTube (Canal GOL Brasil) e BandSports",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "zenit",
+    "slug_fora": "baltika"
+   },
+   {
+    "hora": "11:30",
+    "liga": "campeonato-alemao",
+    "casa": "RB Leipzig",
+    "fora": "Mainz 05",
+    "tv": "YouTube (Canal GOAT) e OneFootball",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "RasenBallsport Leipzig",
+    "wiki_fora": "1. FSV Mainz 05",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "rb-leipzig",
+    "slug_fora": "mainz-05"
+   },
+   {
+    "hora": "11:30",
+    "liga": "campeonato-alemao",
+    "casa": "Bayer Leverkusen",
+    "fora": "Borussia Mönchengladbach",
+    "tv": "YouTube (SportyNet Brasil), SportyNet e OneFootball",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Bayer 04 Leverkusen",
+    "wiki_fora": "Borussia Mönchengladbach",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "bayer-leverkusen",
+    "slug_fora": "borussia-monchengladbach"
+   },
+   {
+    "hora": "11:30",
+    "liga": "campeonato-alemao",
+    "casa": "Freiburg",
+    "fora": "Hoffenheim",
+    "tv": "OneFootball",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Sport-Club Freiburg",
+    "wiki_fora": "TSG 1899 Hoffenheim",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "freiburg",
+    "slug_fora": "hoffenheim"
+   },
+   {
+    "hora": "11:30",
+    "liga": "campeonato-alemao",
+    "casa": "Union Berlin",
+    "fora": "Hamburgo",
+    "tv": "OneFootball",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "1. FC Union Berlin",
+    "wiki_fora": "Hamburger SV",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "union-berlin",
+    "slug_fora": "hamburgo"
+   },
+   {
+    "hora": "12:00",
+    "liga": "campeonato-ingles",
+    "casa": "Manchester United",
+    "fora": "Coventry City",
+    "tv": "YouTube (CazéTV) e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Manchester United Football Club",
+    "wiki_fora": "Coventry City Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "manchester-united",
+    "slug_fora": "coventry-city"
+   },
+   {
+    "hora": "12:00",
+    "liga": "campeonato-ingles",
+    "casa": "Aston Villa",
+    "fora": "Crystal Palace",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Aston Villa Football Club",
+    "wiki_fora": "Crystal Palace Football Club",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "aston-villa",
+    "slug_fora": "crystal-palace",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/aston-villa.png"
+   },
+   {
+    "hora": "12:00",
+    "liga": "campeonato-ingles",
+    "casa": "Bournemouth",
+    "fora": "Hull City",
+    "tv": "ESPN e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Association Football Club Bournemouth",
+    "wiki_fora": "Hull City Association Football Club",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "bournemouth",
+    "slug_fora": "hull-city"
+   },
+   {
+    "hora": "12:00",
+    "liga": "campeonato-ingles",
+    "casa": "Leeds United",
+    "fora": "Ipswich Town",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Leeds United Football Club",
+    "wiki_fora": "Ipswich Town Football Club",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "leeds-united",
+    "slug_fora": "ipswich-town"
+   },
+   {
+    "hora": "12:15",
+    "liga": "campeonato-espanhol",
+    "casa": "Rayo Vallecano",
+    "fora": "Levante",
+    "tv": "YouTube (CazéTV)",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Rayo Vallecano de Madrid",
+    "wiki_fora": "Levante Unión Deportiva",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "rayo-vallecano",
+    "slug_fora": "levante",
+    "escudo_fora": "https://cdn.cookielaw.org/logos/a88223f7-12a5-4642-9372-eb2505f807af/8fc41cf3-2698-4ea3-a216-e0ccfb755988/67e0e980-deae-48e2-9d99-28c8af7e8682/escudo_levante.png"
+   },
+   {
+    "hora": "12:30",
+    "liga": "campeonato-portugues",
+    "casa": "Nacional",
+    "fora": "Benfica",
+    "tv": "ESPN 4 e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Sport Lisboa e Benfica",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "nacional",
+    "slug_fora": "benfica"
+   },
+   {
+    "hora": "12:30",
+    "liga": "campeonato-holandes",
+    "casa": "Willem II",
+    "fora": "Feyenoord",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Feyenoord Rotterdam",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "willem-ii",
+    "slug_fora": "feyenoord"
+   },
+   {
+    "hora": "13:00",
+    "liga": "campeonato-turco",
+    "casa": "Başakşehir",
+    "fora": "Fenerbahçe",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Fenerbahçe Spor Kulübü",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "basaksehir",
+    "slug_fora": "fenerbahce"
+   },
+   {
+    "hora": "13:15",
+    "liga": "campeonato-frances",
+    "casa": "Lille",
+    "fora": "Auxerre",
+    "tv": "YouTube (CazéTV) e Xsports",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Lille Olympique Sporting Club",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "lille",
+    "slug_fora": "auxerre"
+   },
+   {
+    "hora": "14:00",
+    "liga": "campeonato-italiano",
+    "casa": "Frosinone",
+    "fora": "Inter de Milão",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Football Club Internazionale Milano",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "frosinone",
+    "slug_fora": "inter-de-milao"
+   },
+   {
+    "hora": "14:30",
+    "liga": "campeonato-ingles",
+    "casa": "Nottingham Forest",
+    "fora": "Brighton",
+    "tv": "ESPN e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Nottingham Forest Football Club",
+    "wiki_fora": "Brighton & Hove Albion Football Club",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "nottingham-forest",
+    "slug_fora": "brighton"
+   },
+   {
+    "hora": "14:30",
+    "liga": "campeonato-espanhol",
+    "casa": "Villarreal",
+    "fora": "Real Sociedad",
+    "tv": "YouTube (SportyNet Brasil) e SportyNet",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Villarreal Club de Fútbol",
+    "wiki_fora": "Real Sociedad de Fútbol",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "villarreal",
+    "slug_fora": "real-sociedad"
+   },
+   {
+    "hora": "14:30",
+    "liga": "campeonato-alemao",
+    "casa": "Eintracht Frankfurt",
+    "fora": "Werder Bremen",
+    "tv": "YouTube (CazéTV), SporTV e OneFootball",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Eintracht Frankfurt",
+    "wiki_fora": "Sportverein Werder Bremen",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "eintracht-frankfurt",
+    "slug_fora": "werder-bremen"
+   },
+   {
+    "hora": "15:00",
+    "liga": "campeonato-portugues",
+    "casa": "Santa Clara",
+    "fora": "Porto",
+    "tv": "ESPN 4 e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "Futebol Clube do Porto",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "souza-lateral",
+     "william-gomes"
+    ],
+    "slug_casa": "santa-clara",
+    "slug_fora": "porto"
+   },
+   {
+    "hora": "16:00",
+    "liga": "campeonato-holandes",
+    "casa": "AZ Alkmaar",
+    "fora": "PSV",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_fora": "PSV Eindhoven",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "az-alkmaar",
+    "slug_fora": "psv"
+   },
+   {
+    "hora": "16:45",
+    "liga": "campeonato-italiano",
+    "casa": "Napoli",
+    "fora": "Lecce",
+    "tv": "ESPN e Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Società Sportiva Calcio Napoli",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "napoli",
+    "slug_fora": "lecce"
+   },
+   {
+    "hora": "16:45",
+    "liga": "campeonato-frances",
+    "casa": "Monaco",
+    "fora": "Angers",
+    "tv": "YouTube (CazéTV)",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Association Sportive de Monaco Football Club",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "monaco",
+    "slug_fora": "angers"
+   },
+   {
+    "hora": "17:00",
+    "liga": "campeonato-ingles",
+    "casa": "Brentford",
+    "fora": "Manchester City",
+    "tv": "Disney+",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Brentford Football Club",
+    "wiki_fora": "Manchester City Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "allan-elias"
+    ],
+    "slug_casa": "brentford",
+    "slug_fora": "manchester-city",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/brentford.png"
+   },
+   {
+    "hora": "17:00",
+    "liga": "campeonato-espanhol",
+    "casa": "Barcelona",
+    "fora": "Celta de Vigo",
+    "tv": "YouTube (CazéTV)",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Futbol Club Barcelona",
+    "wiki_fora": "Real Club Celta de Vigo",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "barcelona",
+    "slug_fora": "celta-de-vigo",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/barcelona.png"
+   },
+   {
+    "hora": "21:30",
+    "liga": "mls",
+    "casa": "New England Revolution",
+    "fora": "Columbus Crew",
+    "tv": "Apple TV",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "New England Revolution",
+    "wiki_fora": "Columbus Crew",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "new-england-revolution",
+    "slug_fora": "columbus-crew"
+   },
+   {
+    "hora": "23:55",
+    "liga": "campeonato-mexicano",
+    "casa": "Cruz Azul",
+    "fora": "Toluca",
+    "tv": "YouTube (SportyNet Brasil) e SportyNet",
+    "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
+    "wiki_casa": "Cruz Azul Fútbol Club",
+    "wiki_fora": "Deportivo Toluca Fútbol Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "cruz-azul",
+    "slug_fora": "toluca"
    }
   ]
  }
