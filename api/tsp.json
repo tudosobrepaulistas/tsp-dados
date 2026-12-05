@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T00:20:00-03:00",
+ "gerado": "2026-12-05T03:34:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -47841,6 +47841,115 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-sao-bernardo-mantem-lideranca/",
+    "https://ohoje.com/2026/05/24/atletico-go-pressiona-para-em-alex-alves-e-perde-para-o-lider-sao-bernardo-na-serie-b/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000946,
+    "timestamp": 1779649200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Antônio Accioly",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900028,
+     "name": "Atlético-GO"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900031,
+      "name": "São Bernardo"
+     },
+     "player": {
+      "name": "Pablo Dyego"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-sao-bernardo-mantem-lideranca/",
+    "https://www.crboficial.com.br/futebol/crb-vira-sobre-a-ponte-preta-e-goleia-por-4x2-na-10-rodada-da-serie-b"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000947,
+    "timestamp": 1779651000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Rei Pelé",
+     "city": "Maceió"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900026,
+     "name": "CRB"
+    },
+    "away": {
+     "id": 900040,
+     "name": "Ponte Preta"
+    }
+   },
+   "goals": {
+    "home": 4,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/?p=3791977",
     "https://ohoje.com/2026/05/24/vila-nova-busca-virada-e-vence-america-mg-por-2x1/"
    ],
@@ -48284,6 +48393,147 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.oliberal.com/esportes/criciuma-vence-classico-diante-do-avai-e-cola-no-g-6-da-serie-b-1.1127993",
+    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-b/criciuma-vence-avai-apos-quatro-rodadas-sem-vitorias-e-busca-se-estabelecer-na-serie-b/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000951,
+    "timestamp": 1780153200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ressacada",
+     "city": "Florianópolis"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900037,
+     "name": "Avaí"
+    },
+    "away": {
+     "id": 900025,
+     "name": "Criciúma"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900025,
+      "name": "Criciúma"
+     },
+     "player": {
+      "name": "Otero"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900025,
+      "name": "Criciúma"
+     },
+     "player": {
+      "name": "Fellipe Mateus"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900037,
+      "name": "Avaí"
+     },
+     "player": {
+      "name": "Paulo Vitor"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/05/30/fortaleza-pressiona-mas-e-derrotado-pelo-athletic-fora-de-casa-pela-serie-b.html",
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/classicos-estaduais-movimentaram-a-11-rodada-da-serie-b"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000954,
+    "timestamp": 1780153200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Sicredi",
+     "city": "São João del-Rei"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900034,
+     "name": "Athletic"
+    },
+    "away": {
+     "id": 900024,
+     "name": "Fortaleza"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://ohoje.com/2026/05/30/atletico-go-e-goias-empatam-no-classico-pela-serie-b/",
     "https://www.gazetaesportiva.com/?p=3795367"
    ],
@@ -48442,6 +48692,270 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.gazetaesportiva.com/times/sao-bernardo-fc/sao-bernardo-empata-com-novorizontino-e-deixa-lideranca-da-serie-b-escapar/",
+    "https://www.terra.com.br/esportes/sao-bernardo/sao-bernardo-empata-com-novorizontino-e-ve-escapar-a-ponta-da-serie-b,fd77e4fd1b1365ce3b95ad1bdfcd6758sqbgp6ny.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000948,
+    "timestamp": 1780236000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio 1º de Maio",
+     "city": "São Bernardo do Campo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900031,
+     "name": "São Bernardo"
+    },
+    "away": {
+     "id": 900021,
+     "name": "Novorizontino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/sao-bernardo-fc/sao-bernardo-empata-com-novorizontino-e-deixa-lideranca-da-serie-b-escapar/",
+    "https://ohoje.com/2026/05/31/vila-nova-vence-o-londrina-fora-de-casa-e-assume-a-vice-lideranca-da-serie-b/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000949,
+    "timestamp": 1780239600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900038,
+     "name": "Londrina"
+    },
+    "away": {
+     "id": 900023,
+     "name": "Vila Nova"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/ceara/operario-vence-ceara-virada-serie-b-resultado/",
+    "https://www.dgabc.com.br/Noticia/4321892/operario-pr-vira-e-complica-vida-do-ceara-apos-duas-expulsoes-na-arena-castelao",
+    "https://www.opovo.com.br/agencia/jogada10/2026/05/31/operario-vira-sobre-o-ceara-e-vence-fora-de-casa-na-serie-b.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000953,
+    "timestamp": 1780239600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900035,
+     "name": "Ceará"
+    },
+    "away": {
+     "id": 900029,
+     "name": "Operário-PR"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/cuiaba-x-crb-vitoria-arena-pantanal-serie-b-2026/",
+    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-b/cuiaba-bate-crb-vence-a-primeira-em-casa-e-respira-na-tabela-da-serie-b/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000952,
+    "timestamp": 1780270200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Pantanal",
+     "city": "Cuiabá"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900033,
+     "name": "Cuiabá"
+    },
+    "away": {
+     "id": 900026,
+     "name": "CRB"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 34,
+      "extra": null,
+      "texto": "34"
+     },
+     "team": {
+      "id": 900033,
+      "name": "Cuiabá"
+     },
+     "player": {
+      "name": "Vinícius Peixoto"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900033,
+      "name": "Cuiabá"
+     },
+     "player": {
+      "name": "Pepê"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/futebol/com-um-a-menos-ponte-preta-segura-o-botafogo-sp-mas-segue-no-z-4-da-serie-b/",
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/no-encerramento-da-11-rodada-ponte-preta-e-botafogo-sp-empatam-pela-serie-b"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000950,
+    "timestamp": 1780351200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Moisés Lucarelli",
+     "city": "Campinas"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900040,
+     "name": "Ponte Preta"
+    },
+    "away": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/times/operario-pr/operario-vence-juventude-serie-b-2026/",
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-b/com-gol-de-penalti-no-fim-operario-bate-juventude-no-couto-e-embala-na-serie-b/"
    ],
@@ -48531,6 +49045,98 @@
      "detail": "Penalty"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000959,
+    "timestamp": 1780754400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Heriberto Hülse",
+     "city": "Criciúma"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900025,
+     "name": "Criciúma"
+    },
+    "away": {
+     "id": 900038,
+     "name": "Londrina"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000957,
+    "timestamp": 1780858800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Rei Pelé",
+     "city": "Maceió"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900026,
+     "name": "CRB"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -48633,6 +49239,236 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000956,
+    "timestamp": 1780959600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "OBA",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900023,
+     "name": "Vila Nova"
+    },
+    "away": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000955,
+    "timestamp": 1781042400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Moisés Lucarelli",
+     "city": "Campinas"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900040,
+     "name": "Ponte Preta"
+    },
+    "away": {
+     "id": 900033,
+     "name": "Cuiabá"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000958,
+    "timestamp": 1781042400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Aflitos",
+     "city": "Recife"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900036,
+     "name": "Náutico"
+    },
+    "away": {
+     "id": 900024,
+     "name": "Fortaleza"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000960,
+    "timestamp": 1781132400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Hailé Pinheiro (Serrinha)",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900030,
+     "name": "Goiás"
+    },
+    "away": {
+     "id": 900021,
+     "name": "Novorizontino"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 4
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/serie-b-vila-nova-e-o-novo-lider-ao-fim-da-12-rodada",
+    "https://www.futebolinterior.com.br/serie-b-novorizontino-goleia-goias-g6/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000961,
+    "timestamp": 1781132400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Presidente Vargas",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900035,
+     "name": "Ceará"
+    },
+    "away": {
+     "id": 900037,
+     "name": "Avaí"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.diariodepernambuco.com.br/esportes-dp/sport/2026/06/11716285-sport-empata-com-athletic-na-ilha-e-desperdica-chance-de-reassumir-lideranca-da-serie-b.html",
     "https://www.folhape.com.br/esportes/sport-fica-no-empate-com-athletic-e-perde-chance-de-reassumir/493225/"
    ],
@@ -48706,6 +49542,52 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-briga-lideranca-domingo/",
+    "https://www.gazetaweb.com/noticias/esportes/alagoano/em-jogo-dramatico-crb-cede-empate-ao-atletico-go-no-antonio-accioly-pela-serie-b-3x3-905072"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000962,
+    "timestamp": 1781301600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Antônio Accioly",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900028,
+     "name": "Atlético-GO"
+    },
+    "away": {
+     "id": 900026,
+     "name": "CRB"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -48868,6 +49750,149 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-briga-lideranca-domingo/",
+    "https://www.gazetaesportiva.com/times/botafogo-sp/de-virada-botafogo-sp-vence-o-operario-pr-pela-serie-b-do-brasileiro/",
+    "https://botafogofutebolsa.com.br/com-dois-gols-de-hygor-botafogo-vence-o-operario-pr-de-virada-no-santao/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000963,
+    "timestamp": 1781474400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Santa Cruz",
+     "city": "Ribeirão Preto"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    },
+    "away": {
+     "id": 900029,
+     "name": "Operário-PR"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900029,
+      "name": "Operário-PR"
+     },
+     "player": {
+      "name": "Boschilia"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900032,
+      "name": "Botafogo-SP"
+     },
+     "player": {
+      "name": "Hygor"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900032,
+      "name": "Botafogo-SP"
+     },
+     "player": {
+      "name": "Hygor"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-briga-lideranca-domingo/",
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/novorizontino-x-nautico-2-2-serie-b-g6/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/06/11716558-nautico-fica-na-frente-duas-vezes-mas-cede-empate-para-o-novorizontino.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000964,
+    "timestamp": 1781474400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900021,
+     "name": "Novorizontino"
+    },
+    "away": {
+     "id": 900036,
+     "name": "Náutico"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 2
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/criciuma-cede-empate-ao-ceara-e-perde-chance-de-encostar-no-g2-pela-serie-b/",
     "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/06/15/com-gol-de-joao-gabriel-ceara-arranca-empate-do-criciuma-fora-de-casa-pela-serie-b.html"
    ],
@@ -48941,6 +49966,52 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.futebolinterior.com.br/serie-b-briga-lideranca-domingo/",
+    "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-x-america-mg-na-serie-b-do-brasileirao-veja-onde-assistir-horario-e-escalacoes-1.3770877"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91000965,
+    "timestamp": 1781650800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900024,
+     "name": "Fortaleza"
+    },
+    "away": {
+     "id": 900039,
+     "name": "América-MG"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -63127,8 +64198,8 @@
     "fora": 49,
     "placar": "0x1",
     "gols_esperados": [
-     0.85,
-     1.35
+     0.84,
+     1.36
     ],
     "base": [
      47,
@@ -66598,17 +67669,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 29,
+    "casa": 27,
     "empate": 28,
-    "fora": 43,
+    "fora": 45,
     "placar": "0x1",
     "gols_esperados": [
-     0.98,
-     1.26
+     0.99,
+     1.34
     ],
     "base": [
      42,
-     24
+     27
     ]
    },
    "events": []
@@ -66826,13 +67897,13 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 45,
+    "casa": 44,
     "empate": 29,
     "fora": 27,
     "placar": "1x0",
     "gols_esperados": [
-     1.26,
-     0.9
+     1.25,
+     0.91
     ],
     "base": [
      41,
@@ -67097,13 +68168,13 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 66,
+    "casa": 65,
     "empate": 21,
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
-     1.98,
-     0.77
+     1.97,
+     0.78
     ],
     "base": [
      45,
@@ -67411,16 +68482,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 55,
-    "empate": 26,
+    "casa": 57,
+    "empate": 25,
     "fora": 19,
     "placar": "1x0",
     "gols_esperados": [
-     1.55,
-     0.8
+     1.63,
+     0.82
     ],
     "base": [
-     24,
+     27,
      42
     ]
    },
@@ -67558,8 +68629,8 @@
     "fora": 26,
     "placar": "1x0",
     "gols_esperados": [
-     1.34,
-     0.92
+     1.32,
+     0.93
     ],
     "base": [
      41,
@@ -67781,17 +68852,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 48,
-    "empate": 28,
+    "casa": 46,
+    "empate": 29,
     "fora": 25,
     "placar": "1x0",
     "gols_esperados": [
-     1.37,
-     0.9
+     1.28,
+     0.86
     ],
     "base": [
      49,
-     24
+     27
     ]
    },
    "events": []
@@ -67880,13 +68951,13 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 51,
+    "casa": 50,
     "empate": 25,
-    "fora": 24,
+    "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.63,
-     1.04
+     1.61,
+     1.05
     ],
     "base": [
      47,
@@ -67937,16 +69008,16 @@
    "escalacoes": {},
    "previsao": {
     "casa": 33,
-    "empate": 29,
-    "fora": 38,
+    "empate": 28,
+    "fora": 39,
     "placar": "1x1",
     "gols_esperados": [
-     1.07,
-     1.18
+     1.11,
+     1.23
     ],
     "base": [
-     23,
-     24
+     26,
+     27
     ]
    },
    "events": []
@@ -67992,17 +69063,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 27,
+    "casa": 26,
     "empate": 28,
-    "fora": 44,
+    "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.96,
-     1.3
+     0.92,
+     1.31
     ],
     "base": [
-     24,
-     24
+     27,
+     27
     ]
    },
    "events": []
@@ -68091,13 +69162,13 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 43,
+    "casa": 42,
     "empate": 26,
     "fora": 32,
     "placar": "1x1",
     "gols_esperados": [
-     1.48,
-     1.24
+     1.46,
+     1.25
     ],
     "base": [
      42,
@@ -68319,16 +69390,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 49,
+    "casa": 50,
     "empate": 27,
-    "fora": 24,
+    "fora": 23,
     "placar": "1x0",
     "gols_esperados": [
-     1.4,
+     1.44,
      0.89
     ],
     "base": [
-     23,
+     26,
      41
     ]
    },
@@ -68590,12 +69661,12 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 67,
+    "casa": 66,
     "empate": 22,
     "fora": 12,
     "placar": "1x0",
     "gols_esperados": [
-     1.82,
+     1.81,
      0.61
     ],
     "base": [
@@ -68651,8 +69722,8 @@
     "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.68,
-     1.09
+     1.67,
+     1.1
     ],
     "base": [
      42,
@@ -68702,17 +69773,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 48,
-    "empate": 28,
+    "casa": 46,
+    "empate": 29,
     "fora": 25,
     "placar": "1x0",
     "gols_esperados": [
-     1.37,
-     0.9
+     1.29,
+     0.86
     ],
     "base": [
      41,
-     24
+     27
     ]
    },
    "events": []
@@ -69018,15 +70089,15 @@
    "previsao": {
     "casa": 52,
     "empate": 26,
-    "fora": 22,
+    "fora": 21,
     "placar": "1x0",
     "gols_esperados": [
-     1.53,
-     0.89
+     1.49,
+     0.84
     ],
     "base": [
-     23,
-     24
+     26,
+     27
     ]
    },
    "events": []
@@ -69077,8 +70148,8 @@
     "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.83,
-     1.24
+     0.82,
+     1.25
     ],
     "base": [
      41,
@@ -69128,16 +70199,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 44,
-    "empate": 28,
+    "casa": 43,
+    "empate": 29,
     "fora": 28,
-    "placar": "1x1",
+    "placar": "1x0",
     "gols_esperados": [
-     1.33,
-     1.0
+     1.26,
+     0.96
     ],
     "base": [
-     24,
+     27,
      42
     ]
    },
@@ -69318,8 +70389,8 @@
     "fora": 31,
     "placar": "1x1",
     "gols_esperados": [
-     1.44,
-     1.16
+     1.43,
+     1.17
     ],
     "base": [
      49,
@@ -69369,16 +70440,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 61,
-    "empate": 24,
+    "casa": 62,
+    "empate": 23,
     "fora": 15,
     "placar": "1x0",
     "gols_esperados": [
-     1.66,
-     0.69
+     1.74,
+     0.71
     ],
     "base": [
-     24,
+     27,
      41
     ]
    },
@@ -69430,8 +70501,8 @@
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.61,
-     0.69
+     1.6,
+     0.7
     ],
     "base": [
      45,
@@ -83598,6 +84669,12 @@
     "gols": 6
    },
    {
+    "jogador": "Hygor",
+    "time": "Botafogo-SP",
+    "time_id": 900032,
+    "gols": 6
+   },
+   {
     "jogador": "Morelli",
     "time": "Botafogo-SP",
     "time_id": 900032,
@@ -83607,6 +84684,12 @@
     "jogador": "Anselmo Ramon",
     "time": "Goiás",
     "time_id": 900030,
+    "gols": 5
+   },
+   {
+    "jogador": "Fellipe Mateus",
+    "time": "Criciúma",
+    "time_id": 900025,
     "gols": 5
    },
    {
@@ -83622,6 +84705,12 @@
     "gols": 5
    },
    {
+    "jogador": "Boschilia",
+    "time": "Operário-PR",
+    "time_id": 900029,
+    "gols": 4
+   },
+   {
     "jogador": "Bruno Santos",
     "time": "Londrina",
     "time_id": 900038,
@@ -83631,18 +84720,6 @@
     "jogador": "Dudu",
     "time": "Vila Nova",
     "time_id": 900023,
-    "gols": 4
-   },
-   {
-    "jogador": "Fellipe Mateus",
-    "time": "Criciúma",
-    "time_id": 900025,
-    "gols": 4
-   },
-   {
-    "jogador": "Hygor",
-    "time": "Botafogo-SP",
-    "time_id": 900032,
     "gols": 4
    },
    {
@@ -83656,12 +84733,6 @@
     "time": "Operário-PR",
     "time_id": 900029,
     "gols": 4
-   },
-   {
-    "jogador": "Boschilia",
-    "time": "Operário-PR",
-    "time_id": 900029,
-    "gols": 3
    },
    {
     "jogador": "Chrystian Barletta",
@@ -83727,6 +84798,12 @@
     "jogador": "Melk",
     "time": "Ceará",
     "time_id": 900035,
+    "gols": 3
+   },
+   {
+    "jogador": "Otero",
+    "time": "Criciúma",
+    "time_id": 900025,
     "gols": 3
    },
    {
@@ -83910,12 +84987,6 @@
     "gols": 2
    },
    {
-    "jogador": "Otero",
-    "time": "Criciúma",
-    "time_id": 900025,
-    "gols": 2
-   },
-   {
     "jogador": "Pará",
     "time": "São Bernardo",
     "time_id": 900031,
@@ -83965,6 +85036,12 @@
    },
    {
     "jogador": "Vinicius Peixoto",
+    "time": "Cuiabá",
+    "time_id": 900033,
+    "gols": 2
+   },
+   {
+    "jogador": "Vinícius Peixoto",
     "time": "Cuiabá",
     "time_id": 900033,
     "gols": 2
@@ -84558,6 +85635,12 @@
     "gols": 1
    },
    {
+    "jogador": "Pablo Dyego",
+    "time": "São Bernardo",
+    "time_id": 900031,
+    "gols": 1
+   },
+   {
     "jogador": "Patrick Brey",
     "time": "Botafogo-SP",
     "time_id": 900032,
@@ -84567,6 +85650,12 @@
     "jogador": "Paulo Sérgio",
     "time": "Náutico",
     "time_id": 900036,
+    "gols": 1
+   },
+   {
+    "jogador": "Paulo Vitor",
+    "time": "Avaí",
+    "time_id": 900037,
     "gols": 1
    },
    {
@@ -84585,6 +85674,12 @@
     "jogador": "Pedro Vítor",
     "time": "São Bernardo",
     "time_id": 900031,
+    "gols": 1
+   },
+   {
+    "jogador": "Pepê",
+    "time": "Cuiabá",
+    "time_id": 900033,
     "gols": 1
    },
    {
@@ -84687,12 +85782,6 @@
     "jogador": "Vinícius Diniz",
     "time": "Operário-PR",
     "time_id": 900029,
-    "gols": 1
-   },
-   {
-    "jogador": "Vinícius Peixoto",
-    "time": "Cuiabá",
-    "time_id": 900033,
     "gols": 1
    },
    {
