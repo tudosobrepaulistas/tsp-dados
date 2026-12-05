@@ -103,7 +103,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     (b) Figurinhas: retrato feito com IA a partir de foto oficial, com aviso transparente no rodapé ("Montagem com IA · ilustrativa").
     (c) Estádio no pré-jogo/onde assistir (estádio de fora do Brasil ou foto ruim): pode melhorar a imagem com IA (luz, nitidez,
     enquadramento) sem mudar o estádio, mas SÓ partindo de foto que já é autorizada (oficial do clube/estádio ou Commons/Flickr livre)
-    e com crédito "Autor/licença · tratada com IA". "Reprodução" não autoriza foto de terceiros, nem redesenhada.
+    e com crédito "Autor/licença · foto editada". "Reprodução" não autoriza foto de terceiros, nem redesenhada.
 26. **Pauta → foto → matéria (02/12/2026, regra do Thiago):** antes de escrever, ache a foto autorizada (regra 25) que MOSTRA o fato
     da pauta (jogo histórico = foto daquele jogo ou do clube na época; nunca foto genérica que não representa o fato). Pauta sem foto
     não vira matéria: troque de pauta (`maquina.py adicionar` recusa "foto_pendente"). **"Neste dia"/efeméride:** nada de derrota de

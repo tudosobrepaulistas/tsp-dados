@@ -82,7 +82,7 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 
 ## 05/12/2026 16h40 — Regras de imagem com IA (Thiago)
 - Matéria de redator humano pode usar imagem de IA (ele se responsabiliza); Máquina continua sem IA como foto. Regra 25 (a/b/c) no CLAUDE.md.
-- Estádio de pré-jogo: melhorar com IA só a partir de foto autorizada, crédito "Autor/licença · tratada com IA".
+- Estádio de pré-jogo: melhorar com IA só a partir de foto autorizada, crédito "Autor/licença · foto editada".
 - Figurinhas Botafogo-SP: ainda NÃO feitas; Chrome conectado em 05/12. Falta Thiago dizer quem é quem nas 8 fotos (Derek já tem referência).
 - Lote 1 de atletas incompletos pedido ao Thiago (links oGol): Cesar Michelon, Lucas Zanella, Tiago Gomes, Romarinho, Ricardo Friedrich,
   Cesinha, Pedro Felipe, Wesley Dias, Sander, Richard Alexandre. 265 incompletos no total.
