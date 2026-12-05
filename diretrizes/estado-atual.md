@@ -75,3 +75,7 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   essas páginas ficam ligadas pelo rodapé de todo o site (coluna "Pelo mundo": futebol internacional, paulistas pelo mundo, cada liga, Libertadores)
   e pelos sitemaps (tsp-mapa-pelo-mundo.xml cobre jogadores e /clube-mundo/). Plugin Máquina 1.9.4 já está instalado (13 matérias seguradas em 04/12,
   quase todas por "riscos" leves apontados pelo Chefe — avaliar se só riscos graves devem segurar).
+- 05/12 16h30: tela escura no celular = card de matéria com "bet" no endereço (ex.: ...-sportingbet-...). Um filtro fora do tema
+  (provável plugin TSP Estruturas) apaga todo <a> com "bet" no href; o card se desmontava e o "véu" escuro cobria a tela. Tema 1.21.2:
+  no corpo da página esses links viram /?p=ID (redireciona) e o véu fica preso ao card. Tema 1.21.3: especial com 6 matérias
+  (1 destaque + 2 médias + 3 menores), n=6 em api/especial.json. Instalação direta pelo upload (fetch do zip no painel) quando o atualizador demora.
