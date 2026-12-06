@@ -86,3 +86,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Figurinhas Botafogo-SP: ainda NÃO feitas; Chrome conectado em 05/12. Falta Thiago dizer quem é quem nas 8 fotos (Derek já tem referência).
 - Lote 1 de atletas incompletos pedido ao Thiago (links oGol): Cesar Michelon, Lucas Zanella, Tiago Gomes, Romarinho, Ricardo Friedrich,
   Cesinha, Pedro Felipe, Wesley Dias, Sander, Richard Alexandre. 265 incompletos no total.
+
+## 06/12/2026 — Masculino separado do feminino
+- Final Copa Paulista Feminina (05/12): Corinthians 1x2 Santos, Santos campeão; painel atualizado. Regra 19: pós-jogo e painel juntos.
+- Confronto Corinthians x Novorizontino mostrava jogos femininos (mesmo id de time). Plugin TSP Jogos 1.9.8: `tsp_jogos_masc()` tira fem_* e base_*
+  de confronto, dossiê, números do time, forma, campinho, recorte e últimos/próximos sem liga. Mundo: não há competição feminina nos dados.
+- Derek e Bruno José: nascimento, números 2026 e carreira gravados (oGol). Figurinhas: falta o Chrome com o ChatGPT logado (Browser 2 está deslogado).
