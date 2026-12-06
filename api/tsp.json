@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T15:19:00-03:00",
+ "gerado": "2026-12-06T17:53:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -65814,7 +65814,9 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h",
+    "https://www.vavel.com/br/futebol/2026/12/06/1282440-gremio-x-palmeiras-ao-vivo-copa-do-brasil.html",
+    "https://lance.com.br/copa-do-brasil/ao-vivo-gremio-x-palmeiras-pela-final-da-copa-do-brasil.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -65822,8 +65824,8 @@
     "id": 91000602,
     "timestamp": 1796583600,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "LIVE",
+     "elapsed": 85
     },
     "venue": {
      "name": "Mané Garrincha",
@@ -65845,8 +65847,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -65988,20 +65990,7 @@
     }
    },
    "escalacoes": {},
-   "previsao": {
-    "casa": 23,
-    "empate": 28,
-    "fora": 49,
-    "placar": "0x1",
-    "gols_esperados": [
-     0.84,
-     1.36
-    ],
-    "base": [
-     47,
-     45
-    ]
-   },
+   "previsao": null,
    "events": []
   },
   {
@@ -90000,7 +89989,10 @@
         "Grêmio",
         "Palmeiras"
        ],
-       "agregado": null,
+       "agregado": [
+        1,
+        2
+       ],
        "penaltis": null,
        "vencedor": null,
        "jogos": [
@@ -90009,10 +90001,10 @@
          "data": "2026-12-06T16:00",
          "casa": 900017,
          "fora": 900002,
-         "gc": null,
-         "gf": null,
+         "gc": 1,
+         "gf": 2,
          "pen": "",
-         "status": "agendado",
+         "status": "em_andamento",
          "estadio": "Mané Garrincha",
          "cidade": "Brasília"
         }
