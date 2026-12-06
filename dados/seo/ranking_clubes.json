@@ -1250,6 +1250,116 @@
     "acoes": [],
     "obs": "sem pauta; busca ambígua"
    }
+  ],
+  "aster-itaqua": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Aster Itaquá",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "br.soccerway.com",
+     "abcdoabc.com.br",
+     "gov.br",
+     "saopaulo.sp.leg.br",
+     "al.sp.gov.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; ficha sem fonte aceita nesta rodada; busca devolve quase só resultados de Itaquá cidade"
+   }
+  ],
+  "atletico-mogi": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Atlético Mogi",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "en.wikipedia.com",
+     "tribunapr.com.br",
+     "lance.com.br",
+     "folhavitoria.com.br",
+     "cnnbrasil.com.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; busca mistura Mogi Mirim e Atlético-GO/MG"
+   }
+  ],
+  "audax": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Audax",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "fotmob.com",
+     "gazetaesportiva.com",
+     "cnnbrasil.com.br",
+     "soccerway.com",
+     "itatiaia.com.br"
+    ],
+    "acoes": [
+     "ficha: cidade, presidente, site (relatório de gestão 2025 do clube)"
+    ],
+    "obs": "sem pauta (última notícia achada: Paulista Cup sub-17, set/2026); busca mistura Audax Rio e Audax Italiano"
+   }
+  ],
+  "bandeirante_brodowski": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Bandeirante de Brodowski",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "flagspot.net",
+     "biblioteca.ibge.gov.br",
+     "fotw.info",
+     "wikiwand.com",
+     "band.com.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; nenhum resultado de futebol"
+   }
+  ],
+  "barcelona-capela": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Barcelona Capela",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "wikipedia (espelho ipfs)",
+     "kwx.liehendr.com",
+     "fotmob.com",
+     "itatiaia.com.br",
+     "band.com.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; busca dominada pelo Barcelona da Espanha"
+   }
+  ],
+  "batatais": [
+   {
+    "data": "2026-12-06T04:21-03:00",
+    "busca": "notícias do Batatais",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "panrotas.com.br",
+     "al.sp.gov.br",
+     "arpensp.org.br",
+     "aasp.org.br",
+     "wikipedia.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; ficha só achou Wikipédia (não aceita)"
+   }
   ]
  }
 }
