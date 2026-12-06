@@ -98,3 +98,5 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Máquina 1.9.5: "atualiza": ID → fila 'atualiza_texto' (mesmo endereço, Chefe + compliance a cada versão; tema sensível não atualiza).
 - Matéria m5a6602132b2d (post 551442) /materia/gremio-x-palmeiras-ao-vivo-pre-jogo-final-copa-do-brasil/: 7 versões 14h20→15h55, fixo no especial.
 - Depois de 07/12 12h o especial sai do ar sozinho ("ate"); tirar "fixo" ou trocar quando houver outro especial.
+
+- 06/12 19h35: matéria m377d5f7f9c24 (Leila Pereira após a final da Copa do Brasil) publicada com quadro da TV Globo, crédito "Foto: Reprodução/TV Globo", por autorização expressa do Thiago só para esta matéria (exceção à regra 25; nada de logo removido). Fora disso a regra 25 continua valendo.
