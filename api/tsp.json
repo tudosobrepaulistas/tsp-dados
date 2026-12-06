@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T18:06:00-03:00",
+ "gerado": "2026-12-06T18:10:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -65818,7 +65818,8 @@
     "https://www.vavel.com/br/futebol/2026/12/06/1282440-gremio-x-palmeiras-ao-vivo-copa-do-brasil.html",
     "https://lance.com.br/copa-do-brasil/ao-vivo-gremio-x-palmeiras-pela-final-da-copa-do-brasil.html",
     "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-gremio-final-copa-do-brasil-06-12-2026/",
-    "https://jovempan.com.br/esportes/futebol/palmeiras-vence-o-gremio-e-conquista-o-pentacampeonato-da-copa-do-brasil/"
+    "https://jovempan.com.br/esportes/futebol/palmeiras-vence-o-gremio-e-conquista-o-pentacampeonato-da-copa-do-brasil/",
+    "https://www.lance.com.br/futebol-nacional/campeao-palmeiras-vence-o-gremio-e-conquista-o-penta-da-copa-do-brasil.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -65993,7 +65994,56 @@
    },
    "escalacoes": {},
    "previsao": null,
-   "events": []
+   "events": [
+    {
+     "time": {
+      "elapsed": 24,
+      "extra": null,
+      "texto": "24"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Flaco López"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    },
+    {
+     "time": {
+      "elapsed": 39,
+      "extra": null,
+      "texto": "39"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Jhon Arias"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 78,
+      "extra": null,
+      "texto": "78"
+     },
+     "team": {
+      "id": 900017,
+      "name": "Grêmio"
+     },
+     "player": {
+      "name": "Wallace"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "libertadores",
@@ -87838,6 +87888,12 @@
     "gols": 1
    },
    {
+    "jogador": "Flaco López",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
+   },
+   {
     "jogador": "Fred",
     "time": "Atlético-MG",
     "time_id": 900006,
@@ -87859,6 +87915,12 @@
     "jogador": "Gustavo Henrique",
     "time": "Corinthians",
     "time_id": 900018,
+    "gols": 1
+   },
+   {
+    "jogador": "Jhon Arias",
+    "time": "Palmeiras",
+    "time_id": 900002,
     "gols": 1
    },
    {
@@ -87985,6 +88047,12 @@
     "jogador": "Vitinho",
     "time": "Internacional",
     "time_id": 900016,
+    "gols": 1
+   },
+   {
+    "jogador": "Wallace",
+    "time": "Grêmio",
+    "time_id": 900017,
     "gols": 1
    },
    {
