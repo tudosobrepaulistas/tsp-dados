@@ -557,7 +557,7 @@ def adicionar_versao(it):
     if sum(1 for b in it.get("corpo", []) if isinstance(b, dict) and b.get("p")) < 4:
         erros.append("corpo precisa de pelo menos 4 parágrafos")
     for b in it.get("corpo", []):
-        if not (isinstance(b, dict) and len(b) == 1 and list(b)[0] in ("p", "h2", "h3", "citacao", "tabela")):
+        if not (isinstance(b, dict) and len(b) == 1 and (list(b)[0] in ("p", "h2", "h3", "citacao", "tabela") or (list(b)[0] == "link" and str(b["link"].get("url", "")).startswith("https://tudosobrepaulista.com.br/")))):
             erros.append(f"bloco mal formado {b!r}")
     if len(it.get("titulo", "")) > 100 or len(it.get("meta_title", "")) > 65 or len(it.get("meta_desc", "")) > 160:
         erros.append("titulo (100), meta_title (65) ou meta_desc (160) longos demais")
@@ -744,7 +744,7 @@ def cmd_adicionar(a):
     if not any(b.get("h2") for b in corpo):
         erros.append("corpo precisa de 1 a 3 intertítulos (h2) em forma de pergunta")
     for b in corpo:
-        if not (isinstance(b, dict) and len(b) == 1 and list(b)[0] in ("p", "h2", "h3", "citacao", "tabela")):
+        if not (isinstance(b, dict) and len(b) == 1 and (list(b)[0] in ("p", "h2", "h3", "citacao", "tabela") or (list(b)[0] == "link" and str(b["link"].get("url", "")).startswith("https://tudosobrepaulista.com.br/")))):
             erros.append(f"bloco mal formado {b!r}")
     if not (3 <= len(it.get("faq", [])) <= 5):
         erros.append("faq: 3 a 5 perguntas")
