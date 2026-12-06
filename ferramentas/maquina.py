@@ -885,6 +885,28 @@ def cmd_adicionar(a):
     import compliance as _comp  # noqa: E402
     erros_c, reg_c = _comp.avaliar(it, texto_todo, foto, fontes, extra_ok=not any("fonte" in e for e in erros))
     erros += erros_c
+    # 06/12/2026 (Thiago): "atualiza": ID da matéria já publicada (ex.: pré-jogo ao vivo da final). Mesmo endereço, texto novo,
+    # mesma revisão do Chefe e mesmo check de compliance; tema sensível não atualiza (vira erro: mande nova matéria para o Thiago).
+    if it.get("atualiza"):
+        alvo = it["atualiza"]
+        if not any(i.get("id") == alvo for i in h):
+            erros.append(f"atualiza: {alvo} não está no histórico da Máquina")
+        erros = [e for e in erros if "já ocupado" not in e and "já existe" not in e.lower() and "já teve" not in e]
+        if not erros and reg_c["decisao"] == "REVISAO_HUMANA":
+            erros.append("atualização com tema sensível: não atualiza sozinha (o Thiago precisa ver)")
+        if "--teste" not in a and not erros:
+            it["compliance"] = reg_c
+            it["tipo_fila"] = "atualiza_texto"
+            it["alvo"] = alvo
+            carimbo = agora().strftime("%Y%m%d-%H%M%S")
+            it["id"] = f"{alvo}-u{carimbo}"
+            FILA.mkdir(parents=True, exist_ok=True)
+            z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
+            nome = f"{carimbo}-atualiza-{alvo}.json"
+            gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": agora().strftime("%Y-%m-%d %H:%M"), "z": z})
+            escrever_indice()
+            print(f"OK: atualização de {alvo} na fila ({nome}). Agora: commit + push e `maquina.py avisar-site`.")
+            return
     if "--teste" in a:
         print(json.dumps({"decisao": "BLOQUEADO" if erros else reg_c["decisao"], "erros": erros, "motivos_revisao": reg_c["motivos_revisao"],
                           "checks": {c_["id"]: c_["ok"] for c_ in reg_c["checks"]}}, ensure_ascii=False))
