@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T07:01:00-03:00",
+ "gerado": "2026-12-06T06:57:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -266,7 +266,7 @@
      "posicao": "Meia",
      "numeros": {
       "jogos": 10,
-      "gols": 1,
+      "gols": 2,
       "minutos": 678,
       "minutos_estimados": true,
       "clube": "Botafogo-SP",
@@ -541,23 +541,20 @@
      "foto": null,
      "novo": true,
      "numeros": {
-      "jogos": 40,
-      "gols": 2,
-      "assistencias": 5,
+      "fonte": "https://www.ogol.com.br/jogador/bruno-jose/547811",
       "clubes": [
        "Atlético-GO"
       ],
-      "obs": "recorte: pelo Atlético Goianiense, segundo a matéria",
-      "fonte": "https://cbnribeirao.com.br/botafogo-sp-anuncia-o-retorno-do-atacante-bruno-jose-apos-sete-anos/",
+      "jogos": 40,
+      "minutos": 1548,
+      "gols": 2,
+      "assistencias": 5,
       "escudos": {}
      },
      "selos": [],
-     "nascimento": "",
+     "nascimento": "1998-03-31",
      "de": "Atlético-GO",
-     "ficha": {
-      "idade": 28,
-      "idade_em": "2026-12-02"
-     },
+     "ficha": {},
      "comissao": false
     },
     {
@@ -565,9 +562,22 @@
      "posicao": "Atacante",
      "foto": null,
      "novo": true,
-     "numeros": {},
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/derek/568694",
+      "clubes": [
+       "Atlético-GO",
+       "Náutico"
+      ],
+      "jogos": 40,
+      "minutos": 2114,
+      "gols": 4,
+      "assistencias": 1,
+      "escudos": {
+       "Náutico": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+      }
+     },
      "selos": [],
-     "nascimento": "",
+     "nascimento": "1997-12-02",
      "de": "Atlético-GO",
      "ficha": {},
      "comissao": false
@@ -1619,6 +1629,1352 @@
    "chegaram": [],
    "sairam": []
   },
+  "interdelimeira": {
+   "atualizado": "2026-12-06T03:49:00-03:00",
+   "fonte": "https://interdelimeira.com/elenco/",
+   "jogadores": [
+    {
+     "nome": "Getúlio",
+     "posicao": "Atacante",
+     "numero": 99
+    },
+    {
+     "nome": "Felipe Saraiva",
+     "posicao": "Atacante",
+     "numero": 98
+    },
+    {
+     "nome": "Fagner Alemão",
+     "posicao": "Zagueiro",
+     "numero": 44
+    },
+    {
+     "nome": "Romarinho",
+     "posicao": "Meia",
+     "numero": 35
+    },
+    {
+     "nome": "Léo Paraíso",
+     "posicao": "Zagueiro",
+     "numero": 34
+    },
+    {
+     "nome": "Richard",
+     "posicao": "Atacante",
+     "numero": 32
+    },
+    {
+     "nome": "Emerson Santos",
+     "posicao": "Volante",
+     "numero": 31
+    },
+    {
+     "nome": "Robson",
+     "posicao": "Zagueiro",
+     "numero": 30
+    },
+    {
+     "nome": "Heitor Roca",
+     "posicao": "Lateral",
+     "numero": 29
+    },
+    {
+     "nome": "Gabriel Santiago",
+     "posicao": "Atacante",
+     "numero": 27
+    },
+    {
+     "nome": "Marco Antônio",
+     "posicao": "Meia",
+     "numero": 26
+    },
+    {
+     "nome": "Lucas Buchecha",
+     "posicao": "Volante",
+     "numero": 25
+    },
+    {
+     "nome": "Renan Bragança",
+     "posicao": "Goleiro",
+     "numero": 24
+    },
+    {
+     "nome": "Emerson Junior",
+     "posicao": "Goleiro",
+     "numero": 23
+    },
+    {
+     "nome": "Nabil",
+     "posicao": "Goleiro",
+     "numero": 22
+    },
+    {
+     "nome": "Gabriel Dias",
+     "posicao": "Lateral",
+     "numero": 21
+    },
+    {
+     "nome": "Fabricio Dias",
+     "posicao": "Volante",
+     "numero": 20
+    },
+    {
+     "nome": "Vitor Leque",
+     "posicao": "Atacante",
+     "numero": 19
+    },
+    {
+     "nome": "Robinho",
+     "posicao": "Atacante",
+     "numero": 16
+    },
+    {
+     "nome": "Nassom",
+     "posicao": "Zagueiro",
+     "numero": 14
+    },
+    {
+     "nome": "Pedro Nagel",
+     "posicao": "Goleiro",
+     "numero": 12
+    },
+    {
+     "nome": "Gustavo Bochecha",
+     "posicao": "Volante",
+     "numero": 11
+    },
+    {
+     "nome": "Claudinho",
+     "posicao": "Meia",
+     "numero": 10
+    },
+    {
+     "nome": "Miguel Bianconi",
+     "posicao": "Atacante",
+     "numero": 9
+    },
+    {
+     "nome": "Luiz Guilherme",
+     "posicao": "Meia",
+     "numero": 8
+    },
+    {
+     "nome": "Rafael Oller",
+     "posicao": "Atacante",
+     "numero": 7
+    },
+    {
+     "nome": "João Victor",
+     "posicao": "Lateral",
+     "numero": 6
+    },
+    {
+     "nome": "Ronaldo Henrique",
+     "posicao": "Volante",
+     "numero": 5
+    },
+    {
+     "nome": "Lucas Santos",
+     "posicao": "Zagueiro",
+     "numero": 4
+    },
+    {
+     "nome": "Yan Silva",
+     "posicao": "Lateral",
+     "numero": 2
+    },
+    {
+     "nome": "Saulo",
+     "posicao": "Goleiro",
+     "numero": 1
+    }
+   ],
+   "chegaram": [],
+   "sairam": []
+  },
+  "ituano": {
+   "atualizado": "2026-12-06T03:49:00-03:00",
+   "fonte": "https://ituanofc.com/profissional",
+   "jogadores": [
+    {
+     "nome": "Lucas Wingert",
+     "posicao": "Goleiro",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/lucas-wingert/612374",
+      "clubes": [
+       "Ituano"
+      ],
+      "jogos": 25,
+      "minutos": 2118,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Wesley",
+     "posicao": "Goleiro",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Saulo",
+     "posicao": "Goleiro"
+    },
+    {
+     "nome": "Lucas Dias",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Stefanello",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Carlão",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Leandro Sergipe",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Marlon Yan",
+     "posicao": "Atacante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Leo Coltro",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Osman",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Kauan Richard",
+     "posicao": "Lateral",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Bruno Mezenga",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Tiaguinho",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Leo Souza",
+     "posicao": "Volante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Marthã",
+     "posicao": "Volante"
+    },
+    {
+     "nome": "Nelsinho",
+     "posicao": "Volante"
+    },
+    {
+     "nome": "Guilherme Xavier",
+     "posicao": "Meia",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Felipe Muranga",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Zé Carlos",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Neto Berola",
+     "posicao": "Atacante",
+     "novo": true
+    },
+    {
+     "nome": "Mancini",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Gabriel Razera",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Dal Pian",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Bruno Alves",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Victor Reis",
+     "posicao": "Meia",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Luiz Henrique",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-luiz-henrique-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://images.futebolinterior.com.br/2026/10/ituano-luiz-henrique2.webp",
+      "ia": true,
+      "em": "2026-11-14T05:00:04-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "jogos": 23,
+      "minutos": 1607,
+      "gols": 1,
+      "assistencias": 1,
+      "clubes": [
+       "Retrô",
+       "Noroeste"
+      ],
+      "fonte": "https://www.ogol.com.br/jogador/luiz-henrique/562358",
+      "escudos": {
+       "Retrô": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/retro.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "1998-01-17",
+     "de": "Noroeste",
+     "ficha": {
+      "natural": "Salvador/BA",
+      "idade": 28,
+      "idade_em": "2026-10-28",
+      "clubes_anteriores": [
+       "Grêmio (base)",
+       "Guarani de Venâncio Aires",
+       "Cruzeiro",
+       "Juventus Jaraguá",
+       "Brusque",
+       "Mirassol",
+       "Londrina",
+       "Bahia",
+       "CRB",
+       "Retrô",
+       "Noroeste"
+      ],
+      "titulos": [
+       "Campeão da Série D 2020 com o Mirassol"
+      ],
+      "destaques": [
+       "Acesso à Série A com o Bahia em 2022 (43 jogos)",
+       "41 jogos e 3 gols pelo Londrina em 2021"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Eduardo Henrique",
+     "posicao": "Zagueiro",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-eduardo-henrique-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://images.futebolinterior.com.br/2026/11/ituano-eduardo-henriqe.webp",
+      "ia": true,
+      "em": "2026-11-14T05:00:04-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "jogos": 20,
+      "clube": "Floresta",
+      "fonte": "https://www.futebolinterior.com.br/ituano-confirma-zagueiro-ex-atletico-go/",
+      "clubes": [
+       "Floresta"
+      ],
+      "escudos": {
+       "Floresta": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/floresta.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Floresta",
+     "ficha": {
+      "natural": "Santa Rita do Sapucaí/MG",
+      "idade": 24,
+      "idade_em": "2026-10-30",
+      "clubes_anteriores": [
+       "Pouso Alegre (base)",
+       "Atlético-GO (base)",
+       "Porto Vitória (base)",
+       "Betim",
+       "Sampaio Corrêa",
+       "Ansan Greeners (Coreia do Sul)",
+       "Floresta"
+      ],
+      "destaques": [
+       "2026 no Floresta: 20 jogos e 1 gol (Cearense e Série C), segundo o Ituano",
+       "2025: 20 jogos pelo Sampaio Corrêa e 16 pelo Ansan Greeners"
+      ],
+      "redes": {
+       "instagram": "eduardohenrique_02_"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Fausto Dias",
+     "posicao": "Treinador",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-fausto-dias-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/ituanofc/",
+      "ia": true,
+      "em": "2026-11-28T13:29:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "natural": "Jundiaí/SP",
+      "idade": 45,
+      "idade_em": "2026-10-28",
+      "inicio": "Trabalhou nas categorias de base de Taquaritinga, SKA Brasil e Athletic-MG; em 2022 foi auxiliar de Roger Silva no Athletic-MG e na Inter de Limeira. Primeira experiência como técnico principal no Paulista",
+      "no_clube": "Chegou ao Ituano em dezembro de 2025 como auxiliar de Mazola Júnior, dirigiu o time em jogos da Série C de 2026 e foi efetivado para 2027",
+      "titulos": [
+       "Campeão da Segunda Divisão paulista (Bezinha) 2024 com o Paulista"
+      ],
+      "acessos": [
+       "Acesso à Série A4 em 2024 com o Paulista",
+       "Acesso à Série A3 em 2025 com o Paulista"
+      ],
+      "destaques": [
+       "Acesso à Série A3 com o Paulista em 2025",
+       "Técnico do sub-20 do SKA Brasil em 2023"
+      ],
+      "clubes_anteriores": [
+       "Paulista",
+       "Inter de Limeira",
+       "Athletic-MG",
+       "SKA Brasil",
+       "Taquaritinga"
+      ],
+      "fontes": [
+       "https://tribunadejundiai.com.br/mais/esportes/fausto-dias-deixa-paulista-futebol-clube/",
+       "https://tribunadejundiai.com.br/mais/esportes/paulista-de-jundiai-vence-nacional-por-3-a-0-e-garante-acesso-a-serie-a3-do-paulistao-2026/",
+       "https://www.futebolinterior.com.br/fausto-dias-deixa-comando-do-paulista/",
+       "https://www.futebolinterior.com.br/ituano-confirma-a-chegada-de-treinador-para-a-temporada-2027/",
+       "https://www.futebolinterior.com.br/segundona-conheca-os-ultimos-20-tecnicos-campeoes-desta-divisao/",
+       "https://www.futebolinterior.com.br/tecnico-acerta-com-ituano-para-serie-a2/",
+       "https://www.futebolinterior.com.br/tecnicos-paulistao-serie-a4-2025/"
+      ]
+     },
+     "comissao": true
+    },
+    {
+     "nome": "Vini Oliveira",
+     "posicao": "Meia",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Razera",
+     "posicao": "Atacante",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Luketa",
+     "posicao": "Atacante",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-luketa-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://images.futebolinterior.com.br/2026/03/Captura-de-tela-2026-03-17-154445.webp",
+      "ia": true,
+      "em": "2026-11-14T05:00:04-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "jogos": 26,
+      "minutos": 1809,
+      "gols": 11,
+      "assistencias": 0,
+      "clubes": [
+       "Sertãozinho",
+       "Boavista-RJ"
+      ],
+      "fonte": "https://www.ogol.com.br/jogador/luketa/715512",
+      "escudos": {
+       "Boavista-RJ": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/boavista-rj.png"
+      }
+     },
+     "selos": [
+      {
+       "texto": "Artilheiro do Paulistão A2 2026",
+       "fonte": "https://www.futebolinterior.com.br/ituano-saida-de-quatro-jogadores/"
+      }
+     ],
+     "nascimento": "1999-03-06",
+     "de": "Sertãozinho",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Lucas Stefanello",
+     "posicao": "Meia",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Isaque",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-isaque-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://images.futebolinterior.com.br/2026/11/isaque-ituano.webp",
+      "ia": true,
+      "em": "2026-11-14T05:00:04-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/isaque/688956",
+      "clubes": [
+       "Itabaiana"
+      ],
+      "jogos": 23,
+      "minutos": 1202,
+      "gols": 3,
+      "assistencias": 0,
+      "escudos": {
+       "Itabaiana": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/itabaiana.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "2001-09-14",
+     "de": "Itabaiana",
+     "ficha": {
+      "nome_completo": "Isaque Aparecido da Silva",
+      "natural": "São Paulo/SP",
+      "idade": 25,
+      "idade_em": "2026-11-13",
+      "clubes_anteriores": [
+       "Juventus-SP (base e profissional)",
+       "Santa Cruz de Natal",
+       "Jacobina",
+       "Galícia",
+       "União Suzano",
+       "Portuguesa Santista",
+       "Itabaiana"
+      ],
+      "destaques": [
+       "Em 2026, pelo Itabaiana: Série C, Copa do Nordeste e Sergipano, 23 jogos e 3 gols, segundo o Ituano"
+      ],
+      "redes": {
+       "instagram": "iamsilvang"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Gabriel Gasparotto",
+     "posicao": "Goleiro",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-gabriel-gasparotto-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/ituanofc/",
+      "ia": true,
+      "em": "2026-11-28T13:29:00-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/gabriel-gasparotto/217331",
+      "clubes": [
+       "Santo André"
+      ],
+      "jogos": 14,
+      "minutos": 1260,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "1993-12-09",
+     "de": "",
+     "ficha": {
+      "natural": "Lucélia/SP",
+      "idade": 32,
+      "idade_em": "2026-10-26",
+      "clubes_anteriores": [
+       "Santos (base e profissional)",
+       "Capivariano",
+       "Ferroviária",
+       "Arouca (Portugal)",
+       "São Bernardo",
+       "Novorizontino",
+       "Mirassol",
+       "Figueirense",
+       "Botafogo-SP",
+       "Chapecoense",
+       "Santo André"
+      ],
+      "titulos": [
+       "Copa São Paulo 2013 com o Santos",
+       "Campeão da Série A2 2021 com o São Bernardo",
+       "Campeão da Série C 2022 com o Mirassol"
+      ],
+      "destaques": [
+       "Acesso à Série B com o Novorizontino em 2021",
+       "Duas convocações para a Seleção Brasileira de base"
+      ],
+      "redes": {
+       "instagram": "gabrielgasparottoo"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Williams Bahia",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-20-williams-bahia-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/ituanofc/",
+      "ia": true,
+      "em": "2026-11-28T13:27:00-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/williams-bahia/684133",
+      "clubes": [
+       "Azuriz Futebol",
+       "Piauí"
+      ],
+      "jogos": 26,
+      "minutos": 2024,
+      "gols": 1,
+      "assistencias": 1,
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "2000-02-25",
+     "de": "Azuriz",
+     "ficha": {
+      "nome_completo": "Williams Silva dos Santos",
+      "natural": "Tanquinho/BA",
+      "idade": 26,
+      "idade_em": "2026-11-20",
+      "contrato": "até o fim da Série C",
+      "clubes_anteriores": [
+       "Náutico (base e profissional)",
+       "Azuriz",
+       "Rio Branco-SP",
+       "Inter de Lages",
+       "Inter de Limeira",
+       "Piauí"
+      ],
+      "titulos": [
+       "Campeão pernambucano 2021 com o Náutico"
+      ],
+      "redes": {
+       "instagram": "williams_santos22"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Vitinho",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-26-vitinho-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/ituanofc/",
+      "ia": true,
+      "em": "2026-11-28T13:27:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Flamengo-SP",
+     "ficha": {
+      "nome_completo": "Vitor dos Santos Nascimento",
+      "natural": "Francisco Morato/SP",
+      "idade": 23,
+      "idade_em": "2026-11-26",
+      "clubes_anteriores": [
+       "Paulista (base e profissional)",
+       "Grêmio Osasco (base)",
+       "Porto Vitória (base)",
+       "São Caetano",
+       "Flamengo-SP"
+      ],
+      "destaques": [
+       "Acessos com o Paulista em 2024 e 2025, com o técnico Fausto Dias; seleção do campeonato",
+       "59 jogos e 5 gols na carreira, segundo o Ituano"
+      ],
+      "redes": {
+       "instagram": "s.vitinho_03"
+      }
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Rafael Carrilho",
+     "posicao": "Volante",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-27-rafael-carrilho-ituano.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/ituanofc/",
+      "ia": true,
+      "em": "2026-11-28T13:25:00-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/rafael-carrilho/449096",
+      "clubes": [
+       "Ferroviária",
+       "São José-RS"
+      ],
+      "jogos": 34,
+      "minutos": 2194,
+      "gols": 0,
+      "assistencias": 1,
+      "escudos": {
+       "São José-RS": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/sao-jose-rs.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "1995-01-08",
+     "de": "Ferroviária",
+     "ficha": {
+      "nome_completo": "Rafael Carrilho Delvaux",
+      "natural": "Porto Alegre/RS",
+      "idade": 31,
+      "idade_em": "2026-11-27",
+      "clubes_anteriores": [
+       "Grêmio (base)",
+       "Cruzeiro (base)",
+       "Athletico-PR (base)",
+       "São José-RS",
+       "Figueirense",
+       "Ypiranga-RS",
+       "Cianorte",
+       "São Luiz-RS",
+       "Manaus",
+       "Novo Hamburgo",
+       "Gama",
+       "Guarany de Bagé",
+       "Avenida",
+       "Luverdense",
+       "Linense",
+       "Boavista-RJ",
+       "Ferroviária"
+      ],
+      "destaques": [
+       "Subiu com a Ferroviária para a Série A1 paulista e para a Série B em 2026"
+      ],
+      "redes": {
+       "instagram": "rafaelcarrilho1"
+      }
+     },
+     "comissao": false
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Luiz Henrique",
+     "de": "Noroeste",
+     "tipo": "Contratação",
+     "data": "2026-10-28"
+    },
+    {
+     "nome": "Eduardo Henrique",
+     "de": "Floresta",
+     "tipo": "Contratação",
+     "data": "2026-11-02"
+    },
+    {
+     "nome": "Fausto Dias",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-09"
+    },
+    {
+     "nome": "Neto Berola",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-13"
+    },
+    {
+     "nome": "Luketa",
+     "de": "Sertãozinho",
+     "tipo": "Contratação",
+     "data": "2026-11-13"
+    },
+    {
+     "nome": "Isaque",
+     "de": "Itabaiana",
+     "tipo": "Contratação",
+     "data": "2026-11-13"
+    },
+    {
+     "nome": "Gabriel Gasparotto",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-13"
+    },
+    {
+     "nome": "Williams Bahia",
+     "de": "Azuriz",
+     "tipo": "Contratação",
+     "data": "2026-11-20"
+    },
+    {
+     "nome": "Vitinho",
+     "de": "Flamengo-SP",
+     "tipo": "Contratação",
+     "data": "2026-11-26"
+    },
+    {
+     "nome": "Rafael Carrilho",
+     "de": "Ferroviária",
+     "tipo": "Contratação",
+     "data": "2026-11-27"
+    }
+   ],
+   "sairam": [
+    {
+     "nome": "Thassio",
+     "para": "",
+     "tipo": "Saída",
+     "data": "2026-11-06",
+     "estava_no_elenco": true
+    },
+    {
+     "nome": "Lipe Gadol",
+     "para": "",
+     "tipo": "Saída",
+     "data": "2026-11-06",
+     "estava_no_elenco": true
+    },
+    {
+     "nome": "Fernando Canesin",
+     "para": "",
+     "tipo": "Saída",
+     "data": "2026-11-06",
+     "estava_no_elenco": true
+    },
+    {
+     "nome": "Alason Carioca",
+     "para": "",
+     "tipo": "Saída",
+     "data": "2026-11-06",
+     "estava_no_elenco": true
+    }
+   ]
+  },
+  "marilia": {
+   "atualizado": "2026-12-06T03:50:00-03:00",
+   "fonte": "https://www.macoficial.com/elenco",
+   "jogadores": [
+    {
+     "nome": "Wagner Coradin",
+     "posicao": "Goleiro",
+     "novo": true
+    },
+    {
+     "nome": "Felipe Nicolas",
+     "posicao": "Goleiro",
+     "renovou": true,
+     "segue": false,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-07-felipe-nicolas-marilia.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/mariliaac1942/",
+      "ia": true,
+      "em": "2026-11-20T22:10:28-03:00"
+     },
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/felipe-pereira/496228",
+      "clubes": [
+       "Marília",
+       "Catanduva"
+      ],
+      "jogos": 13,
+      "minutos": 1170,
+      "gols": 0,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {
+      "clubes_anteriores": [
+       "Taubaté (base)",
+       "União Suzano",
+       "Santa Catarina"
+      ],
+      "titulos": [
+       "Paulista Segunda Divisão 2021 (União Suzano)",
+       "Série C Catarinense (Santa Catarina)"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Henrique Guedes",
+     "posicao": "Goleiro",
+     "renovou": true,
+     "segue": false,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-07-henrique-guedes-marilia.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/mariliaac1942/",
+      "ia": true,
+      "em": "2026-11-20T22:10:28-03:00"
+     },
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/henrique/723293",
+      "clubes": [
+       "Marília"
+      ],
+      "obs": "sem jogos registrados em 2026",
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {
+      "idade": 25,
+      "idade_em": "2026-11-07",
+      "clubes_anteriores": [
+       "Linense",
+       "Araçatuba",
+       "Vocem",
+       "Independente de Limeira",
+       "Atlético Três Corações"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Igor Castro Dourado",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Gabriel Oliveira",
+     "posicao": "Zagueiro",
+     "novo": true
+    },
+    {
+     "nome": "Luiz Gustavo",
+     "posicao": "Zagueiro",
+     "novo": true
+    },
+    {
+     "nome": "Victor Souza",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Guilherme Teixeira",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Felipe Santos",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Gustavo Kuhn",
+     "posicao": "Lateral",
+     "novo": true
+    },
+    {
+     "nome": "Alessandro",
+     "posicao": "Lateral",
+     "novo": true
+    },
+    {
+     "nome": "Marcos Moser",
+     "posicao": "Lateral",
+     "novo": true
+    },
+    {
+     "nome": "Iury Marley",
+     "posicao": "Lateral",
+     "novo": true
+    },
+    {
+     "nome": "Willian",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Albert",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Lucas Alisson",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Matheus Prado",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "João Lucas",
+     "posicao": "Meia",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/joao-lucas/584223",
+      "clubes": [
+       "Marília"
+      ],
+      "jogos": 20,
+      "minutos": 713,
+      "gols": 1,
+      "assistencias": 0,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Wallace Moraes",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Alyson Motta",
+     "posicao": "Meia",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/alyson-motta/647950",
+      "clubes": [
+       "Marília",
+       "Tirol",
+       "EC São Bernardo"
+      ],
+      "jogos": 29,
+      "minutos": 1775,
+      "gols": 3,
+      "assistencias": 3,
+      "escudos": {}
+     },
+     "selos": [],
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Keké",
+     "posicao": "Meia",
+     "novo": true
+    },
+    {
+     "nome": "Madalena",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Alan Leite",
+     "posicao": "Atacante",
+     "novo": true
+    },
+    {
+     "nome": "Erik Bessa",
+     "posicao": "Atacante",
+     "novo": true
+    },
+    {
+     "nome": "Marcelo Marelli",
+     "posicao": "Treinador",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-10-18-marcelo-marelli-marilia.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/mariliaac1942/",
+      "ia": true,
+      "em": "2026-11-24T02:40:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "1982-01-28",
+     "de": "",
+     "ficha": {
+      "no_clube": "Novo comandante do MAC para o Paulistão A2 2027",
+      "idade": 44,
+      "idade_em": "2026-10-05",
+      "inicio": "Começou na base: Flamengo (2005-2010), Centro de Futebol Zico (2011), Corinthians (2012-2014), Flamengo de Guarulhos, Atibaia e Ponte Preta",
+      "acessos": [
+       "Acesso à Série A2 em 2025 com o Sertãozinho"
+      ],
+      "destaques": [
+       "Eleito o melhor técnico da Série A3 de 2025",
+       "Título da A3 2025 com o Sertãozinho em 21 jogos: 9 vitórias, 9 empates e 3 derrotas (63% de aproveitamento, segundo a Band Vale)",
+       "Foi auxiliar fixo do Guarani na Série C de 2026 antes de assumir o Marília"
+      ],
+      "clubes_anteriores": [
+       "Guarani (auxiliar)",
+       "Rio Branco",
+       "São José",
+       "Sertãozinho",
+       "Taquaritinga",
+       "Bangu",
+       "Palmas",
+       "Flamengo de Guarulhos"
+      ],
+      "fontes": [
+       "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/",
+       "https://www.futebolinterior.com.br/marilia-apresenta-marcelo-marelli/",
+       "https://www.futebolinterior.com.br/marilia-oficializa-o-novo-treinador-para-a-serie-a2-de-2027/",
+       "https://www.futebolinterior.com.br/saiba-quais-serao-os-treinadores-da-serie-a2-de-2027/",
+       "https://www.band.com.br/band-vale/noticias/marcelo-marelli-treinador-do-sao-jose-ec-participa-de-entrevista-no-os-donos-da-vale-assista-202506091310",
+       "https://noticias-do-brasil.news/esportes/futebol/auxiliar-do-guarani-valoriza-aprendizado-e-elo-com-a-base.html"
+      ],
+      "nome_completo": "Marcelo Marelli Manhaes",
+      "natural": "Rio de Janeiro/RJ",
+      "titulos": [
+       "Campeão da Série A3 2025 com o Sertãozinho"
+      ]
+     },
+     "comissao": true
+    },
+    {
+     "nome": "Willian Bigode",
+     "posicao": "Volante",
+     "renovou": true,
+     "segue": false,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-08-willian-bigode-marilia.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/mariliaac1942/",
+      "ia": true,
+      "em": "2026-11-20T22:10:28-03:00"
+     },
+     "numeros": {
+      "fonte": "https://www.ogol.com.br/jogador/willian-bigode/552861",
+      "clubes": [
+       "Hercílio Luz",
+       "Marília"
+      ],
+      "jogos": 26,
+      "minutos": 2019,
+      "gols": 3,
+      "assistencias": 0,
+      "escudos": {
+       "Hercílio Luz": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/hercilio-luz.png"
+      }
+     },
+     "selos": [],
+     "ficha": {
+      "no_clube": "Marcou um dos gols do jogo do acesso à A2",
+      "clubes_anteriores": [
+       "São Bernardo FC (base)",
+       "Atlético Diadema",
+       "Penapolense",
+       "Francana",
+       "EC São Bernardo",
+       "Ipatinga",
+       "Santo André",
+       "Hercílio Luz"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Luan Silva",
+     "posicao": "Zagueiro",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-26-luan-silva-marilia.webp",
+      "credito": "Montagem com IA (ilustrativa) · TSP",
+      "fonte": "https://www.instagram.com/mariliaac1942/",
+      "ia": true,
+      "em": "2026-11-28T13:23:00-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Hercílio Luz",
+     "ficha": {
+      "clubes_anteriores": [
+       "Guarani (base)",
+       "Mirassol",
+       "Estoril Praia (Portugal)",
+       "Alverca (Portugal)",
+       "Botafogo-SP",
+       "Primavera",
+       "Patrocinense",
+       "Fluminense de Feira",
+       "Iguatu",
+       "Nola (Itália)",
+       "Monte Azul",
+       "Hercílio Luz"
+      ],
+      "titulos": [
+       "Campeão do Catarinense Série B 2026 com o Hercílio Luz"
+      ],
+      "redes": {
+       "instagram": "luuansilva98"
+      }
+     },
+     "comissao": false
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Marcelo Marelli",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-10-18"
+    },
+    {
+     "nome": "Gabriel Oliveira",
+     "de": "São José",
+     "tipo": "Contratação",
+     "data": "2026-11-03"
+    },
+    {
+     "nome": "Marcos Moser",
+     "de": "Capivariano",
+     "tipo": "Contratação",
+     "data": "2026-11-05"
+    },
+    {
+     "nome": "Keké",
+     "de": "Boavista-RJ",
+     "tipo": "Contratação",
+     "data": "2026-11-05"
+    },
+    {
+     "nome": "Erik Bessa",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-05"
+    },
+    {
+     "nome": "Albert",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-05"
+    },
+    {
+     "nome": "Luiz Gustavo",
+     "de": "XV de Piracicaba",
+     "tipo": "Contratação",
+     "data": "2026-11-06"
+    },
+    {
+     "nome": "Lucas Alisson",
+     "de": "Santo André",
+     "tipo": "Contratação",
+     "data": "2026-11-06"
+    },
+    {
+     "nome": "Iury Marley",
+     "de": "Hercílio Luz",
+     "tipo": "Contratação",
+     "data": "2026-11-06"
+    },
+    {
+     "nome": "Matheus Prado",
+     "de": "Pelotas",
+     "tipo": "Contratação",
+     "data": "2026-11-09"
+    },
+    {
+     "nome": "Alan Leite",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-09"
+    },
+    {
+     "nome": "Gustavo Kuhn",
+     "de": "XV de Piracicaba",
+     "tipo": "Contratação",
+     "data": "2026-11-10"
+    },
+    {
+     "nome": "Wallace Moraes",
+     "de": "Primavera-MT",
+     "tipo": "Contratação",
+     "data": "2026-11-11"
+    },
+    {
+     "nome": "Alessandro",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-11-12"
+    },
+    {
+     "nome": "Luan Silva",
+     "de": "Hercílio Luz",
+     "tipo": "Contratação",
+     "data": "2026-11-26"
+    },
+    {
+     "nome": "Wagner Coradin",
+     "de": "Hercílio Luz",
+     "tipo": "Volta de empréstimo",
+     "data": "2026-11-30"
+    }
+   ],
+   "sairam": []
+  },
   "mirassol": {
    "atualizado": "2026-11-09T03:54:00-03:00",
    "fonte": "https://mirassolfc.com.br/blogs/elenco",
@@ -2427,7 +3783,7 @@
      "posicao": "Volante",
      "numeros": {
       "jogos": 6,
-      "gols": 2,
+      "gols": 3,
       "minutos": 178,
       "minutos_estimados": true,
       "clube": "Novorizontino",
@@ -2457,7 +3813,7 @@
      "posicao": "Volante",
      "numeros": {
       "jogos": 6,
-      "gols": 1,
+      "gols": 3,
       "minutos": 474,
       "minutos_estimados": false,
       "clube": "Novorizontino",
@@ -2514,7 +3870,7 @@
      "posicao": "Meia",
      "numeros": {
       "jogos": 6,
-      "gols": 2,
+      "gols": 3,
       "minutos": 384,
       "minutos_estimados": true,
       "clube": "Novorizontino",
@@ -2612,7 +3968,7 @@
      "posicao": "Atacante",
      "numeros": {
       "jogos": 6,
-      "gols": 3,
+      "gols": 4,
       "minutos": 474,
       "minutos_estimados": false,
       "clube": "Novorizontino",
@@ -3067,6 +4423,615 @@
    ],
    "chegaram": [],
    "sairam": []
+  },
+  "pontepreta": {
+   "atualizado": "2026-12-06T03:48:00-03:00",
+   "fonte": "https://pontepreta.com.br/elenco/",
+   "jogadores": [
+    {
+     "nome": "William",
+     "posicao": "Goleiro",
+     "numero": 12
+    },
+    {
+     "nome": "Pedro Rocha",
+     "posicao": "Goleiro"
+    },
+    {
+     "nome": "Luan Ribeiro",
+     "posicao": "Goleiro"
+    },
+    {
+     "nome": "Joilson",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Edson",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Castro",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Diego Domene",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Diogo Mora",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Elvis",
+     "posicao": "Meia",
+     "numeros": {
+      "jogos": 6,
+      "gols": 0,
+      "minutos": 360,
+      "minutos_estimados": true,
+      "clube": "Ponte Preta",
+      "clubes": [
+       "Ponte Preta"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Emerson",
+     "posicao": "Volante"
+    },
+    {
+     "nome": "Emerson Santos",
+     "posicao": "Volante"
+    },
+    {
+     "nome": "Everton Brito",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Gabriel Risso Patrón",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Guilherme Nicolodi",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Guilherme Vianna",
+     "posicao": "Goleiro"
+    },
+    {
+     "nome": "Iago Dias",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Jeh",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "João Gabriel",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Kauê",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Luã Rodrigues",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Luís Haquín",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Luiz Felipe",
+     "posicao": "Lateral"
+    },
+    {
+     "nome": "Mateus Silva",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Matheus Régis",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Nilson Júnior",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Ramon Carvalho",
+     "posicao": "Meia"
+    },
+    {
+     "nome": "Renato",
+     "posicao": "Atacante"
+    },
+    {
+     "nome": "Sérgio Raphael",
+     "posicao": "Zagueiro"
+    },
+    {
+     "nome": "Vinícius",
+     "posicao": "Goleiro"
+    }
+   ],
+   "chegaram": [],
+   "sairam": []
+  },
+  "saobernardo": {
+   "atualizado": "2026-12-06T03:48:00-03:00",
+   "fonte": "https://www.saobernardofc.com/elenco.php",
+   "jogadores": [
+    {
+     "nome": "Alex Alves",
+     "posicao": "Goleiro",
+     "numero": 1,
+     "numeros": {
+      "jogos": 5,
+      "gols": 0,
+      "minutos": 450,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Junior Oliveira",
+     "posicao": "Goleiro",
+     "numero": 12,
+     "numeros": {
+      "jogos": 1,
+      "gols": 0,
+      "minutos": 90,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Arthur",
+     "posicao": "Goleiro",
+     "numero": 23
+    },
+    {
+     "nome": "Léo Lang",
+     "posicao": "Goleiro",
+     "numero": 22
+    },
+    {
+     "nome": "Rodrigo Ferreira Santos",
+     "posicao": "Lateral",
+     "numero": 2
+    },
+    {
+     "nome": "Hugo Sanches",
+     "posicao": "Lateral",
+     "numero": 21,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 248,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Mário Sérgio",
+     "posicao": "Lateral",
+     "numero": 33
+    },
+    {
+     "nome": "Anderson Pará",
+     "posicao": "Lateral",
+     "numero": 6
+    },
+    {
+     "nome": "João Pedro",
+     "posicao": "Lateral",
+     "numero": 16,
+     "numeros": {
+      "jogos": 1,
+      "gols": 0,
+      "minutos": 68,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Helder",
+     "posicao": "Zagueiro",
+     "numero": 3,
+     "numeros": {
+      "jogos": 2,
+      "gols": 0,
+      "minutos": 112,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "M. Salustiano",
+     "posicao": "Zagueiro",
+     "numero": 5
+    },
+    {
+     "nome": "Augusto",
+     "posicao": "Zagueiro",
+     "numero": 97,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 292,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "W. Manzoli",
+     "posicao": "Zagueiro",
+     "numero": 25
+    },
+    {
+     "nome": "Luizão",
+     "posicao": "Zagueiro",
+     "numero": 90,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 292,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Jemerson",
+     "posicao": "Zagueiro",
+     "numero": 35,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 338,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Foguinho",
+     "posicao": "Meia",
+     "numero": 8,
+     "numeros": {
+      "jogos": 43,
+      "clubes": [
+       "São Bernardo"
+      ],
+      "obs": "recorte: 43 dos 55 jogos do São Bernardo em 2026, segundo a matéria",
+      "fonte": "https://www.futebolinterior.com.br/caua-de-almeida-assume-o-sao-bernardo/",
+      "escudos": {}
+     },
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "selos": [],
+     "ficha": {
+      "idade": 34,
+      "idade_em": "2026-12-02",
+      "no_clube": "desde 2025, 62 jogos",
+      "contrato": "até novembro de 2027"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Hyoran",
+     "posicao": "Meia",
+     "numero": 42
+    },
+    {
+     "nome": "Felipe Rodrigues",
+     "posicao": "Meia",
+     "numero": 20
+    },
+    {
+     "nome": "Marcão",
+     "posicao": "Meia",
+     "numero": 77
+    },
+    {
+     "nome": "Rodrigo Andrade",
+     "posicao": "Meia",
+     "numero": 32
+    },
+    {
+     "nome": "Romisson",
+     "posicao": "Meia",
+     "numero": 17,
+     "numeros": {
+      "jogos": 4,
+      "gols": 1,
+      "minutos": 316,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Dudu Miraíma",
+     "posicao": "Meia",
+     "numero": 26,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 226,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Lucas Fernandes",
+     "posicao": "Meia",
+     "numero": 31,
+     "numeros": {
+      "jogos": 2,
+      "gols": 0,
+      "minutos": 136,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Lucas Lima",
+     "posicao": "Meia",
+     "numero": 14,
+     "numeros": {
+      "jogos": 2,
+      "gols": 0,
+      "minutos": 180,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Breno Melo",
+     "posicao": "Meia",
+     "numero": 30
+    },
+    {
+     "nome": "Galdino",
+     "posicao": "Meia",
+     "numero": 36,
+     "numeros": {
+      "jogos": 2,
+      "gols": 0,
+      "minutos": 112,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Pedro Vitor",
+     "posicao": "Atacante",
+     "numero": 11,
+     "numeros": {
+      "jogos": 3,
+      "gols": 1,
+      "minutos": 158,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Pedrinho",
+     "posicao": "Atacante",
+     "numero": 29,
+     "numeros": {
+      "jogos": 4,
+      "gols": 0,
+      "minutos": 226,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Echaporã",
+     "posicao": "Atacante",
+     "numero": 27,
+     "numeros": {
+      "jogos": 4,
+      "gols": 1,
+      "minutos": 180,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Lucas Rian",
+     "posicao": "Atacante",
+     "numero": 7
+    },
+    {
+     "nome": "Daniel Davi",
+     "posicao": "Atacante",
+     "numero": 37,
+     "numeros": {
+      "jogos": 4,
+      "gols": 2,
+      "minutos": 134,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Felipe Garcia",
+     "posicao": "Atacante",
+     "numero": 9,
+     "numeros": {
+      "jogos": 5,
+      "gols": 1,
+      "minutos": 224,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Daniel Amorim",
+     "posicao": "Atacante",
+     "numero": 89,
+     "numeros": {
+      "jogos": 3,
+      "gols": 1,
+      "minutos": 66,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Fabrício Daniel",
+     "posicao": "Atacante",
+     "numero": 10,
+     "numeros": {
+      "jogos": 5,
+      "gols": 2,
+      "minutos": 294,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)"
+     }
+    },
+    {
+     "nome": "Hwaskar",
+     "posicao": "Atacante",
+     "numero": 39
+    },
+    {
+     "nome": "Lucas Reis",
+     "posicao": "Atacante",
+     "numero": 70
+    },
+    {
+     "nome": "Léo Jabá",
+     "posicao": "Atacante",
+     "numero": 98
+    },
+    {
+     "nome": "Cauan de Almeida",
+     "posicao": "Treinador",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Avaí",
+     "ficha": {
+      "natural": "São Bernardo do Campo (SP)",
+      "idade": 37,
+      "idade_em": "2026-12-02",
+      "clubes_anteriores": [
+       "Avaí",
+       "Portuguesa",
+       "América-MG"
+      ],
+      "titulos": [
+       "Recopa Catarinense (Avaí)",
+       "Copa Sul-Sudeste (Avaí)"
+      ]
+     },
+     "comissao": true
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Cauan de Almeida",
+     "de": "Avaí",
+     "tipo": "Contratação",
+     "data": "2026-12-02"
+    }
+   ],
+   "sairam": [
+    {
+     "nome": "Vinícius Bergantin",
+     "para": "Chapecoense",
+     "tipo": "Saída",
+     "data": "2026-11-13",
+     "estava_no_elenco": false
+    }
+   ]
   },
   "saopaulo": {
    "atualizado": "2026-11-12T03:54:00-03:00",
@@ -7703,937 +9668,6 @@
    ],
    "sairam": []
   },
-  "marilia": {
-   "atualizado": "2026-11-30",
-   "fonte": "",
-   "em_montagem": true,
-   "jogadores": [
-    {
-     "nome": "Marcelo Marelli",
-     "posicao": "Treinador",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-10-18-marcelo-marelli-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-24T02:40:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "1982-01-28",
-     "de": "",
-     "ficha": {
-      "no_clube": "Novo comandante do MAC para o Paulistão A2 2027",
-      "idade": 44,
-      "idade_em": "2026-10-05",
-      "inicio": "Começou na base: Flamengo (2005-2010), Centro de Futebol Zico (2011), Corinthians (2012-2014), Flamengo de Guarulhos, Atibaia e Ponte Preta",
-      "acessos": [
-       "Acesso à Série A2 em 2025 com o Sertãozinho"
-      ],
-      "destaques": [
-       "Eleito o melhor técnico da Série A3 de 2025",
-       "Título da A3 2025 com o Sertãozinho em 21 jogos: 9 vitórias, 9 empates e 3 derrotas (63% de aproveitamento, segundo a Band Vale)",
-       "Foi auxiliar fixo do Guarani na Série C de 2026 antes de assumir o Marília"
-      ],
-      "clubes_anteriores": [
-       "Guarani (auxiliar)",
-       "Rio Branco",
-       "São José",
-       "Sertãozinho",
-       "Taquaritinga",
-       "Bangu",
-       "Palmas",
-       "Flamengo de Guarulhos"
-      ],
-      "fontes": [
-       "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/",
-       "https://www.futebolinterior.com.br/marilia-apresenta-marcelo-marelli/",
-       "https://www.futebolinterior.com.br/marilia-oficializa-o-novo-treinador-para-a-serie-a2-de-2027/",
-       "https://www.futebolinterior.com.br/saiba-quais-serao-os-treinadores-da-serie-a2-de-2027/",
-       "https://www.band.com.br/band-vale/noticias/marcelo-marelli-treinador-do-sao-jose-ec-participa-de-entrevista-no-os-donos-da-vale-assista-202506091310",
-       "https://noticias-do-brasil.news/esportes/futebol/auxiliar-do-guarani-valoriza-aprendizado-e-elo-com-a-base.html"
-      ],
-      "nome_completo": "Marcelo Marelli Manhaes",
-      "natural": "Rio de Janeiro/RJ",
-      "titulos": [
-       "Campeão da Série A3 2025 com o Sertãozinho"
-      ]
-     },
-     "comissao": true
-    },
-    {
-     "nome": "Gabriel Oliveira",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-03-gabriel-oliveira-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.futebolinterior.com.br/marilia-contrata-zagueiro-serie-a2/",
-      "ia": true,
-      "em": "2026-11-15T18:41:59-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/gabriel-oliveira/547554",
-      "clubes": [
-       "São José",
-       "Grêmio São-Carlense"
-      ],
-      "jogos": 18,
-      "minutos": 1379,
-      "gols": 1,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1999-01-17",
-     "de": "São José",
-     "ficha": {
-      "clubes_anteriores": [
-       "Vitória (base)",
-       "Santos (base)",
-       "Ferroviária",
-       "CSA",
-       "Novo Hamburgo",
-       "Anapolina",
-       "Olímpico",
-       "Guarany-AL",
-       "Grêmio São-Carlense"
-      ],
-      "titulos": [
-       "Copa Paulista (São José)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Marcos Moser",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-05-marcos-moser-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:19:50-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/marcos-moser/547502",
-      "clubes": [
-       "Goiânia",
-       "ABECAT Ouvidorense",
-       "Capivariano"
-      ],
-      "jogos": 27,
-      "minutos": 2145,
-      "gols": 2,
-      "assistencias": 1,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1998-05-17",
-     "de": "Capivariano",
-     "ficha": {
-      "clubes_anteriores": [
-       "Coritiba",
-       "Portuguesa",
-       "Juventus-SC",
-       "Racing de Ferrol (Espanha)",
-       "Kalamata (Grécia)",
-       "Capivariano",
-       "ABECAT",
-       "Goiânia"
-      ],
-      "titulos": [
-       "Paulistão A2 2025 (Capivariano)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Keké",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-05-keke-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:19:50-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/keke/486653",
-      "clubes": [
-       "Boavista-RJ",
-       "Joinville"
-      ],
-      "jogos": 23,
-      "minutos": 1327,
-      "gols": 4,
-      "assistencias": 0,
-      "escudos": {
-       "Boavista-RJ": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/boavista-rj.png",
-       "Joinville": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/joinville.png"
-      }
-     },
-     "selos": [
-      {
-       "texto": "Campeão da Copa Rio 2026",
-       "fonte": "https://www.futebolinterior.com.br/marilia-acerta-keke-campeao-da-copa-rio/"
-      }
-     ],
-     "nascimento": "1995-10-11",
-     "de": "Boavista-RJ",
-     "ficha": {
-      "natural": "Marília (SP)",
-      "clubes_anteriores": [
-       "Mogi Mirim (base)",
-       "Cruzeiro",
-       "Ituano",
-       "Vila Nova",
-       "Figueirense",
-       "Joinville",
-       "Boavista-RJ"
-      ],
-      "titulos": [
-       "Copa Rio 2026 (Boavista)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "João Lucas",
-     "posicao": "Meia",
-     "renovou": true,
-     "segue": false,
-     "foto": null,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/joao-lucas/584223",
-      "clubes": [
-       "Marília"
-      ],
-      "jogos": 20,
-      "minutos": 713,
-      "gols": 1,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Erik Bessa",
-     "posicao": "Atacante",
-     "foto": null,
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/erik-bessa/562792",
-      "clubes": [
-       "XV de Piracicaba"
-      ],
-      "jogos": 35,
-      "minutos": 924,
-      "gols": 2,
-      "assistencias": 1,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1996-05-24",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Alyson Motta",
-     "posicao": "Atacante",
-     "renovou": true,
-     "segue": false,
-     "foto": null,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/alyson-motta/647950",
-      "clubes": [
-       "Marília",
-       "Tirol",
-       "EC São Bernardo"
-      ],
-      "jogos": 29,
-      "minutos": 1775,
-      "gols": 3,
-      "assistencias": 3,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Albert",
-     "posicao": "Volante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-05-albert-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:19:50-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/albert/447861",
-      "clubes": [
-       "Pouso Alegre",
-       "Portuguesa-RJ"
-      ],
-      "jogos": 13,
-      "minutos": 642,
-      "gols": 0,
-      "assistencias": 1,
-      "escudos": {
-       "Pouso Alegre": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/pouso-alegre.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "1996-09-02",
-     "de": "",
-     "ficha": {
-      "no_clube": "54 jogos e 6 gols pelo MAC; vice da Copa Paulista 2022",
-      "clubes_anteriores": [
-       "Portuguesa-RJ",
-       "Pouso Alegre"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Luiz Gustavo",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-06-luiz-gustavo-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:10:28-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/luiz-gustavo/887706",
-      "clubes": [
-       "XV de Piracicaba"
-      ],
-      "jogos": 15,
-      "minutos": 809,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "2004-11-22",
-     "de": "XV de Piracicaba",
-     "ficha": {
-      "clubes_anteriores": [
-       "XV de Piracicaba"
-      ],
-      "titulos": [
-       "Copa Paulista 2025 (XV de Piracicaba)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Lucas Alisson",
-     "posicao": "Volante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-06-lucas-alisson-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:19:50-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/lucas-alisson/550974",
-      "clubes": [
-       "Barreiras FC",
-       "Santo André"
-      ],
-      "jogos": 19,
-      "minutos": 1363,
-      "gols": 1,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1999-05-13",
-     "de": "Santo André",
-     "ficha": {
-      "clubes_anteriores": [
-       "Corinthians (base)",
-       "Fortaleza",
-       "Floresta",
-       "Campinense",
-       "Treze",
-       "Barra",
-       "Santo André",
-       "Barreiras"
-      ],
-      "titulos": [
-       "Série D 2025 (Barra)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Iury Marley",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-06-iury-marley-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:19:50-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/iury-marley/738374",
-      "clubes": [
-       "Ceilândia",
-       "Hercílio Luz",
-       "Jataiense"
-      ],
-      "jogos": 16,
-      "minutos": 984,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {
-       "Hercílio Luz": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/hercilio-luz.png"
-      }
-     },
-     "selos": [
-      {
-       "texto": "Campeão Catarinense 2026",
-       "fonte": "https://www.futebolinterior.com.br/marilia-anuncia-lateral-para-serie-a2/"
-      }
-     ],
-     "nascimento": "2001-07-17",
-     "de": "Hercílio Luz",
-     "ficha": {
-      "clubes_anteriores": [
-       "Bahia (base)",
-       "Atlético-MG (base)",
-       "Taquaritinga",
-       "Princesa",
-       "Mamoré",
-       "Operário-MT",
-       "URT",
-       "Hercílio Luz"
-      ],
-      "titulos": [
-       "Série A3 2025 (Sertãozinho)",
-       "Catarinense Série B 2026 (Hercílio Luz)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Henrique Guedes",
-     "posicao": "Goleiro",
-     "renovou": true,
-     "segue": false,
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-07-henrique-guedes-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:10:28-03:00"
-     },
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/henrique/723293",
-      "clubes": [
-       "Marília"
-      ],
-      "obs": "sem jogos registrados em 2026",
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {
-      "idade": 25,
-      "idade_em": "2026-11-07",
-      "clubes_anteriores": [
-       "Linense",
-       "Araçatuba",
-       "Vocem",
-       "Independente de Limeira",
-       "Atlético Três Corações"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Felipe Nicolas",
-     "posicao": "Goleiro",
-     "renovou": true,
-     "segue": false,
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-07-felipe-nicolas-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:10:28-03:00"
-     },
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/felipe-pereira/496228",
-      "clubes": [
-       "Marília",
-       "Catanduva"
-      ],
-      "jogos": 13,
-      "minutos": 1170,
-      "gols": 0,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {
-      "clubes_anteriores": [
-       "Taubaté (base)",
-       "União Suzano",
-       "Santa Catarina"
-      ],
-      "titulos": [
-       "Paulista Segunda Divisão 2021 (União Suzano)",
-       "Série C Catarinense (Santa Catarina)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Willian Bigode",
-     "posicao": "Volante",
-     "renovou": true,
-     "segue": false,
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-08-willian-bigode-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:10:28-03:00"
-     },
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/willian-bigode/552861",
-      "clubes": [
-       "Hercílio Luz",
-       "Marília"
-      ],
-      "jogos": 26,
-      "minutos": 2019,
-      "gols": 3,
-      "assistencias": 0,
-      "escudos": {
-       "Hercílio Luz": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/hercilio-luz.png"
-      }
-     },
-     "selos": [],
-     "ficha": {
-      "no_clube": "Marcou um dos gols do jogo do acesso à A2",
-      "clubes_anteriores": [
-       "São Bernardo FC (base)",
-       "Atlético Diadema",
-       "Penapolense",
-       "Francana",
-       "EC São Bernardo",
-       "Ipatinga",
-       "Santo André",
-       "Hercílio Luz"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Matheus Prado",
-     "posicao": "Meia",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-matheus-prado-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:04:05-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/matheus-prado/620623",
-      "clubes": [
-       "Pelotas",
-       "Piauí",
-       "Sertãozinho"
-      ],
-      "jogos": 32,
-      "minutos": 1904,
-      "gols": 6,
-      "assistencias": 0,
-      "escudos": {
-       "Pelotas": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/pelotas.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "2000-08-06",
-     "de": "Pelotas",
-     "ficha": {
-      "idade": 26,
-      "idade_em": "2026-11-09",
-      "clubes_anteriores": [
-       "Sertãozinho",
-       "Piauí",
-       "Pelotas",
-       "Monte Azul",
-       "Colorado Caieiras",
-       "CEOV Operário",
-       "Francana",
-       "Mamoré",
-       "Itabaiana",
-       "Comercial",
-       "Oratory Youths (Malta)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Alan Leite",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-alan-leite-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.futebolinterior.com.br/marilia-anuncia-o-artilheiro-alan-leite/",
-      "ia": true,
-      "em": "2026-11-15T18:41:59-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/alan-leite/723287",
-      "clubes": [
-       "Glória",
-       "Coimbra-MG",
-       "Catanduva"
-      ],
-      "jogos": 32,
-      "minutos": 2245,
-      "gols": 4,
-      "assistencias": 1,
-      "escudos": {
-       "Glória": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/gloria.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "2001-01-04",
-     "de": "",
-     "ficha": {
-      "clubes_anteriores": [
-       "Guarani",
-       "Campinense",
-       "ASA",
-       "XV de Jaú",
-       "Taquaritinga",
-       "Catanduva",
-       "Coimbra",
-       "Glória"
-      ],
-      "titulos": [
-       "Série A3 2025 (Sertãozinho)",
-       "Paraibano 2022 (Campinense)",
-       "Paraibano 2ª divisão 2022 (Serra Branca)"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Gustavo Kuhn",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-10-gustavo-kuhn-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.futebolinterior.com.br/marilia-traz-lateral-xv-de-piracicaba/",
-      "ia": true,
-      "em": "2026-11-15T18:41:59-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/gustavo-kuhn/907629",
-      "clubes": [
-       "APAFUT",
-       "XV de Piracicaba"
-      ],
-      "jogos": 16,
-      "minutos": 634,
-      "gols": 1,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "2003-07-22",
-     "de": "XV de Piracicaba",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Wallace Moraes",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-11-wallace-moraes-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:04:05-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/wallace-moraes/693176",
-      "clubes": [
-       "Primavera AC",
-       "Monte Azul"
-      ],
-      "jogos": 25,
-      "minutos": 1511,
-      "gols": 4,
-      "assistencias": 1,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "2000-12-15",
-     "de": "Primavera-MT",
-     "ficha": {
-      "clubes_anteriores": [
-       "Remo (base)",
-       "Monte Azul",
-       "Primavera-MT",
-       "Barra-SC",
-       "Santa Rosa",
-       "Resende",
-       "Manauara"
-      ],
-      "destaques": [
-       "Em 2026: Série A2 pelo Monte Azul e Série D pelo Primavera-MT"
-      ],
-      "redes": {
-       "instagram": "wallacemoraes00"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Alessandro",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-12-alessandro-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-20T22:04:05-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/alessandro/646804",
-      "clubes": [
-       "Passo Fundo",
-       "Lagarto-SE",
-       "Dourados AC"
-      ],
-      "jogos": 18,
-      "minutos": 1252,
-      "gols": 1,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [
-      {
-       "texto": "Campeão Gaúcho Série A2 2026",
-       "fonte": "https://www.futebolinterior.com.br/marilia-acerta-com-lateral-ex-juventude/"
-      }
-     ],
-     "nascimento": "1999-01-06",
-     "de": "",
-     "ficha": {
-      "clubes_anteriores": [
-       "Figueirense (base)",
-       "Juventude",
-       "Ceará",
-       "Ituano",
-       "Botafogo-PB",
-       "Santo André",
-       "São Luiz",
-       "Luverdense",
-       "Dourados",
-       "Lagarto",
-       "Passo Fundo"
-      ],
-      "titulos": [
-       "Divisão de Acesso Gaúcha 2026 (Passo Fundo)"
-      ],
-      "destaques": [
-       "Em 2026: Sul-Mato-Grossense pelo Dourados e Série D pelo Lagarto-SE"
-      ],
-      "redes": {
-       "instagram": "ale6oficial"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Luan Silva",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-26-luan-silva-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/mariliaac1942/",
-      "ia": true,
-      "em": "2026-11-28T13:23:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Hercílio Luz",
-     "ficha": {
-      "clubes_anteriores": [
-       "Guarani (base)",
-       "Mirassol",
-       "Estoril Praia (Portugal)",
-       "Alverca (Portugal)",
-       "Botafogo-SP",
-       "Primavera",
-       "Patrocinense",
-       "Fluminense de Feira",
-       "Iguatu",
-       "Nola (Itália)",
-       "Monte Azul",
-       "Hercílio Luz"
-      ],
-      "titulos": [
-       "Campeão do Catarinense Série B 2026 com o Hercílio Luz"
-      ],
-      "redes": {
-       "instagram": "luuansilva98"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Wagner Coradin",
-     "posicao": "Goleiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-30-wagner-coradin-marilia.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2026/08/Wagner-Coradin-Marilia.webp",
-      "ia": true,
-      "em": "2026-12-02T01:31:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Hercílio Luz",
-     "ficha": {},
-     "comissao": false
-    }
-   ],
-   "chegaram": [
-    {
-     "nome": "Marcelo Marelli",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-10-18"
-    },
-    {
-     "nome": "Gabriel Oliveira",
-     "de": "São José",
-     "tipo": "Contratação",
-     "data": "2026-11-03"
-    },
-    {
-     "nome": "Marcos Moser",
-     "de": "Capivariano",
-     "tipo": "Contratação",
-     "data": "2026-11-05"
-    },
-    {
-     "nome": "Keké",
-     "de": "Boavista-RJ",
-     "tipo": "Contratação",
-     "data": "2026-11-05"
-    },
-    {
-     "nome": "Erik Bessa",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-05"
-    },
-    {
-     "nome": "Albert",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-05"
-    },
-    {
-     "nome": "Luiz Gustavo",
-     "de": "XV de Piracicaba",
-     "tipo": "Contratação",
-     "data": "2026-11-06"
-    },
-    {
-     "nome": "Lucas Alisson",
-     "de": "Santo André",
-     "tipo": "Contratação",
-     "data": "2026-11-06"
-    },
-    {
-     "nome": "Iury Marley",
-     "de": "Hercílio Luz",
-     "tipo": "Contratação",
-     "data": "2026-11-06"
-    },
-    {
-     "nome": "Matheus Prado",
-     "de": "Pelotas",
-     "tipo": "Contratação",
-     "data": "2026-11-09"
-    },
-    {
-     "nome": "Alan Leite",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-09"
-    },
-    {
-     "nome": "Gustavo Kuhn",
-     "de": "XV de Piracicaba",
-     "tipo": "Contratação",
-     "data": "2026-11-10"
-    },
-    {
-     "nome": "Wallace Moraes",
-     "de": "Primavera-MT",
-     "tipo": "Contratação",
-     "data": "2026-11-11"
-    },
-    {
-     "nome": "Alessandro",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-12"
-    },
-    {
-     "nome": "Luan Silva",
-     "de": "Hercílio Luz",
-     "tipo": "Contratação",
-     "data": "2026-11-26"
-    },
-    {
-     "nome": "Wagner Coradin",
-     "de": "Hercílio Luz",
-     "tipo": "Volta de empréstimo",
-     "data": "2026-11-30"
-    }
-   ],
-   "sairam": []
-  },
   "noroeste": {
    "atualizado": "2026-10-20",
    "fonte": "",
@@ -10240,695 +11274,6 @@
     }
    ],
    "sairam": []
-  },
-  "ituano": {
-   "atualizado": "2026-11-27",
-   "fonte": "",
-   "em_montagem": true,
-   "jogadores": [
-    {
-     "nome": "Luiz Henrique",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-luiz-henrique-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2026/10/ituano-luiz-henrique2.webp",
-      "ia": true,
-      "em": "2026-11-14T05:00:04-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "jogos": 23,
-      "minutos": 1607,
-      "gols": 1,
-      "assistencias": 1,
-      "clubes": [
-       "Retrô",
-       "Noroeste"
-      ],
-      "fonte": "https://www.ogol.com.br/jogador/luiz-henrique/562358",
-      "escudos": {
-       "Retrô": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/retro.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "1998-01-17",
-     "de": "Noroeste",
-     "ficha": {
-      "natural": "Salvador/BA",
-      "idade": 28,
-      "idade_em": "2026-10-28",
-      "clubes_anteriores": [
-       "Grêmio (base)",
-       "Guarani de Venâncio Aires",
-       "Cruzeiro",
-       "Juventus Jaraguá",
-       "Brusque",
-       "Mirassol",
-       "Londrina",
-       "Bahia",
-       "CRB",
-       "Retrô",
-       "Noroeste"
-      ],
-      "titulos": [
-       "Campeão da Série D 2020 com o Mirassol"
-      ],
-      "destaques": [
-       "Acesso à Série A com o Bahia em 2022 (43 jogos)",
-       "41 jogos e 3 gols pelo Londrina em 2021"
-      ]
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Eduardo Henrique",
-     "posicao": "Zagueiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-eduardo-henrique-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2026/11/ituano-eduardo-henriqe.webp",
-      "ia": true,
-      "em": "2026-11-14T05:00:04-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "jogos": 20,
-      "clube": "Floresta",
-      "fonte": "https://www.futebolinterior.com.br/ituano-confirma-zagueiro-ex-atletico-go/",
-      "clubes": [
-       "Floresta"
-      ],
-      "escudos": {
-       "Floresta": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/floresta.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "",
-     "de": "Floresta",
-     "ficha": {
-      "natural": "Santa Rita do Sapucaí/MG",
-      "idade": 24,
-      "idade_em": "2026-10-30",
-      "clubes_anteriores": [
-       "Pouso Alegre (base)",
-       "Atlético-GO (base)",
-       "Porto Vitória (base)",
-       "Betim",
-       "Sampaio Corrêa",
-       "Ansan Greeners (Coreia do Sul)",
-       "Floresta"
-      ],
-      "destaques": [
-       "2026 no Floresta: 20 jogos e 1 gol (Cearense e Série C), segundo o Ituano",
-       "2025: 20 jogos pelo Sampaio Corrêa e 16 pelo Ansan Greeners"
-      ],
-      "redes": {
-       "instagram": "eduardohenrique_02_"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Fausto Dias",
-     "posicao": "Treinador",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-09-fausto-dias-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/ituanofc/",
-      "ia": true,
-      "em": "2026-11-28T13:29:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "",
-     "ficha": {
-      "natural": "Jundiaí/SP",
-      "idade": 45,
-      "idade_em": "2026-10-28",
-      "inicio": "Trabalhou nas categorias de base de Taquaritinga, SKA Brasil e Athletic-MG; em 2022 foi auxiliar de Roger Silva no Athletic-MG e na Inter de Limeira. Primeira experiência como técnico principal no Paulista",
-      "no_clube": "Chegou ao Ituano em dezembro de 2025 como auxiliar de Mazola Júnior, dirigiu o time em jogos da Série C de 2026 e foi efetivado para 2027",
-      "titulos": [
-       "Campeão da Segunda Divisão paulista (Bezinha) 2024 com o Paulista"
-      ],
-      "acessos": [
-       "Acesso à Série A4 em 2024 com o Paulista",
-       "Acesso à Série A3 em 2025 com o Paulista"
-      ],
-      "destaques": [
-       "Acesso à Série A3 com o Paulista em 2025",
-       "Técnico do sub-20 do SKA Brasil em 2023"
-      ],
-      "clubes_anteriores": [
-       "Paulista",
-       "Inter de Limeira",
-       "Athletic-MG",
-       "SKA Brasil",
-       "Taquaritinga"
-      ],
-      "fontes": [
-       "https://tribunadejundiai.com.br/mais/esportes/fausto-dias-deixa-paulista-futebol-clube/",
-       "https://tribunadejundiai.com.br/mais/esportes/paulista-de-jundiai-vence-nacional-por-3-a-0-e-garante-acesso-a-serie-a3-do-paulistao-2026/",
-       "https://www.futebolinterior.com.br/fausto-dias-deixa-comando-do-paulista/",
-       "https://www.futebolinterior.com.br/ituano-confirma-a-chegada-de-treinador-para-a-temporada-2027/",
-       "https://www.futebolinterior.com.br/segundona-conheca-os-ultimos-20-tecnicos-campeoes-desta-divisao/",
-       "https://www.futebolinterior.com.br/tecnico-acerta-com-ituano-para-serie-a2/",
-       "https://www.futebolinterior.com.br/tecnicos-paulistao-serie-a4-2025/"
-      ]
-     },
-     "comissao": true
-    },
-    {
-     "nome": "Wesley",
-     "posicao": "Goleiro",
-     "renovou": true,
-     "segue": false,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Vini Oliveira",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Victor Reis",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Razera",
-     "posicao": "Atacante",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Neto Berola",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-neto-berola-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2025/05/IMG_9348.webp",
-      "ia": true,
-      "em": "2026-11-14T05:00:04-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/neto-berola/95922",
-      "clubes": [
-       "Ituano"
-      ],
-      "jogos": 34,
-      "minutos": 2273,
-      "gols": 9,
-      "assistencias": 2,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1987-11-18",
-     "de": "",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Marlon Yan",
-     "posicao": "",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Luketa",
-     "posicao": "Atacante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-luketa-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2026/03/Captura-de-tela-2026-03-17-154445.webp",
-      "ia": true,
-      "em": "2026-11-14T05:00:04-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "jogos": 26,
-      "minutos": 1809,
-      "gols": 11,
-      "assistencias": 0,
-      "clubes": [
-       "Sertãozinho",
-       "Boavista-RJ"
-      ],
-      "fonte": "https://www.ogol.com.br/jogador/luketa/715512",
-      "escudos": {
-       "Boavista-RJ": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/boavista-rj.png"
-      }
-     },
-     "selos": [
-      {
-       "texto": "Artilheiro do Paulistão A2 2026",
-       "fonte": "https://www.futebolinterior.com.br/ituano-saida-de-quatro-jogadores/"
-      }
-     ],
-     "nascimento": "1999-03-06",
-     "de": "Sertãozinho",
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Lucas Wingert",
-     "posicao": "Goleiro",
-     "renovou": true,
-     "segue": false,
-     "foto": null,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/lucas-wingert/612374",
-      "clubes": [
-       "Ituano"
-      ],
-      "jogos": 25,
-      "minutos": 2118,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Lucas Stefanello",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Léo Souza",
-     "posicao": "",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Kauan Richard",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Isaque",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-isaque-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://images.futebolinterior.com.br/2026/11/isaque-ituano.webp",
-      "ia": true,
-      "em": "2026-11-14T05:00:04-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/isaque/688956",
-      "clubes": [
-       "Itabaiana"
-      ],
-      "jogos": 23,
-      "minutos": 1202,
-      "gols": 3,
-      "assistencias": 0,
-      "escudos": {
-       "Itabaiana": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/itabaiana.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "2001-09-14",
-     "de": "Itabaiana",
-     "ficha": {
-      "nome_completo": "Isaque Aparecido da Silva",
-      "natural": "São Paulo/SP",
-      "idade": 25,
-      "idade_em": "2026-11-13",
-      "clubes_anteriores": [
-       "Juventus-SP (base e profissional)",
-       "Santa Cruz de Natal",
-       "Jacobina",
-       "Galícia",
-       "União Suzano",
-       "Portuguesa Santista",
-       "Itabaiana"
-      ],
-      "destaques": [
-       "Em 2026, pelo Itabaiana: Série C, Copa do Nordeste e Sergipano, 23 jogos e 3 gols, segundo o Ituano"
-      ],
-      "redes": {
-       "instagram": "iamsilvang"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Guilherme Xavier",
-     "posicao": "Meia",
-     "renovou": false,
-     "segue": true,
-     "foto": null,
-     "numeros": null,
-     "selos": [],
-     "ficha": {},
-     "comissao": false
-    },
-    {
-     "nome": "Gabriel Gasparotto",
-     "posicao": "Goleiro",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-13-gabriel-gasparotto-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/ituanofc/",
-      "ia": true,
-      "em": "2026-11-28T13:29:00-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/gabriel-gasparotto/217331",
-      "clubes": [
-       "Santo André"
-      ],
-      "jogos": 14,
-      "minutos": 1260,
-      "assistencias": 0,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "1993-12-09",
-     "de": "",
-     "ficha": {
-      "natural": "Lucélia/SP",
-      "idade": 32,
-      "idade_em": "2026-10-26",
-      "clubes_anteriores": [
-       "Santos (base e profissional)",
-       "Capivariano",
-       "Ferroviária",
-       "Arouca (Portugal)",
-       "São Bernardo",
-       "Novorizontino",
-       "Mirassol",
-       "Figueirense",
-       "Botafogo-SP",
-       "Chapecoense",
-       "Santo André"
-      ],
-      "titulos": [
-       "Copa São Paulo 2013 com o Santos",
-       "Campeão da Série A2 2021 com o São Bernardo",
-       "Campeão da Série C 2022 com o Mirassol"
-      ],
-      "destaques": [
-       "Acesso à Série B com o Novorizontino em 2021",
-       "Duas convocações para a Seleção Brasileira de base"
-      ],
-      "redes": {
-       "instagram": "gabrielgasparottoo"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Williams Bahia",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-20-williams-bahia-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/ituanofc/",
-      "ia": true,
-      "em": "2026-11-28T13:27:00-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/williams-bahia/684133",
-      "clubes": [
-       "Azuriz Futebol",
-       "Piauí"
-      ],
-      "jogos": 26,
-      "minutos": 2024,
-      "gols": 1,
-      "assistencias": 1,
-      "escudos": {}
-     },
-     "selos": [],
-     "nascimento": "2000-02-25",
-     "de": "Azuriz",
-     "ficha": {
-      "nome_completo": "Williams Silva dos Santos",
-      "natural": "Tanquinho/BA",
-      "idade": 26,
-      "idade_em": "2026-11-20",
-      "contrato": "até o fim da Série C",
-      "clubes_anteriores": [
-       "Náutico (base e profissional)",
-       "Azuriz",
-       "Rio Branco-SP",
-       "Inter de Lages",
-       "Inter de Limeira",
-       "Piauí"
-      ],
-      "titulos": [
-       "Campeão pernambucano 2021 com o Náutico"
-      ],
-      "redes": {
-       "instagram": "williams_santos22"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Vitinho",
-     "posicao": "Lateral",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-26-vitinho-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/ituanofc/",
-      "ia": true,
-      "em": "2026-11-28T13:27:00-03:00"
-     },
-     "novo": true,
-     "numeros": {},
-     "selos": [],
-     "nascimento": "",
-     "de": "Flamengo-SP",
-     "ficha": {
-      "nome_completo": "Vitor dos Santos Nascimento",
-      "natural": "Francisco Morato/SP",
-      "idade": 23,
-      "idade_em": "2026-11-26",
-      "clubes_anteriores": [
-       "Paulista (base e profissional)",
-       "Grêmio Osasco (base)",
-       "Porto Vitória (base)",
-       "São Caetano",
-       "Flamengo-SP"
-      ],
-      "destaques": [
-       "Acessos com o Paulista em 2024 e 2025, com o técnico Fausto Dias; seleção do campeonato",
-       "59 jogos e 5 gols na carreira, segundo o Ituano"
-      ],
-      "redes": {
-       "instagram": "s.vitinho_03"
-      }
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Rafael Carrilho",
-     "posicao": "Volante",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-27-rafael-carrilho-ituano.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.instagram.com/ituanofc/",
-      "ia": true,
-      "em": "2026-11-28T13:25:00-03:00"
-     },
-     "novo": true,
-     "numeros": {
-      "fonte": "https://www.ogol.com.br/jogador/rafael-carrilho/449096",
-      "clubes": [
-       "Ferroviária",
-       "São José-RS"
-      ],
-      "jogos": 34,
-      "minutos": 2194,
-      "gols": 0,
-      "assistencias": 1,
-      "escudos": {
-       "São José-RS": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/sao-jose-rs.png"
-      }
-     },
-     "selos": [],
-     "nascimento": "1995-01-08",
-     "de": "Ferroviária",
-     "ficha": {
-      "nome_completo": "Rafael Carrilho Delvaux",
-      "natural": "Porto Alegre/RS",
-      "idade": 31,
-      "idade_em": "2026-11-27",
-      "clubes_anteriores": [
-       "Grêmio (base)",
-       "Cruzeiro (base)",
-       "Athletico-PR (base)",
-       "São José-RS",
-       "Figueirense",
-       "Ypiranga-RS",
-       "Cianorte",
-       "São Luiz-RS",
-       "Manaus",
-       "Novo Hamburgo",
-       "Gama",
-       "Guarany de Bagé",
-       "Avenida",
-       "Luverdense",
-       "Linense",
-       "Boavista-RJ",
-       "Ferroviária"
-      ],
-      "destaques": [
-       "Subiu com a Ferroviária para a Série A1 paulista e para a Série B em 2026"
-      ],
-      "redes": {
-       "instagram": "rafaelcarrilho1"
-      }
-     },
-     "comissao": false
-    }
-   ],
-   "chegaram": [
-    {
-     "nome": "Luiz Henrique",
-     "de": "Noroeste",
-     "tipo": "Contratação",
-     "data": "2026-10-28"
-    },
-    {
-     "nome": "Eduardo Henrique",
-     "de": "Floresta",
-     "tipo": "Contratação",
-     "data": "2026-11-02"
-    },
-    {
-     "nome": "Fausto Dias",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-09"
-    },
-    {
-     "nome": "Neto Berola",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-13"
-    },
-    {
-     "nome": "Luketa",
-     "de": "Sertãozinho",
-     "tipo": "Contratação",
-     "data": "2026-11-13"
-    },
-    {
-     "nome": "Isaque",
-     "de": "Itabaiana",
-     "tipo": "Contratação",
-     "data": "2026-11-13"
-    },
-    {
-     "nome": "Gabriel Gasparotto",
-     "de": "",
-     "tipo": "Contratação",
-     "data": "2026-11-13"
-    },
-    {
-     "nome": "Williams Bahia",
-     "de": "Azuriz",
-     "tipo": "Contratação",
-     "data": "2026-11-20"
-    },
-    {
-     "nome": "Vitinho",
-     "de": "Flamengo-SP",
-     "tipo": "Contratação",
-     "data": "2026-11-26"
-    },
-    {
-     "nome": "Rafael Carrilho",
-     "de": "Ferroviária",
-     "tipo": "Contratação",
-     "data": "2026-11-27"
-    }
-   ],
-   "sairam": [
-    {
-     "nome": "Thassio",
-     "para": "",
-     "tipo": "Saída",
-     "data": "2026-11-06",
-     "estava_no_elenco": false
-    },
-    {
-     "nome": "Lipe Gadol",
-     "para": "",
-     "tipo": "Saída",
-     "data": "2026-11-06",
-     "estava_no_elenco": false
-    },
-    {
-     "nome": "Fernando Canesin",
-     "para": "",
-     "tipo": "Saída",
-     "data": "2026-11-06",
-     "estava_no_elenco": false
-    },
-    {
-     "nome": "Alason Carioca",
-     "para": "",
-     "tipo": "Saída",
-     "data": "2026-11-06",
-     "estava_no_elenco": false
-    }
-   ]
   },
   "rioclaro": {
    "atualizado": "2026-11-19",
@@ -15550,7 +15895,7 @@
    ]
   },
   "saocaetano": {
-   "atualizado": "2026-12-03",
+   "atualizado": "2026-12-04",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -15606,7 +15951,57 @@
      "de": "",
      "ficha": {
       "idade": 23,
-      "idade_em": "2026-12-03"
+      "idade_em": "2026-12-03",
+      "clubes_anteriores": [
+       "Mauá FC",
+       "SKA Brasil-SP",
+       "Decisão-PE",
+       "Paulista"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Kaio Teixeira",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Novorizontino",
+     "ficha": {
+      "idade": 20,
+      "idade_em": "2026-12-04",
+      "clubes_anteriores": [
+       "Nacional de Muriaé",
+       "Pafos (Chipre)",
+       "Palmeiras",
+       "Nação-SC",
+       "Novorizontino"
+      ],
+      "titulos": [
+       "Copa do Brasil Sub-17 2023 (Palmeiras)"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Caio Egídio",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 21,
+      "idade_em": "2026-12-04",
+      "clubes_anteriores": [
+       "Rio Branco-SP",
+       "Paulínia"
+      ]
      },
      "comissao": false
     }
@@ -15623,6 +16018,18 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-12-03"
+    },
+    {
+     "nome": "Kaio Teixeira",
+     "de": "Novorizontino",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
+    },
+    {
+     "nome": "Caio Egídio",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
     }
    ],
    "sairam": []
@@ -16875,67 +17282,64 @@
    "chegaram": [],
    "sairam": []
   },
-  "saobernardo": {
-   "atualizado": "2026-12-02",
+  "juventus": {
+   "atualizado": "2026-12-05",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
     {
-     "nome": "Foguinho",
+     "nome": "Juan Zuluaga",
      "posicao": "Volante",
-     "renovou": true,
-     "segue": false,
-     "foto": null,
-     "numeros": {
-      "jogos": 43,
-      "clubes": [
-       "São Bernardo"
-      ],
-      "obs": "recorte: 43 dos 55 jogos do São Bernardo em 2026, segundo a matéria",
-      "fonte": "https://www.futebolinterior.com.br/caua-de-almeida-assume-o-sao-bernardo/",
-      "escudos": {}
-     },
-     "selos": [],
-     "ficha": {
-      "idade": 34,
-      "idade_em": "2026-12-02",
-      "no_clube": "desde 2025, 62 jogos",
-      "contrato": "até novembro de 2027"
-     },
-     "comissao": false
-    },
-    {
-     "nome": "Cauan de Almeida",
-     "posicao": "Treinador",
      "foto": null,
      "novo": true,
-     "numeros": {},
-     "selos": [],
+     "numeros": {
+      "jogos": 1,
+      "gols": 0,
+      "minutos": 22,
+      "minutos_estimados": true,
+      "clube": "Operário-PR",
+      "clubes": [
+       "Operário-PR"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [
+      {
+       "texto": "Campeão Paranaense 2026",
+       "fonte": "https://www.futebolinterior.com.br/juventus-volante-colombiano-no-paulistao/"
+      }
+     ],
      "nascimento": "",
-     "de": "Avaí",
+     "de": "Operário-PR",
      "ficha": {
-      "natural": "São Bernardo do Campo (SP)",
-      "idade": 37,
-      "idade_em": "2026-12-02",
+      "natural": "Medellín (Colômbia)",
+      "idade": 33,
+      "idade_em": "2026-12-05",
       "clubes_anteriores": [
-       "Avaí",
-       "Portuguesa",
-       "América-MG"
+       "Independiente Medellín",
+       "Jaguares de Córdoba",
+       "América de Cali",
+       "Atlético Bucaramanga",
+       "Deportivo Pereira",
+       "Santa Fe",
+       "Operário-PR"
       ],
       "titulos": [
-       "Recopa Catarinense (Avaí)",
-       "Copa Sul-Sudeste (Avaí)"
+       "Torneo Finalización 2019 (América de Cali)",
+       "Torneo Finalización 2022 (Deportivo Pereira)",
+       "Paranaense 2025 e 2026 (Operário-PR)"
       ]
      },
-     "comissao": true
+     "comissao": false
     }
    ],
    "chegaram": [
     {
-     "nome": "Cauan de Almeida",
-     "de": "Avaí",
-     "tipo": "Contratação",
-     "data": "2026-12-02"
+     "nome": "Juan Zuluaga",
+     "de": "Operário-PR",
+     "tipo": "Empréstimo",
+     "data": "2026-12-05"
     }
    ],
    "sairam": []

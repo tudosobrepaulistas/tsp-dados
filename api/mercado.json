@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T18:00:00-03:00",
+ "gerado": "2026-12-06T06:57:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,129 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-05-juan-zuluaga-juventus",
+   "data": "2026-12-05",
+   "jogador": "Juan Zuluaga",
+   "posicao": "Volante",
+   "tipo": "emprestimo",
+   "tipo_nome": "Empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Colombiano (Juan Pablo Zuluaga Estrada), emprestado pelo Operário-PR para o Paulistão 2027",
+   "de": {
+    "nome": "Operário-PR",
+    "slug": "",
+    "id": 900029,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/juventus-volante-colombiano-no-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 1,
+    "gols": 0,
+    "minutos": 22,
+    "minutos_estimados": true,
+    "clube": "Operário-PR",
+    "clubes": [
+     "Operário-PR"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [
+    {
+     "texto": "Campeão Paranaense 2026",
+     "fonte": "https://www.futebolinterior.com.br/juventus-volante-colombiano-no-paulistao/"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "natural": "Medellín (Colômbia)",
+    "idade": 33,
+    "idade_em": "2026-12-05",
+    "clubes_anteriores": [
+     "Independiente Medellín",
+     "Jaguares de Córdoba",
+     "América de Cali",
+     "Atlético Bucaramanga",
+     "Deportivo Pereira",
+     "Santa Fe",
+     "Operário-PR"
+    ],
+    "titulos": [
+     "Torneo Finalización 2019 (América de Cali)",
+     "Torneo Finalización 2022 (Deportivo Pereira)",
+     "Paranaense 2025 e 2026 (Operário-PR)"
+    ]
+   },
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
+   "id": "2026-12-04-kaio-teixeira-sao-caetano",
+   "data": "2026-12-04",
+   "jogador": "Kaio Teixeira",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Centroavante; Ex-Palmeiras; promovido do Sub-20 ao profissional no Novorizontino; para as competições de 2027",
+   "de": {
+    "nome": "Novorizontino",
+    "slug": "novorizontino",
+    "id": 900021,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Caetano",
+    "slug": "saocaetano",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.dgabc.com.br/Noticia/4372458/sao-caetano-contrata-kaio-teixeira-ex-palmeiras-e-novorizontino-para-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 20,
+    "idade_em": "2026-12-04",
+    "clubes_anteriores": [
+     "Nacional de Muriaé",
+     "Pafos (Chipre)",
+     "Palmeiras",
+     "Nação-SC",
+     "Novorizontino"
+    ],
+    "titulos": [
+     "Copa do Brasil Sub-17 2023 (Palmeiras)"
+    ]
+   },
+   "comissao": false,
+   "dono": "saocaetano"
+  },
   {
    "id": "2026-12-04-jaderson-ferroviaria",
    "data": "2026-12-04",
@@ -213,6 +336,51 @@
    "dono": "botafogosp"
   },
   {
+   "id": "2026-12-04-caio-egidio-sao-caetano",
+   "data": "2026-12-04",
+   "jogador": "Caio Egídio",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o setor ofensivo em 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São Caetano",
+    "slug": "saocaetano",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.dgabc.com.br/Noticia/4372451/sao-caetano-anuncia-caio-egidio-como-reforco-para-o-setor-ofensivo"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 21,
+    "idade_em": "2026-12-04",
+    "clubes_anteriores": [
+     "Rio Branco-SP",
+     "Paulínia"
+    ]
+   },
+   "comissao": false,
+   "dono": "saocaetano"
+  },
+  {
    "id": "2026-12-03-renato-marola-sao-caetano",
    "data": "2026-12-03",
    "jogador": "Renato Marola",
@@ -248,7 +416,13 @@
    "carreira_fonte": "",
    "ficha": {
     "idade": 23,
-    "idade_em": "2026-12-03"
+    "idade_em": "2026-12-03",
+    "clubes_anteriores": [
+     "Mauá FC",
+     "SKA Brasil-SP",
+     "Decisão-PE",
+     "Paulista"
+    ]
    },
    "comissao": false,
    "dono": "saocaetano"
