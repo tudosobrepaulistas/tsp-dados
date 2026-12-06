@@ -92,3 +92,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Confronto Corinthians x Novorizontino mostrava jogos femininos (mesmo id de time). Plugin TSP Jogos 1.9.8: `tsp_jogos_masc()` tira fem_* e base_*
   de confronto, dossiê, números do time, forma, campinho, recorte e últimos/próximos sem liga. Mundo: não há competição feminina nos dados.
 - Derek e Bruno José: nascimento, números 2026 e carreira gravados (oGol). Figurinhas: falta o Chrome com o ChatGPT logado (Browser 2 está deslogado).
+
+## 06/12/2026 — Especial pré-jogo ao vivo da final (Grêmio x Palmeiras)
+- Tema 1.21.4: "fixo" em api/especial.json (matéria destaque do especial) e título do especial numa linha. Tema 1.21.5: /wp-admin/?tsp_reler=especial.json força releitura.
+- Máquina 1.9.5: "atualiza": ID → fila 'atualiza_texto' (mesmo endereço, Chefe + compliance a cada versão; tema sensível não atualiza).
+- Matéria m5a6602132b2d (post 551442) /materia/gremio-x-palmeiras-ao-vivo-pre-jogo-final-copa-do-brasil/: 7 versões 14h20→15h55, fixo no especial.
+- Depois de 07/12 12h o especial sai do ar sozinho ("ate"); tirar "fixo" ou trocar quando houver outro especial.
