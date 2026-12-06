@@ -1,14 +1,17 @@
 {
- "_leia": "Cobertura especial da home (tema 1.13.5+). Entre 'de' e 'ate' abre a home com as notícias alternando clube e rival e o jogo da fase em andamento da 'liga'. Para desligar: 'ate' no passado. 'home_paulistao_desde' (tema 1.20.0): a partir dessa hora o bloco da Série A vira Paulistão A1 (4 grandes + os outros 12). 'fixo' (tema 1.21.4): ID da matéria que abre o especial como destaque.",
+ "_leia": "Cobertura especial da home (tema 1.13.5+). Entre 'de' e 'ate' abre a home com as notícias alternando clube e rival e o jogo da fase em andamento da 'liga'. Para desligar: 'ate' no passado. 'home_paulistao_desde' (tema 1.20.0): a partir dessa hora o bloco da Série A vira Paulistão A1 (4 grandes + os outros 12). 'fixo' (tema 1.21.4): ID da matéria que abre o especial como destaque. 'fora_home' (tema 1.21.7): IDs de matérias que não aparecem na home.",
  "de": "2026-12-04T12:00:00-03:00",
  "ate": "2026-12-07T12:00:00-03:00",
  "titulo": "Grêmio x Palmeiras",
- "sub": "Final da Copa do Brasil · Especial pré-jogo · hoje, 16h, no Mané Garrincha",
+ "sub": "Final da Copa do Brasil · Palmeiras pentacampeão · Especial pós-jogo",
  "clube": "palmeiras",
  "rival": "Grêmio",
  "rival_slug": "gremio",
  "liga": "copa_do_brasil",
  "n": 6,
  "home_paulistao_desde": "2026-12-04T12:00:00-03:00",
- "fixo": 551442
+ "fixo": 551471,
+ "fora_home": [
+  551442
+ ]
 }
