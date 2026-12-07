@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T06:57:00-03:00",
+ "gerado": "2026-12-07T06:56:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,44 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-05-lucio-borges-america",
+   "data": "2026-12-05",
+   "jogador": "Lucio Borges",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Técnico do América para o Paulistão A4 2027; dirigiu o Bandeirante na Copa Paulista",
+   "de": {
+    "nome": "Bandeirante",
+    "slug": "bandeirante",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "América",
+    "slug": "america-de-rio-preto",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/america-sp-anuncia-tecnico-lucio-borges-paulistao-a4-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "america-de-rio-preto"
+  },
   {
    "id": "2026-12-05-juan-zuluaga-juventus",
    "data": "2026-12-05",
@@ -83,6 +121,44 @@
    },
    "comissao": false,
    "dono": "juventus"
+  },
+  {
+   "id": "2026-12-05-felipe-azevedo-capivariano",
+   "data": "2026-12-05",
+   "jogador": "Felipe Azevedo",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Centroavante de 39 anos, retorna ao Capivariano para o Paulistão 2027; em 2026 marcou o gol que levou o Capivariano às quartas do Paulistão",
+   "de": {
+    "nome": "Botafogo-PB",
+    "slug": "",
+    "id": 0,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/botafogo-pb.png"
+   },
+   "para": {
+    "nome": "Capivariano",
+    "slug": "capivariano",
+    "id": 900109,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "capivariano"
   },
   {
    "id": "2026-12-04-kaio-teixeira-sao-caetano",
@@ -829,6 +905,102 @@
    },
    "comissao": false,
    "dono": "portuguesa"
+  },
+  {
+   "id": "2026-12-02-ravanelli-capivariano",
+   "data": "2026-12-02",
+   "jogador": "Ravanelli",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Ravanelli Ferreira dos Santos; retorna ao Capivariano (em 2026 jogou Paulistão pelo Capivariano e Série C por Itabaiana e Caxias)",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Capivariano",
+    "slug": "capivariano",
+    "id": 900109,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.jornalosemanario.com.br/de-volta-ao-leao-ravanelli-e-matheus-guilherme-sao-confirmados-pelo-capivariano-para-2027/",
+    "https://futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Capivariano",
+     "Itabaiana",
+     "Caxias"
+    ],
+    "obs": "recorte: 6 jogos no Paulistão pelo Capivariano e 10 jogos e 2 gols pelo Caxias, segundo a fonte",
+    "fonte": "https://www.jornalosemanario.com.br/de-volta-ao-leao-ravanelli-e-matheus-guilherme-sao-confirmados-pelo-capivariano-para-2027/",
+    "escudos": {
+     "Itabaiana": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/itabaiana.png"
+    }
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "capivariano"
+  },
+  {
+   "id": "2026-12-02-matheus-guilherme-capivariano",
+   "data": "2026-12-02",
+   "jogador": "Matheus Guilherme",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Matheus Guilherme Montagnine; retorna ao Capivariano depois da Série C pelo Guarani",
+   "de": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Capivariano",
+    "slug": "capivariano",
+    "id": 900109,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.jornalosemanario.com.br/de-volta-ao-leao-ravanelli-e-matheus-guilherme-sao-confirmados-pelo-capivariano-para-2027/",
+    "https://futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Capivariano",
+     "Guarani"
+    ],
+    "fonte": "https://www.jornalosemanario.com.br/de-volta-ao-leao-ravanelli-e-matheus-guilherme-sao-confirmados-pelo-capivariano-para-2027/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "capivariano"
   },
   {
    "id": "2026-12-02-lucas-vargas-itapirense",
@@ -1849,6 +2021,61 @@
    "dono": "linense"
   },
   {
+   "id": "2026-11-30-guilherme-nogueira-capivariano",
+   "data": "2026-11-30",
+   "jogador": "Guilherme Nogueira",
+   "posicao": "Goleiro",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta de empréstimo ao Uberlândia-MG",
+   "de": {
+    "nome": "Uberlândia",
+    "slug": "",
+    "id": 900046,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/uberlandia.png"
+   },
+   "para": {
+    "nome": "Capivariano",
+    "slug": "capivariano",
+    "id": 900109,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.jornalosemanario.com.br/capivariano-confirma-retornos-de-daniel-baianinho-e-guilherme-nogueira-para-a-temporada-2027/",
+    "https://futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 24,
+    "clubes": [
+     "Capivariano",
+     "Uberlândia"
+    ],
+    "obs": "9 jogos no Paulistão A1 pelo Capivariano e 15 na Série D pelo Uberlândia, todos como titular, segundo a fonte",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-confirma-retornos-de-daniel-baianinho-e-guilherme-nogueira-para-a-temporada-2027/",
+    "escudos": {
+     "Uberlândia": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/uberlandia.png"
+    }
+   },
+   "selos": [
+    {
+     "texto": "Campeão Brasileiro Série D 2026",
+     "fonte": "https://www.jornalosemanario.com.br/capivariano-confirma-retornos-de-daniel-baianinho-e-guilherme-nogueira-para-a-temporada-2027/"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "capivariano"
+  },
+  {
    "id": "2026-11-30-felipe-rodrigues-ferroviaria",
    "data": "2026-11-30",
    "jogador": "Felipe Rodrigues",
@@ -1986,6 +2213,54 @@
    "ficha": {},
    "comissao": false,
    "dono": "linense"
+  },
+  {
+   "id": "2026-11-30-daniel-baianinho-capivariano",
+   "data": "2026-11-30",
+   "jogador": "Daniel Baianinho",
+   "posicao": "Atacante",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta de empréstimo (Ponte Preta e Floresta-CE em 2026)",
+   "de": {
+    "nome": "Floresta-CE",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Capivariano",
+    "slug": "capivariano",
+    "id": 900109,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.jornalosemanario.com.br/capivariano-confirma-retornos-de-daniel-baianinho-e-guilherme-nogueira-para-a-temporada-2027/",
+    "https://futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Capivariano",
+     "Ponte Preta",
+     "Floresta-CE"
+    ],
+    "obs": "recorte: 8 jogos e 2 gols no Paulistão A1 pelo Capivariano, 17 jogos pela Ponte Preta e 5 pelo Floresta na Série C, segundo a fonte",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-confirma-retornos-de-daniel-baianinho-e-guilherme-nogueira-para-a-temporada-2027/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "capivariano"
   },
   {
    "id": "2026-11-30-caio-vieira-gremio-prudente",
