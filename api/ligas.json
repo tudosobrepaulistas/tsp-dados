@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/ligas.py. Não edite.",
- "gerado": "2026-12-07T16:58-03:00",
+ "gerado": "2026-12-07T16:59-03:00",
  "ligas": {
   "campeonato-ingles": {
    "times": {
@@ -3494,6 +3494,94 @@
       "fora": "Aston Villa",
       "fonte_calendario": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
      }
+    ],
+    "17": [
+     {
+      "data": "2026-12-26",
+      "casa": "Everton",
+      "fora": "Sunderland",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Fulham",
+      "fora": "Brighton",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Ipswich Town",
+      "fora": "Brentford",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Tottenham",
+      "fora": "Bournemouth",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "casa": "Aston Villa",
+      "fora": "Leeds United",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "14:30",
+      "casa": "Hull City",
+      "fora": "Liverpool",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "17:00",
+      "casa": "Newcastle",
+      "fora": "Manchester City",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "11:00",
+      "casa": "Coventry City",
+      "fora": "Chelsea",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "13:30",
+      "casa": "Manchester United",
+      "fora": "Nottingham Forest",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "16:00",
+      "casa": "Crystal Palace",
+      "fora": "Arsenal",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     }
     ]
    },
    "nome": "Premier League 2026/27",
@@ -6214,6 +6302,555 @@
         1
        ]
       }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "",
+      "casa": "Everton",
+      "fora": "Sunderland",
+      "resultado": {
+       "casa": 53,
+       "empate": 34,
+       "fora": 13,
+       "amostra": [
+        7,
+        8
+       ]
+      },
+      "ft": {
+       "0.5": 90,
+       "1.5": 72,
+       "2.5": 36
+      },
+      "ambas_sim": 43,
+      "ht": {
+       "0.5": 52,
+       "1.5": 24,
+       "2.5": 4
+      },
+      "esc": {
+       "7.5": 50,
+       "8.5": 50,
+       "9.5": 50,
+       "10.5": 50,
+       "11.5": 50,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        12,
+        13
+       ],
+       "esc": [
+        1,
+        1
+       ],
+       "car": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "",
+      "casa": "Fulham",
+      "fora": "Brighton",
+      "resultado": {
+       "casa": 27,
+       "empate": 29,
+       "fora": 44,
+       "amostra": [
+        6,
+        8
+       ]
+      },
+      "ft": {
+       "0.5": 90,
+       "1.5": 71,
+       "2.5": 36
+      },
+      "ambas_sim": 42,
+      "ht": {
+       "0.5": 62,
+       "1.5": 33,
+       "2.5": 18
+      },
+      "esc": {
+       "7.5": 75,
+       "8.5": 50,
+       "9.5": 50,
+       "10.5": 50,
+       "11.5": 50,
+       "12.5": 50,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        13,
+        14
+       ],
+       "esc": [
+        2,
+        1
+       ],
+       "car": [
+        0,
+        2
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "",
+      "casa": "Ipswich Town",
+      "fora": "Brentford",
+      "resultado": {
+       "casa": 25,
+       "empate": 50,
+       "fora": 25,
+       "amostra": [
+        6,
+        6
+       ]
+      },
+      "ft": {
+       "0.5": 100,
+       "1.5": 96,
+       "2.5": 59
+      },
+      "ambas_sim": 62,
+      "ht": {
+       "0.5": 88,
+       "1.5": 50,
+       "2.5": 12
+      },
+      "esc": {
+       "7.5": 25,
+       "8.5": 25,
+       "9.5": 0,
+       "10.5": 0,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 100,
+       "3.5": 100,
+       "4.5": 50,
+       "5.5": 50
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        13
+       ],
+       "ht": [
+        13,
+        13
+       ],
+       "esc": [
+        2,
+        1
+       ],
+       "car": [
+        1,
+        1
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "",
+      "casa": "Tottenham",
+      "fora": "Bournemouth",
+      "resultado": {
+       "casa": 35,
+       "empate": 27,
+       "fora": 38,
+       "amostra": [
+        8,
+        6
+       ]
+      },
+      "ft": {
+       "0.5": 90,
+       "1.5": 82,
+       "2.5": 36
+      },
+      "ambas_sim": 43,
+      "ht": {
+       "0.5": 70,
+       "1.5": 26,
+       "2.5": 4
+      },
+      "esc": {
+       "7.5": null,
+       "8.5": null,
+       "9.5": null,
+       "10.5": null,
+       "11.5": null,
+       "12.5": null,
+       "13.5": null,
+       "14.5": null
+      },
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        13,
+        14
+       ],
+       "esc": [
+        1,
+        0
+       ],
+       "car": [
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "09:30",
+      "casa": "Aston Villa",
+      "fora": "Leeds United",
+      "resultado": {
+       "casa": 34,
+       "empate": 39,
+       "fora": 27,
+       "amostra": [
+        8,
+        7
+       ]
+      },
+      "ft": {
+       "0.5": 86,
+       "1.5": 71,
+       "2.5": 50
+      },
+      "ambas_sim": 57,
+      "ht": {
+       "0.5": 64,
+       "1.5": 32,
+       "2.5": 20
+      },
+      "esc": {
+       "7.5": null,
+       "8.5": null,
+       "9.5": null,
+       "10.5": null,
+       "11.5": null,
+       "12.5": null,
+       "13.5": null,
+       "14.5": null
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 100,
+       "3.5": 100,
+       "4.5": 84,
+       "5.5": 66
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        13,
+        12
+       ],
+       "esc": [
+        0,
+        2
+       ],
+       "car": [
+        1,
+        3
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "14:30",
+      "casa": "Hull City",
+      "fora": "Liverpool",
+      "resultado": {
+       "casa": 21,
+       "empate": 50,
+       "fora": 29,
+       "amostra": [
+        7,
+        7
+       ]
+      },
+      "ft": {
+       "0.5": 93,
+       "1.5": 75,
+       "2.5": 46
+      },
+      "ambas_sim": 46,
+      "ht": {
+       "0.5": 70,
+       "1.5": 34,
+       "2.5": 4
+      },
+      "esc": {
+       "7.5": 100,
+       "8.5": 100,
+       "9.5": 100,
+       "10.5": 50,
+       "11.5": 25,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 100,
+       "3.5": 100,
+       "4.5": 100,
+       "5.5": 50
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        14,
+        13
+       ],
+       "esc": [
+        2,
+        2
+       ],
+       "car": [
+        1,
+        1
+       ]
+      }
+     },
+     {
+      "data": "2026-12-26",
+      "hora": "17:00",
+      "casa": "Newcastle",
+      "fora": "Manchester City",
+      "resultado": {
+       "casa": 29,
+       "empate": 27,
+       "fora": 44,
+       "amostra": [
+        8,
+        6
+       ]
+      },
+      "ft": {
+       "0.5": 100,
+       "1.5": 74,
+       "2.5": 56
+      },
+      "ambas_sim": 60,
+      "ht": {
+       "0.5": 76,
+       "1.5": 28,
+       "2.5": 16
+      },
+      "esc": {
+       "7.5": 75,
+       "8.5": 25,
+       "9.5": 25,
+       "10.5": 25,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 100,
+       "3.5": 50,
+       "4.5": 50,
+       "5.5": 50
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        13
+       ],
+       "ht": [
+        13,
+        12
+       ],
+       "esc": [
+        2,
+        1
+       ],
+       "car": [
+        1,
+        1
+       ]
+      }
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "11:00",
+      "casa": "Coventry City",
+      "fora": "Chelsea",
+      "resultado": {
+       "casa": 62,
+       "empate": 0,
+       "fora": 38,
+       "amostra": [
+        7,
+        6
+       ]
+      },
+      "ft": {
+       "0.5": 100,
+       "1.5": 82,
+       "2.5": 68
+      },
+      "ambas_sim": 50,
+      "ht": {
+       "0.5": 66,
+       "1.5": 38,
+       "2.5": 16
+      },
+      "esc": {
+       "7.5": 100,
+       "8.5": 100,
+       "9.5": 50,
+       "10.5": 50,
+       "11.5": 50,
+       "12.5": 50,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        13,
+        13
+       ],
+       "esc": [
+        1,
+        1
+       ],
+       "car": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "13:30",
+      "casa": "Manchester United",
+      "fora": "Nottingham Forest",
+      "resultado": {
+       "casa": 36,
+       "empate": 36,
+       "fora": 28,
+       "amostra": [
+        7,
+        7
+       ]
+      },
+      "ft": {
+       "0.5": 93,
+       "1.5": 78,
+       "2.5": 46
+      },
+      "ambas_sim": 54,
+      "ht": {
+       "0.5": 60,
+       "1.5": 41,
+       "2.5": 8
+      },
+      "esc": {
+       "7.5": 75,
+       "8.5": 75,
+       "9.5": 50,
+       "10.5": 25,
+       "11.5": 25,
+       "12.5": 25,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 50,
+       "3.5": 50,
+       "4.5": 25,
+       "5.5": 25
+      },
+      "amostra": {
+       "jogos": [
+        14,
+        14
+       ],
+       "ht": [
+        13,
+        14
+       ],
+       "esc": [
+        2,
+        2
+       ],
+       "car": [
+        1,
+        2
+       ]
+      }
      }
     ],
     "jogos": 139,
@@ -7741,6 +8378,16 @@
       "casa": "Levante",
       "fora": "Alavés",
       "fonte_calendario": "https://www.laliga.com/en-GB/clubs/levante-ud/next-matches"
+     },
+     {
+      "data": "2026-12-12",
+      "hora": "12:15",
+      "casa": "Villarreal",
+      "fora": "Rayo Vallecano",
+      "estadio": "Estadio de la Cerámica",
+      "fontes": [
+       "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16"
+      ]
      },
      {
       "data": "2026-12-12",
@@ -12327,6 +12974,67 @@
        ],
        "car": [
         15,
+        12
+       ]
+      }
+     },
+     {
+      "data": "2026-12-12",
+      "hora": "12:15",
+      "casa": "Villarreal",
+      "fora": "Rayo Vallecano",
+      "resultado": {
+       "casa": 50,
+       "empate": 21,
+       "fora": 29,
+       "amostra": [
+        7,
+        7
+       ]
+      },
+      "ft": {
+       "0.5": 96,
+       "1.5": 76,
+       "2.5": 62
+      },
+      "ambas_sim": 66,
+      "ht": {
+       "0.5": 70,
+       "1.5": 42,
+       "2.5": 20
+      },
+      "esc": {
+       "7.5": 85,
+       "8.5": 68,
+       "9.5": 68,
+       "10.5": 61,
+       "11.5": 58,
+       "12.5": 51,
+       "13.5": 40,
+       "14.5": 29
+      },
+      "car": {
+       "1.5": 88,
+       "2.5": 75,
+       "3.5": 62,
+       "4.5": 50,
+       "5.5": 46
+      },
+      "amostra": {
+       "jogos": [
+        15,
+        14
+       ],
+       "ht": [
+        15,
+        14
+       ],
+       "esc": [
+        15,
+        13
+       ],
+       "car": [
+        12,
         12
        ]
       }
