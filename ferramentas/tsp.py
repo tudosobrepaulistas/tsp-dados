@@ -503,6 +503,31 @@ def chaves(cps, tm):
                               "jogos": [{"id": x["id"], "data": x["data"][:16], "casa": idt[x["casa"]], "fora": idt[x["fora"]], "gc": x["gols_casa"], "gf": x["gols_fora"],
                                          "pen": x.get("penaltis", ""), "status": x["status"], "estadio": x.get("estadio", ""), "cidade": x.get("cidade", "")} for x in jj]})
             lista.append({"nome": nome, "confrontos": confs})
+        # 07/12/2026 (Intercontinental): "previstas" = fases já marcadas pela entidade com um ou os dois clubes a definir
+        # [{"fase", "data": "AAAA-MM-DDTHH:MM", "estadio", "cidade", "casa": chave_ou_"", "fora": chave_ou_"", "obs", "fonte"}].
+        # A vaga aberta mostra "Vencedor do <fase anterior>" ou, se a fase anterior já acabou, o classificado.
+        for pv in c.get("previstas", []):
+            if any(x["nome"] == pv["fase"] for x in lista):
+                continue
+            ant = lista[-1]["confrontos"] if lista else []
+            venc_ant = ant[0]["vencedor"] if len(ant) == 1 and ant[0].get("vencedor") else None
+            nome_venc = next((n for t, n in zip(ant[0]["times"], ant[0]["nomes"]) if t == venc_ant), "") if venc_ant else ""
+            lado = {}
+            for k in ("casa", "fora"):
+                ch = pv.get(k) or ""
+                if ch:
+                    lado[k] = (idt[ch], tm[ch]["nome"])
+                elif venc_ant and venc_ant not in [v[0] for v in lado.values()]:
+                    lado[k] = (venc_ant, nome_venc)
+                else:
+                    fa = lista[-1]["nome"] if lista else ""
+                    lado[k] = (0, ("Vencedor " + ("da " if re.match(r"(copa|final|semi|ta[çc]a)", fa, re.I) else "do ") + fa) if fa else "A definir")
+            lista.append({"nome": pv["fase"], "prevista": True, "info": {"data": pv.get("data", ""), "estadio": pv.get("estadio", ""), "obs": pv.get("obs", "")},
+                          "confrontos": [{"times": [lado["casa"][0], lado["fora"][0]], "nomes": [lado["casa"][1], lado["fora"][1]],
+                                          "agregado": None, "penaltis": None, "vencedor": None,
+                                          "jogos": [{"id": 0, "data": pv.get("data", "")[:16], "casa": lado["casa"][0], "fora": lado["fora"][0],
+                                                     "nome_casa": lado["casa"][1], "nome_fora": lado["fora"][1], "gc": None, "gf": None, "pen": "",
+                                                     "status": "agendado", "estadio": pv.get("estadio", ""), "cidade": pv.get("cidade", "")}]}]})
         f = c.get("final")
         if f and not any(x["nome"].lower().startswith("final") for x in lista):
             ult = lista[-1]["confrontos"] if lista else []

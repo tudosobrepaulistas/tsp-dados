@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T06:57:00-03:00",
+ "gerado": "2026-12-07T13:48:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -4893,6 +4893,35 @@
      "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641"
     ]
    }
+  },
+  {
+   "chave": "intercontinental",
+   "nome": "Copa Intercontinental",
+   "temporada": 2026,
+   "formato": "mata",
+   "status": "ativa",
+   "previstas": [
+    {
+     "fase": "Copa Challenger",
+     "data": "2026-12-12T14:00",
+     "estadio": "Estádio Jassim bin Hamad",
+     "cidade": "Doha (CAT)",
+     "casa": "mamelodi_sundowns",
+     "fora": "",
+     "obs": "Horário local 20h (14h de Brasília). Mamelodi Sundowns x vencedor do Dérbi das Américas.",
+     "fonte": "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+    },
+    {
+     "fase": "Final",
+     "data": "2026-12-16T13:00",
+     "estadio": "Estádio Ahmad bin Ali",
+     "cidade": "Al Rayyan (CAT)",
+     "casa": "psg",
+     "fora": "",
+     "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor da Copa Challenger.",
+     "fonte": "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+    }
+   ]
   }
  ],
  "times": {
@@ -5561,6 +5590,36 @@
    "nome": "Portuguesa",
    "slug_tsp": "portuguesa",
    "wiki": ""
+  },
+  "900112": {
+   "chave": "psg",
+   "nome": "Paris Saint-Germain",
+   "slug_tsp": "",
+   "wiki": "Paris Saint-Germain Football Club"
+  },
+  "900113": {
+   "chave": "toluca",
+   "nome": "Toluca",
+   "slug_tsp": "",
+   "wiki": "Deportivo Toluca Fútbol Club"
+  },
+  "900114": {
+   "chave": "mamelodi_sundowns",
+   "nome": "Mamelodi Sundowns",
+   "slug_tsp": "",
+   "wiki": "Mamelodi Sundowns Football Club"
+  },
+  "900115": {
+   "chave": "al_ahli",
+   "nome": "Al-Ahli",
+   "slug_tsp": "",
+   "wiki": "Al-Ahli Saudi Football Club"
+  },
+  "900116": {
+   "chave": "auckland_fc",
+   "nome": "Auckland FC",
+   "slug_tsp": "",
+   "wiki": "Auckland FC"
   }
  },
  "jogos": [
@@ -70530,7 +70589,7 @@
     "fora": 27,
     "placar": "1x0",
     "gols_esperados": [
-     1.25,
+     1.26,
      0.9
     ],
     "base": [
@@ -70797,7 +70856,7 @@
    "escalacoes": {},
    "previsao": {
     "casa": 66,
-    "empate": 21,
+    "empate": 20,
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
@@ -71790,7 +71849,7 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
+    "casa": 43,
     "empate": 26,
     "fora": 32,
     "placar": "1x1",
@@ -72023,7 +72082,7 @@
     "fora": 24,
     "placar": "1x0",
     "gols_esperados": [
-     1.44,
+     1.45,
      0.93
     ],
     "base": [
@@ -72716,7 +72775,7 @@
    "escalacoes": {},
    "previsao": {
     "casa": 49,
-    "empate": 28,
+    "empate": 27,
     "fora": 24,
     "placar": "1x0",
     "gols_esperados": [
@@ -72776,7 +72835,7 @@
     "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.83,
+     0.84,
      1.25
     ],
     "base": [
@@ -85036,6 +85095,209 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "intercontinental",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.acessa.com/noticias/2026/08/338050-al-ahli-supera-resistencia-do-auckland-e-avanca-a-segunda-fase-da-copa-intercontinental.html",
+    "https://www.oceaniafootball.com/auckland-fcs-fifa-intercontinental-cup-adventure-ends-in-narrow-defeat/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001002,
+    "timestamp": 1787767200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "King Abdullah Sports City",
+     "city": "Jidá (ARS)"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Playoff África-Ásia-Pacífico"
+   },
+   "teams": {
+    "home": {
+     "id": 900115,
+     "name": "Al-Ahli"
+    },
+    "away": {
+     "id": 900116,
+     "name": "Auckland FC"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 63,
+      "extra": null,
+      "texto": "63"
+     },
+     "team": {
+      "id": 900115,
+      "name": "Al-Ahli"
+     },
+     "player": {
+      "name": "Abu Al-Shamat"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "intercontinental",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cafonline.com/news/mamelodi-sundowns-advance-in-fifa-intercontinental-cup-with-victory-over-saudi-arabias-al-ahli/",
+    "https://www.timeslive.co.za/sport/soccer/2026-09-19-sundowns-topple-al-ahli-to-lift-african-asian-pacific-cup/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001003,
+    "timestamp": 1789822800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Loftus Versfeld",
+     "city": "Pretória (AFS)"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Copa África-Ásia-Pacífico"
+   },
+   "teams": {
+    "home": {
+     "id": 900114,
+     "name": "Mamelodi Sundowns"
+    },
+    "away": {
+     "id": 900115,
+     "name": "Al-Ahli"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900114,
+      "name": "Mamelodi Sundowns"
+     },
+     "player": {
+      "name": "Nuno Santos"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900115,
+      "name": "Al-Ahli"
+     },
+     "player": {
+      "name": "Ronwen Williams"
+     },
+     "type": "Goal",
+     "detail": "Own Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900114,
+      "name": "Mamelodi Sundowns"
+     },
+     "player": {
+      "name": "Nuno Santos"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "intercontinental",
+   "temporada": 2026,
+   "obs": "Horário local 20h (14h de Brasília), confirmado pela FIFA. Quem vencer enfrenta o Mamelodi Sundowns na Copa Challenger, em 12/12.",
+   "fontes": [
+    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001004,
+    "timestamp": 1796835600,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Estádio Jassim bin Hamad",
+     "city": "Doha (CAT)"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Dérbi das Américas"
+   },
+   "teams": {
+    "home": {
+     "id": 900113,
+     "name": "Toluca"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   }
  ],
  "classificacao": {
@@ -90060,6 +90322,20 @@
     "time_id": 900008,
     "gols": 1
    }
+  ],
+  "intercontinental": [
+   {
+    "jogador": "Nuno Santos",
+    "time": "Mamelodi Sundowns",
+    "time_id": 900114,
+    "gols": 2
+   },
+   {
+    "jogador": "Abu Al-Shamat",
+    "time": "Al-Ahli",
+    "time_id": 900115,
+    "gols": 1
+   }
   ]
  },
  "chaves": {
@@ -92075,6 +92351,193 @@
        "penaltis": null,
        "vencedor": null,
        "jogos": []
+      }
+     ]
+    }
+   ]
+  },
+  "intercontinental": {
+   "nome": "Copa Intercontinental",
+   "fases": [
+    {
+     "nome": "Playoff África-Ásia-Pacífico",
+     "confrontos": [
+      {
+       "times": [
+        900115,
+        900116
+       ],
+       "nomes": [
+        "Al-Ahli",
+        "Auckland FC"
+       ],
+       "agregado": [
+        1,
+        0
+       ],
+       "penaltis": null,
+       "vencedor": 900115,
+       "jogos": [
+        {
+         "id": 91001002,
+         "data": "2026-08-26T15:00",
+         "casa": 900115,
+         "fora": 900116,
+         "gc": 1,
+         "gf": 0,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "King Abdullah Sports City",
+         "cidade": "Jidá (ARS)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nome": "Copa África-Ásia-Pacífico",
+     "confrontos": [
+      {
+       "times": [
+        900114,
+        900115
+       ],
+       "nomes": [
+        "Mamelodi Sundowns",
+        "Al-Ahli"
+       ],
+       "agregado": [
+        2,
+        1
+       ],
+       "penaltis": null,
+       "vencedor": 900114,
+       "jogos": [
+        {
+         "id": 91001003,
+         "data": "2026-09-19T10:00",
+         "casa": 900114,
+         "fora": 900115,
+         "gc": 2,
+         "gf": 1,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "Loftus Versfeld",
+         "cidade": "Pretória (AFS)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nome": "Dérbi das Américas",
+     "confrontos": [
+      {
+       "times": [
+        900113,
+        900002
+       ],
+       "nomes": [
+        "Toluca",
+        "Palmeiras"
+       ],
+       "agregado": null,
+       "penaltis": null,
+       "vencedor": null,
+       "jogos": [
+        {
+         "id": 91001004,
+         "data": "2026-12-09T14:00",
+         "casa": 900113,
+         "fora": 900002,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Estádio Jassim bin Hamad",
+         "cidade": "Doha (CAT)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nome": "Copa Challenger",
+     "prevista": true,
+     "info": {
+      "data": "2026-12-12T14:00",
+      "estadio": "Estádio Jassim bin Hamad",
+      "obs": "Horário local 20h (14h de Brasília). Mamelodi Sundowns x vencedor do Dérbi das Américas."
+     },
+     "confrontos": [
+      {
+       "times": [
+        900114,
+        0
+       ],
+       "nomes": [
+        "Mamelodi Sundowns",
+        "Vencedor do Dérbi das Américas"
+       ],
+       "agregado": null,
+       "penaltis": null,
+       "vencedor": null,
+       "jogos": [
+        {
+         "id": 0,
+         "data": "2026-12-12T14:00",
+         "casa": 900114,
+         "fora": 0,
+         "nome_casa": "Mamelodi Sundowns",
+         "nome_fora": "Vencedor do Dérbi das Américas",
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Estádio Jassim bin Hamad",
+         "cidade": "Doha (CAT)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nome": "Final",
+     "prevista": true,
+     "info": {
+      "data": "2026-12-16T13:00",
+      "estadio": "Estádio Ahmad bin Ali",
+      "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor da Copa Challenger."
+     },
+     "confrontos": [
+      {
+       "times": [
+        900112,
+        0
+       ],
+       "nomes": [
+        "Paris Saint-Germain",
+        "Vencedor da Copa Challenger"
+       ],
+       "agregado": null,
+       "penaltis": null,
+       "vencedor": null,
+       "jogos": [
+        {
+         "id": 0,
+         "data": "2026-12-16T13:00",
+         "casa": 900112,
+         "fora": 0,
+         "nome_casa": "Paris Saint-Germain",
+         "nome_fora": "Vencedor da Copa Challenger",
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Estádio Ahmad bin Ali",
+         "cidade": "Al Rayyan (CAT)"
+        }
+       ]
       }
      ]
     }
