@@ -101,3 +101,20 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 
 - 06/12 19h35: matéria m377d5f7f9c24 (Leila Pereira após a final da Copa do Brasil) publicada com quadro da TV Globo, crédito "Foto: Reprodução/TV Globo", por autorização expressa do Thiago só para esta matéria (exceção à regra 25; nada de logo removido). Fora disso a regra 25 continua valendo.
 - 06/12 noite (penta do Palmeiras): tema 1.21.7 (especial.json "fora_home": IDs fora da home; fixo = pós-jogo da redação 551471; ao vivo 551442 fora da home) e Máquina 1.9.7 (bloco {"link": {antes, texto, url}} só para tudosobrepaulista.com.br; maquina.py aceita). Ao vivo virou "Como foi Grêmio 1x2 Palmeiras" com link ao pós-jogo. Publicadas/agendadas: Leila (falas, foto Reprodução/TV Globo autorizada), 5 da festa (Arias com foto; Abel 13 títulos, penta, viagem ao Catar, prêmio = rascunhos sem foto), apurações (títulos da Leila, Abel e as quedas, mata-matas 7x7 com o Grêmio = rascunhos; Gómez 15 títulos e gringos desde 2022 = com foto).
+
+## 07/12/2026 tarde — Especial Copa Intercontinental e nova ordem da home (tema 1.22.0)
+- Base: competição `intercontinental` (formato mata, status ativa) e 5 clubes novos em dados/times.json: psg 900112, toluca 900113,
+  mamelodi_sundowns 900114, al_ahli 900115, auckland_fc 900116 (escudo pela Wikipédia; se não vier, Ferramentas → Escudos dos clubes).
+  Jogos: Al-Ahli 1x0 Auckland (26/08, Jidá), Mamelodi 2x1 Al-Ahli (19/09, Pretória), Toluca x Palmeiras (09/12 14h, Jassim bin Hamad, id 91001004).
+  Copa Challenger (12/12 14h, Mamelodi x vencedor) e Final (16/12 13h, Ahmad bin Ali, PSG x vencedor) estão em `competicoes[].previstas`
+  (novo em tsp.py: fase prevista com vaga "Vencedor do..."). **Quando o Dérbi acabar:** `jogo-novo` da Copa Challenger com os dois clubes
+  (fase "Copa Challenger"); a prevista some sozinha. Idem para a Final depois de 12/12.
+- api/especial.json: de 07/12 14h a 17/12 12h, "Copa Intercontinental 2026". Formato novo `rivais` (5 clubes), `rival_max` 2 (4 do Palmeiras
+  + 2 dos de fora), `tabela: true` (todos os jogos em lista, jogo do Palmeiras destacado), `busca: "Intercontinental"` (matéria do torneio sem
+  clube marcado entra no especial). Tudo do torneio sai dos outros blocos. Desenho: 1 grande + 2 ao lado + 3 menores (`tsp_layout_seis`).
+- Clubes de fora acompanhados (tsp_clubes_fora): psg, toluca, mamelodi-sundowns, al-ahli, auckland-fc (página /times/<slug>/; matéria com o nome
+  no título ganha a marcação).
+- Home no modo Paulistão (inc/home-paulistao.php), ordem do Thiago: especial (6) → os três grandes SP/Corinthians/Santos (2 de cada = 6) →
+  A1 demais (8) → A2 (8) → feminino profissional (4) → A3 (8) → A4 (8) → Guia da Copinha (6) → Times de férias (Bezinha e sem divisão, 6) →
+  base masculina → base feminina. Coletivas e Mercado da Bola ficaram no fim (fora da lista dele; perguntar se ficam).
+- Base feminina saiu da lista Sub-20 masculina (tsp_base_ids) e ganhou bloco próprio com o painel da Copinha F.
