@@ -1141,8 +1141,20 @@ def cmd_grandes(a):
             h, t = 99, f"(não consegui ler o site: {e})"
         linhas.append((h, s, t))
     linhas.sort(reverse=True)
-    mais_recente = min(x[0] for x in linhas)
-    print(f"Última matéria dos 4 grandes: há {mais_recente:.1f}h" + ("  → em dia (menos de 1h20), pode terminar" if mais_recente < 1.33 else "  → PUBLICAR 1 agora"))
+    # 07/12/2026 (Thiago): Corinthians, Santos e São Paulo têm meta de 4 matérias de CADA um por dia (o Palmeiras está no
+    # especial da Intercontinental). Antes, qualquer matéria do Palmeiras deixava a rotina "em dia" e os outros ficavam para trás.
+    t_ = agora()
+    frac = 1.0 if t_.hour >= 21 else max(0.0, min(1.0, (t_.hour + t_.minute / 60 - 6) / 14))
+    alvo = math.ceil(4 * frac)
+    hoje = materias_de_hoje()
+    cont = {g: sum(1 for cl, _, _ in hoje if g in cl) for g in GRANDES_COTA}
+    atras = sorted([g for g in GRANDES_COTA if cont[g] < alvo], key=lambda g: (cont[g], -dict((s_, h_) for h_, s_, _ in linhas).get(g, 0)))
+    print("Hoje: " + ", ".join(f"{g} {cont[g]}/4" for g in GRANDES_COTA) + f" · meta até agora: {alvo} de cada")
+    if atras:
+        print(f"→ PUBLICAR 1 agora de: {atras[0]} (atrasados: {', '.join(atras)}). 🚨 URGENTE se faltar no fim do dia.")
+    else:
+        mais_recente = min(x[0] for x in linhas)
+        print(f"Três grandes na meta. Última matéria dos 4 grandes: há {mais_recente:.1f}h" + ("  → em dia, pode terminar" if mais_recente < 1.33 else "  → PUBLICAR 1 agora (o mais esquecido)"))
     for h, s, t in linhas:
         print(f"- {s}: {h:.1f}h sem matéria | última: {t}")
         for p_ in pautas_de([s])[:4]:
