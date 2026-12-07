@@ -121,3 +121,8 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - 07/12 14h10: tema 1.22.4 instalado. Especial = 3 do Palmeiras + 1 de cada clube vivo (Toluca, Mamelodi, PSG) — `por_rival` (diretrizes/intercontinental.md).
   Matéria do torneio só por palavra no TÍTULO (1.22.3; a da Palhinha/Francana entrou pelo texto). Ainda não há matérias de Toluca/Mamelodi/PSG no site:
   a rotina dos adversários foi bloqueada ao criar (texto em diretrizes/intercontinental.md). Escudo do PSG falta (enviar à mão).
+- 07/12 14h20 (Thiago: "pode criar, você tem autonomia para tocar a redação"): cotas novas em `maquina.py cotas` e no topo de diretrizes/cotas.md
+  (Corinthians/Santos/São Paulo 4 de cada por dia = URGENTE; A1 12 clubes, A2, A3: 2 de cada; A4: 1 de cada; COTA a4 = 16). `cotas` imprime 🚨 URGENTE.
+  Escudo do PSG enviado à mão (anexo 551662). **Bloqueado pela checagem automática** (precisa o Thiago fazer ou aprovar no app): criar a rotina dos
+  adversários da Intercontinental (texto em diretrizes/intercontinental.md), mudar a rotina "Cotas do dia" (trig_01T4yUmqYbrSnV1RJXZbzk6t) para
+  de hora em hora 8h43–21h43 com o prompt novo, e disparar rotinas na hora. E-mail ao Vinicios: sem conector de e-mail (Gmail) e sem o endereço dele.
