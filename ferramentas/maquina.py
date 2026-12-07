@@ -143,7 +143,7 @@ def proximo_slot():
     return ""
 
 
-COTA = {"a4": 8, "sem_divisao": 8, "feminino": 8}
+COTA = {"a4": 16, "sem_divisao": 8, "feminino": 8}  # 07/12/2026: A4 = 1 de cada um dos 16 clubes
 
 
 def cota_do_dia(dia):
@@ -1208,35 +1208,28 @@ def achar_slug(cs, s):
 
 
 def blocos_cota():
+    """07/12/2026 (regra do Thiago): cotas MÍNIMAS por clube, contando redação + Máquina.
+    - Os três grandes fora o Palmeiras (Corinthians, Santos, São Paulo): no mínimo 4 matérias de CADA um por dia (URGENTE se faltar).
+      O Palmeiras está no especial da Copa Intercontinental (rotina própria).
+    - Paulistão A1 (os outros 12 clubes), A2 e A3: no mínimo 2 matérias de cada clube por dia.
+    - Paulistão A4: 1 matéria de cada clube por dia (por enquanto).
+    - Feminino (8 por dia) e clubes sem divisão (8 por dia) seguem como antes."""
     cs = clubes()["clubes"]
-    nac = {c["slug"] for c in cs if c.get("grupo") == "nacional"}
-    serie_b = [c["slug"] for c in cs if c.get("divisao") == "Série B"]
-    # 14/11/2026 (regra do Thiago): estes clubes têm no mínimo 2 matérias por dia, qualquer divisão, qualquer autor.
-    # Os que já estão num bloco de 2 por clube (Mirassol/Bragantino, Série B) contam lá, para não repetir a cobrança.
-    fixos = [s for s in PRIORITARIOS if s not in ("mirassol", "bragantino") and s not in serie_b and achar_slug(cs, s)]
-    # 18/11/2026: Série B acabou → o bloco da home virou Paulistão A1 (sem os 4 grandes e sem Mirassol/Bragantino)
-    sb_ativa = not ("2026-11-16" <= agora().strftime("%Y-%m-%d") < "2027-04-01")
-    if not sb_ativa:
-        nac = set(GRANDES) | {"mirassol", "bragantino"}
-    blocos = [
-        # (nome, clubes, meta total, mínimo por clube, horários-limite)
-        ("Mirassol + Bragantino", ["mirassol", "bragantino"], 4, 2, "1 de cada até 12h e a 2ª de cada até 18h (publish_at 12:00 e 18:00)"),
-    ]
-    if sb_ativa:
-        blocos.append(("Série B", serie_b, 2 * len(serie_b), 2, "2 de cada clube por dia"))
-    # 19/11/2026 (Thiago): A4 é prioridade (8 por dia, estava 2 dias sem matéria); A1 = 1 matéria de CADA um dos 10 clubes
-    # de férias por dia; A2 e A3 = equilíbrio (o clube com menos matérias nos últimos 7 dias primeiro, redação + Máquina).
-    return blocos + [
-        ("Paulistão A4", [c["slug"] for c in cs if c.get("grupo") == "a4"], 8, 0, "PRIORIDADE: 8 por dia, o clube com menos matérias nos últimos 7 dias primeiro"),
-        ("Clubes prioritários (2 por dia)", fixos, 2 * len(fixos), 2, "2 de cada clube por dia, qualquer divisão (1 até 12h, a 2ª até 18h)"),
-        # 22/11/2026 (Thiago): A1 passou a 2 matérias de CADA clube de férias por dia (1 até 12h, a 2ª até 18h)
-        # 24/11/2026 (Thiago): A1 = 1 matéria de CADA clube por dia, espalhadas das 8h às 22h de 1h40 em 1h40
-        ("Paulistão A1 (10 clubes de férias: 1 de cada por dia)", [x for x in BLOCOS["A1"] if x not in nac], len([x for x in BLOCOS["A1"] if x not in nac]), 1, "1 matéria de CADA clube por dia, publish_at nos horários " + ", ".join(HORARIOS_A1) + " (um clube por horário)"),
-        ("Paulistão A2", [x for x in BLOCOS["A2"] if x not in nac], 8, 0, "8 por dia, EQUILÍBRIO: o clube com menos matérias nos últimos 7 dias primeiro"),
-        ("Paulistão A3", [x for x in BLOCOS["A3"] if x not in nac], 8, 0, "8 por dia, EQUILÍBRIO: o clube com menos matérias nos últimos 7 dias primeiro"),
-        ("Futebol feminino", [c["slug"] for c in cs if c.get("grupo") == "feminino"], 8, 0, "NO MÍNIMO 8 por dia (regra do Thiago, 22/11), variando entre as equipes; pós-jogo e tabela do painel no mesmo dia do jogo"),
+    a4 = [c["slug"] for c in cs if c.get("grupo") == "a4"]
+    a1 = [x for x in BLOCOS["A1"] if x not in GRANDES]
+    return [
+        # (nome, clubes, meta total, mínimo por clube, regra)
+        ("Três grandes (URGENTE)", list(GRANDES_COTA), 4 * len(GRANDES_COTA), 4, "no mínimo 4 de CADA um por dia (Corinthians, Santos, São Paulo); faltou = aviso urgente"),
+        ("Paulistão A1 (12 clubes)", a1, 2 * len(a1), 2, "no mínimo 2 de CADA clube por dia"),
+        ("Paulistão A2", list(BLOCOS["A2"]), 2 * len(BLOCOS["A2"]), 2, "no mínimo 2 de CADA clube por dia"),
+        ("Paulistão A3", list(BLOCOS["A3"]), 2 * len(BLOCOS["A3"]), 2, "no mínimo 2 de CADA clube por dia"),
+        ("Paulistão A4", a4, len(a4), 1, "1 de CADA clube por dia"),
+        ("Futebol feminino", [c["slug"] for c in cs if c.get("grupo") == "feminino"], 8, 0, "NO MÍNIMO 8 por dia, variando entre as equipes; pós-jogo e painel no mesmo dia do jogo"),
         ("Clubes sem divisão", [c["slug"] for c in cs if c.get("grupo") == "sem_divisao"], 8, 0, "8 por dia, o clube com menos matérias nos últimos 7 dias primeiro"),
     ]
+
+
+GRANDES_COTA = ("corinthians", "santos", "saopaulo")
 
 
 def contagem_7_dias():
@@ -1283,19 +1276,20 @@ def cmd_cotas(a):
     # meta proporcional ao horário (8h → 0, 22h → tudo), para espalhar as matérias no dia; depois das 21h vale a meta cheia
     frac = 1.0 if t.hour >= 21 else max(0.0, min(1.0, (t.hour + t.minute / 60 - 6) / 14))
     falta_total = 0
+    urgentes = []
     sete = contagem_7_dias()
     print(f"Cotas de {t:%d/%m} às {t:%H:%M} (tudo o que saiu no site hoje: redação + Máquina)")
     for nome, slugs, meta, por_clube, regra in blocos_cota():
         cont = {s: sum(1 for cl, _, _ in hoje if s in cl) for s in slugs}
         feito = sum(1 for cl, _, _ in hoje if cl & set(slugs))
         if por_clube:
-            # Mirassol/Bragantino: 1 até 12h, 2 até 18h; Série B: proporcional
-            if nome.startswith("Mirassol"):
-                alvo = 2 if t.hour >= 17 else (1 if t.hour >= 11 else 0)
-            else:
-                alvo = por_clube if t.hour >= 17 else (1 if t.hour >= 11 else 0)
+            # 07/12/2026: meta de cada clube cresce ao longo do dia (8h → 0, 21h → cheia), arredondada para cima
+            alvo = math.ceil(por_clube * frac)
             faltam = [(s, alvo - cont[s]) for s in slugs if cont[s] < alvo]
-            if por_clube == 1 and nome.startswith("Paulistão A1"):
+            faltam.sort(key=lambda x: (-x[1], sete.get(x[0], 0)))
+            if nome.startswith("Três grandes") and faltam:
+                urgentes.append(", ".join(f"{s_} ({cont[s_]} de {alvo} até agora, meta {por_clube}/dia)" for s_, _ in faltam))
+            if False:
                 # 24/11/2026: A1 com horários fixos (1h40 em 1h40): até agora, tantos clubes cobertos quantos horários já passaram
                 passados = sum(1 for hh in HORARIOS_A1 if hh <= t.strftime("%H:%M"))
                 cobertos = sum(1 for x in slugs if cont[x] >= 1)
@@ -1305,8 +1299,6 @@ def cmd_cotas(a):
                 livres = [hh for hh in HORARIOS_A1 if hh > t.strftime("%H:%M")]
                 if pend:
                     print(f"   A1 · agende assim (publish_at): " + ", ".join(f"{x} {livres[k] if k < len(livres) else 'agora'}" for k, x in enumerate(pend)))
-            elif por_clube == 1 and 11 <= t.hour < 17:
-                faltam = sorted(faltam, key=lambda x: sete.get(x[0], 0))[:max(0, math.ceil(len(slugs) * frac) - feito)]
             n = sum(x for _, x in faltam)
             st = f"{feito} hoje ({', '.join(f'{s} {cont[s]}' for s in slugs)})"
         else:
@@ -1336,6 +1328,9 @@ def cmd_cotas(a):
     falta_total += nb
     print(f"\n## Base masculina: {base}/4 hoje · regra: 4 por dia, categoria no título (Sub-20, Sub-17...). base feminina (Copinha F, Sub-20 F) entra aqui, nunca no feminino profissional (29/11/2026)" + (f" → FALTAM {nb} AGORA" if nb else " → em dia"))
     print(f"\nTOTAL QUE FALTA AGORA: {falta_total}" + ("  → tudo em dia, pode terminar" if not falta_total else ""))
+    if urgentes:
+        print("\n🚨 URGENTE (regra do Thiago, 07/12/2026): três grandes abaixo da meta: " + urgentes[0]
+              + ". Escreva ESTES primeiro e, se no fim da execução ainda faltar, avise o Thiago (resumo começando com 🚨 URGENTE).")
 
 
 # ---------- Intenções de busca antes de cada jogo de clube paulista (12/11/2026, regra do Thiago) ----------

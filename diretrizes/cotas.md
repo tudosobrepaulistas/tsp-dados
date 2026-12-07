@@ -1,3 +1,22 @@
+# Cotas diárias (regra do Thiago, 07/12/2026 — VALE ESTA; as seções antigas abaixo ficam só como histórico)
+
+Contando redação + Máquina, todo dia:
+
+| Bloco | Mínimo por dia |
+|---|---|
+| **Três grandes fora o Palmeiras (Corinthians, Santos, São Paulo)** | **4 de CADA um** — faltou = **URGENTE**: avisar o Thiago (resumo começando com 🚨 URGENTE) e o Vinicios Cotrim por e-mail quando houver conector de e-mail |
+| Palmeiras | especial da Copa Intercontinental (3 por dia no especial; rotina dos 4 grandes + rotina da Intercontinental) |
+| Paulistão A1 (os outros 12 clubes) | **2 de CADA clube** |
+| Paulistão A2 (16) | **2 de CADA clube** |
+| Paulistão A3 (16) | **2 de CADA clube** |
+| Paulistão A4 (16) | **1 de CADA clube** (por enquanto) |
+| Futebol feminino | 8 |
+| Clubes sem divisão | 8 |
+
+Ordem de execução: três grandes → A1 → A2 → A3 → A4 → feminino → base → sem divisão. `python3 ferramentas/maquina.py cotas` mostra
+o que falta agora (a meta de cada clube cresce ao longo do dia: 8h → 0, 21h → cheia) e imprime 🚨 URGENTE quando os grandes estão atrás.
+Qualquer problema na cobertura (cota que não fecha, site fora, matéria com erro): o Vinicios Cotrim precisa dar atenção especial às matérias.
+
 # Cotas diárias por bloco da home (regra do Thiago, 11 e 12/11/2026)
 
 Todo dia o site precisa ter, **contando redação + Máquina**:
