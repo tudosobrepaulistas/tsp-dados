@@ -1,6 +1,6 @@
 {
  "_leia": "Versões dos plugins e do tema do TSP. O site confere este arquivo e instala sozinho o que for mais novo. Para lançar: suba o zip em atualizacoes/ e mude a versão aqui. Nunca apague o zip anterior na hora: o site pode ter guardado o nome antigo. Os nomes antigos apontam para a versão mais nova.",
- "gerado": "2026-12-07 13:52",
+ "gerado": "2026-12-07 14:01",
  "itens": {
   "tsp-jogos": {
    "versao": "1.9.8",
@@ -28,9 +28,9 @@
    "notas": "Blocos da Home, Config Site, banners e jogos só para administrador; palpites fora da API."
   },
   "tsp-nova-era": {
-   "versao": "1.22.0",
-   "zip": "tsp-nova-era-1.22.0.zip",
-   "notas": "Especial da Copa Intercontinental (4 do Palmeiras + 2 dos clubes de fora, 1 grande + 2 ao lado + 3 menores, tabela completa do torneio) e nova ordem da home: grandes (2 de cada), A1 demais (8), A2 (8), feminino (4), A3 (8), A4 (8), Guia da Copinha (6), Times de férias (6), base masculina e base feminina."
+   "versao": "1.22.1",
+   "zip": "tsp-nova-era-1.22.1.zip",
+   "notas": "Especial: matéria do clube só se o título falar dele (campo clube_titulo) e não abrir com outro clube (ex.: 'Grêmio: ...')."
   },
   "tsp-shopee": {
    "versao": "1.2.0",
