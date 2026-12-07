@@ -1,3 +1,29 @@
+# Cotas diárias (regra do Thiago, 07/12/2026 às 15h52 — VALE ESTA; as de baixo são histórico)
+
+| Bloco | Por dia |
+|---|---|
+| **4 grandes (Palmeiras, Corinthians, Santos, São Paulo)** | **4 matérias da MÁQUINA de cada um (16)**, fora as da redação humana. Faltou = 🚨 URGENTE (aviso ao Thiago e e-mail ao Vinicios Cotrim, vinicioscotrim@tudosobrepaulista.com.br, pelo Gmail tudosobrepaulistas@gmail.com) |
+| Paulistão A1 (12 clubes) | 2 de cada; **Guarani, Mirassol, Botafogo-SP e Bragantino: 2 a 3** |
+| Paulistão A2 | **Ponte Preta, XV de Piracicaba, Ituano, Santo André, Inter de Limeira e São José: 3**; os demais 1 a 2 |
+| Paulistão A3 | 1 a 2 de cada |
+| Paulistão A4 | 1 de cada |
+| Futebol feminino profissional | 3 a 6 no total |
+| Copinha (antes do torneio) | 6 no total |
+| Base masculina + feminina | 8 no total |
+
+O primeiro número é o MÍNIMO (o `cotas` cobra); o segundo é o ideal, só com notícia boa (sem encher de texto parecido: o Google
+pune matéria quase igual, diagnóstico de SEO de 22/11). Ordem: 4 grandes → A1 → A2 (os de 3 primeiro) → A3 → A4 → base → Copinha → feminino.
+`python3 ferramentas/maquina.py cotas` mostra o que falta agora e imprime 🚨 URGENTE quando os grandes estão atrás; `maquina.py grandes` aponta o grande mais atrasado.
+
+## Economia de modelo (regra do Thiago, 07/12/2026: "diminua a inteligência nas protocolares, mesma qualidade")
+- **Protocolares** = nota oficial, anúncio de reforço/renovação/saída, agenda e horário de jogo, convocação, resultado simples de base,
+  matérias de A3, A4 e base, Guia da Copinha com pauta pronta. Nelas, a sessão principal só escolhe a pauta e a foto; o TEXTO é
+  escrito por um subagente com `model: "sonnet"` e o Chefe de Redação também roda com `model: "sonnet"`. As regras (2 fontes, foto
+  autorizada, compliance, aplicar_revisao.py) são as mesmas: a qualidade não muda, só o custo.
+- **Ficam no modelo forte (opus)**: matérias dos 4 grandes que não são protocolares (bastidores, análise, coletiva com falas), tema
+  sensível (seção 9-A do manual de compliance), apuração com fontes que discordam e a Intercontinental.
+- Busca: WebSearch "standard" primeiro; "extended" só quando a primeira vier fraca.
+
 # Cotas diárias (regra do Thiago, 07/12/2026 — VALE ESTA; as seções antigas abaixo ficam só como histórico)
 
 Contando redação + Máquina, todo dia:
