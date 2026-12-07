@@ -4,7 +4,7 @@ Contando redação + Máquina, todo dia:
 
 | Bloco | Mínimo por dia |
 |---|---|
-| **Três grandes fora o Palmeiras (Corinthians, Santos, São Paulo)** | **4 de CADA um** — faltou = **URGENTE**: avisar o Thiago (resumo começando com 🚨 URGENTE) e o Vinicios Cotrim por e-mail quando houver conector de e-mail |
+| **Três grandes fora o Palmeiras (Corinthians, Santos, São Paulo)** | **4 de CADA um** — faltou = **URGENTE**: avisar o Thiago (resumo começando com 🚨 URGENTE) e o Vinicios Cotrim por e-mail (vinicioscotrim@tudosobrepaulista.com.br, pelo Gmail tudosobrepaulistas@gmail.com) |
 | Palmeiras | especial da Copa Intercontinental (3 por dia no especial; rotina dos 4 grandes + rotina da Intercontinental) |
 | Paulistão A1 (os outros 12 clubes) | **2 de CADA clube** |
 | Paulistão A2 (16) | **2 de CADA clube** |
