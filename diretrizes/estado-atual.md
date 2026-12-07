@@ -118,3 +118,6 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   A1 demais (8) → A2 (8) → feminino profissional (4) → A3 (8) → A4 (8) → Guia da Copinha (6) → Times de férias (Bezinha e sem divisão, 6) →
   base masculina → base feminina. Coletivas e Mercado da Bola ficaram no fim (fora da lista dele; perguntar se ficam).
 - Base feminina saiu da lista Sub-20 masculina (tsp_base_ids) e ganhou bloco próprio com o painel da Copinha F.
+- 07/12 14h10: tema 1.22.4 instalado. Especial = 3 do Palmeiras + 1 de cada clube vivo (Toluca, Mamelodi, PSG) — `por_rival` (diretrizes/intercontinental.md).
+  Matéria do torneio só por palavra no TÍTULO (1.22.3; a da Palhinha/Francana entrou pelo texto). Ainda não há matérias de Toluca/Mamelodi/PSG no site:
+  a rotina dos adversários foi bloqueada ao criar (texto em diretrizes/intercontinental.md). Escudo do PSG falta (enviar à mão).
