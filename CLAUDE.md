@@ -107,8 +107,10 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     enquadramento) sem mudar o estádio, mas SÓ partindo de foto que já é autorizada (oficial do clube/estádio ou Commons/Flickr livre)
     e com crédito "Autor/licença · foto editada". "Reprodução" não autoriza foto de terceiros, nem redesenhada.
 26. **Pauta → foto → matéria (02/12/2026, regra do Thiago):** antes de escrever, ache a foto autorizada (regra 25) que MOSTRA o fato
-    da pauta (jogo histórico = foto daquele jogo ou do clube na época; nunca foto genérica que não representa o fato). Pauta sem foto
-    não vira matéria: troque de pauta (`maquina.py adicionar` recusa "foto_pendente"). **"Neste dia"/efeméride:** nada de derrota de
+    da pauta (jogo histórico = foto daquele jogo ou do clube na época; nunca foto genérica que não representa o fato).
+    **08/12/2026 (Thiago: "subir tudo e trocar fotos no site"):** sem foto nova, a matéria SOBE com foto provisória autorizada do
+    clube ("foto_pendente" → o `adicionar` usa arquivo do site, mesmo repetido, ou o banco de imagens) e entra em
+    maquina/fotos_a_trocar.json para a redação trocar. Falta de foto não é mais motivo para "sem pauta" (diretrizes/cotas.md). **"Neste dia"/efeméride:** nada de derrota de
     clube paulista para time de fora do estado (o item leva `efemeride.resultado` e `efemeride.adversario_paulista`).
     Matéria da Máquina publicada que precisa sair do ar: `maquina.py despublicar ID --motivo "..."` (plugin Máquina 1.9.3+).
 27. **Manual de Compliance (03/12/2026, regra do Thiago):** toda matéria da Máquina passa pelo check de compliance (C00–C12) com parecer
