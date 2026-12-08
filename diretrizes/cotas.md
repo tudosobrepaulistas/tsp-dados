@@ -15,6 +15,18 @@ O primeiro número é o MÍNIMO (o `cotas` cobra); o segundo é o ideal, só com
 pune matéria quase igual, diagnóstico de SEO de 22/11). Ordem: 4 grandes → A1 → A2 (os de 3 primeiro) → A3 → A4 → base → Copinha → feminino.
 `python3 ferramentas/maquina.py cotas` mostra o que falta agora e imprime 🚨 URGENTE quando os grandes estão atrás; `maquina.py grandes` aponta o grande mais atrasado.
 
+## Nada de "sem pauta" fácil (regra do Thiago, 08/12/2026)
+Em 07/12 as rotinas registraram "sem pauta" para dezenas de clubes e quase nada subiu. A partir de agora:
+- **Foto não é motivo para parar.** Sem foto nova, mande "foto_pendente" com a descrição: o `adicionar` sobe a matéria com foto
+  PROVISÓRIA autorizada do clube (arquivo do site, mesmo repetida, ou banco de imagens) e anota em maquina/fotos_a_trocar.json;
+  a redação troca a foto no site depois. Só não sobe se o clube não tiver nenhuma foto autorizada: então ponha uma no banco
+  (`banco_imagens.py`, escudo/estádio do Commons ou do site oficial) e tente de novo.
+- **Falta de notícia do dia não é "sem pauta"** em nenhum bloco (A1 inclusive). Use, nesta ordem: Mercado da Bola (`mercado.py
+  listar --dias 30`: reforço, saída, renovação, técnico), calendário 2027 (estreia, sequência, primeiro clássico), elenco 2027
+  (quem fica, quem chega), técnico e comissão, base do clube, história/ídolos/estádio (evergreen, uma por clube e sem repetir tema:
+  `maquina.py historico CLUBE`). Os 4 grandes sempre têm notícia do dia: procure no site oficial, nas redes e em ge, UOL, Lance!, ESPN.
+- "Sem pauta" só vale depois de tentar todas essas linhas para aquele clube, e o resumo diz qual linha falhou.
+
 ## Economia de modelo (regra do Thiago, 07/12/2026: "diminua a inteligência nas protocolares, mesma qualidade")
 - **Protocolares** = nota oficial, anúncio de reforço/renovação/saída, agenda e horário de jogo, convocação, resultado simples de base,
   matérias de A3, A4 e base, Guia da Copinha com pauta pronta. Nelas, a sessão principal só escolhe a pauta e a foto; o TEXTO é

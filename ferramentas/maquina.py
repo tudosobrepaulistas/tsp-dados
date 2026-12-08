@@ -620,7 +620,33 @@ def categoria_foto(titulo, slugs=()):
     return c
 
 
-def foto_de_arquivo(slug, marcar=True, titulo=""):
+def foto_do_banco(slug):
+    """08/12/2026: foto provisória do banco de imagens (dados/banco_imagens.json): estádio ou time do clube primeiro, escudo por último."""
+    try:
+        imgs = json.load(open(RAIZ / "dados" / "banco_imagens.json", encoding="utf-8"))["imagens"]
+    except Exception:  # noqa: BLE001
+        return None
+    cand = [x for x in imgs if slug in (x.get("clubes") or []) and x.get("conferida")]
+    cand.sort(key=lambda x: {"estadio": 0, "time": 1, "torcida": 2, "escudo": 9}.get(x.get("tipo", ""), 5))
+    for x in cand:
+        return {"url": x["url"], "credito": x["credito"], "fonte": x.get("fonte", ""), "alt": x.get("mostra", "")[:120],
+                "mostra": "Foto provisória do banco de imagens do TSP: " + x.get("mostra", ""), "licenca": x.get("licenca", ""), "arquivo": True}
+    return None
+
+
+def anotar_foto_a_trocar(it):
+    """08/12/2026: lista das matérias que subiram com foto provisória (a redação troca no site depois)."""
+    arq = RAIZ / "maquina" / "fotos_a_trocar.json"
+    try:
+        lst = json.load(open(arq, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        lst = []
+    lst.append({"id": it.get("id", ""), "titulo": it.get("titulo", ""), "clube": it.get("clube", ""), "publish_at": it.get("publish_at", ""),
+                "foto_provisoria": (it.get("foto") or {}).get("url", ""), "falta": it.get("foto_pendente_original", "")})
+    gravar(arq, lst[-300:])
+
+
+def foto_de_arquivo(slug, marcar=True, titulo="", repetir=False):
     """24/11/2026: matéria sem foto conferida não fica mais presa como rascunho. Usa a foto de outra matéria do mesmo clube,
     com o crédito da legenda. Pula reprodução de vídeo, arte e imagem gerada.
     Correção 24/11 (Thiago: "três fotos repetidas e que não conecta com a matéria"):
@@ -649,7 +675,7 @@ def foto_de_arquivo(slug, marcar=True, titulo=""):
             except Exception:  # noqa: BLE001
                 continue
             url = md.get("source_url", "")
-            if not url or url in usadas or md.get("post") != x["id"]:
+            if not url or (url in usadas and not repetir) or md.get("post") != x["id"]:
                 continue
             cap = _h.unescape(re.sub(r"<[^>]+>", "", (md.get("caption") or {}).get("rendered", ""))).strip()
             w = int((md.get("media_details") or {}).get("width") or 0)
@@ -769,8 +795,14 @@ def cmd_adicionar(a):
     pend = str(it.get("foto_pendente") or "").strip()
     # 24/11/2026 (Thiago: a máquina não pode ficar parada esperando foto): sem foto conferida, foto de arquivo do clube
     if pend and not foto and not it.get("so_rascunho") and not it.get("efemeride"):
-        fa = foto_de_arquivo(it.get("clube", ""), titulo=it.get("titulo", ""))
+        # 08/12/2026 (Thiago: "subir tudo e trocar fotos no site"): sem foto nova, a matéria SOBE com foto provisória
+        # autorizada do clube, nesta ordem: arquivo inédito → arquivo já usado (repete) → banco de imagens (escudo/estádio).
+        # Fica em maquina/fotos_a_trocar.json para a redação trocar no site.
+        fa = foto_de_arquivo(it.get("clube", ""), titulo=it.get("titulo", "")) or \
+            foto_de_arquivo(it.get("clube", ""), titulo=it.get("titulo", ""), repetir=True, marcar=False) or \
+            foto_do_banco(it.get("clube", ""))
         if fa:
+            it["foto_provisoria"] = True
             fa["mostra"] = f"Foto de arquivo do {c.get('nome', '')}, usada em outra matéria do TSP ({fa['credito']})"
             it["foto"] = foto = fa
             it["foto_pendente_original"] = pend
@@ -783,7 +815,8 @@ def cmd_adicionar(a):
     if not posjogo and not foto and not pend:
         erros.append("foto obrigatória (07/11/2026): ache a foto ANTES de escrever")
     if pend and not foto and not it.get("so_rascunho"):
-        # 02/12/2026 (Thiago): "pauta → foto que condiz com a pauta → matéria. Pauta sem foto não avançamos pra matéria."
+        # 02/12/2026 (Thiago): "pauta → foto que condiz com a pauta → matéria." Desde 08/12 só chega aqui o clube SEM
+        # nenhuma foto autorizada (nem arquivo, nem banco de imagens): ponha uma no banco (`banco_imagens.py`) e tente de novo.
         erros.append("pauta sem foto não vira matéria (regra de 02/12/2026): primeiro ache uma foto autorizada (regra 25) que mostre o fato da pauta; sem foto, troque de pauta")
     pedido = bool(it.get("pedido"))  # matéria pedida pelo Thiago: fora da cota e dos limites de evergreen
     intc = it.get("intencao") or {}
@@ -936,6 +969,10 @@ def cmd_adicionar(a):
         marcar_pauta_ev(it["pauta_evergreen"], str(slot))
     if it.get("revisao_humana"):
         print("⚖️  ANÁLISE HUMANA: vai como RASCUNHO e só o Thiago publica. Motivos: " + "; ".join(it["revisao_humana"]))
+    if it.get("foto_provisoria"):
+        it.setdefault("publish_at", slot)
+        anotar_foto_a_trocar(it)
+        print("   foto PROVISÓRIA do clube (arquivo/banco): anotada em maquina/fotos_a_trocar.json para a redação trocar no site")
     print(f"OK: {nome} na fila para {slot} ({'com foto' if foto or it.get('foto_do_jogo') else 'SEM foto: vai como rascunho para um redator pôr a foto e publicar'})")
     if posjogo:
         print("Agora: commit + push e depois `python3 ferramentas/maquina.py avisar-site` (publica em ~1 minuto).")
