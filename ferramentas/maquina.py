@@ -713,6 +713,12 @@ def cmd_adicionar(a):
         if any(i.get("agenda_mundo") == it["agenda_mundo"] for i in historico()["itens"]):
             erros.append(f"já existe a agenda de {it['agenda_mundo']}")
         it["campeonatos"] = sorted(set((it.get("campeonatos") or []) + ["futebol-internacional"]))
+    elif it.get("noticia_mundo"):
+        # 08/12/2026 (Thiago): notícia de clube das ligas internacionais (sem jogo), com cota por liga (cotas-mundo)
+        c = {"slug": "mundo", "nome": "Futebol internacional", "grupo": "internacional"}
+        if it["noticia_mundo"] not in MUNDO_COTA:
+            erros.append("noticia_mundo: use o slug da liga (" + ", ".join(MUNDO_COTA) + ")")
+        it["campeonatos"] = sorted(set((it.get("campeonatos") or []) + [it["noticia_mundo"], "futebol-internacional"]))
     elif it.get("jogo_mundo"):
         # 01/12/2026 (Thiago): pré e pós-jogo dos 10 a 20 jogos do dia em destaque na página Futebol internacional
         c, erro_jm = checar_jogo_mundo(it)
@@ -1167,6 +1173,36 @@ def cmd_videos(a):
 GRANDES = ("palmeiras", "corinthians", "saopaulo", "santos")
 
 
+# 08/12/2026 (Thiago): com os nacionais parados, crescer com as ligas internacionais. Notícias dos principais clubes por
+# dia, em cada liga, além do pré e pós-jogo dos jogos desses clubes (diretrizes/jogos-mundo-materias.md, "Ligas internacionais").
+MUNDO_COTA = {
+    "campeonato-ingles": 4, "campeonato-espanhol": 4, "campeonato-italiano": 4, "campeonato-alemao": 4,
+    "campeonato-frances": 4, "campeonato-portugues": 4, "campeonato-holandes": 2, "campeonato-argentino": 4,
+    "campeonato-uruguaio": 2, "campeonato-chileno": 2, "campeonato-colombiano": 2, "campeonato-paraguaio": 2,
+    "campeonato-equatoriano": 2, "campeonato-peruano": 2,
+}
+
+
+def cmd_cotas_mundo(a):
+    """cotas-mundo: notícias de clube (noticia_mundo) e pré/pós (jogo_mundo) da Máquina hoje, por liga, contra a meta."""
+    t_ = agora()
+    dia = t_.strftime("%Y-%m-%d")
+    frac = 1.0 if t_.hour >= 21 else max(0.0, min(1.0, (t_.hour + t_.minute / 60 - 6) / 14))
+    itens = [i for i in historico()["itens"] if i.get("publish_at", "")[:10] == dia and i.get("tipo") != "versao"]
+    falta = []
+    for liga, meta in MUNDO_COTA.items():
+        n = sum(1 for i in itens if i.get("noticia_mundo") == liga)
+        pj = sum(1 for i in itens if i.get("jogo_mundo") and liga in (i.get("campeonatos") or []))
+        alvo = math.ceil(meta * frac)
+        print(f"- {liga}: notícias {n}/{meta} (meta até agora {alvo}) · pré/pós {pj}")
+        if n < alvo:
+            falta.append((n - alvo, liga))
+    if falta:
+        print("→ PRÓXIMAS: " + ", ".join(l for _, l in sorted(falta)))
+    else:
+        print("Ligas internacionais em dia.")
+
+
 def cmd_grandes(a):
     """grandes: horas desde a última matéria de cada um dos 4 grandes (qualquer autor), o mais esquecido primeiro,
     com as pautas das últimas 24h de cada um. Regra (09/11/2026): 1 matéria dos 4 grandes a cada 1h30."""
@@ -1494,4 +1530,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     {"proximo": cmd_proximo, "historico": cmd_historico, "adicionar": cmd_adicionar, "sem-pauta": cmd_sem_pauta,
      "clube": cmd_clube, "limpar": cmd_limpar,
-     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "despublicar": cmd_despublicar, "grandes": cmd_grandes, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])
+     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "despublicar": cmd_despublicar, "grandes": cmd_grandes, "cotas-mundo": cmd_cotas_mundo, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])

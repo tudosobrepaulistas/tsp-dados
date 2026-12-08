@@ -59,3 +59,28 @@
   entra em maquina/fotos_a_trocar.json. Assim que o clube publicar, troque: `python3 ferramentas/maquina.py trocar-foto ID --url ...
   --credito ... --fonte ... --mostra ... --publicar`.
 - Pré-jogo e "onde assistir" continuam podendo usar o estádio (regra 25).
+
+## Ligas internacionais em alta (08/12/2026, regra do Thiago)
+Com os nacionais parados (dezembro e janeiro), o TSP cresce com as ligas internacionais. Modelo econômico (Sonnet) para tudo
+isso, com as mesmas regras de fonte, foto (regra 25 e 26: foto provisória autorizada + `fotos_a_trocar`) e Chefe de Redação.
+1. **Pré e pós-jogo dos principais clubes**, além dos destaques do dia: todo jogo oficial dos clubes abaixo tem pré-jogo
+   (na manhã do jogo) e pós-jogo (45 min depois do fim), com `jogo_mundo` e `jm_tipo` como sempre. Grave o jogo na agenda
+   (`pelo_mundo.py jogos`) se ele não estiver lá.
+2. **Notícias dos principais clubes, todo dia**: item da Máquina com `"noticia_mundo": "<slug da liga>"` (não precisa de
+   `clube`; a liga e futebol-internacional entram sozinhas). Pautas: lesões e desfalques, técnico, mercado (só negócio
+   fechado), brasileiros e ex-paulistas no clube, sequência na liga, números com fonte. Uma notícia = um fato com 2 fontes
+   (ou 1 fonte oficial do clube/liga). Nada de apostas.
+   Metas por dia (`python3 ferramentas/maquina.py cotas-mundo` mostra o placar e as próximas):
+   | Liga | Notícias/dia | Principais clubes |
+   |---|---|---|
+   | Inglês | 4 | Manchester City, Liverpool, Arsenal, Chelsea, Manchester United, Tottenham |
+   | Espanhol | 4 | Real Madrid, Barcelona, Atlético de Madrid |
+   | Italiano | 4 | Inter, Milan, Juventus, Napoli, Roma |
+   | Alemão | 4 | Bayern de Munique, Borussia Dortmund, Bayer Leverkusen, RB Leipzig |
+   | Francês | 4 | PSG, Olympique de Marseille, Lyon, Monaco |
+   | Português | 4 | Benfica, Porto, Sporting, Braga |
+   | Argentino | 4 | Boca Juniors, River Plate, Racing, Independiente |
+   | Holandês | 2 | Ajax, PSV, Feyenoord |
+   | Uruguaio, Chileno, Colombiano, Paraguaio, Equatoriano, Peruano | 2 cada | os 2 ou 3 maiores de cada país (Peñarol, Nacional; Colo-Colo, U. de Chile; Atlético Nacional, Millonarios; Olimpia, Cerro Porteño; LDU, Barcelona SC; Alianza Lima, Universitario) |
+3. **Central da liga** (classificação, rodadas, próximos jogos, estatísticas): `diretrizes/ligas.md`. Bundesliga criada em 08/12
+   com as 12 rodadas e tabela conferida com a oficial; próximas da fila: Francês, Português, Holandês, Argentino.
