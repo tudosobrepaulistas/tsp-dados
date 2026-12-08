@@ -126,3 +126,12 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   Escudo do PSG enviado à mão (anexo 551662). **Bloqueado pela checagem automática** (precisa o Thiago fazer ou aprovar no app): criar a rotina dos
   adversários da Intercontinental (texto em diretrizes/intercontinental.md), mudar a rotina "Cotas do dia" (trig_01T4yUmqYbrSnV1RJXZbzk6t) para
   de hora em hora 8h43–21h43 com o prompt novo, e disparar rotinas na hora. E-mail ao Vinicios: sem conector de e-mail (Gmail) e sem o endereço dele.
+
+## 08/12/2026 (madrugada)
+- Tema 1.24.0: aba "Números dos jogos" em lista por dia com mapa de calor, filtro por time e ordenação; páginas
+  /numeros-dos-jogos/<escanteios|cartoes|gols|ambas-marcam|primeiro-tempo>/ com ranking e filtro personalizado (só estatística).
+- Escudos Levante, Alavés, Villarreal (api/escudos-mundo/); artilharia LaLiga (EFE, rodada 15).
+- Bundesliga 2026/27 criada (rodadas 1 a 14, tabela conferida com a oficial). Regra 28 (ligas internacionais, `noticia_mundo`, `cotas-mundo`).
+- Regra 29 (fotos de agência proibidas) + tema 1.25.0 (travas e pergunta "De onde veio esta foto?"). Varredura: 1.845 mídias
+  com crédito de agência e 1.825 matérias publicadas que as usavam → viraram RASCUNHO (lista em dados/compliance/). Arquivos de
+  mídia ainda no servidor: apagar só com OK do Thiago.
