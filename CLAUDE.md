@@ -93,7 +93,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     com placar e fontes, classificação, próximos jogos com onde assistir e artilharia/assistências/cartões (`ferramentas/ligas.py`). A página do
     jogador tem nome completo, nascimento, pé, altura, contrato, características e soma da carreira (`pelo_mundo.py perfil`). Só com fonte.
 25. **Só foto autorizada (02/12/2026, regra do Thiago):** nada de foto de agência (AFP, Getty, Reuters, EFE etc.) ou de jornal/portal.
-    Vale: foto do site ou rede oficial do clube/federação/liga (com o crédito que eles publicam), foto da redação ou enviada pelo
+    Vale: foto do site oficial do clube/federação/liga (com o crédito que eles publicam; rede social só por embed, regra 29), foto da redação ou enviada pelo
     Thiago, miniatura dos vídeos do próprio TSP e foto com licença livre do Wikimedia Commons (autor + licença no crédito).
     Pré-jogo / onde assistir: pode usar sempre a foto do ESTÁDIO onde o jogo acontece.
     Também vale Flickr com licença livre (CC0, domínio público, CC BY, CC BY-SA; nunca NC/ND). **04/12/2026 (Thiago):** foto oficial do
@@ -120,3 +120,19 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 28. **Ligas internacionais em alta (08/12/2026, regra do Thiago):** com os nacionais parados, pré e pós-jogo de todo jogo dos principais
     clubes das ligas internacionais e notícias diárias desses clubes por liga (4 nas grandes, 2 nas menores), modelo econômico.
     Item com `noticia_mundo`; placar: `python3 ferramentas/maquina.py cotas-mundo`. Como fazer: `diretrizes/jogos-mundo-materias.md`, seção "Ligas internacionais".
+29. **Direitos de imagem, bloqueio total (08/12/2026, regra do Thiago; Lei 9.610/98; vale para Máquina E redatores humanos):**
+    proibido foto de Google Imagens, de outros portais/blogs, baixada de rede social (print, download, reupload) e de agência ou
+    banco pago sem licença comprada (Getty e acervos, AP, Reuters, AFP, EPA, EFE, Xinhua, Anadolu, IMAGO, Alamy, Shutterstock,
+    Zuma, NurPhoto, Sipa, DPPI, Icon Sport, PA, Imagn, Mexsport, Télam, AGIF, Gazeta Press, Folhapress, Agência O Globo,
+    Estadão Conteúdo, Lancepress, Fotoarena, Brazil Photo Press, FramePhoto, Código19, Futura Press, Raw Image, Staff Images,
+    Magnum etc.; lista em `ferramentas/fotos_proibidas.py`). Embed da Getty também é proibido (site com anúncios).
+    **Ordem permitida:** (1) assessoria oficial: sala de imprensa/Media Hub, Flickr oficial da FPF, dos clubes e entidades,
+    material de Divulgação; (2) embed do post oficial (X/Instagram) do clube, atleta ou competição, sem baixar o arquivo;
+    (3) Wikimedia Commons/Flickr com CC BY, CC BY-SA ou domínio público; (4) Unsplash/Pexels/Pixabay só para foto genérica
+    (bola, gramado, estádio) ou arte própria com fundo livre + escudo em contexto jornalístico.
+    **Crédito:** `Foto: Fotógrafo / Divulgação Clube` (ou `Foto: Rodrigo Corsi / Paulistão`); `Foto: Autor / Wikimedia Commons (CC BY-SA 4.0)`;
+    `Foto: Autor / Unsplash`. Não recortar patrocinador, não mudar o contexto, não usar foto editorial em publicidade e **não
+    aplicar IA generativa sobre foto real de terceiros** (isso suspende as letras b e c da regra 25 para material novo).
+    **Pauta e matéria geradas para a redação** terminam com o bloco "📸 Sugestão Segura de Imagem" (fonte exata, legenda pronta,
+    alerta de competição internacional sem acervo aberto → embed oficial ou arte própria). No site: tema 1.25.0 recusa imagem
+    com metadado de agência e não deixa publicar matéria com foto/crédito de agência. Manual: `diretrizes/compliance.md`, seção "Imagens".

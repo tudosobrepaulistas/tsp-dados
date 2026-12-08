@@ -31,9 +31,8 @@
   (o card troca o link para "Veja como foi"). A tarefa de hora em hora pega o que sobrar.
 
 ## Pré-jogo completo: foto do último confronto e estatísticas (02/12/2026, pedido do Thiago)
-- **Foto:** de preferência a foto do ÚLTIMO CONFRONTO entre as duas equipes (lance do jogo), tirada de matéria de veículo
-  aceito ou do site oficial de um dos clubes, com o crédito do fotógrafo/agência exatamente como a fonte publica
-  ("Foto: Fulano/Getty Images", "Foto: Fulano/Chelsea FC"). Abra e confira a foto; `foto.mostra` diz o jogo e o ano
+- **Foto:** de preferência a foto do ÚLTIMO CONFRONTO entre as duas equipes (lance do jogo), do site oficial/sala de imprensa de um dos clubes ou da liga, com o crédito do fotógrafo/agência exatamente como a fonte publica
+  ("Foto: Fulano/Chelsea FC"; NUNCA agência como Getty, AFP, Reuters, EFE, IMAGO: regra 29). Abra e confira a foto; `foto.mostra` diz o jogo e o ano
   ("lance de Chelsea x Crystal Palace, Premier League 2025/26"). Sem foto do último confronto: foto de jogo recente de um
   dos dois times, com crédito. Nunca arte, escudo, montagem ou print de TV. Sem foto nenhuma, a matéria fica rascunho e
   ninguém vê: evite ao máximo.

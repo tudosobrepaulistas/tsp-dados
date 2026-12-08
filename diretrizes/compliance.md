@@ -73,6 +73,34 @@ As regras numeradas do `CLAUDE.md` (2 fontes, fontes aceitas, proibição de ras
 - R47. Não exponha endereço residencial, documentos, contatos pessoais ou dados sensíveis desnecessários. Proteja menores e vítimas.
 - R48. Não trate a exceção jornalística da LGPD como imunidade geral: operações comerciais, cadastros e marketing devem ser avaliados separadamente.
 
+### Imagens: bloqueio total de agências (08/12/2026, regra do Thiago — CLAUDE.md regra 29)
+Portal monetizado (anúncios): agências e bancos usam robôs que varrem sites brasileiros e cobram (muitas vezes acima de
+R$ 3.000 por foto). Toda foto do Google, de outro portal ou de rede social de terceiros tem direito autoral, mesmo sem marca d'água.
+- **Proibido (Máquina e redatores):** Google Imagens; outros portais/blogs; print, download ou reupload de Instagram, X, Facebook,
+  TikTok; agências e bancos pagos sem licença comprada (lista completa em `ferramentas/fotos_proibidas.py`: Getty e acervos
+  Bongarts/Allsport/LatinContent/iStock, AP, Reuters, AFP, EPA, EFE, Xinhua, Anadolu, IMAGO, Alamy, Shutterstock/Rex/Splash, Zuma,
+  NurPhoto, Sipa, DPPI, Icon Sport, Action Plus, Offside, PA Images, Colorsport, Imagn/USA Today, Icon Sportswire, PhotoGama, Jam
+  Media, Mexsport, Télam, DyN, Fotobaires, AGIF, Gazeta Press, Folhapress, Agência O Globo, Estadão Conteúdo/AE, Lancepress,
+  Fotoarena, Brazil Photo Press, FramePhoto, Código19, Futura Press, Raw Image, Staff Images, Magnum, VII, Noor, Panos, Contact
+  Press). Embed gratuito da Getty: proibido.
+- **Ordem obrigatória:** 1) assessoria oficial (Media Hub/sala de imprensa; Flickr da FPF para A1, A2, A3, A4, Copa Paulista,
+  Copinha e feminino; Flickr dos clubes com acervo: São Paulo, Palmeiras, Santos, Ponte Preta, Novorizontino, Ferroviária,
+  Botafogo-SP, Portuguesa Santista; material das assessorias de Corinthians, Bragantino, Guarani, Mirassol, Ituano, Água Santa,
+  Portuguesa etc.; no exterior, press rooms de clubes, UEFA, FIFA, Conmebol); 2) embed do post oficial (X/Instagram), sem baixar;
+  3) Wikimedia Commons/Flickr com CC BY, CC BY-SA ou domínio público; 4) Unsplash/Pexels/Pixabay (só genérica) ou arte própria
+  (fundo livre + escudo, contexto jornalístico).
+- **Crédito pronto:** `Foto: Fotógrafo / Divulgação Clube` ou `Foto: Rodrigo Corsi / Paulistão`; `Foto: Autor / Wikimedia Commons (CC BY-SA 4.0)`;
+  `Foto: Autor / Unsplash`. Conferir o nome do fotógrafo na descrição do álbum.
+- **Integridade:** não recortar patrocinador, não mudar o contexto factual, não usar foto editorial em publieditorial/anúncio,
+  não aplicar IA generativa sobre foto real de terceiros.
+- **Pauta ou matéria entregue à redação** termina com "📸 Sugestão Segura de Imagem": fonte exata, legenda pronta e alerta
+  quando for competição internacional ou jogo sem acervo aberto (usar embed oficial ou arte própria). Na Máquina, o bloco vai no
+  campo interno `imagem_segura` do item (não aparece no texto publicado).
+- **Travas:** Máquina (`maquina.py adicionar` e `trocar-foto` recusam crédito/endereço de agência; foto de arquivo do site com
+  crédito de agência não é reaproveitada); site (tema 1.25.0: envio de imagem com metadado IPTC/EXIF de agência é recusado;
+  matéria com foto destacada, imagem no texto ou crédito de agência não publica e volta para rascunho com aviso; embed da Getty
+  não aparece). Licença comprada: o administrador registra o ID da mídia na opção `tsp_fotos_licencas`.
+
 ## 7. Padrão editorial, SEO e distribuição
 - R49. Escreva em português brasileiro, com título preciso, lead objetivo e parágrafos curtos. Escolha ângulo próprio conforme relevância para o público do TSP.
 - R50. Título, subtítulo, meta description, legenda, imagem e notificações devem refletir a matéria, sem promessas ou fatos não sustentados.

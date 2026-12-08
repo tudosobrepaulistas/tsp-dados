@@ -47,6 +47,8 @@ import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fotos_proibidas import AGENCIA, MSG as MSG_AGENCIA  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 M = RAIZ / "maquina"
@@ -433,6 +435,8 @@ def cmd_trocar_foto(a):
     foto = {"url": opt("--url"), "credito": opt("--credito"), "fonte": opt("--fonte"), "alt": opt("--alt"), "mostra": opt("--mostra")}
     if not FOTO_OK.match(foto["url"]) or not foto["credito"] or not foto["fonte"]:
         raise SystemExit("ERRO: --url (https), --credito, --fonte e --mostra são obrigatórios")
+    if AGENCIA.search(" ".join(foto.values())):
+        raise SystemExit("ERRO: " + MSG_AGENCIA)
     h = next((i for i in historico()["itens"] if i["id"] == alvo), None)
     cl = next((k for k in json.loads((RAIZ / "maquina" / "clubes.json").read_text(encoding="utf-8"))["clubes"] if h and k["slug"] == h.get("clube")), {})
     err = checar_mostra(foto, (h or {}).get("titulo", ""), cl.get("nome", ""))
@@ -681,7 +685,7 @@ def foto_de_arquivo(slug, marcar=True, titulo="", repetir=False):
             w = int((md.get("media_details") or {}).get("width") or 0)
             if w < 900 or not cap or re.search(r"chatgpt|dall-?e|gemini|midjourney|\bia\b|arte|card|screenshot|formato-novo", url + " " + cap, re.I):
                 continue
-            if re.search(r"reprodu[cç][aã]o|youtube|instagram", cap, re.I):
+            if re.search(r"reprodu[cç][aã]o|youtube|instagram", cap, re.I) or AGENCIA.search(cap + " " + url):
                 continue
             txt = (cap + " " + (md.get("alt_text") or "")).lower()
             if any(re.search(r"(^|\W)" + re.escape(o) + r"(\W|$)", txt) for o in outros):
@@ -846,6 +850,8 @@ def cmd_adicionar(a):
             erros.append("foto.url precisa ser https de site permitido")
         if not foto.get("credito") or not foto.get("fonte"):
             erros.append("foto precisa de credito e fonte (página de onde veio)")
+        if AGENCIA.search(" ".join(str(foto.get(k, "")) for k in ("url", "credito", "alt", "mostra"))):
+            erros.append(MSG_AGENCIA)
         if not foto.get("arquivo"):  # foto de arquivo do clube: crédito original, sem exigir que mostre o assunto exato
             erros += checar_mostra(foto, it.get("titulo", ""), c.get("nome", ""), it.get("tipo", ""))
     if PROIBIDO.search(json.dumps(it, ensure_ascii=False)):
