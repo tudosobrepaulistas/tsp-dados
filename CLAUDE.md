@@ -132,7 +132,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     (bola, gramado, estádio) ou arte própria com fundo livre + escudo em contexto jornalístico.
     **Crédito:** `Foto: Fotógrafo / Divulgação Clube` (ou `Foto: Rodrigo Corsi / Paulistão`); `Foto: Autor / Wikimedia Commons (CC BY-SA 4.0)`;
     `Foto: Autor / Unsplash`. Não recortar patrocinador, não mudar o contexto, não usar foto editorial em publicidade e **não
-    aplicar IA generativa sobre foto real de terceiros** (isso suspende as letras b e c da regra 25 para material novo).
+    aplicar IA generativa sobre foto real de terceiros** (suspende a letra c da regra 25; a letra b, figurinhas feitas a partir da foto de
+    divulgação dos clubes, continua valendo: 08/12/2026, Thiago, "precisamos ter nosso próprio banco de imagens").
     **Pauta e matéria geradas para a redação** terminam com o bloco "📸 Sugestão Segura de Imagem" (fonte exata, legenda pronta,
     alerta de competição internacional sem acervo aberto → embed oficial ou arte própria). No site: tema 1.25.0 recusa imagem
     com metadado de agência e não deixa publicar matéria com foto/crédito de agência. Manual: `diretrizes/compliance.md`, seção "Imagens".
@@ -143,3 +144,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     `pos-` com o placar já gravado; slugs de `api/jogos_mundo.json`; crédito `Arte: TSP`), onde assistir com a foto do estádio;
     (d) jogador: Wikimedia Commons pelo nome → foto oficial do clube (elenco/Divulgação) → embed do post oficial → card com escudo.
     O aviso ao redator no site traz só a proibição e esse guia prático.
+    **Jogos paulistas (08/12/2026):** o card também serve como foto PROVISÓRIA de pré e pós-jogo das divisões de acesso, base e feminino
+    (`/tsp-card/pre-j<ID do jogo na base>.jpg` ou `pos-j<ID>.jpg`); a matéria entra em `fotos_a_trocar` até ter o print do lance da FPF ou
+    a foto do clube. A redação humana monitora a Máquina e concentra energia nos grandes clubes.

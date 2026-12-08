@@ -92,7 +92,8 @@ R$ 3.000 por foto). Toda foto do Google, de outro portal ou de rede social de te
 - **Crédito pronto:** `Foto: Fotógrafo / Divulgação Clube` ou `Foto: Rodrigo Corsi / Paulistão`; `Foto: Autor / Wikimedia Commons (CC BY-SA 4.0)`;
   `Foto: Autor / Unsplash`. Conferir o nome do fotógrafo na descrição do álbum.
 - **Integridade:** não recortar patrocinador, não mudar o contexto factual, não usar foto editorial em publieditorial/anúncio,
-  não aplicar IA generativa sobre foto real de terceiros.
+  não aplicar IA generativa sobre foto real de terceiros (exceção decidida pelo Thiago em 08/12/2026: figurinhas do TSP feitas a partir
+  da foto de divulgação do clube, com aviso "Montagem com IA · ilustrativa", para o banco de imagens próprio).
 - **Pauta ou matéria entregue à redação** termina com "📸 Sugestão Segura de Imagem": fonte exata, legenda pronta e alerta
   quando for competição internacional ou jogo sem acervo aberto (usar embed oficial ou arte própria). Na Máquina, o bloco vai no
   campo interno `imagem_segura` do item (não aparece no texto publicado).

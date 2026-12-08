@@ -854,7 +854,9 @@ def cmd_adicionar(a):
             erros.append(MSG_AGENCIA)
         card = "tudosobrepaulista.com.br/tsp-card/" in foto.get("url", "")
         if card and not (it.get("jogo_mundo") or it.get("noticia_mundo")):
-            erros.append("card do jogo (/tsp-card/) só para futebol internacional (pré e pós-jogo)")
+            # 08/12/2026 (Thiago): nos jogos paulistas o card é PROVISÓRIO até entrar o print do lance da FPF ou a foto do clube
+            it["foto_provisoria"] = True
+            it.setdefault("foto_pendente_original", "print de lance da transmissão da FPF ou foto da assessoria do clube")
         if card:
             foto.setdefault("credito", "Arte: TSP")  # 08/12/2026 (Thiago): card do jogo no pré/pós internacional
         elif not foto.get("arquivo"):  # foto de arquivo do clube: crédito original, sem exigir que mostre o assunto exato
