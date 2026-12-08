@@ -117,3 +117,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     do Chefe de Redação e selo do texto revisado: `python3 ferramentas/aplicar_revisao.py PASTA` (nunca monte `revisao` à mão). Acusação,
     polícia, Justiça, violência, racismo, morte, saúde sensível, doping, fraude, menor, crise de salário, protesto e STJD vão como RASCUNHO
     para o Thiago analisar (plugin Máquina 1.9.4+; só administrador publica). Testes: `python3 ferramentas/teste_compliance.py`. Manual: `diretrizes/compliance.md`.
+28. **Ligas internacionais em alta (08/12/2026, regra do Thiago):** com os nacionais parados, pré e pós-jogo de todo jogo dos principais
+    clubes das ligas internacionais e notícias diárias desses clubes por liga (4 nas grandes, 2 nas menores), modelo econômico.
+    Item com `noticia_mundo`; placar: `python3 ferramentas/maquina.py cotas-mundo`. Como fazer: `diretrizes/jogos-mundo-materias.md`, seção "Ligas internacionais".
