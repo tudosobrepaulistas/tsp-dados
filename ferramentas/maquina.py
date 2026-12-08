@@ -1347,6 +1347,12 @@ def cmd_cotas(a):
               + ". Escreva ESTES primeiro e, se no fim da execução ainda faltar, avise o Thiago (resumo começando com 🚨 URGENTE).")
 
 
+# ---------- Intenções de busca antes de cada jogo de clube paulista (12/11/2026, regra do Thiago) ----------
+# (restaurado em 08/12/2026: as duas constantes tinham sumido no commit fa6397a8)
+INTENCOES = ("raio-x", "escalacoes", "onde-assistir")
+PONTAS = ((6, 0), (12, 0), (23, 59))
+
+
 def _pontas_entre(ini, fim):
     out = []
     d = ini.date()
