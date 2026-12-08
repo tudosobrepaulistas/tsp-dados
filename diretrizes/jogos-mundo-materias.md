@@ -49,3 +49,13 @@
   "Foto: <autor>/Wikimedia Commons (CC BY-SA 4.0)", ou site oficial do clube mandante). foto.mostra: "Estádio X, casa do Y".
 - Pós-jogo: foto do site/rede oficial de um dos clubes ou da liga, com o crédito que eles publicam; sem isso, o estádio.
 - Nunca foto de agência (AFP, Getty, Reuters, EFE...) nem de jornal/portal (Lance!, ge, ESPN...).
+
+## Foto do pós-jogo (regra do Thiago, 08/12/2026: "feio deixar o estádio como foto do pós")
+- O PÓS-JOGO leva foto DAQUELE jogo, divulgada oficialmente, nesta ordem:
+  1. site ou rede oficial de um dos dois clubes (ou da liga) com a foto do jogo, crédito que eles publicam;
+  2. quadro do vídeo oficial de melhores momentos do clube ou da liga no YouTube (`https://i.ytimg.com/vi/ID/maxres2.jpg`,
+     sem arte nem texto por cima; crédito "Reprodução/YouTube <canal oficial>"), conferido com Read.
+- Estádio no pós-jogo só como foto PROVISÓRIA, quando o clube ainda não publicou nada: o item vai com "foto_provisoria": true e
+  entra em maquina/fotos_a_trocar.json. Assim que o clube publicar, troque: `python3 ferramentas/maquina.py trocar-foto ID --url ...
+  --credito ... --fonte ... --mostra ... --publicar`.
+- Pré-jogo e "onde assistir" continuam podendo usar o estádio (regra 25).
