@@ -83,3 +83,12 @@ isso, com as mesmas regras de fonte, foto (regra 25 e 26: foto provisória autor
    | Uruguaio, Chileno, Colombiano, Paraguaio, Equatoriano, Peruano | 2 cada | os 2 ou 3 maiores de cada país (Peñarol, Nacional; Colo-Colo, U. de Chile; Atlético Nacional, Millonarios; Olimpia, Cerro Porteño; LDU, Barcelona SC; Alianza Lima, Universitario) |
 3. **Central da liga** (classificação, rodadas, próximos jogos, estatísticas): `diretrizes/ligas.md`. Bundesliga criada em 08/12
    com as 12 rodadas e tabela conferida com a oficial; próximas da fila: Francês, Português, Holandês, Argentino.
+
+## Card do jogo no pré e pós internacional (08/12/2026, regra do Thiago; vale sobre as seções de foto acima)
+- Pré-jogo e pós-jogo internacional usam o **card do jogo** feito pelo próprio site: `"foto": {"url":
+  "https://tudosobrepaulista.com.br/tsp-card/pre-AAAA-MM-DD-<slug_casa>--<slug_fora>.jpg", "credito": "Arte: TSP",
+  "fonte": "<mesmo endereço>", "alt": "Card de <Casa> x <Fora>, <competição>", "mostra": "card do jogo com escudos"}`.
+  No pós-jogo, `pos-` em vez de `pre-` (grave o placar antes com `pelo_mundo.py resultado`, senão o card dá 404).
+  Os slugs são os `slug_casa`/`slug_fora` de `api/jogos_mundo.json`. Abra o card com Read antes de usar.
+- Matéria "onde assistir": foto do estádio (Commons/oficial). Matéria de jogador: Commons pelo nome → foto oficial do clube →
+  embed do post oficial → card. Nunca agência (regra 29).

@@ -136,3 +136,10 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     **Pauta e matéria geradas para a redação** terminam com o bloco "📸 Sugestão Segura de Imagem" (fonte exata, legenda pronta,
     alerta de competição internacional sem acervo aberto → embed oficial ou arte própria). No site: tema 1.25.0 recusa imagem
     com metadado de agência e não deixa publicar matéria com foto/crédito de agência. Manual: `diretrizes/compliance.md`, seção "Imagens".
+    **Como conseguir a foto (08/12/2026, Thiago):** (a) jogos das divisões de acesso, Copa Paulista, Copinha e feminino com transmissão
+    da FPF: print de um LANCE do jogo na transmissão oficial da FPF (canal Paulistão no YouTube / Paulistão Play; a federação permite),
+    crédito `Foto: Reprodução / Paulistão (FPF)`; (b) clubes: assessoria e fotógrafos parceiros que autorizaram; (c) futebol
+    internacional: pré e pós-jogo com o CARD DO JOGO do TSP (`https://tudosobrepaulista.com.br/tsp-card/pre-AAAA-MM-DD-slug-casa--slug-fora.jpg`,
+    `pos-` com o placar já gravado; slugs de `api/jogos_mundo.json`; crédito `Arte: TSP`), onde assistir com a foto do estádio;
+    (d) jogador: Wikimedia Commons pelo nome → foto oficial do clube (elenco/Divulgação) → embed do post oficial → card com escudo.
+    O aviso ao redator no site traz só a proibição e esse guia prático.

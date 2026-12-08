@@ -852,7 +852,12 @@ def cmd_adicionar(a):
             erros.append("foto precisa de credito e fonte (página de onde veio)")
         if AGENCIA.search(" ".join(str(foto.get(k, "")) for k in ("url", "credito", "alt", "mostra"))):
             erros.append(MSG_AGENCIA)
-        if not foto.get("arquivo"):  # foto de arquivo do clube: crédito original, sem exigir que mostre o assunto exato
+        card = "tudosobrepaulista.com.br/tsp-card/" in foto.get("url", "")
+        if card and not (it.get("jogo_mundo") or it.get("noticia_mundo")):
+            erros.append("card do jogo (/tsp-card/) só para futebol internacional (pré e pós-jogo)")
+        if card:
+            foto.setdefault("credito", "Arte: TSP")  # 08/12/2026 (Thiago): card do jogo no pré/pós internacional
+        elif not foto.get("arquivo"):  # foto de arquivo do clube: crédito original, sem exigir que mostre o assunto exato
             erros += checar_mostra(foto, it.get("titulo", ""), c.get("nome", ""), it.get("tipo", ""))
     if PROIBIDO.search(json.dumps(it, ensure_ascii=False)):
         erros.append("conteúdo de aposta não pode")
