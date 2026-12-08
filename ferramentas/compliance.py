@@ -121,7 +121,9 @@ def hash_texto(it):
     import hashlib
     import json
     base = {k: it.get(k) for k in ("titulo", "subtitulo", "corpo", "resumo", "faq", "meta_title", "meta_desc")}
-    base["foto"] = (it.get("foto") or {}).get("url")
+    # 08/12/2026: a foto PROVISÓRIA que o `adicionar` põe no lugar do foto_pendente não muda o selo (antes quebrava o R58)
+    provisoria = it.get("foto_provisoria") and (it.get("foto") or {}).get("arquivo")
+    base["foto"] = None if provisoria else (it.get("foto") or {}).get("url")
     return hashlib.sha256(json.dumps(base, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
