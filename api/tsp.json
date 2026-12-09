@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:29:00-03:00",
+ "gerado": "2026-12-09T15:59:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -71583,7 +71583,7 @@
    "escalacoes": {},
    "previsao": {
     "casa": 66,
-    "empate": 21,
+    "empate": 20,
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
@@ -71591,7 +71591,7 @@
      0.78
     ],
     "base": [
-     46,
+     47,
      47
     ]
    },
@@ -72483,7 +72483,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.0,
-     1.22
+     1.23
     ],
     "base": [
      32,
@@ -72576,7 +72576,7 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 43,
+    "casa": 42,
     "empate": 26,
     "fora": 32,
     "placar": "1x1",
@@ -73076,15 +73076,15 @@
    "escalacoes": {},
    "previsao": {
     "casa": 67,
-    "empate": 22,
+    "empate": 21,
     "fora": 12,
     "placar": "1x0",
     "gols_esperados": [
-     1.83,
-     0.61
+     1.84,
+     0.62
     ],
     "base": [
-     46,
+     47,
      42
     ]
    },
@@ -73136,7 +73136,7 @@
     "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.68,
+     1.67,
      1.09
     ],
     "base": [
@@ -73562,12 +73562,12 @@
     "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.83,
-     1.24
+     0.84,
+     1.25
     ],
     "base": [
      41,
-     46
+     47
     ]
    },
    "events": []
@@ -73803,8 +73803,8 @@
     "fora": 31,
     "placar": "1x1",
     "gols_esperados": [
-     1.44,
-     1.16
+     1.43,
+     1.17
     ],
     "base": [
      49,
@@ -73915,11 +73915,11 @@
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.61,
+     1.62,
      0.7
     ],
     "base": [
-     46,
+     47,
      42
     ]
    },
@@ -85986,7 +85986,10 @@
    "temporada": 2026,
    "obs": "Horário local 20h (14h de Brasília), confirmado pela FIFA. Quem vencer enfrenta o Mamelodi Sundowns na Copa Challenger, em 12/12.",
    "fontes": [
-    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-toluca-copa-intercontinental-09-12-2026/",
+    "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vence-o-toluca-conquista-o-derbi-das-americas-e-avanca-no-intercontinental/",
+    "https://www.bahianoticias.com.br/esportes/noticia/81332-com-gols-de-flaco-lopez-e-sosa-palmeiras-vence-toluca-e-avanca-de-fase-na-copa-intercontinental-da-fifa"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -85994,8 +85997,8 @@
     "id": 91001004,
     "timestamp": 1796835600,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Estádio Jassim bin Hamad",
@@ -86017,8 +86020,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "penaltis": "",
    "prejogo": {
@@ -86127,7 +86130,56 @@
    },
    "escalacoes": {},
    "previsao": null,
-   "events": []
+   "events": [
+    {
+     "time": {
+      "elapsed": 13,
+      "extra": null,
+      "texto": "13"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Flaco López"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 18,
+      "extra": null,
+      "texto": "18"
+     },
+     "team": {
+      "id": 900113,
+      "name": "Toluca"
+     },
+     "player": {
+      "name": "Nicolás Castro"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 0,
+      "extra": null,
+      "texto": ""
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Ramón Sosa"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   }
  ],
  "classificacao": {
@@ -91165,6 +91217,24 @@
     "time": "Al-Ahli",
     "time_id": 900115,
     "gols": 1
+   },
+   {
+    "jogador": "Flaco López",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
+   },
+   {
+    "jogador": "Nicolás Castro",
+    "time": "Toluca",
+    "time_id": 900113,
+    "gols": 1
+   },
+   {
+    "jogador": "Ramón Sosa",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
    }
   ]
  },
@@ -93271,19 +93341,22 @@
         "Toluca",
         "Palmeiras"
        ],
-       "agregado": null,
+       "agregado": [
+        1,
+        2
+       ],
        "penaltis": null,
-       "vencedor": null,
+       "vencedor": 900002,
        "jogos": [
         {
          "id": 91001004,
          "data": "2026-12-09T14:00",
          "casa": 900113,
          "fora": 900002,
-         "gc": null,
-         "gf": null,
+         "gc": 1,
+         "gf": 2,
          "pen": "",
-         "status": "agendado",
+         "status": "encerrado",
          "estadio": "Estádio Jassim bin Hamad",
          "cidade": "Doha (CAT)"
         }
@@ -93303,11 +93376,11 @@
       {
        "times": [
         900114,
-        0
+        900002
        ],
        "nomes": [
         "Mamelodi Sundowns",
-        "Vencedor do Dérbi das Américas"
+        "Palmeiras"
        ],
        "agregado": null,
        "penaltis": null,
@@ -93317,9 +93390,9 @@
          "id": 0,
          "data": "2026-12-12T14:00",
          "casa": 900114,
-         "fora": 0,
+         "fora": 900002,
          "nome_casa": "Mamelodi Sundowns",
-         "nome_fora": "Vencedor do Dérbi das Américas",
+         "nome_fora": "Palmeiras",
          "gc": null,
          "gf": null,
          "pen": "",

@@ -78,22 +78,44 @@
    "data": "2026-12-09T14:00:00-03:00",
    "casa": "toluca",
    "fora": "palmeiras",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "",
    "fase": "Dérbi das Américas",
    "grupo": "",
    "estadio": "Estádio Jassim bin Hamad",
    "cidade": "Doha (CAT)",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 1,
+   "gols_fora": 2,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "fora",
+     "jogador": "Flaco López",
+     "minuto": "13",
+     "tipo": "normal"
+    },
+    {
+     "lado": "casa",
+     "jogador": "Nicolás Castro",
+     "minuto": "18",
+     "tipo": "normal"
+    },
+    {
+     "lado": "fora",
+     "jogador": "Ramón Sosa",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "Horário local 20h (14h de Brasília), confirmado pela FIFA. Quem vencer enfrenta o Mamelodi Sundowns na Copa Challenger, em 12/12.",
    "fontes": [
-    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-toluca-copa-intercontinental-09-12-2026/",
+    "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vence-o-toluca-conquista-o-derbi-das-americas-e-avanca-no-intercontinental/",
+    "https://www.bahianoticias.com.br/esportes/noticia/81332-com-gols-de-flaco-lopez-e-sosa-palmeiras-vence-toluca-e-avanca-de-fase-na-copa-intercontinental-da-fifa"
    ],
-   "atualizado": "2026-12-07T13:48:00-03:00",
+   "atualizado": "2026-12-09T15:59:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
