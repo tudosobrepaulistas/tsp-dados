@@ -679,7 +679,7 @@ def foto_de_arquivo(slug, marcar=True, titulo="", repetir=False):
             except Exception:  # noqa: BLE001
                 continue
             url = md.get("source_url", "")
-            if not url or (url in usadas and not repetir) or md.get("post") != x["id"]:
+            if not url or (url in usadas and not repetir) or md.get("post") != x["id"] or re.search(r"\.avif(\?|$)", url, re.I):
                 continue
             cap = _h.unescape(re.sub(r"<[^>]+>", "", (md.get("caption") or {}).get("rendered", ""))).strip()
             w = int((md.get("media_details") or {}).get("width") or 0)
