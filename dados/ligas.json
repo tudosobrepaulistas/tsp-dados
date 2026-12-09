@@ -3284,7 +3284,22 @@
       "casa": "Brentford",
       "fora": "Manchester City",
       "estadio": "Gtech Community Stadium",
-      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "placar": [
+       1,
+       1
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "fontes": [
+       "https://www.skysports.com/football/brentford-vs-man-city/report/559576",
+       "https://www.irishnews.com/sport/soccer/late-equaliser-forces-man-city-to-settle-for-a-point-at-brentford-4H5OCZRFENITJDZ2NQ43Z4B3RM/"
+      ],
+      "fontes_stats": [
+       "https://www.skysports.com/football/brentford-vs-man-city/report/559576"
+      ]
      },
      {
       "data": "2026-12-06",
@@ -5159,7 +5174,29 @@
       "hora": "17:00",
       "casa": "Sevilla",
       "fora": "Málaga",
-      "fonte_calendario": "https://www.laliga.com/en-GB/clubs/sevilla-fc/next-matches"
+      "fonte_calendario": "https://www.laliga.com/en-GB/clubs/sevilla-fc/next-matches",
+      "placar": [
+       6,
+       1
+      ],
+      "intervalo": [
+       2,
+       1
+      ],
+      "cartoes": [
+       2,
+       3
+      ],
+      "escanteios": [
+       5,
+       4
+      ],
+      "fontes": [
+       "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15"
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15"
+      ]
      }
     ],
     "16": [
@@ -5203,10 +5240,26 @@
      },
      {
       "data": "2026-12-13",
+      "hora": "10:00",
+      "casa": "Atlético de Madrid",
+      "fora": "Valencia",
+      "estadio": "Riyadh Air Metropolitano",
+      "fonte_calendario": "https://www.laliga.com/es-MX/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16"
+     },
+     {
+      "data": "2026-12-13",
       "hora": "12:15",
       "casa": "Deportivo La Coruña",
       "fora": "Athletic Bilbao",
       "fonte_calendario": "https://www.laliga.com/en-GB/clubs/rc-deportivo/next-matches"
+     },
+     {
+      "data": "2026-12-13",
+      "hora": "14:30",
+      "casa": "Real Sociedad",
+      "fora": "Getafe",
+      "estadio": "Anoeta",
+      "fonte_calendario": "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16"
      },
      {
       "data": "2026-12-13",
@@ -5251,6 +5304,14 @@
       "casa": "Alavés",
       "fora": "Elche",
       "fonte_calendario": "https://www.laliga.com/en-GB/clubs/elche-c-f/next-matches"
+     },
+     {
+      "data": "2026-12-20",
+      "hora": "14:30",
+      "casa": "Getafe",
+      "fora": "Levante",
+      "estadio": "Coliseum",
+      "fonte_calendario": "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17"
      },
      {
       "data": "2026-12-20",
@@ -9179,7 +9240,19 @@
       "casa": "Venezia",
       "fora": "Sassuolo",
       "fontes": [
-       "https://sport.sky.it/calcio/serie-a/2026/12/03/serie-a-giornata-14-presentazione-partite"
+       "https://www.calciomercato.com/notizie/venezia-sassuolo-live/bltc74a8c80e98e464b",
+       "https://www.livescore.com/en/news/football/serie-a/venezia-2-1-sassuolo-adorante-double-sinks-10-man-neroverdi-football-italia/"
+      ],
+      "placar": [
+       2,
+       1
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.calciomercato.com/notizie/venezia-sassuolo-live/bltc74a8c80e98e464b"
       ]
      },
      {
@@ -9188,7 +9261,18 @@
       "casa": "Fiorentina",
       "fora": "Cagliari",
       "fontes": [
-       "https://sport.sky.it/calcio/serie-a/2026/12/03/serie-a-giornata-14-presentazione-partite"
+       "https://www.unionesarda.it/en/cagliari-another-defeat-adopo-isn39-t-enough-fiorentina-wins-3-1-x80v7i77"
+      ],
+      "placar": [
+       3,
+       1
+      ],
+      "intervalo": [
+       2,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.unionesarda.it/en/cagliari-another-defeat-adopo-isn39-t-enough-fiorentina-wins-3-1-x80v7i77"
       ]
      }
     ],
@@ -10840,6 +10924,10 @@
     "5": "Liga Europa",
     "6": "Conference League (depende dos campeões das copas)",
     "18-20": "Rebaixamento"
+   },
+   "tabela_conferida": {
+    "data": "2026-12-09",
+    "fonte": "https://www.tuttosport.com/live/classifica-serie-a/1000"
    }
   },
   "campeonato-alemao": {
