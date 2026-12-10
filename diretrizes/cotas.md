@@ -124,3 +124,26 @@ Se a redação não fez, a Máquina faz. A Máquina nunca passa da conta: só co
 ### Foto de arquivo sem repetir (24/11/2026, Thiago: "três fotos repetidas e que não conecta com a matéria")
 - A foto de arquivo só vem de matéria marcada **só** com aquele clube, com a foto enviada para aquela matéria e legenda sem outro clube.
 - Cada foto usada fica em `maquina/fotos_usadas.json` e **nunca** é usada de novo. Sem foto nova que sirva, a matéria fica rascunho para o redator.
+
+## Novas metas de 10/12/2026 (regra do Thiago)
+
+- **Times de férias** (Segunda Divisão/Bezinha e clubes sem divisão, grupo `sem_divisao`): **pelo menos 4 por dia**, cada uma de um clube diferente, o mais esquecido primeiro.
+- **Base feminina:** **5 por dia**, variadas (clubes e categorias diferentes). Título com "feminino/feminina" e a categoria (Sub-20, Sub-17...). Na home, o bloco tem 5 espaços: 1 grande, 1 médio e 3 menores.
+- **Base masculina:** 8 por dia (separada da feminina).
+- **Feminino profissional:** mínimo de 3 por dia, e a falta vira 🚨 URGENTE no placar (o Thiago cobrou dois dias sem feminino).
+- **A4:** 1 por clube por dia. Com 8 ou mais clubes sem matéria, vira 🚨 URGENTE.
+
+## Coletivas em vídeo (10/12/2026, regra do Thiago)
+
+São 4 por dia de CADA divisão: A1 (os 16 da A1, Palmeiras incluído, todas as competições masculinas profissionais), A2, A3, A4 e feminino.
+O padrão é o bloco escuro "Coletivas" da home. Cada matéria traz o vídeo da coletiva ou entrevista mais recente do clube, com o canal citado no texto.
+
+1. Ache o vídeo no canal OFICIAL do clube, da FPF ou do veículo que transmitiu (YouTube), com no máximo 3 dias. Confira o título pelo oEmbed:
+   `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json`. O título e o autor (canal) dizem de quem é.
+2. Item `tipo: "video"`, com `video: {"id": "ID", "canal": "Nome do canal"}` e `coletiva_divisao: "A1" | "A2" | "A3" | "A4" | "feminino"`.
+   A 1ª fonte é o próprio vídeo.
+3. Título no padrão: "Clube: <quem> dá coletiva/entrevista após/antes de <fato>; assista". O texto resume as falas em discurso indireto, e as aspas só podem ser
+   frases curtas que estejam no vídeo ou numa matéria que o cite. Diga o canal: "no canal oficial do clube no YouTube (TV Xxx)".
+4. Foto: a miniatura do próprio vídeo, `https://i.ytimg.com/vi/ID/sddefault.jpg` (nunca maxresdefault, porque sai cinza em vídeo novo), com o crédito `Foto: Reprodução/YouTube <Canal>`.
+5. Não achou vídeo novo da divisão? Passe para o próximo clube da divisão. Não invente nem repita um vídeo que já tem matéria (a ferramenta recusa).
+   Placar: `python3 ferramentas/maquina.py cotas`, linha "Coletivas em vídeo".

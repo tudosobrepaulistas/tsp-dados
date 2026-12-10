@@ -747,7 +747,19 @@ def cmd_adicionar(a):
         elif not any(v["id"] in f.get("url", "") for f in it.get("fontes", [])):
             erros.append("a 1ª fonte é o próprio vídeo (https://www.youtube.com/watch?v=ID)")
         if "youtube" not in json.dumps(it.get("foto") or {}).lower() and "ytimg" not in json.dumps(it.get("foto") or {}):
-            erros.append("foto de vídeo: miniatura do próprio vídeo (i.ytimg.com/vi/ID/maxresdefault.jpg), crédito 'Foto: Reprodução/YouTube Canal'")
+            erros.append("foto de vídeo: miniatura do próprio vídeo (i.ytimg.com/vi/ID/sddefault.jpg), crédito 'Foto: Reprodução/YouTube Canal'")
+        # 10/12/2026: vídeo novo não tem maxresdefault (o YouTube devolve um quadro cinza); use sddefault
+        if "maxresdefault" in json.dumps(it.get("foto") or {}):
+            erros.append("foto de vídeo: use sddefault.jpg (maxresdefault sai cinza em vídeo novo)")
+    if it.get("coletiva_divisao"):
+        # 10/12/2026 (Thiago): 4 coletivas/entrevistas em vídeo por divisão por dia, citando o canal
+        if it["coletiva_divisao"] not in ("A1", "A2", "A3", "A4", "feminino"):
+            erros.append("coletiva_divisao: A1, A2, A3, A4 ou feminino")
+        if not video:
+            erros.append("coletiva da cota de vídeo: tipo 'video' com o campo video {id, canal}")
+        elif (it.get("video") or {}).get("canal", "").lower() not in norm(" ".join(str(list(b.values())[0]) for b in it.get("corpo", []) if isinstance(b, dict) and b)) \
+                and (it.get("video") or {}).get("canal", "") not in " ".join(str(list(b.values())[0]) for b in it.get("corpo", []) if isinstance(b, dict) and b):
+            erros.append("cite o canal do vídeo no texto (ex.: 'no canal oficial do clube no YouTube, a TV Galo')")
     if len(it.get("titulo", "")) > 100 or len(it.get("meta_title", "")) > 65 or len(it.get("meta_desc", "")) > 160:
         erros.append("titulo (100), meta_title (65) ou meta_desc (160) longos demais")
     if not posjogo and not it.get("jogo_mundo") and not it.get("agenda_mundo") and c["nome"].split()[0].lower() not in norm(it.get("titulo", "")) and norm(c["nome"]).split()[0] not in norm(it.get("titulo", "")):
@@ -1327,7 +1339,15 @@ def blocos_cota():
         ("Futebol feminino (profissional)", [c["slug"] for c in cs if c.get("grupo") == "feminino"], 3, 6, "total",
          "entre 3 e 6 por dia no total, variando entre as equipes; pós-jogo e painel no mesmo dia do jogo"),
         ("Copinha (Guia)", [], 6, 6, "copinha", "6 por dia até a Copinha começar (título com 'Copinha', masculina)"),
-        ("Base masculina e feminina", [], 8, 8, "base", "8 por dia no total (Sub-11 ao Sub-20, masculina e feminina; categoria no título)"),
+        ("Base masculina", [], 8, 8, "base", "8 por dia no total (Sub-11 ao Sub-20 masculino; categoria no título)"),
+        # 10/12/2026 (Thiago): base feminina com bloco próprio de 5 espaços na home e 5 notícias variadas por dia
+        ("Base feminina", [], 5, 5, "base_fem", "5 por dia, variando clubes e categorias (Sub-20 F, Sub-17 F...; 'feminino/feminina' e categoria no título)"),
+        # 10/12/2026 (Thiago): "times de férias" (Segunda Divisão e clubes sem divisão) com pelo menos 4 por dia
+        ("Times de férias (Bezinha e sem divisão)", [c["slug"] for c in cs if c.get("grupo") == "sem_divisao"], 4, 6, "total",
+         "pelo menos 4 por dia, cada uma de um clube diferente (o mais esquecido primeiro)"),
+        # 10/12/2026 (Thiago): coletivas/entrevistas com o VÍDEO do clube, citando o canal; 4 por divisão por dia
+        ("Coletivas em vídeo (A1, A2, A3, A4 e feminino)", [], 4, 4, "coletivas",
+         "4 por dia de CADA divisão (A1, A2, A3, A4 e feminino): coletiva ou entrevista mais recente com o vídeo do canal oficial e o canal citado"),
     ]
 
 
@@ -1371,6 +1391,16 @@ def materias_de_hoje():
     return out
 
 
+def coletivas_hoje():
+    """Coletivas em vídeo da Máquina hoje por divisão (item com coletiva_divisao)."""
+    dia = agora().strftime("%Y-%m-%d")
+    out = {}
+    for i in historico()["itens"]:
+        if i.get("publish_at", "")[:10] == dia and i.get("coletiva_divisao"):
+            out[i["coletiva_divisao"]] = out.get(i["coletiva_divisao"], 0) + 1
+    return out
+
+
 def cmd_cotas(a):
     """cotas: placar do dia de cada bloco (regra de 07/12/2026, 15h52) e o que falta AGORA, com os clubes mais esquecidos."""
     t = agora()
@@ -1400,6 +1430,8 @@ def cmd_cotas(a):
             n = sum(q for _, q in faltam)
             st = ", ".join(f"{x} {cont[x]}/{minimo[x][0]}" + (f"-{minimo[x][1]}" if minimo[x][1] > minimo[x][0] else "") for x in slugs)
             print(f"\n## {nome}: {st} · regra: {regra}" + (f" → FALTAM {n} AGORA" if n else " → mínimo em dia"))
+            if nome == "Paulistão A4" and len(faltam) >= 8:
+                urgentes.append(f"A4 atrasada: {len(faltam)} clubes sem a matéria do dia (regra: 1 de cada por dia)")
             if tipo == "maquina" and faltam:
                 urgentes.append(", ".join(f"{x} ({cont[x]} da Máquina até agora, meta 4/dia)" for x, _ in faltam))
             for x, q in faltam[:max(4, len(faltam))]:
@@ -1414,13 +1446,30 @@ def cmd_cotas(a):
                 feito = sum(1 for cl, _, _ in hoje if cl & set(slugs))
             elif tipo == "copinha":
                 feito = sum(1 for _, tit, _ in hoje if re.search(r"\bcopinha\b|copa s[ãa]o paulo de futebol j[úu]nior", tit, re.I) and not re.search(r"feminin", tit, re.I))
+            elif tipo == "base_fem":
+                feito = sum(1 for _, tit, _ in hoje if (BASE_RE.search(tit) and re.search(r"feminin", tit, re.I)) or re.search(r"copinha feminina", tit, re.I))
+            elif tipo == "coletivas":
+                feito = None
+                partes, n = [], 0
+                cont = coletivas_hoje()
+                for div in ("A1", "A2", "A3", "A4", "feminino"):
+                    a_ = math.ceil(4 * frac)
+                    partes.append(f"{div} {cont.get(div, 0)}/4")
+                    n += max(0, a_ - cont.get(div, 0))
+                print(f"\n## {nome}: " + ", ".join(partes) + f" · regra: {regra}" + (f" → FALTAM {n} AGORA" if n else " → mínimo em dia"))
+                if n:
+                    print("- como fazer: diretrizes/cotas.md, seção 'Coletivas em vídeo' (item com \"video\" e \"coletiva_divisao\")")
+                falta_total += n
+                continue
             else:
-                feito = sum(1 for _, tit, _ in hoje if BASE_RE.search(tit) or re.search(r"copinha feminina", tit, re.I))
+                feito = sum(1 for _, tit, _ in hoje if BASE_RE.search(tit) and not re.search(r"feminin", tit, re.I))
             alvo = math.ceil(minimo * frac)
             n = max(0, alvo - feito)
             print(f"\n## {nome}: {feito}/{minimo}" + (f"-{ideal}" if ideal and ideal > minimo else "") + f" hoje · regra: {regra}" + (f" → FALTAM {n} AGORA" if n else " → mínimo em dia"))
             if not n and ideal and feito < ideal:
                 extras.append(f"{nome}: até {ideal - feito} a mais")
+            if n and nome.startswith("Futebol feminino"):
+                urgentes.append(f"feminino profissional com {feito} matéria(s) hoje (mínimo {minimo}; o Thiago cobrou em 10/12: dois dias sem feminino)")
             if n and slugs:
                 ordem = sorted(slugs, key=lambda x: (sum(1 for cl, _, _ in hoje if x in cl), sete.get(x, 0)))
                 print("- clubes com menos matérias: " + ", ".join(ordem[:6]))
@@ -1429,7 +1478,7 @@ def cmd_cotas(a):
     if extras and not falta_total:
         print("Com tempo e notícia boa (até o ideal): " + " | ".join(extras))
     if urgentes:
-        print("\n🚨 URGENTE (regra do Thiago, 07/12/2026): 4 grandes abaixo da meta da Máquina: " + urgentes[0]
+        print("\n🚨 URGENTE: " + " | ".join(urgentes)
               + ". Escreva ESTES primeiro e, se no fim da execução ainda faltar, avise o Thiago (resumo começando com 🚨 URGENTE).")
 
 
