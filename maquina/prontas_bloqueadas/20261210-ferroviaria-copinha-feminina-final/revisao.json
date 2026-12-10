@@ -1,0 +1,82 @@
+{
+ "09.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ferroviária 0x0 Flamengo, 5x4 nos pênaltis, 08/12, Canindé; Isa Faichel defendeu",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pênaltis: Ferroviária 5, Flamengo 4 (confirmado por 2 fontes)",
+    "fonte": "https://www.gazetaesportiva.com/times/flamengo/flamengo-perde-da-ferroviaria-nos-penaltis-e-cai-na-semi-da-copinha-feminina/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fluminense 2x1 Inter, 09/12, Ceret; Adrielly (1º tempo), Carioca aos 8' do 2º; gol do Inter aos 40'",
+    "fonte": "https://www.fluminense.com.br/noticia/fluminense-vence-o-internacional-e-esta-na-grande-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo placar e gols da semifinal",
+    "fonte": "https://www.campograndenews.com.br/esportes/fluminense-vira-sobre-o-inter-e-decide-copinha-feminina-com-a-ferroviaria",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final sábado 12/12 no Canindé, entrada gratuita (Morada); horário e transmissão pela FPF (Fluminense)",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro título buscado pela Ferroviária; só cariocas campeãs (Flamengo 2023/2025, Fluminense 2024)",
+    "fonte": "https://www.campograndenews.com.br/esportes/fluminense-vira-sobre-o-inter-e-decide-copinha-feminina-com-a-ferroviaria",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Flamengo atual campeão; Fluminense busca bicampeonato",
+    "fonte": "https://www.fluminense.com.br/noticia/fluminense-vence-o-internacional-e-esta-na-grande-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Venceu todos os jogos da fase de grupos / quartas entre líderes: NÃO confirmado em nenhuma fonte",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido 'Guerreiras Grenás': NÃO confirmado",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "As Guerreiras Grenás empataram sem gols com o Flamengo, venceram nos pênaltis por 5 a 4 e decidem o título inédito no Canindé, no dia 12, diante do Fluminense.",
+    "certo": "A Ferroviária empatou sem gols com o Flamengo, venceu nos pênaltis por 5 a 4 e busca o título inédito no Canindé, no dia 12, diante do Fluminense.",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina"
+   },
+   {
+    "trecho": "A campanha já vinha forte na primeira fase: a Ferroviária venceu todos os jogos da fase de grupos e entrou nas quartas de final entre os líderes de grupo, junto de Flamengo, Internacional e Fluminense.",
+    "certo": "Na outra semifinal, o Fluminense encarou o Internacional, e o vencedor seria o adversário da Ferroviária na decisão.",
+    "fonte": "https://www.fluminense.com.br/noticia/fluminense-vence-o-internacional-e-esta-na-grande-final-da-copinha-feminina"
+   },
+   {
+    "trecho": "A Ferroviária terá o apoio do público na decisão, em campo neutro para o time de Araraquara, mas com a vantagem de já ter vencido ali a semifinal.",
+    "certo": "A Ferroviária já venceu ali a semifinal.",
+    "fonte": "https://portalmorada.com.br/ferroviaria-elimina-atual-campea-flamengo-e-esta-na-final-da-copinha-feminina"
+   }
+  ],
+  "motivo": "Placares, gols, datas e final confirmados. Removidos fato sem fonte (campanha na fase de grupos), apelido e trecho de torcida/vantagem. Tag 'Guerreiras Grenás' fica sem confirmação: retirar da lista de tags se a ferramenta permitir.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base feminina: vai para Categorias de base, nao feminino profissional"
+   ],
+   "motivo": ""
+  }
+ }
+}
