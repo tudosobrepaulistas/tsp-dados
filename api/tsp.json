@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T04:33:00-03:00",
+ "gerado": "2026-12-10T04:48:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -70511,6 +70511,141 @@
    ]
   },
   {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001023,
+    "timestamp": 1796940000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Brinco de Ouro da Princesa",
+     "city": "Campinas"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal - ida"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://portalmorada.com.br/ferroviaria-vence-o-bragantino-e-fica-a-um-empate-da-final-do-paulistao-feminino"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001024,
+    "timestamp": 1797084000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Fonte Luminosa",
+     "city": "Araraquara"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal - volta"
+   },
+   "teams": {
+    "home": {
+     "id": 900110,
+     "name": "Ferroviária"
+    },
+    "away": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001025,
+    "timestamp": 1797188400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Arena Barueri",
+     "city": "Barueri"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal - volta"
+   },
+   "teams": {
+    "home": {
+     "id": 900002,
+     "name": "Palmeiras"
+    },
+    "away": {
+     "id": 900009,
+     "name": "São Paulo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
    "liga": "fem_copa_do_brasil",
    "temporada": 2026,
    "obs": "",
@@ -93399,7 +93534,7 @@
         1
        ],
        "penaltis": null,
-       "vencedor": 900110,
+       "vencedor": null,
        "jogos": [
         {
          "id": 91001022,
@@ -93412,6 +93547,57 @@
          "status": "encerrado",
          "estadio": "Cícero de Souza Marques",
          "cidade": "Bragança Paulista"
+        },
+        {
+         "id": 91001024,
+         "data": "2026-12-12T11:00",
+         "casa": 900110,
+         "fora": 900010,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Fonte Luminosa",
+         "cidade": "Araraquara"
+        }
+       ]
+      },
+      {
+       "times": [
+        900009,
+        900002
+       ],
+       "nomes": [
+        "São Paulo",
+        "Palmeiras"
+       ],
+       "agregado": null,
+       "penaltis": null,
+       "vencedor": null,
+       "jogos": [
+        {
+         "id": 91001023,
+         "data": "2026-12-10T19:00",
+         "casa": 900009,
+         "fora": 900002,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Brinco de Ouro da Princesa",
+         "cidade": "Campinas"
+        },
+        {
+         "id": 91001025,
+         "data": "2026-12-13T16:00",
+         "casa": 900002,
+         "fora": 900009,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Arena Barueri",
+         "cidade": "Barueri"
         }
        ]
       }
