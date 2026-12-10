@@ -1576,6 +1576,120 @@
     "acoes": [],
     "obs": "sem pauta; ficha vazia"
    }
+  ],
+  "mauaense": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Mauaense",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "band.com.br",
+     "dgabc.com.br",
+     "abcdoabc.com.br",
+     "cnnbrasil.com.br",
+     "en.wikipedia.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta (nada novo em 48h); busca mistura com notícias da cidade de Mauá"
+   }
+  ],
+  "maua": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Mauá",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "band.com.br",
+     "cnnbrasil.com.br",
+     "al.sp.gov.br",
+     "dgabc.com.br",
+     "folhavitoria.com.br"
+    ],
+    "acoes": [],
+    "obs": "sem pauta; resultados são da cidade de Mauá, não do clube"
+   }
+  ],
+  "mogi-mirim-ec": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Mogi Mirim EC",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "lance.com.br",
+     "gazetaesportiva.com",
+     "en.wikipedia.com",
+     "fotmob.com",
+     "soccerway.com"
+    ],
+    "acoes": [],
+    "obs": "sem pauta (nada novo em 48h); Gazeta Esportiva /times/ fora do ar para conferir ficha"
+   }
+  ],
+  "nacional": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Nacional-SP",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "cnnbrasil.com.br",
+     "band.com.br",
+     "dgabc.com.br",
+     "gazetasp.com.br",
+     "en.wikipedia.com"
+    ],
+    "acoes": [
+     "ficha: cidade e campeonatos 2027 (Copinha, Grupo 29)"
+    ],
+    "obs": "sem pauta"
+   }
+  ],
+  "olimpia": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Olímpia",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "band.com.br",
+     "itatiaia.com.br",
+     "panrotas.com.br",
+     "repositorio.usp.br",
+     "wikipedia.org"
+    ],
+    "acoes": [
+     "ficha: cidade e campeonatos 2027 (Copinha, sede do Grupo 4)"
+    ],
+    "obs": "sem pauta; busca confunde com Olimpia (PAR), Olímpia-MA e Olimpíadas"
+   }
+  ],
+  "paulinense": [
+   {
+    "data": "2026-12-10T04:21-03:00",
+    "busca": "notícias do Paulinense",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "band.com.br",
+     "wikipedia.com",
+     "abola.pt",
+     "wikiwand.com",
+     "remezcla.com"
+    ],
+    "acoes": [
+     "ficha: cidade e campeonatos 2027 (Copinha, sede do Grupo 16)"
+    ],
+    "obs": "sem pauta; busca não traz o clube"
+   }
   ]
  }
 }
