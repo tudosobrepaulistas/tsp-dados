@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T23:55:00-03:00",
+ "gerado": "2026-12-10T01:34:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -4902,23 +4902,13 @@
    "status": "ativa",
    "previstas": [
     {
-     "fase": "Copa Challenger",
-     "data": "2026-12-12T14:00",
-     "estadio": "Estádio Jassim bin Hamad",
-     "cidade": "Doha (CAT)",
-     "casa": "mamelodi_sundowns",
-     "fora": "",
-     "obs": "Horário local 20h (14h de Brasília). Mamelodi Sundowns x vencedor do Dérbi das Américas.",
-     "fonte": "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
-    },
-    {
      "fase": "Final",
      "data": "2026-12-16T13:00",
      "estadio": "Estádio Ahmad bin Ali",
      "cidade": "Al Rayyan (CAT)",
      "casa": "psg",
      "fora": "",
-     "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor da Copa Challenger.",
+     "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor de Mamelodi Sundowns x Palmeiras.",
      "fonte": "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
     }
    ]
@@ -86180,6 +86170,51 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "intercontinental",
+   "temporada": 2026,
+   "obs": "Horário local 20h (14h de Brasília).",
+   "fontes": [
+    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001013,
+    "timestamp": 1797094800,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Estádio Jassim bin Hamad",
+     "city": "Doha (CAT)"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Copa Challenger"
+   },
+   "teams": {
+    "home": {
+     "id": 900114,
+     "name": "Mamelodi Sundowns"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   }
  ],
  "classificacao": {
@@ -93366,12 +93401,6 @@
     },
     {
      "nome": "Copa Challenger",
-     "prevista": true,
-     "info": {
-      "data": "2026-12-12T14:00",
-      "estadio": "Estádio Jassim bin Hamad",
-      "obs": "Horário local 20h (14h de Brasília). Mamelodi Sundowns x vencedor do Dérbi das Américas."
-     },
      "confrontos": [
       {
        "times": [
@@ -93387,12 +93416,10 @@
        "vencedor": null,
        "jogos": [
         {
-         "id": 0,
+         "id": 91001013,
          "data": "2026-12-12T14:00",
          "casa": 900114,
          "fora": 900002,
-         "nome_casa": "Mamelodi Sundowns",
-         "nome_fora": "Palmeiras",
          "gc": null,
          "gf": null,
          "pen": "",
@@ -93410,7 +93437,7 @@
      "info": {
       "data": "2026-12-16T13:00",
       "estadio": "Estádio Ahmad bin Ali",
-      "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor da Copa Challenger."
+      "obs": "Horário local 19h (13h de Brasília). Paris Saint-Germain x vencedor de Mamelodi Sundowns x Palmeiras."
      },
      "confrontos": [
       {
