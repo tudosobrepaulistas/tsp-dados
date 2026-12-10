@@ -392,6 +392,7 @@ def cmd_gerar(a=None):
         por_clube.setdefault(chave_clube(j["atual"]["clube"]), []).append(j["id"])
     jg = base_jogos()
     esc_extra = tsp.ler(DADOS / "escudos_mundo.json", {}).get("escudos", {})
+    wiki_extra = tsp.ler(DADOS / "escudos_mundo.json", {}).get("wiki", {})
     dias = {}
     for dia, lista in jg["dias"].items():
         dias[dia] = []
@@ -409,6 +410,8 @@ def cmd_gerar(a=None):
             for lado in ("casa", "fora"):  # 01/12/2026: escudo direto para quem não tem escudo livre na Wikipédia
                 if esc_extra.get(j[lado]) and not j.get("escudo_" + lado):
                     j["escudo_" + lado] = esc_extra[j[lado]]
+                if wiki_extra.get(j[lado]) and not j.get("wiki_" + lado):
+                    j["wiki_" + lado] = wiki_extra[j[lado]]
             dias[dia].append(j)
     salvar(API / "jogos_mundo.json", {"_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.", "gerado": api["gerado"], "dias": dias})
     print("api/pelo_mundo.json:", len(out), "jogadores ·", api["numeros"]["paises"], "países · jogos em", len(dias), "dias")
@@ -426,7 +429,7 @@ def cmd_sem_escudo(a=None):
         for j in lista:
             for lado in ("casa", "fora"):
                 n = j[lado]
-                if n not in esc and n not in vistos and not j.get("escudo_" + lado):
+                if n not in esc and n not in vistos and not j.get("escudo_" + lado) and not j.get("wiki_" + lado):
                     vistos.add(n)
                     print(f"{dia} {n} (wiki: {j.get('wiki_' + lado) or '-'})")
 
