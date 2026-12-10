@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T16:04:00-03:00",
+ "gerado": "2026-12-09T23:55:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -93757,7 +93757,7 @@
    "nome": "Copinha F 2026 (Sub-20)",
    "aba": "Copinha F",
    "selo": "sub-20",
-   "fase": "Semifinais (Ter. 8/12 e Qua. 9/12, jogo único) · final no Canindé, 12/12",
+   "fase": "Final (Sáb. 12/12, Canindé, horário a definir): Fluminense x Ferroviária",
    "grupos": [
     {
      "nome": "Grupo A",
@@ -94155,7 +94155,11 @@
     "https://www.olimpiadatododia.com.br/futebol/776852-copinha-feminina-2026-semifinais-fluminense-internacional-flamengo-ferroviaria",
     "https://www.ocuriosodofutebol.com.br/2026/12/semifinais-copinha-feminina-2026-internacional-fluminense-ferroviaria-flamengo.html",
     "https://www.ebc.com.br/imprensa/2026/tv-brasil-transmite-semifinal-da-copinha-f-petrobras-entre-ferroviaria-e-flamengo-nesta-terca-8",
-    "https://www.ceret.com.br/fluminense-busca-vaga-na-final-da-copinha-feminina/"
+    "https://www.ceret.com.br/fluminense-busca-vaga-na-final-da-copinha-feminina/",
+    "https://www.flamengo.com.br/noticias/futebol-feminino/flamengo-marica-e-superado-nos-penaltis-pela-ferroviaria-na-semifinal-da-copinha-feminina",
+    "https://www.gazetaesportiva.com/times/flamengo/flamengo-perde-da-ferroviaria-nos-penaltis-e-cai-na-semi-da-copinha-feminina/",
+    "https://www.fluminense.com.br/noticia/fluminense-vence-o-internacional-e-esta-na-grande-final-da-copinha-feminina",
+    "https://placar.com.br/copinha/fluminense-vira-sobre-o-internacional-e-vai-a-final-da-copinha-feminina/"
    ],
    "confrontos": [
     {
@@ -94219,21 +94223,37 @@
      "casa": "Internacional",
      "fora": "Fluminense",
      "quando": "Qua. 09/12, 18h30",
-     "obs": "Jogo único; Ceret. TV Brasil, CazéTV e Record News"
+     "obs": "Jogo único; Ceret. TV Brasil, CazéTV e Record News",
+     "placar": {
+      "j": [
+       1,
+       2
+      ]
+     }
     },
     {
      "fase": "Semifinal",
      "casa": "Ferroviária",
      "fora": "Flamengo",
      "quando": "Ter. 08/12, 20h50",
-     "obs": "Jogo único; Canindé. TV Brasil"
+     "obs": "Jogo único; Canindé. TV Brasil",
+     "placar": {
+      "j": [
+       0,
+       0
+      ],
+      "penaltis": [
+       5,
+       4
+      ]
+     }
     },
     {
      "fase": "Final",
-     "casa": "Vencedor da semifinal",
-     "fora": "Vencedor da semifinal",
+     "casa": "Fluminense",
+     "fora": "Ferroviária",
      "quando": "Sáb. 12/12",
-     "obs": "Jogo único no Canindé"
+     "obs": "Jogo único no Canindé; horário a definir pela FPF"
     }
    ]
   }
