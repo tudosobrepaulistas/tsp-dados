@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T03:31:00-03:00",
+ "gerado": "2026-12-10T04:33:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -3888,7 +3888,7 @@
    "chave": "fem_paulistao",
    "nome": "Paulistão Feminino",
    "temporada": 2026,
-   "formato": "grupos",
+   "formato": "mata",
    "status": "verificar"
   },
   {
@@ -70448,6 +70448,69 @@
    "events": []
   },
   {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.redbullbragantino.com/br-pt/noticias/bragantinas-sao-superadas-pela-ferroviaria-no-jogo-de-ida-da-semifinal-do-paulistao-f-2026",
+    "https://www.terra.com.br/esportes/bragantino/ferroviaria-larga-na-frente-e-fica-perto-da-final-do-paulistao-feminino,1e18bb1dfe3340471aa21968d07f2669u0hysyyr.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001022,
+    "timestamp": 1796859000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Cícero de Souza Marques",
+     "city": "Bragança Paulista"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Semifinal - ida"
+   },
+   "teams": {
+    "home": {
+     "id": 900010,
+     "name": "Red Bull Bragantino"
+    },
+    "away": {
+     "id": 900110,
+     "name": "Ferroviária"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 31,
+      "extra": null,
+      "texto": "31"
+     },
+     "team": {
+      "id": 900110,
+      "name": "Ferroviária"
+     },
+     "player": {
+      "name": "Thayslane"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
    "liga": "fem_copa_do_brasil",
    "temporada": 2026,
    "obs": "",
@@ -90752,6 +90815,14 @@
     "gols": 1
    }
   ],
+  "fem_paulistao": [
+   {
+    "jogador": "Thayslane",
+    "time": "Ferroviária",
+    "time_id": 900110,
+    "gols": 1
+   }
+  ],
   "fem_copa_do_brasil": [
    {
     "jogador": "Camila Ambrozio",
@@ -93308,6 +93379,46 @@
     }
    ]
   },
+  "fem_paulistao": {
+   "nome": "Paulistão Feminino",
+   "fases": [
+    {
+     "nome": "Semifinal",
+     "confrontos": [
+      {
+       "times": [
+        900010,
+        900110
+       ],
+       "nomes": [
+        "Red Bull Bragantino",
+        "Ferroviária"
+       ],
+       "agregado": [
+        0,
+        1
+       ],
+       "penaltis": null,
+       "vencedor": 900110,
+       "jogos": [
+        {
+         "id": 91001022,
+         "data": "2026-12-09T20:30",
+         "casa": 900010,
+         "fora": 900110,
+         "gc": 0,
+         "gf": 1,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "Cícero de Souza Marques",
+         "cidade": "Bragança Paulista"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "fem_copa_do_brasil": {
    "nome": "Copa do Brasil Feminina",
    "fases": [
@@ -93975,7 +94086,7 @@
   },
   {
    "nome": "Paulistão Feminino 2026",
-   "fase": "Semifinais (9 e 13/12): Ferroviária x Bragantino e Palmeiras x São Paulo",
+   "fase": "Semifinais: ida 9 e 10/12, volta 12 e 13/12 (Ferroviária x Bragantino e Palmeiras x São Paulo)",
    "classificacao_titulo": "Paulistão Feminino · classificação final da 1ª fase",
    "classificacao": [
     [
@@ -94103,15 +94214,28 @@
      "fase": "Semifinal",
      "casa": "Ferroviária",
      "fora": "Red Bull Bragantino",
-     "quando": "9/12 e 13/12",
-     "obs": "Ida em Bragança Paulista (Cícero de Souza Marques), 9/12; volta 13/12"
+     "quando": "Ida: qua. 9/12, Cícero de Souza Marques (Bragança Paulista). Gol: Thayslane (FER). Volta: sáb. 12/12, 11h, Fonte Luminosa (Araraquara)",
+     "obs": "Ferroviária venceu a ida por 1 a 0 e joga pelo empate; Bragantino precisa vencer por 2 gols (1 gol de diferença leva aos pênaltis)",
+     "placar": {
+      "j1": [
+       1,
+       0
+      ]
+     },
+     "fontes": [
+      "https://www.redbullbragantino.com/br-pt/noticias/bragantinas-sao-superadas-pela-ferroviaria-no-jogo-de-ida-da-semifinal-do-paulistao-f-2026",
+      "https://www.terra.com.br/esportes/bragantino/ferroviaria-larga-na-frente-e-fica-perto-da-final-do-paulistao-feminino,1e18bb1dfe3340471aa21968d07f2669u0hysyyr.html"
+     ]
     },
     {
      "fase": "Semifinal",
      "casa": "Palmeiras",
      "fora": "São Paulo",
-     "quando": "9/12 e 13/12",
-     "obs": ""
+     "quando": "Ida: qui. 10/12, 19h, Brinco de Ouro (Campinas), mando do São Paulo. Volta: dom. 13/12, 16h, Arena Barueri",
+     "obs": "Ida com torcida única do São Paulo",
+     "fontes": [
+      "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+     ]
     },
     {
      "fase": "Final",
