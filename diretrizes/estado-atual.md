@@ -135,3 +135,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Regra 29 (fotos de agência proibidas) + tema 1.25.0 (travas e pergunta "De onde veio esta foto?"). Varredura: 1.845 mídias
   com crédito de agência e 1.825 matérias publicadas que as usavam → viraram RASCUNHO (lista em dados/compliance/). Arquivos de
   mídia ainda no servidor: apagar só com OK do Thiago.
+
+## 10/12/2026 (madrugada)
+- Tema 1.27.1: miniatura da TSP Exclusiva em sddefault (maxres sai cinza em vídeo novo); escudo reserva (clube principal ou Wikipédia) para nenhum time ficar sem logo; faixas de escudos só com clubes com logo, os com mais matérias em 7 dias primeiro; base feminina com 5 espaços (grande, médio, 3 menores); `inc/times-variantes.php` cria o time de base/feminino (Sub-20, Feminino, Feminino Sub-17...) na 1ª matéria publicada e liga a matéria a ele no lugar do clube principal.
+- Escudo do Brasilis FC (enviado pelo Thiago) no time 58186 (mídia 552202; arquivo api/escudos-clubes/brasilis.png).
+- Cotas novas (maquina.py cotas): férias 4/dia, base feminina 5/dia, base masculina 8/dia, coletivas em vídeo 4 por divisão (`coletiva_divisao`), feminino e A4 viram 🚨 URGENTE. Diretriz em cotas.md.
+- Alerta diário 12h aos redatores (Neila, Cotrim, Jhonatan): `ferramentas/alerta_redatores.py` + tarefa agendada "Alerta de pós-jogo aos redatores (12h)" (só envia em dia com jogo de clube paulista).
