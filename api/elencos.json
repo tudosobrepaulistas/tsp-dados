@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T06:56:00-03:00",
+ "gerado": "2026-12-10T07:01:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -2873,6 +2873,28 @@
       }
      },
      "comissao": false
+    },
+    {
+     "nome": "Edson Rogério",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "clubes": [
+       "Cuiabá",
+       "Guarani"
+      ],
+      "obs": "recorte: 5 jogos pelo Cuiabá no Mato-Grossense e 1 pelo Guarani na Série C, segundo a matéria",
+      "fonte": "https://boainformacao.com.br/2026/12/marilia-contrata-zagueiro-ex-ponte-e-guarani-para-paulistao-a2/",
+      "escudos": {
+       "Cuiabá": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/cuiaba.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Guarani",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -2971,6 +2993,12 @@
      "de": "Hercílio Luz",
      "tipo": "Volta de empréstimo",
      "data": "2026-11-30"
+    },
+    {
+     "nome": "Edson Rogério",
+     "de": "Guarani",
+     "tipo": "Contratação",
+     "data": "2026-12-06"
     }
    ],
    "sairam": []
@@ -4381,7 +4409,7 @@
      "numero": 19,
      "numeros": {
       "jogos": 10,
-      "gols": 5,
+      "gols": 6,
       "minutos": 466,
       "minutos_estimados": true,
       "clube": "Palmeiras",
@@ -6681,7 +6709,7 @@
    "sairam": []
   },
   "paulista-jundiai": {
-   "atualizado": "2026-12-03",
+   "atualizado": "2026-12-04",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -7129,6 +7157,28 @@
       "idade_em": "2026-12-03"
      },
      "comissao": false
+    },
+    {
+     "nome": "Fábio Antunes",
+     "posicao": "Treinador de goleiros",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "clubes_anteriores": [
+       "Corinthians",
+       "Santos",
+       "Cruzeiro",
+       "Palmeiras",
+       "Athletic",
+       "Noroeste",
+       "Seleção Brasileira (sub-15, sub-17 e sub-20)"
+      ]
+     },
+     "comissao": true
     }
    ],
    "chegaram": [
@@ -7185,6 +7235,12 @@
      "de": "Bonsucesso-RJ",
      "tipo": "Contratação",
      "data": "2026-12-03"
+    },
+    {
+     "nome": "Fábio Antunes",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
     }
    ],
    "sairam": []
@@ -13412,7 +13468,7 @@
    "sairam": []
   },
   "votuporanguense": {
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-12-07",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -13436,7 +13492,7 @@
     },
     {
      "nome": "Hugo Costa",
-     "posicao": "",
+     "posicao": "Atacante",
      "foto": {
       "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-04-hugo-costa-votuporanguense.webp",
       "credito": "Montagem com IA (ilustrativa) · TSP",
@@ -13454,7 +13510,7 @@
     },
     {
      "nome": "Luiz Gustavo",
-     "posicao": "",
+     "posicao": "Zagueiro",
      "foto": {
       "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-06-luiz-gustavo-votuporanguense.webp",
       "credito": "Montagem com IA (ilustrativa) · TSP",
@@ -13546,7 +13602,7 @@
     },
     {
      "nome": "Amorim",
-     "posicao": "",
+     "posicao": "Zagueiro",
      "foto": {
       "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-18-amorim-votuporanguense.webp",
       "credito": "Montagem com IA (ilustrativa) · TSP",
@@ -13564,7 +13620,7 @@
     },
     {
      "nome": "Reginaldo",
-     "posicao": "",
+     "posicao": "Lateral",
      "foto": {
       "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-19-reginaldo-votuporanguense.webp",
       "credito": "Montagem com IA (ilustrativa) · TSP",
@@ -13676,7 +13732,7 @@
     },
     {
      "nome": "Fernandinho",
-     "posicao": "",
+     "posicao": "Atacante",
      "renovou": true,
      "segue": false,
      "foto": {
@@ -13812,6 +13868,32 @@
      "comissao": false
     },
     {
+     "nome": "Zé Eduardo",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 27,
+      "idade_em": "2026-12-07",
+      "clubes_anteriores": [
+       "América-RN",
+       "Ituano",
+       "Tombense",
+       "Inter de Limeira",
+       "Primavera",
+       "Serra Branca",
+       "Leixões (Portugal)",
+       "Varzim (Portugal)",
+       "Marcílio Dias"
+      ]
+     },
+     "comissao": false
+    },
+    {
      "nome": "Marcus Viola",
      "posicao": "Treinador",
      "foto": null,
@@ -13924,6 +14006,12 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-11-25"
+    },
+    {
+     "nome": "Zé Eduardo",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-07"
     }
    ],
    "sairam": []
@@ -15719,7 +15807,7 @@
    "sairam": []
   },
   "saojose": {
-   "atualizado": "2026-12-01",
+   "atualizado": "2026-12-09",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -15976,6 +16064,37 @@
       "idade_em": "2026-12-01"
      },
      "comissao": false
+    },
+    {
+     "nome": "Filipe Claudino",
+     "posicao": "Meia",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "gols": 2,
+      "clubes": [
+       "EC São Bernardo"
+      ],
+      "obs": "recorte: Copa Paulista 2026 pelo EC São Bernardo",
+      "fonte": "https://www.futebolinterior.com.br/sao-jose-acerta-meia-filipe-claudino/",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "EC São Bernardo",
+     "ficha": {
+      "idade": 23,
+      "idade_em": "2026-12-09",
+      "clubes_anteriores": [
+       "Santos (base)",
+       "Operário Ferroviário",
+       "EC São Bernardo"
+      ],
+      "titulos": [
+       "Campeonato Paranaense 2025 (Operário Ferroviário)"
+      ]
+     },
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -16008,6 +16127,12 @@
      "de": "Santa Cruz",
      "tipo": "Contratação",
      "data": "2026-12-01"
+    },
+    {
+     "nome": "Filipe Claudino",
+     "de": "EC São Bernardo",
+     "tipo": "Contratação",
+     "data": "2026-12-09"
     }
    ],
    "sairam": [
@@ -17216,6 +17341,315 @@
    ],
    "sairam": []
   },
+  "veloclube": {
+   "atualizado": "2026-12-01",
+   "fonte": "",
+   "em_montagem": true,
+   "jogadores": [
+    {
+     "nome": "Vinicius Balotelli",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Madureira",
+     "ficha": {
+      "idade": 28,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Thiago Timbó",
+     "posicao": "Zagueiro",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 21,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Ruan Souza",
+     "posicao": "Lateral",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 27,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Mateuzinho",
+     "posicao": "Meia",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Bom Jesus-GO",
+     "ficha": {
+      "idade": 32,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Marco Freitas",
+     "posicao": "Volante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 24,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "Aimoré-RS",
+       "São Luiz-RS",
+       "Internacional de Santa Maria"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Luís Fernando",
+     "posicao": "",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Mineiros-GO",
+     "ficha": {
+      "idade": 23,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "Gurupi-TO",
+       "Lemense"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Léo Steffen",
+     "posicao": "Goleiro",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 26,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Júnior Santos",
+     "posicao": "Volante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 32,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "Bahia de Feira",
+       "Madureira"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "João Igor",
+     "posicao": "Volante",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 30,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Gabriel Canela",
+     "posicao": "Atacante",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 26,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Flávio Souza",
+     "posicao": "Atacante",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 25,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Caio Vidal",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 23,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "Inter de Bebedouro",
+       "Linense"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Brunão",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Morrinhos-GO",
+     "ficha": {
+      "idade": 20,
+      "idade_em": "2026-12-01"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Ariel Marques",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 30,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "Taubaté",
+       "Metropolitano-SC",
+       "Aimoré-RS"
+      ]
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Angelo Chaves",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {
+      "idade": 25,
+      "idade_em": "2026-12-01",
+      "clubes_anteriores": [
+       "São José-RS",
+       "Marcílio Dias"
+      ]
+     },
+     "comissao": false
+    }
+   ],
+   "chegaram": [
+    {
+     "nome": "Vinicius Balotelli",
+     "de": "Madureira",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Mateuzinho",
+     "de": "Bom Jesus-GO",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Marco Freitas",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Luís Fernando",
+     "de": "Mineiros-GO",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Júnior Santos",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Caio Vidal",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Brunão",
+     "de": "Morrinhos-GO",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Ariel Marques",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    },
+    {
+     "nome": "Angelo Chaves",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-01"
+    }
+   ],
+   "sairam": []
+  },
   "guarani": {
    "atualizado": "2026-12-03",
    "fonte": "",
@@ -17350,7 +17784,7 @@
    "sairam": []
   },
   "itapirense": {
-   "atualizado": "2026-12-02",
+   "atualizado": "2026-12-04",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -17369,7 +17803,12 @@
     {
      "nome": "Anderson Márcio",
      "posicao": "Treinador",
-     "foto": null,
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-12-02-anderson-marcio-itapirense.webp",
+      "credito": "Foto: Divulgação/Itapirense",
+      "fonte": "https://www.instagram.com/esportivaitapirense/",
+      "em": "2026-12-10T05:18-03:00"
+     },
      "novo": true,
      "numeros": {},
      "selos": [],
@@ -17377,6 +17816,86 @@
      "de": "Brusque",
      "ficha": {},
      "comissao": true
+    },
+    {
+     "nome": "Victtor Chaves",
+     "posicao": "Zagueiro",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-12-04-victtor-chaves-itapirense.webp",
+      "credito": "Foto: Divulgação/Itapirense",
+      "fonte": "https://www.instagram.com/esportivaitapirense/",
+      "em": "2026-12-10T05:18-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "jogos": 6,
+      "gols": 0,
+      "assistencias": 0,
+      "minutos": 315,
+      "clubes": [
+       "Águia de Marabá"
+      ],
+      "fonte": "https://www.ogol.com.br/jogador/victtor-chaves/716371?epoca_id=155",
+      "escudos": {
+       "Águia de Marabá": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/aguia-de-maraba.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "2002-08-26",
+     "de": "Águia de Marabá",
+     "ficha": {
+      "natural": "Caxias (MA)",
+      "clubes_anteriores": "Águia de Marabá (Série D 2026)"
+     },
+     "comissao": false
+    },
+    {
+     "nome": "Luiz Guanabara",
+     "posicao": "Treinador de goleiros",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-12-04-luiz-guanabara-itapirense.webp",
+      "credito": "Foto: Divulgação/Itapirense",
+      "fonte": "https://www.instagram.com/esportivaitapirense/",
+      "em": "2026-12-10T05:18-03:00"
+     },
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": true
+    },
+    {
+     "nome": "Iago Forte",
+     "posicao": "Lateral",
+     "foto": {
+      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-12-04-iago-forte-itapirense.webp",
+      "credito": "Foto: Divulgação/Itapirense",
+      "fonte": "https://www.instagram.com/esportivaitapirense/",
+      "em": "2026-12-10T05:18-03:00"
+     },
+     "novo": true,
+     "numeros": {
+      "jogos": 16,
+      "gols": 1,
+      "assistencias": 1,
+      "minutos": 920,
+      "clubes": [
+       "Rio Preto",
+       "Coimbra-MG"
+      ],
+      "fonte": "https://www.ogol.com.br/jogador/iago-forte/722180?epoca_id=155",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "2001-01-19",
+     "de": "Coimbra-MG",
+     "ficha": {
+      "natural": "Mirandópolis (SP)",
+      "clubes_anteriores": "Coimbra (Mineiro Módulo II 2026)"
+     },
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -17391,6 +17910,24 @@
      "de": "Brusque",
      "tipo": "Contratação",
      "data": "2026-12-02"
+    },
+    {
+     "nome": "Victtor Chaves",
+     "de": "Águia de Marabá",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
+    },
+    {
+     "nome": "Luiz Guanabara",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
+    },
+    {
+     "nome": "Iago Forte",
+     "de": "Coimbra-MG",
+     "tipo": "Contratação",
+     "data": "2026-12-04"
     }
    ],
    "sairam": []

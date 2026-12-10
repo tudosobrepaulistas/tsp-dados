@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T05:18:00-03:00",
+ "gerado": "2026-12-10T07:01:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,63 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-09-filipe-claudino-sao-jose",
+   "data": "2026-12-09",
+   "jogador": "Filipe Claudino",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Quarto reforço do São José para 2027; revelado pelo Santos",
+   "de": {
+    "nome": "EC São Bernardo",
+    "slug": "ec-sao-bernardo",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "São José",
+    "slug": "saojose",
+    "id": 900094,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/sao-jose-acerta-meia-filipe-claudino/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "gols": 2,
+    "clubes": [
+     "EC São Bernardo"
+    ],
+    "obs": "recorte: Copa Paulista 2026 pelo EC São Bernardo",
+    "fonte": "https://www.futebolinterior.com.br/sao-jose-acerta-meia-filipe-claudino/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 23,
+    "idade_em": "2026-12-09",
+    "clubes_anteriores": [
+     "Santos (base)",
+     "Operário Ferroviário",
+     "EC São Bernardo"
+    ],
+    "titulos": [
+     "Campeonato Paranaense 2025 (Operário Ferroviário)"
+    ]
+   },
+   "comissao": false,
+   "dono": "saojose"
+  },
   {
    "id": "2026-12-08-pedrinho-itapirense",
    "data": "2026-12-08",
@@ -170,6 +227,58 @@
    "dono": "itapirense"
   },
   {
+   "id": "2026-12-07-ze-eduardo-votuporanguense",
+   "data": "2026-12-07",
+   "jogador": "Zé Eduardo",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Centroavante; 20º reforço do CAV para a Série A2 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Votuporanguense",
+    "slug": "votuporanguense",
+    "id": 900103,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/votuporanguense.png"
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 27,
+    "idade_em": "2026-12-07",
+    "clubes_anteriores": [
+     "América-RN",
+     "Ituano",
+     "Tombense",
+     "Inter de Limeira",
+     "Primavera",
+     "Serra Branca",
+     "Leixões (Portugal)",
+     "Varzim (Portugal)",
+     "Marcílio Dias"
+    ]
+   },
+   "comissao": false,
+   "dono": "votuporanguense"
+  },
+  {
    "id": "2026-12-07-victor-azevedo-itapirense",
    "data": "2026-12-07",
    "jogador": "Victor Azevedo",
@@ -260,6 +369,54 @@
    "ficha": {},
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-06-edson-rogerio-marilia",
+   "data": "2026-12-06",
+   "jogador": "Edson Rogério",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Em 2026 jogou pelo Cuiabá (Mato-Grossense) e pelo Guarani (Série C)",
+   "de": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Marília",
+    "slug": "marilia",
+    "id": 900105,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://boainformacao.com.br/2026/12/marilia-contrata-zagueiro-ex-ponte-e-guarani-para-paulistao-a2/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Cuiabá",
+     "Guarani"
+    ],
+    "obs": "recorte: 5 jogos pelo Cuiabá no Mato-Grossense e 1 pelo Guarani na Série C, segundo a matéria",
+    "fonte": "https://boainformacao.com.br/2026/12/marilia-contrata-zagueiro-ex-ponte-e-guarani-para-paulistao-a2/",
+    "escudos": {
+     "Cuiabá": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/cuiaba.png"
+    }
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "marilia"
   },
   {
    "id": "2026-12-05-lucio-borges-america",
@@ -673,6 +830,54 @@
    },
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-04-fabio-antunes-paulista",
+   "data": "2026-12-04",
+   "jogador": "Fábio Antunes",
+   "posicao": "Treinador de goleiros",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Preparador de goleiros para a temporada 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Paulista",
+    "slug": "paulista-jundiai",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://tribunadejundiai.com.br/mais/esportes/fabio-antunes-novo-preparador-goleiros-paulista/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "clubes_anteriores": [
+     "Corinthians",
+     "Santos",
+     "Cruzeiro",
+     "Palmeiras",
+     "Athletic",
+     "Noroeste",
+     "Seleção Brasileira (sub-15, sub-17 e sub-20)"
+    ]
+   },
+   "comissao": true,
+   "dono": "paulista-jundiai"
   },
   {
    "id": "2026-12-04-derek-botafogo-sp",
@@ -1768,6 +1973,211 @@
    "dono": "itapirense"
   },
   {
+   "id": "2026-12-01-vinicius-balotelli-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Vinicius Balotelli",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "Madureira",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 28,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-thiago-vieira-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Thiago Vieira",
+   "posicao": "Lateral",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 21,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-thiago-timbo-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Thiago Timbó",
+   "posicao": "Zagueiro",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 21,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-ruan-souza-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Ruan Souza",
+   "posicao": "Lateral",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027; lateral-esquerdo",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 27,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-paulo-jordao-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Paulo Jordão",
+   "posicao": "Meia",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 18,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
    "id": "2026-12-01-patrick-allan-sao-jose",
    "data": "2026-12-01",
    "jogador": "Patrick Allan",
@@ -1817,6 +2227,388 @@
    },
    "comissao": false,
    "dono": "saojose"
+  },
+  {
+   "id": "2026-12-01-paoli-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Paoli",
+   "posicao": "Volante",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 19,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-nicolas-sallum-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Nicolas Sallum",
+   "posicao": "Goleiro",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 19,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-mateuzinho-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Mateuzinho",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "Bom Jesus-GO",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 32,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-marco-freitas-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Marco Freitas",
+   "posicao": "Volante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 24,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Aimoré-RS",
+     "São Luiz-RS",
+     "Internacional de Santa Maria"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-luis-fernando-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Luís Fernando",
+   "posicao": "",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027; defensor",
+   "de": {
+    "nome": "Mineiros-GO",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 23,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Gurupi-TO",
+     "Lemense"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-leo-steffen-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Léo Steffen",
+   "posicao": "Goleiro",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 26,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-junior-santos-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Júnior Santos",
+   "posicao": "Volante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 32,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Bahia de Feira",
+     "Madureira"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-joaquim-siriani-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Joaquim Siriani",
+   "posicao": "Atacante",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 18,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-joao-igor-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "João Igor",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 30,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
   },
   {
    "id": "2026-12-01-igor-morais-ferroviaria",
@@ -1885,6 +2677,170 @@
    "dono": "ferroviaria"
   },
   {
+   "id": "2026-12-01-gabriel-canela-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Gabriel Canela",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 26,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-flavio-souza-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Flávio Souza",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 25,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-daniel-salves-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Daniel Salves",
+   "posicao": "Lateral",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027; lateral-direito",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 19,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-chrystofer-souza-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Chrystofer Souza",
+   "posicao": "Meia",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 18,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
    "id": "2026-12-01-cesar-michelon-guarani",
    "data": "2026-12-01",
    "jogador": "Cesar Michelon",
@@ -1927,6 +2883,265 @@
    },
    "comissao": true,
    "dono": "guarani"
+  },
+  {
+   "id": "2026-12-01-caio-vidal-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Caio Vidal",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 23,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Inter de Bebedouro",
+     "Linense"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-brunao-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Brunão",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "Morrinhos-GO",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 20,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-breno-lopes-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Breno Lopes",
+   "posicao": "Lateral",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 19,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-ariel-marques-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Ariel Marques",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 30,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "Taubaté",
+     "Metropolitano-SC",
+     "Aimoré-RS"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-angelo-chaves-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Angelo Chaves",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Reforço para o Paulistão A2 2027; lateral-esquerdo",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 25,
+    "idade_em": "2026-12-01",
+    "clubes_anteriores": [
+     "São José-RS",
+     "Marcílio Dias"
+    ]
+   },
+   "comissao": false,
+   "dono": "veloclube"
+  },
+  {
+   "id": "2026-12-01-airton-bergue-velo-clube",
+   "data": "2026-12-01",
+   "jogador": "Airton Bergue",
+   "posicao": "Volante",
+   "tipo": "promovido",
+   "tipo_nome": "Subiu da base",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Promovido das categorias de base para 2027",
+   "de": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Velo Clube",
+    "slug": "veloclube",
+    "id": 900086,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/velo-clube-elenco-ano-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 20,
+    "idade_em": "2026-12-01"
+   },
+   "comissao": false,
+   "dono": "veloclube"
   },
   {
    "id": "2026-11-30-ze-vitor-ferroviaria",
@@ -9042,7 +10257,7 @@
    "id": "2026-11-20-fernandinho-votuporanguense",
    "data": "2026-11-20",
    "jogador": "Fernandinho",
-   "posicao": "",
+   "posicao": "Atacante",
    "tipo": "renovacao",
    "tipo_nome": "Renovação",
    "situacao": "oficial",
@@ -9071,7 +10286,8 @@
     "em": "2026-11-20T23:09:53-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/votuporanguenseoficial/"
+    "https://www.instagram.com/votuporanguenseoficial/",
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
    ],
    "nascimento": "",
    "numeros": {},
@@ -10155,7 +11371,7 @@
    "id": "2026-11-19-reginaldo-votuporanguense",
    "data": "2026-11-19",
    "jogador": "Reginaldo",
-   "posicao": "",
+   "posicao": "Lateral",
    "tipo": "contratacao",
    "tipo_nome": "Contratação",
    "situacao": "oficial",
@@ -10184,7 +11400,8 @@
     "em": "2026-11-20T23:09:53-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/votuporanguenseoficial/"
+    "https://www.instagram.com/votuporanguenseoficial/",
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
    ],
    "nascimento": "",
    "numeros": {},
@@ -11344,7 +12561,7 @@
    "id": "2026-11-18-amorim-votuporanguense",
    "data": "2026-11-18",
    "jogador": "Amorim",
-   "posicao": "",
+   "posicao": "Zagueiro",
    "tipo": "contratacao",
    "tipo_nome": "Contratação",
    "situacao": "oficial",
@@ -11373,7 +12590,8 @@
     "em": "2026-11-20T23:09:53-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/votuporanguenseoficial/"
+    "https://www.instagram.com/votuporanguenseoficial/",
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
    ],
    "nascimento": "",
    "numeros": {},
@@ -23773,7 +24991,7 @@
    "id": "2026-11-06-luiz-gustavo-votuporanguense",
    "data": "2026-11-06",
    "jogador": "Luiz Gustavo",
-   "posicao": "",
+   "posicao": "Zagueiro",
    "tipo": "contratacao",
    "tipo_nome": "Contratação",
    "situacao": "oficial",
@@ -23802,7 +25020,8 @@
     "em": "2026-11-20T23:09:53-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/votuporanguenseoficial/"
+    "https://www.instagram.com/votuporanguenseoficial/",
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
    ],
    "nascimento": "",
    "numeros": {},
@@ -27386,7 +28605,7 @@
    "id": "2026-11-04-hugo-costa-votuporanguense",
    "data": "2026-11-04",
    "jogador": "Hugo Costa",
-   "posicao": "",
+   "posicao": "Atacante",
    "tipo": "contratacao",
    "tipo_nome": "Contratação",
    "situacao": "oficial",
@@ -27415,7 +28634,8 @@
     "em": "2026-11-20T23:09:53-03:00"
    },
    "fontes": [
-    "https://www.instagram.com/votuporanguenseoficial/"
+    "https://www.instagram.com/votuporanguenseoficial/",
+    "https://diariodevotuporanga.com.br/cav-anuncia-ze-eduardo-e-chega-a-20-reforcos-para-a-serie-a2-de-2027"
    ],
    "nascimento": "",
    "numeros": {},
