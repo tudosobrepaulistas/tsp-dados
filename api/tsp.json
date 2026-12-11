@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T01:53:00-03:00",
+ "gerado": "2026-12-11T03:32:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -54481,6 +54481,200 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.gazetaesportiva.com/times/fortaleza/cuiaba-fortaleza-empate-serie-b-21-rodada/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11720863-goias-vence-o-londrina-no-fechamento-da-rodada-e-o-sport-perde-uma-posicao-na-tabela.html",
+    "https://diariodonordeste.verdesmares.com.br/jogada/ceara-vence-a-ponte-preta-no-castelao-e-ganha-folego-pela-permanencia-na-serie-b-1.3782755",
+    "https://mais.opovo.com.br/jornal/esportes/2026/08/08/ceara-vence-a-ponte-preta-e-embala-2-vitoria-seguida-na-serie-b.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001028,
+    "timestamp": 1786114800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900035,
+     "name": "Ceará"
+    },
+    "away": {
+     "id": 900040,
+     "name": "Ponte Preta"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 28,
+      "extra": null,
+      "texto": "28"
+     },
+     "team": {
+      "id": 900035,
+      "name": "Ceará"
+     },
+     "player": {
+      "name": "Lucca"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 77,
+      "extra": null,
+      "texto": "77"
+     },
+     "team": {
+      "id": 900035,
+      "name": "Ceará"
+     },
+     "player": {
+      "name": "Giulio"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/fortaleza/cuiaba-fortaleza-empate-serie-b-21-rodada/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11720863-goias-vence-o-londrina-no-fechamento-da-rodada-e-o-sport-perde-uma-posicao-na-tabela.html",
+    "https://www.dgabc.com.br/Noticia/4340047/reservas-decidem-e-sao-bernardo-fc-quebra-jejum-na-serie-b",
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/operario-x-sao-bernardo-saf/833085"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001030,
+    "timestamp": 1786141800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Germano Krüger",
+     "city": "Ponta Grossa"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900029,
+     "name": "Operário-PR"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/fortaleza/cuiaba-fortaleza-empate-serie-b-21-rodada/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11720863-goias-vence-o-londrina-no-fechamento-da-rodada-e-o-sport-perde-uma-posicao-na-tabela.html",
+    "https://www.diariodepernambuco.com.br/esportes-dp/sport/2026/08/11720703-fim-do-jejum-sport-bate-o-vila-nova-no-oba-e-volta-a-vencer-na-serie-b.html",
+    "https://ohoje.com/2026/08/10/vila-nova-perde-para-o-sport-e-sofre-primeira-derrota-em-casa/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001029,
+    "timestamp": 1786215600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "OBA",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900023,
+     "name": "Vila Nova"
+    },
+    "away": {
+     "id": 900027,
+     "name": "Sport"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 5,
+      "extra": null,
+      "texto": "5"
+     },
+     "team": {
+      "id": 900027,
+      "name": "Sport"
+     },
+     "player": {
+      "name": "Chrystian Barletta"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/botafogo-sp-vence-america-mg-virada-serie-b/",
     "https://www.dgabc.com.br/Noticia/4340124/botafogo-sp-vence-se-afasta-do-z-4-e-afunda-america-mg-na-serie-b"
    ],
@@ -54707,6 +54901,150 @@
      },
      "player": {
       "name": "Raí Silva"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/fortaleza/cuiaba-fortaleza-empate-serie-b-21-rodada/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11720863-goias-vence-o-londrina-no-fechamento-da-rodada-e-o-sport-perde-uma-posicao-na-tabela.html",
+    "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-empata-com-o-cuiaba-fora-de-casa-e-assume-a-3-colocacao-da-serie-b-1.3782950"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001026,
+    "timestamp": 1786309200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Pantanal",
+     "city": "Cuiabá"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900033,
+     "name": "Cuiabá"
+    },
+    "away": {
+     "id": 900024,
+     "name": "Fortaleza"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 9,
+      "extra": null,
+      "texto": "9"
+     },
+     "team": {
+      "id": 900033,
+      "name": "Cuiabá"
+     },
+     "player": {
+      "name": "Jean Dias"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 53,
+      "extra": null,
+      "texto": "53"
+     },
+     "team": {
+      "id": 900024,
+      "name": "Fortaleza"
+     },
+     "player": {
+      "name": "Mailton"
+     },
+     "type": "Goal",
+     "detail": "Penalty"
+    }
+   ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/fortaleza/cuiaba-fortaleza-empate-serie-b-21-rodada/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11720863-goias-vence-o-londrina-no-fechamento-da-rodada-e-o-sport-perde-uma-posicao-na-tabela.html",
+    "https://ohoje.com/2026/08/11/goias-segura-pressao-e-vence-o-londrina-por-1-a-0-na-serrinha/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001027,
+    "timestamp": 1786374000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Hailé Pinheiro (Serrinha)",
+     "city": "Goiânia"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900030,
+     "name": "Goiás"
+    },
+    "away": {
+     "id": 900038,
+     "name": "Londrina"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 18,
+      "extra": null,
+      "texto": "18"
+     },
+     "team": {
+      "id": 900030,
+      "name": "Goiás"
+     },
+     "player": {
+      "name": "Kadu Sousa"
      },
      "type": "Goal",
      "detail": "Normal Goal"
@@ -71359,7 +71697,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.01,
-     1.38
+     1.39
     ],
     "base": [
      42,
@@ -72852,10 +73190,10 @@
    "previsao": {
     "casa": 51,
     "empate": 25,
-    "fora": 24,
+    "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.61,
+     1.62,
      1.04
     ],
     "base": [
@@ -72906,16 +73244,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 30,
+    "casa": 31,
     "empate": 26,
-    "fora": 44,
+    "fora": 43,
     "placar": "1x1",
     "gols_esperados": [
-     1.17,
-     1.47
+     1.22,
+     1.46
     ],
     "base": [
-     31,
+     32,
      32
     ]
    },
@@ -73066,7 +73404,7 @@
     "fora": 32,
     "placar": "1x1",
     "gols_esperados": [
-     1.46,
+     1.47,
      1.24
     ],
     "base": [
@@ -73289,16 +73627,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 48,
+    "casa": 49,
     "empate": 26,
-    "fora": 26,
+    "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.48,
-     1.02
+     1.54,
+     1.01
     ],
     "base": [
-     31,
+     32,
      41
     ]
    },
@@ -73622,7 +73960,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.67,
-     1.09
+     1.1
     ],
     "base": [
      42,
@@ -73986,16 +74324,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 47,
+    "casa": 48,
     "empate": 26,
-    "fora": 27,
+    "fora": 26,
     "placar": "1x1",
     "gols_esperados": [
-     1.46,
+     1.51,
      1.03
     ],
     "base": [
-     31,
+     32,
      32
     ]
    },
@@ -74103,8 +74441,8 @@
     "fora": 25,
     "placar": "1x0",
     "gols_esperados": [
-     1.34,
-     0.9
+     1.35,
+     0.91
     ],
     "base": [
      32,
@@ -89070,6 +89408,12 @@
     "gols": 4
    },
    {
+    "jogador": "Chrystian Barletta",
+    "time": "Sport",
+    "time_id": 900027,
+    "gols": 4
+   },
+   {
     "jogador": "Dudu",
     "time": "Vila Nova",
     "time_id": 900023,
@@ -89106,12 +89450,6 @@
     "gols": 4
    },
    {
-    "jogador": "Chrystian Barletta",
-    "time": "Sport",
-    "time_id": 900027,
-    "gols": 3
-   },
-   {
     "jogador": "Dadá Belmonte",
     "time": "CRB",
     "time_id": 900026,
@@ -89139,6 +89477,12 @@
     "jogador": "Juninho",
     "time": "Novorizontino",
     "time_id": 900021,
+    "gols": 3
+   },
+   {
+    "jogador": "Kadu Sousa",
+    "time": "Goiás",
+    "time_id": 900030,
     "gols": 3
    },
    {
@@ -89365,12 +89709,6 @@
    },
    {
     "jogador": "Kadu",
-    "time": "Goiás",
-    "time_id": 900030,
-    "gols": 2
-   },
-   {
-    "jogador": "Kadu Sousa",
     "time": "Goiás",
     "time_id": 900030,
     "gols": 2
@@ -89808,6 +90146,12 @@
     "gols": 1
    },
    {
+    "jogador": "Giulio",
+    "time": "Ceará",
+    "time_id": 900035,
+    "gols": 1
+   },
+   {
     "jogador": "Guilherme Cachoeira",
     "time": "Londrina",
     "time_id": 900038,
@@ -89877,6 +90221,12 @@
     "jogador": "Jean Carlos",
     "time": "Goiás",
     "time_id": 900030,
+    "gols": 1
+   },
+   {
+    "jogador": "Jean Dias",
+    "time": "Cuiabá",
+    "time_id": 900033,
     "gols": 1
    },
    {
@@ -89988,6 +90338,12 @@
     "gols": 1
    },
    {
+    "jogador": "Lucca",
+    "time": "Ceará",
+    "time_id": 900035,
+    "gols": 1
+   },
+   {
     "jogador": "Lucca Prior",
     "time": "Fortaleza",
     "time_id": 900024,
@@ -90045,6 +90401,12 @@
     "jogador": "Madson",
     "time": "Sport",
     "time_id": 900027,
+    "gols": 1
+   },
+   {
+    "jogador": "Mailton",
+    "time": "Fortaleza",
+    "time_id": 900024,
     "gols": 1
    },
    {
