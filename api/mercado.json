@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T07:01:00-03:00",
+ "gerado": "2026-12-11T07:03:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,112 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-09-mozart-mirassol",
+   "data": "2026-12-09",
+   "jogador": "Mozart",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta ao Mirassol para 2027; foi o técnico do acesso à Série A (vice da Série B 2024). Em 2026 comandou Ceará e Goiás",
+   "de": {
+    "nome": "Goiás",
+    "slug": "",
+    "id": 900030,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Mirassol",
+    "slug": "mirassol",
+    "id": 900015,
+    "escudo": ""
+   },
+   "blocos": [
+    "a",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/mirassol/mirassol-acerta-retorno-de-mozart-para-2027/",
+    "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/mozart-santos-retorna-a-clube-no-qual-conquistou-acesso-a-serie-a/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 23,
+    "clubes": [
+     "Ceará",
+     "Goiás"
+    ],
+    "obs": "recorte: 23 jogos só pelo Goiás em 2026",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/mozart-santos-retorna-a-clube-no-qual-conquistou-acesso-a-serie-a/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": true,
+   "dono": "mirassol"
+  },
+  {
+   "id": "2026-12-09-lucas-bueno-kosinski-rio-branco",
+   "data": "2026-12-09",
+   "jogador": "Lucas Bueno Kosinski",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Chega por empréstimo para a Série A3 2027 (a matéria não diz quem empresta); vice da Copa Paraná 2026",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Rio Branco",
+    "slug": "rio-branco",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/rio-branco-vice-campeao-copa-parana/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Andraus",
+     "Paraná Clube"
+    ],
+    "obs": "recorte: 8 jogos e 3 gols pelo Andraus (Paranaense) e 16 jogos e 2 gols pelo Paraná Clube",
+    "fonte": "https://www.futebolinterior.com.br/rio-branco-vice-campeao-copa-parana/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 22,
+    "idade_em": "2026-12-09",
+    "clubes_anteriores": [
+     "Londrina (base)",
+     "Avaí (base)",
+     "Naviraiense",
+     "Nacional",
+     "Andraus",
+     "Paraná Clube"
+    ]
+   },
+   "comissao": false,
+   "dono": "rio-branco"
+  },
   {
    "id": "2026-12-09-filipe-claudino-sao-jose",
    "data": "2026-12-09",
@@ -68,6 +174,55 @@
    },
    "comissao": false,
    "dono": "saojose"
+  },
+  {
+   "id": "2026-12-09-dija-rio-branco",
+   "data": "2026-12-09",
+   "jogador": "Dija",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Também atua no meio-campo",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Rio Branco",
+    "slug": "rio-branco",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/rio-branco-vice-campeao-copa-parana/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 23,
+    "idade_em": "2026-12-09",
+    "clubes_anteriores": [
+     "Red Bull Bragantino",
+     "New York Red Bulls II",
+     "Ituano",
+     "Santa Catarina",
+     "Caxias",
+     "XV de Piracicaba"
+    ]
+   },
+   "comissao": false,
+   "dono": "rio-branco"
   },
   {
    "id": "2026-12-08-pedrinho-itapirense",
@@ -144,6 +299,59 @@
    "ficha": {},
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-08-maninho-portuguesa-santista",
+   "data": "2026-12-08",
+   "jogador": "Maninho",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Volta à Portuguesa Santista; melhor lateral da Série A3 de 2026",
+   "de": {
+    "nome": "Villa Nova-MG",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/portuguesa-santista-repatria-lateral-e-contrata-zagueiro-com-passagem-pelo-vasco/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [
+    {
+     "texto": "Campeão Paulistão A3 2026",
+     "fonte": "https://www.futebolinterior.com.br/portuguesa-santista-repatria-lateral-e-contrata-zagueiro-com-passagem-pelo-vasco/"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 22,
+    "idade_em": "2026-12-08",
+    "clubes_anteriores": [
+     "Portuguesa Santista",
+     "Villa Nova-MG"
+    ],
+    "titulos": [
+     "Paulistão A3 2026 (Portuguesa Santista)"
+    ]
+   },
+   "comissao": false,
+   "dono": "portuguesasantista"
   },
   {
    "id": "2026-12-08-eduardo-florencio-itapirense",
@@ -225,6 +433,58 @@
    "ficha": {},
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-08-anderson-conceicao-portuguesa-santista",
+   "data": "2026-12-08",
+   "jogador": "Anderson Conceição",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Ex-Vasco, Bahia e Mallorca; em 2026 jogou o Catarinense e a Copa Santa Catarina pelo Figueirense",
+   "de": {
+    "nome": "Figueirense",
+    "slug": "",
+    "id": 900070,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/figueirense.png"
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/portuguesa-santista-repatria-lateral-e-contrata-zagueiro-com-passagem-pelo-vasco/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 37,
+    "idade_em": "2026-12-08",
+    "clubes_anteriores": [
+     "Vasco",
+     "Bahia",
+     "Criciúma",
+     "Mallorca (Espanha)",
+     "Figueirense"
+    ],
+    "titulos": [
+     "Série B (Joinville)",
+     "Copa Verde (Cuiabá)"
+    ]
+   },
+   "comissao": false,
+   "dono": "portuguesasantista"
   },
   {
    "id": "2026-12-07-ze-eduardo-votuporanguense",
@@ -317,6 +577,101 @@
    "dono": "itapirense"
   },
   {
+   "id": "2026-12-07-moyses-ecus",
+   "data": "2026-12-07",
+   "jogador": "Moysés",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Renovou para 2027",
+   "de": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 12,
+    "clubes": [
+     "ECUS"
+    ],
+    "obs": "recorte: jogos pelo ECUS em 2026",
+    "fonte": "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "ecus"
+  },
+  {
+   "id": "2026-12-07-michael-paulista-agua-santa",
+   "data": "2026-12-07",
+   "jogador": "Michael Paulista",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Artilheiro do Linense na Copa Paulista 2026; jogou a Série A2 pelo São José",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 36,
+    "gols": 12,
+    "assistencias": 7,
+    "clubes": [
+     "São José",
+     "Linense"
+    ],
+    "obs": "total da temporada 2026 segundo a matéria",
+    "fonte": "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "aguasanta"
+  },
+  {
    "id": "2026-12-07-lucas-roberto-itapirense",
    "data": "2026-12-07",
    "jogador": "Lucas Roberto",
@@ -369,6 +724,278 @@
    "ficha": {},
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-07-lucas-porto-ecus",
+   "data": "2026-12-07",
+   "jogador": "Lucas Porto",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "No ECUS desde 2024, com 36 jogos pelo clube",
+   "de": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "ecus"
+  },
+  {
+   "id": "2026-12-07-luan-labiuc-ecus",
+   "data": "2026-12-07",
+   "jogador": "Luan Labiuc",
+   "posicao": "Goleiro",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "33 jogos e um acesso pelo ECUS",
+   "de": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "clubes_anteriores": [
+     "Rio Branco"
+    ],
+    "titulos": [
+     "Paulistão A4 2024 (Rio Branco)"
+    ]
+   },
+   "comissao": false,
+   "dono": "ecus"
+  },
+  {
+   "id": "2026-12-07-levi-agua-santa",
+   "data": "2026-12-07",
+   "jogador": "Levi",
+   "posicao": "Atacante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Levi Araújo; artilheiro do Água Santa na Série D 2026 (6 gols)",
+   "de": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 26,
+    "gols": 8,
+    "assistencias": 3,
+    "minutos": 1785,
+    "clubes": [
+     "Água Santa"
+    ],
+    "obs": "total da temporada 2026 (Série A2 e Série D) segundo a matéria",
+    "fonte": "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "aguasanta"
+  },
+  {
+   "id": "2026-12-07-hiago-campelo-agua-santa",
+   "data": "2026-12-07",
+   "jogador": "Hiago Campelo",
+   "posicao": "Zagueiro",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Permanece para 2027",
+   "de": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Água Santa",
+    "slug": "aguasanta",
+    "id": 900101,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 22,
+    "clubes": [
+     "Água Santa"
+    ],
+    "obs": "recorte: Série A2 e Série D 2026",
+    "fonte": "https://www.futebolinterior.com.br/agua-santa-anuncia-meia-artilheiro-renova-destaques/",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "aguasanta"
+  },
+  {
+   "id": "2026-12-07-davi-menino-ecus",
+   "data": "2026-12-07",
+   "jogador": "Davi Menino",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Disputou o Paulistão A4 de 2026 pelo Nacional",
+   "de": {
+    "nome": "Nacional-SP",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 21,
+    "idade_em": "2026-12-07",
+    "clubes_anteriores": [
+     "Vitória",
+     "Maricá",
+     "Montevideo City (Uruguai)",
+     "Nacional-SP"
+    ]
+   },
+   "comissao": false,
+   "dono": "ecus"
+  },
+  {
+   "id": "2026-12-07-darlysson-ecus",
+   "data": "2026-12-07",
+   "jogador": "Darlysson",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Vem do futebol paranaense",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "ECUS",
+    "slug": "ecus",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/ecus-confirma-chegadas-e-renovacoes/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 22,
+    "idade_em": "2026-12-07",
+    "clubes_anteriores": [
+     "Hope Internacional",
+     "Patriotas",
+     "Nacional-PR",
+     "Naviraiense"
+    ]
+   },
+   "comissao": false,
+   "dono": "ecus"
   },
   {
    "id": "2026-12-06-edson-rogerio-marilia",
@@ -1067,6 +1694,52 @@
    },
    "comissao": false,
    "dono": "saocaetano"
+  },
+  {
+   "id": "2026-12-03-sergio-vinicius-jacarei",
+   "data": "2026-12-03",
+   "jogador": "Sérgio Vinícius",
+   "posicao": "Treinador",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Comanda o Jacareí no Paulistão A4 2027; em 2026 dirigiu a Itapirense na Série A3 (14 jogos) e depois voltou ao sub-20 do clube",
+   "de": {
+    "nome": "Itapirense",
+    "slug": "itapirense",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Jacareí",
+    "slug": "jacarei",
+    "id": 0,
+    "escudo": ""
+   },
+   "blocos": [
+    "d4"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/jacarei-sergio-vinicius-treinador-na-a4/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "natural": "Salesópolis (SP)",
+    "idade": 34,
+    "idade_em": "2026-12-03",
+    "clubes_anteriores": [
+     "Olímpia FC",
+     "Itapirense"
+    ]
+   },
+   "comissao": true,
+   "dono": "jacarei"
   },
   {
    "id": "2026-12-03-renato-marola-sao-caetano",
