@@ -35,22 +35,31 @@
    "data": "2026-12-10T19:00:00-03:00",
    "casa": "sao-paulo",
    "fora": "palmeiras",
-   "status": "agendado",
+   "status": "encerrado",
    "rodada": "",
    "fase": "Semifinal - ida",
    "grupo": "",
    "estadio": "Brinco de Ouro da Princesa",
    "cidade": "Campinas",
-   "gols_casa": null,
-   "gols_fora": null,
+   "gols_casa": 1,
+   "gols_fora": 0,
    "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Mylena",
+     "minuto": "",
+     "tipo": "normal"
+    }
+   ],
    "obs": "",
    "fontes": [
-    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/",
+    "https://www.saopaulofc.net/sao-paulo-vence-palmeiras-na-partida-de-ida-da-semifinal-do-paulistao-f/",
+    "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-vence-o-palmeiras-e-larga-na-frente-na-semifinal-do-paulista-feminino/"
    ],
-   "atualizado": "2026-12-10T04:42:00-03:00",
+   "atualizado": "2026-12-10T22:09:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -86,6 +95,60 @@
      "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
     ],
     "atualizado": "2026-12-10T10:35:00-03:00"
+   },
+   "escalacoes": {
+    "casa": {
+     "tecnico": "Thiago Viana",
+     "time": "Carlinha; Serrana, B. Calderan, Tayla, Carol Gil; Clara, Robinha, Karla Alves, Aline; Isa, Crivelari",
+     "entraram": [
+      {
+       "jogador": "L. Calazans",
+       "saiu": "B. Calderan"
+      },
+      {
+       "jogador": "Pereyra",
+       "saiu": "Aline"
+      },
+      {
+       "jogador": "Mylena",
+       "saiu": "Isa"
+      },
+      {
+       "jogador": "Késia Sena",
+       "saiu": "Crivelari"
+      }
+     ]
+    },
+    "fora": {
+     "tecnico": "Jonas Urias",
+     "time": "Natascha; Fê Palermo, Poliana, Pati Maldaner, Antônia; Ingryd, Andressinha, Duda Santos, Rhay Coutinho; Raíssa Bahia, Tainá Maranhão",
+     "entraram": [
+      {
+       "jogador": "Emily",
+       "saiu": "Fê Palermo"
+      },
+      {
+       "jogador": "Carla Tays",
+       "saiu": "Antônia"
+      },
+      {
+       "jogador": "Lorena Benítez",
+       "saiu": "Ingryd"
+      },
+      {
+       "jogador": "Glaucia",
+       "saiu": "Andressinha"
+      },
+      {
+       "jogador": "Brena",
+       "saiu": "Raíssa Bahia"
+      }
+     ]
+    },
+    "fontes": [
+     "https://www.saopaulofc.net/sao-paulo-vence-palmeiras-na-partida-de-ida-da-semifinal-do-paulistao-f/"
+    ],
+    "atualizado": "2026-12-10T22:09:00-03:00"
    }
   },
   {
