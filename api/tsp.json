@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T01:52:00-03:00",
+ "gerado": "2026-12-12T03:30:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -54770,6 +54770,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.dgabc.com.br/Noticia/4340174/athletic-mg-faz-2-a-0-no-lider-criciuma-e-se-aproxima-do-g6-da-serie-b",
+    "https://www.oliberal.com/esportes/athletic-mg-faz-2-a-0-no-lider-criciuma-e-se-aproxima-do-g6-da-serie-b-1.1155067"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001031,
+    "timestamp": 1786287600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Sicredi",
+     "city": "São João del Rei"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900034,
+     "name": "Athletic"
+    },
+    "away": {
+     "id": 900025,
+     "name": "Criciúma"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/08/11720741-nautico-cede-empate-nos-aflitos-contra-o-atletico-go-pela-serie-b.html",
     "https://ohoje.com/2026/08/10/atletico-go-empata-com-o-nautico-e-segue-fora-do-g-6-da-serie-b/"
    ],
@@ -55056,6 +55102,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/avai-x-crb/833088",
+    "https://www.band.com.br/esportes/crb-bate-avai-na-conclusao-da-21-rodada-e-encosta-no-g-6-da-serie-b-202608112148"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001032,
+    "timestamp": 1786487400,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ressacada",
+     "city": "Florianópolis"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 21"
+   },
+   "teams": {
+    "home": {
+     "id": 900037,
+     "name": "Avaí"
+    },
+    "away": {
+     "id": 900026,
+     "name": "CRB"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/08/11721283-nautico-sai-atras-tem-dois-expulsos-e-fica-apenas-no-empate-com-a-lanterna-ponte-preta.html",
     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/ponte-preta-x-nautico/833092"
    ],
@@ -55129,6 +55221,52 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/sport-x-londrina-serie-b-14-08-2026/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2026/08/11721359-rodada-perfeita-sport-retorna-de-vez-ao-g6-com-combinacao-de-resultados.html"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001033,
+    "timestamp": 1786750200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ilha do Retiro",
+     "city": "Recife"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 22"
+   },
+   "teams": {
+    "home": {
+     "id": 900027,
+     "name": "Sport"
+    },
+    "away": {
+     "id": 900038,
+     "name": "Londrina"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -72434,7 +72572,7 @@
    "escalacoes": {},
    "previsao": {
     "casa": 66,
-    "empate": 21,
+    "empate": 20,
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
@@ -73222,7 +73360,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.62,
-     1.04
+     1.05
     ],
     "base": [
      47,
@@ -73333,7 +73471,7 @@
     "fora": 43,
     "placar": "1x1",
     "gols_esperados": [
-     1.0,
+     1.01,
      1.28
     ],
     "base": [
@@ -73661,7 +73799,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.54,
-     1.01
+     1.02
     ],
     "base": [
      32,
@@ -74710,7 +74848,7 @@
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
-     1.8,
+     1.81,
      0.72
     ],
     "base": [
