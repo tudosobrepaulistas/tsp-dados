@@ -25,3 +25,13 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
   `en-GB`, `es-CO`, `es-NG`, `es-US`, `es-FR` mostram UTC (13:00/15:15/17:30/20:00 → Brasília −3).
 - Cartões = amarelos + vermelhos de jogadores do painel. Se o painel e o lance a lance discordam, o campo fica de fora.
 - Próximos jogos: `/en-GB/clubs/<clube>/next-matches` (UTC); resultados de cada clube: `/en-GB/clubs/<clube>/results`.
+
+## Preparação da Liga Portugal (campeonato-portugues), 12/12/2026
+- As 5 ligas criadas estão com todas as rodadas já jogadas lançadas; a próxima da fila é a Liga Portugal 2026/27 (34 jornadas).
+  Ainda NÃO foi criada: faltou conferir as zonas em fonte oficial (ligaportugal.pt) e o escudo de cada time na pt.wikipedia.
+- 18 clubes (pesquisa de 12/12, conferir): Benfica, Porto, Sporting, Braga, Vitória de Guimarães, Famalicão, Gil Vicente, Moreirense,
+  Arouca, Santa Clara, Alverca, Nacional, Marítimo, Académico de Viseu, Estoril, Casa Pia, Rio Ave, Estrela da Amadora.
+- Zonas achadas só em jornal (Notícias ao Minuto) e Wikipedia: 1-2 Champions (fase de liga), 3 Champions (3ª pré-eliminatória),
+  4 Liga Europa (2ª pré), 5 Conference (2ª pré), 16 playoff, 17-18 descida. Confirmar na ligaportugal.pt antes do `criar`.
+- Jornada 13 (04 a 07/12) é a última completa; a 14 começou em 11/12. Placar de cada jornada: maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/N/portugal/primeira-liga
+  (não traz hora nem estádio); preferir segunda fonte em A Bola/Record/ligaportugal.pt. Estoril x Marítimo (J11) foi adiado para 04/01/2027.
