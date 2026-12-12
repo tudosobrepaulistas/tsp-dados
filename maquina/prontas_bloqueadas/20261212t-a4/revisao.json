@@ -1,0 +1,37 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Anúncio de Érick Conceição, 21 anos, zagueiro, nesta sexta (11): não confirmado, página do DGABC não abriu",
+    "fonte": "https://dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Formação em Cruzeiro-AL, Portuguesa Santista e Sergipe, passagem pelo Barcelona-SP: não confirmado",
+    "fonte": "https://dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reforços Renato Marola, Caio Egídio, Kaio Teixeira, Pedro Luiz Sanches e técnico Raphael Pereira: não confirmados",
+    "fonte": "https://dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Não consegui abrir a matéria do DGABC (bloqueio de acesso) nem achei outra fonte aceita com o anúncio. Nenhum fato da matéria foi confirmado, inclusive data, idade e carreira, e a matéria diz que o clube anunciou oficialmente sem link do clube. Barrar até conferir a fonte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Nenhum fato conferido; fonte não abriu",
+    "Afirma comunicado oficial sem link do clube"
+   ],
+   "motivo": "Fonte não verificada."
+  }
+ }
+}

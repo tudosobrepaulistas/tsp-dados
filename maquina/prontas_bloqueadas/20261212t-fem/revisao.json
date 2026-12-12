@@ -1,0 +1,110 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "AD Taubaté em 25º, entre 115 clubes, Ranking Nacional de Clubes feminino 2027 (PortalR3, 10/12)",
+    "fonte": "https://www.portalr3.com.br/2026/12/10/futebol-feminino-ranking-da-cbf-coloca-ad-taubate-entre-as-25-principais-equipes-do-pais",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Melhor posição da história e primeira vez como mais bem ranqueada do Vale do Paraíba (PortalR3)",
+    "fonte": "https://www.portalr3.com.br/2026/12/10/futebol-feminino-ranking-da-cbf-coloca-ad-taubate-entre-as-25-principais-equipes-do-pais",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Seis competições em 2026, quartas do Brasileiro A2, 7º no Paulistão F, semifinal da Copa Paulista F, bronze nos Jogos Abertos (PortalR3)",
+    "fonte": "https://www.portalr3.com.br/2026/12/10/futebol-feminino-ranking-da-cbf-coloca-ad-taubate-entre-as-25-principais-equipes-do-pais",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "CBF divulgou os rankings em 08/12, topo Corinthians 13.800 e São Paulo 13.640, Internacional, Ferroviária, Flamengo; 115 clubes",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-divulga-ranking-nacional-de-clubes-e-ranking-nacional-de-federacoes-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Eliminação para o Corinthians na Fazendinha em 02/12 e quartas contra o São José: não encontrado em fonte aberta",
+    "fonte": "https://www.portalr3.com.br/2026/12/10/futebol-feminino-ranking-da-cbf-coloca-ad-taubate-entre-as-25-principais-equipes-do-pais",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "O fato central (25º lugar, melhor posição da história, primeiro do Vale) só aparece no PortalR3, que não está na lista da regra 3. A página da CBF aberta confirma data e topo do ranking, mas a lista completa está em PDF que não consegui abrir, e nenhuma fonte aceita (ge, jornal regional grande, site do clube) com a posição do Taubaté apareceu na busca. Sem confirmação em fonte aceita: barrar até achar CBF/PDF ou comunicado do clube.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato central só em PortalR3 (fora da lista da regra 3)",
+    "PDF da CBF com a posição do Taubaté não conferido"
+   ],
+   "motivo": "Fonte única fora da lista aceita."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos em 13º, com 8.140 pontos, Ranking Nacional de Clubes feminino 2027",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Top 5: Corinthians 13.800, São Paulo 13.640, Internacional 12.504, Ferroviária 12.432, Flamengo 11.600",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-divulga-ranking-nacional-de-clubes-e-ranking-nacional-de-federacoes-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia 6º 11.450, Palmeiras 7º 11.444, Bragantino 8º 11.378, Grêmio 12º 8.796, América-MG 14º 8.056, Botafogo 15º 7.260",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Federações: SP 84.441, RJ 37.751, MG 32.016; divulgação em 08/12/2026",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-divulga-ranking-nacional-de-clubes-e-ranking-nacional-de-federacoes-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Diferenças de 3.238 (Bragantino) e 880 (Botafogo) e Santos 6º entre paulistas do top 15 (conta correta)",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "As Sereias da Vila, campeãs da Copa Paulista Feminina, aparecem",
+    "certo": "As Sereias da Vila aparecem",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking"
+   },
+   {
+    "trecho": "As Sereias da Vila terminam 2026 com o título da Copa Paulista Feminina. ",
+    "certo": "",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking"
+   },
+   {
+    "trecho": ", depois de subir duas posições com o título do Brasileirão Feminino",
+    "certo": "",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking"
+   },
+   {
+    "trecho": " e queda de cinco posições",
+    "certo": "",
+    "fonte": "https://www.tribunadosertao.com.br/esportes/2026/12/09/1040645-corinthians-continua-na-lideranca-do-futebol-feminino-brasileiro-confira-o-ranking"
+   }
+  ],
+  "motivo": "Números do ranking batem com a lista da CBF (reproduzida por veículo regional; a página da Gazeta não abriu). Tiro quatro afirmações sem confirmação em fonte aberta: título do Santos na Copa Paulista Feminina (busca não achou), São Paulo subir duas posições por título do Brasileirão e queda de cinco posições do Palmeiras (variações não aparecem na lista). A tag 'Copa Paulista Feminina' também deve sair no publish.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
