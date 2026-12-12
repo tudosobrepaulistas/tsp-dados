@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.",
- "gerado": "2026-12-11T17:30-03:00",
+ "gerado": "2026-12-11T23:04-03:00",
  "dias": {
   "2026-12-01": [
    {
@@ -4207,6 +4207,14 @@
     "wiki_fora": "Fußball-Club Gelsenkirchen-Schalke 04",
     "destaque": true,
     "home": true,
+    "placar": [
+     1,
+     3
+    ],
+    "fontes_resultado": [
+     "https://www.hsv.de/en/news/1-3-hsv-lose-historic-clash-with-schalke-04",
+     "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-schalke-04-tore-ergebnis-100.html"
+    ],
     "paulistas": [],
     "slug_casa": "hamburgo",
     "slug_fora": "schalke-04"
@@ -4222,6 +4230,14 @@
     "wiki_casa": "Udinese Calcio",
     "destaque": true,
     "home": true,
+    "placar": [
+     2,
+     3
+    ],
+    "fontes_resultado": [
+     "https://www.sportmediaset.mediaset.it/calcio/seriea/serie-a-udinese-frosinone-2-3-monterisi-firma-la-vittoria-per-alvini-al-93_120027919-202602k.shtml",
+     "https://sport.quotidiano.net/calcio/udinese/udinese-frosinone-2-3-monterisi-nel-recupero-vanifica-la-rimonta-dei-bianconeri-e157be1c"
+    ],
     "paulistas": [],
     "slug_casa": "udinese",
     "slug_fora": "frosinone"
@@ -4236,6 +4252,14 @@
     "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-11-de-dezembro-2026.html",
     "destaque": true,
     "home": true,
+    "placar": [
+     1,
+     1
+    ],
+    "fontes_resultado": [
+     "https://www.foot01.com/ligue1/toulouse-puni-pour-son-gachis-a-auxerre",
+     "https://news.footeo.com/2026/12/11/auxerre-toulouse-1-1-trois-montants-et-beaucoup-de-regrets-pour-le-tfc-laja-arrache-le-nul-19968"
+    ],
     "paulistas": [],
     "slug_casa": "auxerre",
     "slug_fora": "toulouse"
@@ -4252,6 +4276,14 @@
     "wiki_fora": "Sevilla Fútbol Club",
     "destaque": true,
     "home": true,
+    "placar": [
+     0,
+     0
+    ],
+    "fontes_resultado": [
+     "https://www.vavel.com/es/futbol/2026/12/11/elche-cf/1283358-punto-insuficiente-para-los-objetivos-de-ambos-equipos.html",
+     "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/11/elche-y-sevilla-igualaron-en-aburrido-partido-de-la-liga-cepeda-no-jugo-y-suazo-estuvo-los-90.shtml"
+    ],
     "paulistas": [],
     "slug_casa": "elche",
     "slug_fora": "sevilla"
@@ -4266,6 +4298,14 @@
     "fonte": "https://mantosdofutebol.com.br/jogos-de-amanha-tv/",
     "destaque": true,
     "home": true,
+    "placar": [
+     1,
+     0
+    ],
+    "fontes_resultado": [
+     "https://www.bwfc.co.uk/news/report-wanderers-1-wrexham-0",
+     "https://www.skysports.com/football/news/13616455/bolton-wanderers-sv-wrexham"
+    ],
     "paulistas": [],
     "slug_casa": "bolton",
     "slug_fora": "wrexham"
@@ -4281,6 +4321,14 @@
     "wiki_casa": "Académico de Viseu Futebol Clube",
     "destaque": true,
     "home": true,
+    "placar": [
+     1,
+     1
+    ],
+    "fontes_resultado": [
+     "https://maisfutebol.iol.pt/liga/academico-viseu/academico-viseu-arouca-1-1-cronica",
+     "https://observador.pt/2026/12/11/arouca-empata-em-viseu-e-isola-se-provisoriamente-no-quinto-lugar-da-i-liga/"
+    ],
     "paulistas": [],
     "slug_casa": "academico-de-viseu",
     "slug_fora": "arouca"
@@ -4288,34 +4336,404 @@
   ],
   "2026-12-12": [
    {
+    "liga": "campeonato-espanhol",
+    "hora": "10:00",
+    "casa": "Levante",
+    "fora": "Alavés",
+    "tv": "CazéTV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Levante Unión Deportiva",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "levante",
+    "slug_fora": "alaves",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/levante.png",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/alaves.png"
+   },
+   {
+    "liga": "campeonato-italiano",
+    "hora": "11:00",
+    "casa": "Cagliari",
+    "fora": "Venezia",
+    "tv": "ESPN 2",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Cagliari Calcio",
+    "wiki_fora": "Venezia Football Club",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "cagliari",
+    "slug_fora": "venezia"
+   },
+   {
+    "liga": "campeonato-alemao",
+    "hora": "11:30",
+    "casa": "Borussia Dortmund",
+    "fora": "Augsburg",
+    "tv": "SportyNet (YouTube) e XSports",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Borussia Dortmund",
+    "wiki_fora": "FC Augsburg",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "borussia-dortmund",
+    "slug_fora": "augsburg"
+   },
+   {
+    "liga": "campeonato-alemao",
+    "hora": "11:30",
+    "casa": "Colônia",
+    "fora": "RB Leipzig",
+    "tv": "Romário TV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "1. FC Köln",
+    "wiki_fora": "RasenBallsport Leipzig",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "colonia",
+    "slug_fora": "rb-leipzig"
+   },
+   {
+    "liga": "campeonato-alemao",
+    "hora": "11:30",
+    "casa": "Stuttgart",
+    "fora": "Union Berlin",
+    "tv": "Canal GOAT",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "VfB Stuttgart",
+    "wiki_fora": "1. FC Union Berlin",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "stuttgart",
+    "slug_fora": "union-berlin"
+   },
+   {
+    "liga": "campeonato-alemao",
+    "hora": "11:30",
+    "casa": "Paderborn",
+    "fora": "Elversberg",
+    "tv": "Canal GOAT",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_fora": "SV 07 Elversberg",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "paderborn",
+    "slug_fora": "elversberg"
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "12:00",
+    "casa": "Liverpool",
+    "fora": "Leeds United",
+    "tv": "ESPN",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Liverpool Football Club",
+    "wiki_fora": "Leeds United Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "liverpool",
+    "slug_fora": "leeds-united",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/liverpool.png"
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "12:00",
+    "casa": "Ipswich Town",
+    "fora": "Newcastle",
+    "tv": "ESPN Brasil (YouTube) e Disney+ Premium",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Ipswich Town Football Club",
+    "wiki_fora": "Newcastle United Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "ipswich-town",
+    "slug_fora": "newcastle"
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "12:00",
+    "casa": "Fulham",
+    "fora": "Brentford",
+    "tv": "ESPN 4",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Fulham Football Club",
+    "wiki_fora": "Brentford Football Club",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "fulham",
+    "slug_fora": "brentford",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/brentford.png"
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "12:15",
+    "casa": "Villarreal",
+    "fora": "Rayo Vallecano",
+    "tv": "CazéTV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Villarreal Club de Fútbol",
+    "wiki_fora": "Rayo Vallecano de Madrid",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "villarreal",
+    "slug_fora": "rayo-vallecano",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/villarreal.png"
+   },
+   {
+    "liga": "campeonato-turco",
+    "hora": "13:00",
+    "casa": "Eyüpspor",
+    "fora": "Galatasaray",
+    "tv": "ESPN 3",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Eyüpspor",
+    "wiki_fora": "Galatasaray Spor Kulübü",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "eyupspor",
+    "slug_fora": "galatasaray"
+   },
+   {
+    "liga": "campeonato-frances",
+    "hora": "13:15",
+    "casa": "Paris Saint-Germain",
+    "fora": "Paris FC",
+    "tv": "CazéTV e XSports",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Paris Saint-Germain Football Club",
+    "wiki_fora": "Paris Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "paris-saint-germain",
+    "slug_fora": "paris-fc"
+   },
+   {
+    "liga": "campeonato-italiano",
+    "hora": "14:00",
+    "casa": "Lecce",
+    "fora": "Sassuolo",
+    "tv": "ESPN 4",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_fora": "Unione Sportiva Sassuolo Calcio",
+    "destaque": false,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "lecce",
+    "slug_fora": "sassuolo"
+   },
+   {
     "liga": "campeonato-suico",
-    "liga_nome": "Campeonato Suíço",
     "hora": "14:00",
     "casa": "Zürich",
     "fora": "Grasshoppers",
     "tv": "Canal GOL Brasil (YouTube)",
     "fonte": "https://www.gcz.ch/news/artikel/?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=8346&cHash=32af25e7701eff46337039c8c84b4554",
-    "destaque": true,
-    "home": true,
     "obs": "Data corrigida em 11/12: jogo é no sábado 12/12, 18h na Suíça (site oficial do Grasshoppers, Nau, Sportschau)",
+    "destaque": true,
+    "home": false,
     "paulistas": [],
     "slug_casa": "zurich",
     "slug_fora": "grasshoppers"
    },
    {
+    "liga": "campeonato-ingles",
+    "hora": "14:30",
+    "casa": "Manchester City",
+    "fora": "Chelsea",
+    "tv": "ESPN",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Manchester City Football Club",
+    "wiki_fora": "Chelsea Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "allan-elias",
+     "estevao"
+    ],
+    "slug_casa": "manchester-city",
+    "slug_fora": "chelsea",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/chelsea.png"
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "14:30",
+    "casa": "Málaga",
+    "fora": "Barcelona",
+    "tv": "CazéTV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Málaga Club de Fútbol",
+    "wiki_fora": "Futbol Club Barcelona",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "malaga",
+    "slug_fora": "barcelona",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/barcelona.png"
+   },
+   {
+    "liga": "campeonato-saudita",
+    "hora": "14:30",
+    "casa": "Al-Nassr",
+    "fora": "Al-Shabab",
+    "tv": "Band e Canal GOAT",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Al-Nassr Football Club",
+    "wiki_fora": "Al-Shabab Football Club",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "angelo"
+    ],
+    "slug_casa": "al-nassr",
+    "slug_fora": "al-shabab"
+   },
+   {
+    "liga": "campeonato-alemao",
+    "hora": "14:30",
+    "casa": "Borussia Mönchengladbach",
+    "fora": "Eintracht Frankfurt",
+    "tv": "Canal GOAT e Jovem Pan Esportes",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Borussia Mönchengladbach",
+    "wiki_fora": "Eintracht Frankfurt",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "borussia-monchengladbach",
+    "slug_fora": "eintracht-frankfurt"
+   },
+   {
+    "liga": "campeonato-italiano",
+    "hora": "16:45",
+    "casa": "Como",
+    "fora": "Bologna",
+    "tv": "ESPN",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Como 1907",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "como",
+    "slug_fora": "bologna"
+   },
+   {
+    "liga": "campeonato-frances",
+    "hora": "16:45",
+    "casa": "Nice",
+    "fora": "Lens",
+    "tv": "CazéTV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_fora": "Racing Club de Lens",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "nice",
+    "slug_fora": "lens"
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "17:00",
+    "casa": "Betis",
+    "fora": "Racing Santander",
+    "tv": "CazéTV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Real Betis Balompié",
+    "wiki_fora": "Real Racing Club de Santander",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "betis",
+    "slug_fora": "racing-santander"
+   },
+   {
+    "liga": "campeonato-portugues",
+    "hora": "17:30",
+    "casa": "Gil Vicente",
+    "fora": "Sporting",
+    "tv": "ESPN 4",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Gil Vicente Futebol Clube",
+    "wiki_fora": "Sporting Clube de Portugal",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "luis-guilherme"
+    ],
+    "slug_casa": "gil-vicente",
+    "slug_fora": "sporting"
+   },
+   {
+    "liga": "campeonato-argentino",
+    "hora": "19:00",
+    "casa": "Rosario Central",
+    "fora": "River Plate",
+    "tv": "ESPN 4",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Club Atlético Rosario Central",
+    "wiki_fora": "Club Atlético River Plate",
+    "obs": "Final da Liga Profesional",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "rosario-central",
+    "slug_fora": "river-plate"
+   },
+   {
+    "liga": "mls",
+    "hora": "20:30",
+    "casa": "New England Revolution",
+    "fora": "Charlotte",
+    "tv": "Apple TV e TNT Sports (YouTube)",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "New England Revolution",
+    "wiki_fora": "Charlotte FC",
+    "obs": "Semifinal de conferência",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "new-england-revolution",
+    "slug_fora": "charlotte"
+   },
+   {
     "liga": "campeonato-neozelandes",
-    "liga_nome": "Campeonato Neozelandês (final)",
     "hora": "22:00",
     "casa": "Auckland City",
     "fora": "Wellington Olympic",
     "tv": "DAZN",
     "fonte": "https://www.aucklandcityfc.com/",
-    "destaque": true,
-    "home": true,
     "obs": "Data corrigida em 11/12: a final é no domingo 13/12, 14h na Nova Zelândia (sábado 12/12, 22h de Brasília), no Kiwitea Street, em Auckland (site oficial do Auckland City).",
+    "destaque": true,
+    "home": false,
     "paulistas": [],
     "slug_casa": "auckland-city",
     "slug_fora": "wellington-olympic"
+   },
+   {
+    "liga": "mls",
+    "hora": "23:00",
+    "casa": "Vancouver Whitecaps",
+    "fora": "St. Louis City",
+    "tv": "Apple TV",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-sabado-12-dezembro-2026.html",
+    "wiki_casa": "Vancouver Whitecaps FC",
+    "wiki_fora": "St. Louis City SC",
+    "obs": "Semifinal de conferência",
+    "destaque": true,
+    "home": false,
+    "paulistas": [],
+    "slug_casa": "vancouver-whitecaps",
+    "slug_fora": "st-louis-city"
    }
   ]
  }
