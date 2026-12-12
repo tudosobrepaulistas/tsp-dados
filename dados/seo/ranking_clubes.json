@@ -1800,6 +1800,118 @@
     "acoes": [],
     "obs": "sem pauta; busca dominada por Santa Fe (Argentina/Colômbia)"
    }
+  ],
+  "sao-carlos": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do São Carlos",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "arpensp.org.br",
+     "correiobraziliense.com.br",
+     "acidadeon.com",
+     "infoescola.com",
+     "saocarlos.usp.br"
+    ],
+    "acoes": [
+     "ficha: cidade, estadio"
+    ],
+    "obs": "busca devolve notícias da cidade; raio-x indisponível (site bloqueia API daqui, Cloudflare 525/403); sem pauta de 48h"
+   }
+  ],
+  "sfera-fc": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do Sfera FC",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "goal.com",
+     "bnews.com.br",
+     "folhadoleste.com.br",
+     "sofascore.com",
+     "trivela.com.br"
+    ],
+    "acoes": [],
+    "obs": "sem fonte aceita para ficha nesta execução; raio-x indisponível (Cloudflare)"
+   }
+  ],
+  "ska-brasil": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do Ska Brasil",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "correiobraziliense.com.br",
+     "last.fm",
+     "wikipedia.org",
+     "deezer.com",
+     "tribunadonorte.com.br"
+    ],
+    "acoes": [],
+    "obs": "busca ambígua (gênero musical ska); site oficial não abriu; raio-x indisponível"
+   }
+  ],
+  "tupa": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do Tupã",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "arpensp.org.br",
+     "al.sp.gov.br",
+     "climatempo.com.br",
+     "ibge.gov.br",
+     "noticiasagricolas.com.br"
+    ],
+    "acoes": [],
+    "obs": "busca devolve notícias da cidade; só Wikipédia para ficha (não aceita); site oficial não abriu"
+   }
+  ],
+  "uniao-mogi": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do União Mogi",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "wikipedia.org",
+     "soccerway.com",
+     "sofascore.com",
+     "dgabc.com.br",
+     "afaplay.com"
+    ],
+    "acoes": [
+     "ficha: cidade, estadio, fundacao"
+    ],
+    "obs": "raio-x indisponível (Cloudflare); sem pauta de 48h"
+   }
+  ],
+  "votoraty": [
+   {
+    "data": "2026-12-12T04:25-03:00",
+    "busca": "notícias do Votoraty",
+    "motor": "websearch",
+    "posicao": null,
+    "url_tsp": "",
+    "top": [
+     "band.com.br",
+     "cnnbrasil.com.br",
+     "exame.com",
+     "tse.jus.br",
+     "neofeed.com.br"
+    ],
+    "acoes": [],
+    "obs": "busca confunde com Votorantim (empresa/cidade); sem fonte aceita para ficha"
+   }
   ]
  }
 }
