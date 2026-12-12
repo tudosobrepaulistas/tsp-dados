@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T07:02:00-03:00",
+ "gerado": "2026-12-12T13:20:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -70867,7 +70867,8 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
-    "https://portalmorada.com.br/ferroviaria-vence-o-bragantino-e-fica-a-um-empate-da-final-do-paulistao-feminino"
+    "https://portalmorada.com.br/ferroviaria-vence-o-bragantino-e-fica-a-um-empate-da-final-do-paulistao-feminino",
+    "https://www.terra.com.br/esportes/futebol/ferroviaria-vence-o-bragantino-e-vai-a-final-do-paulista-feminino,ee661415a35f01cf853dd97b610c1a17fyr2gjb3.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -70875,8 +70876,8 @@
     "id": 91001024,
     "timestamp": 1797084000,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Fonte Luminosa",
@@ -70898,8 +70899,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -70965,7 +70966,40 @@
    },
    "escalacoes": {},
    "previsao": null,
-   "events": []
+   "events": [
+    {
+     "time": {
+      "elapsed": 61,
+      "extra": null,
+      "texto": "61"
+     },
+     "team": {
+      "id": 900110,
+      "name": "Ferroviária"
+     },
+     "player": {
+      "name": "Luana"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    },
+    {
+     "time": {
+      "elapsed": 81,
+      "extra": null,
+      "texto": "81"
+     },
+     "team": {
+      "id": 900110,
+      "name": "Ferroviária"
+     },
+     "player": {
+      "name": "Júlia Beatriz"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "fem_paulistao",
@@ -91546,6 +91580,18 @@
   ],
   "fem_paulistao": [
    {
+    "jogador": "Júlia Beatriz",
+    "time": "Ferroviária",
+    "time_id": 900110,
+    "gols": 1
+   },
+   {
+    "jogador": "Luana",
+    "time": "Ferroviária",
+    "time_id": 900110,
+    "gols": 1
+   },
+   {
     "jogador": "Mylena",
     "time": "São Paulo",
     "time_id": 900009,
@@ -94131,10 +94177,10 @@
        ],
        "agregado": [
         0,
-        1
+        3
        ],
        "penaltis": null,
-       "vencedor": null,
+       "vencedor": 900110,
        "jogos": [
         {
          "id": 91001022,
@@ -94153,10 +94199,10 @@
          "data": "2026-12-12T11:00",
          "casa": 900110,
          "fora": 900010,
-         "gc": null,
-         "gf": null,
+         "gc": 2,
+         "gf": 0,
          "pen": "",
-         "status": "agendado",
+         "status": "encerrado",
          "estadio": "Fonte Luminosa",
          "cidade": "Araraquara"
         }
@@ -94875,7 +94921,7 @@
   },
   {
    "nome": "Paulistão Feminino 2026",
-   "fase": "Semifinais: ida jogada (Ferroviária 1 x 0 Bragantino e São Paulo 1 x 0 Palmeiras); volta 12 e 13/12",
+   "fase": "Semifinais: Ferroviária na final (3 x 0 no agregado sobre o Bragantino); São Paulo x Palmeiras, volta dom. 13/12",
    "classificacao_titulo": "Paulistão Feminino · classificação final da 1ª fase",
    "classificacao": [
     [
@@ -95003,17 +95049,22 @@
      "fase": "Semifinal",
      "casa": "Ferroviária",
      "fora": "Red Bull Bragantino",
-     "quando": "Ida: qua. 9/12, Cícero de Souza Marques (Bragança Paulista). Gol: Thayslane (FER). Volta: sáb. 12/12, 11h, Fonte Luminosa (Araraquara)",
-     "obs": "Ferroviária venceu a ida por 1 a 0 e joga pelo empate; Bragantino precisa vencer por 2 gols (1 gol de diferença leva aos pênaltis)",
+     "quando": "Ida: qua. 9/12, Cícero de Souza Marques (Bragança Paulista). Gol: Thayslane (FER). Volta: sáb. 12/12, Fonte Luminosa (Araraquara). Gols: Luana e Júlia Beatriz (FER)",
+     "obs": "Ferroviária classificada para a final (3 x 0 no agregado)",
      "placar": {
       "j1": [
        1,
+       0
+      ],
+      "j2": [
+       2,
        0
       ]
      },
      "fontes": [
       "https://www.redbullbragantino.com/br-pt/noticias/bragantinas-sao-superadas-pela-ferroviaria-no-jogo-de-ida-da-semifinal-do-paulistao-f-2026",
-      "https://www.terra.com.br/esportes/bragantino/ferroviaria-larga-na-frente-e-fica-perto-da-final-do-paulistao-feminino,1e18bb1dfe3340471aa21968d07f2669u0hysyyr.html"
+      "https://www.terra.com.br/esportes/bragantino/ferroviaria-larga-na-frente-e-fica-perto-da-final-do-paulistao-feminino,1e18bb1dfe3340471aa21968d07f2669u0hysyyr.html",
+      "https://www.terra.com.br/esportes/futebol/ferroviaria-vence-o-bragantino-e-vai-a-final-do-paulista-feminino,ee661415a35f01cf853dd97b610c1a17fyr2gjb3.html"
      ]
     },
     {
