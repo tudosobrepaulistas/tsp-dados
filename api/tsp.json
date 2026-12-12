@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T15:19:00-03:00",
+ "gerado": "2026-12-12T18:10:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -72630,16 +72630,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 66,
-    "empate": 20,
+    "casa": 65,
+    "empate": 21,
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
-     1.99,
-     0.78
+     1.95,
+     0.77
     ],
     "base": [
-     47,
+     48,
      47
     ]
    },
@@ -73531,7 +73531,7 @@
     "placar": "1x1",
     "gols_esperados": [
      1.01,
-     1.28
+     1.29
     ],
     "base": [
      32,
@@ -74123,16 +74123,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 67,
+    "casa": 66,
     "empate": 22,
     "fora": 12,
     "placar": "1x0",
     "gols_esperados": [
-     1.83,
-     0.62
+     1.8,
+     0.6
     ],
     "base": [
-     47,
+     48,
      42
     ]
    },
@@ -74606,16 +74606,16 @@
    "escalacoes": {},
    "previsao": {
     "casa": 25,
-    "empate": 29,
+    "empate": 30,
     "fora": 46,
     "placar": "0x1",
     "gols_esperados": [
-     0.84,
-     1.25
+     0.82,
+     1.23
     ],
     "base": [
      41,
-     47
+     48
     ]
    },
    "events": []
@@ -74851,7 +74851,7 @@
     "fora": 31,
     "placar": "1x1",
     "gols_esperados": [
-     1.43,
+     1.44,
      1.17
     ],
     "base": [
@@ -74963,11 +74963,11 @@
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.62,
-     0.7
+     1.59,
+     0.69
     ],
     "base": [
-     47,
+     48,
      42
     ]
    },
@@ -87286,7 +87286,9 @@
    "temporada": 2026,
    "obs": "Horário local 20h (14h de Brasília).",
    "fontes": [
-    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026"
+    "https://inside.fifa.com/es/news/calendario-de-partidos-conoce-copa-intercontinental-catar-2026",
+    "https://www.terra.com.br/esportes/palmeiras/gustavo-gomez-e-felipe-anderson-perdem-penaltis-e-palmeiras-cai-no-mundial,69ace6d1aaee90843d0925fcbd9a36aeyjawf15c.html",
+    "https://www.otempo.com.br/sports/futebol-nacional/palmeiras/2026/12/12/palmeiras-perde-para-mamelodi-sundowns-e-esta-eliminado-do-intercontinental-de-clubes"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -87294,8 +87296,8 @@
     "id": 91001013,
     "timestamp": 1797094800,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "PEN",
+     "elapsed": 90
     },
     "venue": {
      "name": "Estádio Jassim bin Hamad",
@@ -87317,10 +87319,10 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
-   "penaltis": "",
+   "penaltis": "5x4",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -94750,19 +94752,25 @@
         "Mamelodi Sundowns",
         "Palmeiras"
        ],
-       "agregado": null,
-       "penaltis": null,
-       "vencedor": null,
+       "agregado": [
+        0,
+        0
+       ],
+       "penaltis": [
+        5,
+        4
+       ],
+       "vencedor": 900114,
        "jogos": [
         {
          "id": 91001013,
          "data": "2026-12-12T14:00",
          "casa": 900114,
          "fora": 900002,
-         "gc": null,
-         "gf": null,
-         "pen": "",
-         "status": "agendado",
+         "gc": 0,
+         "gf": 0,
+         "pen": "5x4",
+         "status": "encerrado",
          "estadio": "Estádio Jassim bin Hamad",
          "cidade": "Doha (CAT)"
         }
@@ -94782,11 +94790,11 @@
       {
        "times": [
         900112,
-        0
+        900114
        ],
        "nomes": [
         "Paris Saint-Germain",
-        "Vencedor da Copa Challenger"
+        "Mamelodi Sundowns"
        ],
        "agregado": null,
        "penaltis": null,
@@ -94796,9 +94804,9 @@
          "id": 0,
          "data": "2026-12-16T13:00",
          "casa": 900112,
-         "fora": 0,
+         "fora": 900114,
          "nome_casa": "Paris Saint-Germain",
-         "nome_fora": "Vencedor da Copa Challenger",
+         "nome_fora": "Mamelodi Sundowns",
          "gc": null,
          "gf": null,
          "pen": "",
