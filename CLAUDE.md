@@ -57,7 +57,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     (SEO com H1/H2/H3 e entidades ligadas; AEO com resposta de até 55 palavras logo abaixo de cada pergunta; GEO com datas,
     métricas e tabelas; dado que falta = "Em atualização"). Sofascore, oGol, Transfermarkt e Soccerway são só referência de formato.
 15. **Confrontos (25/11/2026):** todo jogo futuro de competição com clube paulista (mesmo entre dois clubes de fora) tem a página
-    /confronto/ completa **3 dias antes**, respondendo TODAS as intenções de busca (data, hora, local, onde assistir, árbitro,
+    /confronto/ completa **4 dias antes** (13/12/2026; era 3), respondendo TODAS as intenções de busca (data, hora, local, onde assistir, árbitro,
     ingressos, tabela, momento, estatísticas, artilheiros, técnicos, escalações, desfalques, retrospecto geral com 2 fontes,
     maiores vitórias, jogos marcantes). Como fazer: `diretrizes/confrontos.md`. Nada de apostas.
 16. **Recorte, não total (25/11/2026, regra do Thiago):** a base ainda está recebendo as rodadas anteriores. Todo número
@@ -158,4 +158,11 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     troca de foto não publica, `atualiza` em matéria publicada é recusado, `publicar-rascunhos` desligado.
     **Pagamento dos redatores (fechamento de 11 a 10, a partir de 11/12/2026):** matéria própria (pauta que a Máquina não escreveu)
     R$ 5,50; matéria da Máquina validada com foto R$ 2,50. Referência diária R$ 55 (10 próprias, 22 da Máquina ou misto); teto
-    R$ 70 por dia e R$ 2.035 por fechamento (370 × 5,50 ou 814 × 2,50). Passou do teto, a matéria não soma valor. Plugin TSP Relatório 1.10.0.
+    R$ 70 por dia e R$ 2.035 por fechamento (370 × 5,50 ou 814 × 2,50). Passou do teto, a matéria não soma valor. MEI (R$ 85) só acima de R$ 1.000. Plugin TSP Relatório 1.11.0.
+    **Estoque (13/12/2026):** no máximo 100 matérias da Máquina esperando redator e até 25 novas por turno de 4h (`maquina.py cotas`
+    mostra; o `adicionar` recusa). Prioridade: 4 grandes → feminino → A1 → A2 → A3 → A4 → base, o clube mais carente primeiro.
+    **Exceções que publicam direto:** coletiva e vídeo do clube (treino, entrevista; foto = print do vídeo, crédito `Foto: Divulgação/Clube
+    (vídeo oficial)`) e pré-jogo (raio-x, escalações, onde assistir; 4 dias antes, página pilar que a Máquina melhora com `atualiza`).
+    **Pós-jogo é do redator:** quadro de pós-jogos (menu ⚽ Pós-jogos, `api/posjogos.json` gerado pelo `tsp.py calcular`); prazo = fim do
+    jogo + 30 min; status LIVRE / NO PRAZO / ATRASADO / PUBLICADO; bônus R$ 0,50 no prazo. A Máquina só faz pós-jogo com `"pedido": true`
+    (Thiago ou Vinicius decidem o que ninguém pegou).

@@ -781,6 +781,11 @@ def cmd_calcular(a):
     gravar(API / "guias.json", {"gerado": iso(agora()), "guias": guias})
     n_t = estatisticas.gerar(jpc, tm, cps, iso(agora()))
     print(f"OK: api/tsp.json com {len(fixtures)} jogos, {len(classif)} classificações, {n_t} páginas de time, {len(PREV)} previsões")
+    try:  # 13/12/2026: quadro de pós-jogos dos redatores (api/posjogos.json)
+        import posjogos
+        print(f"OK: api/posjogos.json com {posjogos.gerar()} jogos (quadro de pós-jogos)")
+    except Exception as e:  # noqa: BLE001
+        print(f"AVISO: quadro de pós-jogos não gerado: {e}")
 
 
 def cmd_validar(a):

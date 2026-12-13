@@ -8,14 +8,14 @@
    "notas": "Separa masculino de feminino e base: página de confronto, números do time, últimos/próximos jogos, forma e campinho contam só o masculino profissional (sem fem_* e base_*)."
   },
   "tsp-maquina": {
-   "versao": "1.9.8",
-   "zip": "tsp-maquina-1.9.8.zip",
-   "notas": "13/12/2026 (Thiago): a Máquina não publica nada sozinha. Toda matéria fica em rascunho para um redator validar, analisar a foto sugerida (na Biblioteca de Mídia) e publicar; agendadas viraram rascunho."
+   "versao": "1.9.9",
+   "zip": "tsp-maquina-1.9.9.zip",
+   "notas": "Exceções que publicam direto: coletiva/vídeo do clube (print do vídeo, Divulgação) e pré-jogo (página pilar que a Máquina pode melhorar). Estoque público (/wp-json/tsp-maquina/v1/estoque) para o limite de 100 esperando."
   },
   "tsp-relatorio": {
-   "versao": "1.10.0",
-   "zip": "tsp-relatorio-1.10.0.zip",
-   "notas": "Pagamento novo (desde 11/12/2026): própria R$ 5,50, da Máquina validada R$ 2,50, teto R$ 70/dia e R$ 2.035 no fechamento (dia 11 a 10). Própria até 10 por dia; matéria da Máquina fora dos ciclos."
+   "versao": "1.11.0",
+   "zip": "tsp-relatorio-1.11.0.zip",
+   "notas": "Quadro de pós-jogos (menu ⚽ Pós-jogos e painel): hoje, semana e mês; pegar/soltar/atribuir; status LIVRE, NO PRAZO, ATRASADO, PUBLICADO; bônus R$ 0,50 no prazo (30 min após o fim). MEI só acima de R$ 1.000."
   },
   "tsp-audio": {
    "versao": "1.1.0",

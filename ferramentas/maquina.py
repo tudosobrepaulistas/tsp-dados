@@ -108,6 +108,34 @@ def termos():
     return _TERMOS
 
 
+ESTOQUE_MAX = 100   # 13/12/2026 (Thiago): no máximo 100 matérias da Máquina esperando redator
+TURNO_MAX = 25      # e até 25 novas por turno de 4h (0h, 4h, 8h, 12h, 16h, 20h)
+PRIORIDADE = "4 grandes → feminino → A1 → A2 → A3 → A4 → base (bloco maior primeiro; dentro do bloco, o clube mais carente)"
+
+
+def e_direto(it):
+    """13/12/2026 (Thiago): exceções que publicam direto: coletiva/vídeo do clube e pré-jogo (página pilar, melhorada até o jogo)."""
+    return bool((it.get("tipo") in ("coletiva", "video") and (it.get("video") or {}).get("id"))
+                or it.get("intencao") or it.get("jm_tipo") == "pre" or it.get("tipo") == "prejogo")
+
+
+def estoque_site():
+    """Quantas matérias da Máquina esperam um redator no site (plugin TSP Máquina 1.9.9+). Sem resposta: conta o histórico."""
+    try:
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(SITE.replace("wp/v2/", "tsp-maquina/v1/estoque"), headers={"User-Agent": "TSP-Maquina"}), timeout=20).read())
+        return int(r["esperando"]), "site"
+    except Exception:  # noqa: BLE001
+        lim = (agora() - datetime.timedelta(hours=48)).strftime("%Y-%m-%d %H:%M")
+        return sum(1 for i in historico()["itens"] if i.get("rascunho") and not i.get("direto") and i.get("publish_at", "") >= lim), "histórico 48h"
+
+
+def turno_atual():
+    t = agora()
+    ini = t.replace(hour=t.hour - t.hour % 4, minute=0, second=0, microsecond=0)
+    n = sum(1 for i in historico()["itens"] if i.get("criado", "") >= ini.strftime("%Y-%m-%d %H:%M") and not i.get("direto"))
+    return n, ini
+
+
 def materias_site(slug, n=20):
     tid = termos().get(slug)
     if not tid:
@@ -707,6 +735,17 @@ def cmd_adicionar(a):
     erros = []
     posjogo = it.get("tipo") == "posjogo"
     video = it.get("tipo") == "video"
+    if posjogo and not it.get("pedido"):
+        raise SystemExit("ERRO: 13/12/2026 (Thiago): pós-jogo dos clubes paulistas é do REDATOR (quadro de pós-jogos no painel). "
+                         "A Máquina só escreve se o Thiago ou o Vinicius pedirem (\"pedido\": true).")
+    direto = e_direto(it)
+    if not direto and not it.get("atualiza"):
+        est, origem = estoque_site()
+        if est >= ESTOQUE_MAX:
+            raise SystemExit(f"ERRO: estoque cheio: {est} matérias da Máquina esperando redator ({origem}); o máximo é {ESTOQUE_MAX}. Não escreva mais até baixar.")
+        nt, ini_t = turno_atual()
+        if nt >= TURNO_MAX:
+            raise SystemExit(f"ERRO: o turno de {ini_t:%Hh} já tem {nt} matérias novas (máximo {TURNO_MAX} por turno de 4h). Espere o próximo turno.")
     if posjogo:
         c, erro_pj = checar_posjogo(it)
         erros += erro_pj
@@ -748,7 +787,7 @@ def cmd_adicionar(a):
         elif not any(v["id"] in f.get("url", "") for f in it.get("fontes", [])):
             erros.append("a 1ª fonte é o próprio vídeo (https://www.youtube.com/watch?v=ID)")
         if "youtube" not in json.dumps(it.get("foto") or {}).lower() and "ytimg" not in json.dumps(it.get("foto") or {}):
-            erros.append("foto de vídeo: miniatura do próprio vídeo (i.ytimg.com/vi/ID/sddefault.jpg), crédito 'Foto: Reprodução/YouTube Canal'")
+            erros.append("foto de vídeo: print do próprio vídeo (miniatura i.ytimg.com/vi/ID/sddefault.jpg), crédito 'Foto: Divulgação/Clube (vídeo oficial)'")
         # 10/12/2026: vídeo novo não tem maxresdefault (o YouTube devolve um quadro cinza); use sddefault
         if "maxresdefault" in json.dumps(it.get("foto") or {}):
             erros.append("foto de vídeo: use sddefault.jpg (maxresdefault sai cinza em vídeo novo)")
@@ -953,8 +992,10 @@ def cmd_adicionar(a):
     # 06/12/2026 (Thiago): "atualiza": ID da matéria já publicada (ex.: pré-jogo ao vivo da final). Mesmo endereço, texto novo,
     # mesma revisão do Chefe e mesmo check de compliance; tema sensível não atualiza (vira erro: mande nova matéria para o Thiago).
     if it.get("atualiza"):
-        raise SystemExit("ERRO: regra 31 (13/12/2026): a Máquina não altera matéria publicada. Mande uma matéria nova (vai como rascunho) ou peça ao redator.")
         alvo = it["atualiza"]
+        ha = next((i for i in h if i.get("id") == alvo), {})
+        if not (ha.get("intencao") or ha.get("jm_tipo") == "pre" or ha.get("tipo") == "prejogo"):
+            raise SystemExit("ERRO: regra 31 (13/12/2026): a Máquina só melhora matéria publicada de PRÉ-JOGO (página pilar). Para o resto, mande matéria nova (rascunho) ou peça ao redator.")
         if not any(i.get("id") == alvo for i in h):
             erros.append(f"atualiza: {alvo} não está no histórico da Máquina")
         erros = [e for e in erros if "já ocupado" not in e and "já existe" not in e.lower() and "já teve" not in e]
@@ -980,6 +1021,8 @@ def cmd_adicionar(a):
     if erros:
         raise SystemExit("ERRO:\n" + "\n".join(erros))
     it["compliance"] = reg_c
+    if direto and reg_c["decisao"] != "REVISAO_HUMANA":
+        it["publicar_direto"] = True  # plugin 1.9.9: coletiva/vídeo e pré-jogo vão ao ar sem esperar redator
     if reg_c["decisao"] == "REVISAO_HUMANA":
         it["revisao_humana"] = reg_c["motivos_revisao"]
         # Plugin até 1.9.3 não conhece revisao_humana: sem 'foto' ele já deixa em rascunho. O 1.9.4 devolve a foto (foto_analise).
@@ -995,7 +1038,7 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": None if it.get("publicar_direto") else True, "direto": True if it.get("publicar_direto") else None, "criado": agora().strftime("%Y-%m-%d %H:%M"), "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):
@@ -1006,7 +1049,7 @@ def cmd_adicionar(a):
         it.setdefault("publish_at", slot)
         anotar_foto_a_trocar(it)
         print("   foto PROVISÓRIA do clube (arquivo/banco): anotada em maquina/fotos_a_trocar.json para a redação trocar no site")
-    print(f"OK: {nome} na fila ({slot} = horário sugerido). Vai como RASCUNHO (regra 31): um redator valida o texto, analisa/põe a foto e publica ({'foto sugerida na Biblioteca de Mídia' if foto else 'sem foto sugerida'}).")
+    print(f"OK: {nome} na fila ({slot} = horário sugerido). " + ("PUBLICA DIRETO (exceção: coletiva/vídeo ou pré-jogo)." if it.get("publicar_direto") else f"Vai como RASCUNHO (regra 31): um redator valida o texto, analisa/põe a foto e publica ({'foto sugerida na Biblioteca de Mídia' if foto else 'sem foto sugerida'})."))
     if posjogo:
         print("Agora: commit + push e depois `python3 ferramentas/maquina.py avisar-site` (publica em ~1 minuto).")
 
@@ -1417,6 +1460,11 @@ def cmd_cotas(a):
     sete = contagem_7_dias()
     falta_total, urgentes, extras = 0, [], []
     print(f"Cotas de {t:%d/%m} às {t:%H:%M} (redação + Máquina; os 4 grandes contam só a Máquina)")
+    est, origem = estoque_site()
+    nt, ini_t = turno_atual()
+    print(f"ESTOQUE (regra 31): {est}/{ESTOQUE_MAX} matérias da Máquina esperando redator ({origem}) · turno das {ini_t:%Hh}: {nt}/{TURNO_MAX} novas"
+          + (" → ESTOQUE CHEIO: não escreva (só coletiva/vídeo e pré-jogo, que publicam direto)" if est >= ESTOQUE_MAX else f" → pode escrever até {min(ESTOQUE_MAX - est, TURNO_MAX - nt)} agora"))
+    print(f"Prioridade: {PRIORIDADE}. Pós-jogo de clube paulista é do redator (quadro de pós-jogos).")
     for nome, slugs, minimo, ideal, tipo, regra in blocos_cota():
         if tipo in ("clube", "maquina"):
             cont = {x: (maq.get(x, 0) if tipo == "maquina" else sum(1 for cl, _, _ in hoje if x in cl)) for x in slugs}
@@ -1529,7 +1577,7 @@ def plano_intencoes(dias=5):
                 ot = o["fixture"]["timestamp"]
                 if ot < ts and o["fixture"]["id"] != g["fixture"]["id"]:
                     ant = max(ant, ot)
-        ini = max(t + datetime.timedelta(minutes=20), k - datetime.timedelta(hours=72),
+        ini = max(t + datetime.timedelta(minutes=20), k - datetime.timedelta(hours=96),  # 13/12/2026: pré-jogo 4 dias antes
                   datetime.datetime.fromtimestamp(ant, BR) + datetime.timedelta(hours=5) if ant else t)
         fim = k - datetime.timedelta(hours=2)
         pts = _pontas_entre(ini, fim)
