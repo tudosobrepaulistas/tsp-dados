@@ -152,3 +152,10 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     técnico do Capivariano, falando da Ponte Preta = só Capivariano). Vários clubes só em assunto de vários clubes de verdade
     (sorteio, tabela, regulamento, rodada). Vale para Máquina, redação e Editor SEO (`reescrita.clubes`).
 
+31. **A Máquina não publica nada (13/12/2026, regra do Thiago):** toda matéria da Máquina (notícia, pós-jogo, vídeo, mundo, versão
+    por clube) vai como RASCUNHO. Um redator valida o texto, analisa a foto sugerida (fica na Biblioteca de Mídia, anexada à matéria,
+    não como destacada) ou põe outra autorizada e publica; ele vira o autor. Plugin TSP Máquina 1.9.8: agendadas viraram rascunho,
+    troca de foto não publica, `atualiza` em matéria publicada é recusado, `publicar-rascunhos` desligado.
+    **Pagamento dos redatores (fechamento de 11 a 10, a partir de 11/12/2026):** matéria própria (pauta que a Máquina não escreveu)
+    R$ 5,50; matéria da Máquina validada com foto R$ 2,50. Referência diária R$ 55 (10 próprias, 22 da Máquina ou misto); teto
+    R$ 70 por dia e R$ 2.035 por fechamento (370 × 5,50 ou 814 × 2,50). Passou do teto, a matéria não soma valor. Plugin TSP Relatório 1.10.0.

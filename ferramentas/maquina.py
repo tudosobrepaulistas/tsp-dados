@@ -346,6 +346,7 @@ def checar_mostra(foto, titulo, nome_clube, tipo=""):
 
 def cmd_publicar_rascunhos(a):
     """24/11/2026: rascunhos da Máquina que só esperavam foto recebem a foto de arquivo do clube e são publicados."""
+    raise SystemExit("DESLIGADO (13/12/2026, regra 31 do Thiago): a Máquina não publica nada; um redator valida, põe a foto e publica.")
     dias = int(opc(a, "--dias") or 3)
     lim = (agora() - datetime.timedelta(days=dias)).strftime("%Y-%m-%d")
     h = historico()["itens"]
@@ -451,7 +452,7 @@ def cmd_trocar_foto(a):
     slot = agora().strftime("%Y-%m-%d %H:%M")
     it = {"id": "f" + hashlib.md5((alvo + foto["url"]).encode()).hexdigest()[:12], "tipo": "troca_foto", "alvo": alvo, "foto": foto}
     if "--publicar" in a:
-        it["publicar"] = True  # rascunho que só esperava a foto é publicado na hora (02/12/2026)
+        print("AVISO: --publicar ignorado (regra 31, 13/12/2026): a matéria continua em rascunho para um redator publicar.")  # rascunho que só esperava a foto é publicado na hora (02/12/2026)
     z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
     nome = f"{slot.replace('-', '').replace(' ', '-').replace(':', '')}-foto-{alvo}.json"
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
@@ -952,6 +953,7 @@ def cmd_adicionar(a):
     # 06/12/2026 (Thiago): "atualiza": ID da matéria já publicada (ex.: pré-jogo ao vivo da final). Mesmo endereço, texto novo,
     # mesma revisão do Chefe e mesmo check de compliance; tema sensível não atualiza (vira erro: mande nova matéria para o Thiago).
     if it.get("atualiza"):
+        raise SystemExit("ERRO: regra 31 (13/12/2026): a Máquina não altera matéria publicada. Mande uma matéria nova (vai como rascunho) ou peça ao redator.")
         alvo = it["atualiza"]
         if not any(i.get("id") == alvo for i in h):
             erros.append(f"atualiza: {alvo} não está no histórico da Máquina")
@@ -993,7 +995,7 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True if (pend and not foto) else None, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": True, "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):
@@ -1004,7 +1006,7 @@ def cmd_adicionar(a):
         it.setdefault("publish_at", slot)
         anotar_foto_a_trocar(it)
         print("   foto PROVISÓRIA do clube (arquivo/banco): anotada em maquina/fotos_a_trocar.json para a redação trocar no site")
-    print(f"OK: {nome} na fila para {slot} ({'com foto' if foto or it.get('foto_do_jogo') else 'SEM foto: vai como rascunho para um redator pôr a foto e publicar'})")
+    print(f"OK: {nome} na fila ({slot} = horário sugerido). Vai como RASCUNHO (regra 31): um redator valida o texto, analisa/põe a foto e publica ({'foto sugerida na Biblioteca de Mídia' if foto else 'sem foto sugerida'}).")
     if posjogo:
         print("Agora: commit + push e depois `python3 ferramentas/maquina.py avisar-site` (publica em ~1 minuto).")
 

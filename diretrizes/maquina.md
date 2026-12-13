@@ -1,5 +1,8 @@
 # Máquina de Notícias do TSP (fase 1)
 
+> **13/12/2026 (regra 31): a Máquina NÃO publica nada.** Tudo vai como rascunho; um redator valida, põe a foto e publica (R$ 2,50).
+> Onde abaixo se fala em "publicar" ou "agendar", leia "deixar pronta em rascunho com horário sugerido".
+
 Uma matéria a cada 1h30, das 8h às 23h (horários em `maquina/clubes.json`), publicada sozinha no site, sem revisão humana.
 Por isso o padrão é o do Radar Palestrino: **nada sem fonte, nada inventado, texto próprio do TSP.**
 
