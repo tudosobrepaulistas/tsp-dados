@@ -118,6 +118,9 @@ redatores veem o aviso "📸 matérias prontas esperando foto" no painel e na te
 Não use para evergreen de cota (A4, feminino, sem divisão): ali, sem foto, passe para outro clube. Na cobertura 6h, um
 rascunho recente esperando foto conta como pauta feita (a ferramenta não pede outra matéria do mesmo clube/bloco por 6h).
 
+## Clube da matéria = personagem (13/12/2026, regra do Thiago)
+`clube` é sempre o clube do personagem (técnico, jogador, dirigente) ou do clube que é o assunto. Clube só citado não é marcado.
+
 ## Formato do JSON
 ```json
 {

@@ -44,7 +44,7 @@ Quando `pendentes` marcar **VÁRIOS CLUBES** (matéria de redator sobre sorteio,
 1. Reescreva o texto de forma **imparcial**, cobrindo todos os clubes envolvidos (não puxe para um só), com os
    **mesmos fatos** da matéria. Nada novo sem fonte; números, datas e nomes idênticos. Mantenha o tamanho (pelo menos 60%
    das palavras) e os parágrafos em `<p>`; intertítulos `<h2>` se ajudarem.
-2. Grave no item: `"reescrita": {"html": "...", "clubes": ["slug1", "slug2", ...], "motivo": "assunto de vários clubes: texto imparcial e completo"}`.
+2. Grave no item (regra 30 do CLAUDE.md: personagem de um clube só = só esse clube; vários clubes apenas em sorteio, tabela, regulamento ou rodada): `"reescrita": {"html": "...", "clubes": ["slug1", "slug2", ...], "motivo": "assunto de vários clubes: texto imparcial e completo"}`.
 3. O site troca o texto **no mesmo endereço** (uma matéria só, nada de matéria nova), marca os clubes, guarda o texto
    original e avisa o redator que houve ajuste por SEO. Cada matéria é reescrita uma vez só.
 4. Sempre com a lista `erros` (o site recusa reescrita sem ela), como na seção abaixo.

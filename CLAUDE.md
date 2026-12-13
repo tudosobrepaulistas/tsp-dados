@@ -147,3 +147,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     **Jogos paulistas (08/12/2026):** o card também serve como foto PROVISÓRIA de pré e pós-jogo das divisões de acesso, base e feminino
     (`/tsp-card/pre-j<ID do jogo na base>.jpg` ou `pos-j<ID>.jpg`); a matéria entra em `fotos_a_trocar` até ter o print do lance da FPF ou
     a foto do clube. A redação humana monitora a Máquina e concentra energia nos grandes clubes.
+30. **Categoria = personagem da matéria (13/12/2026, regra do Thiago):** a matéria é marcada SÓ no clube do personagem
+    (técnico, jogador, dirigente) ou do clube que é o assunto. Clube só citado no texto não entra (ex.: Élio Sizenando,
+    técnico do Capivariano, falando da Ponte Preta = só Capivariano). Vários clubes só em assunto de vários clubes de verdade
+    (sorteio, tabela, regulamento, rodada). Vale para Máquina, redação e Editor SEO (`reescrita.clubes`).
+
