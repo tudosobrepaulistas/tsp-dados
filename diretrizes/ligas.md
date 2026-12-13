@@ -35,3 +35,10 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
   4 Liga Europa (2ª pré), 5 Conference (2ª pré), 16 playoff, 17-18 descida. Confirmar na ligaportugal.pt antes do `criar`.
 - Jornada 13 (04 a 07/12) é a última completa; a 14 começou em 11/12. Placar de cada jornada: maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/N/portugal/primeira-liga
   (não traz hora nem estádio); preferir segunda fonte em A Bola/Record/ligaportugal.pt. Estoril x Marítimo (J11) foi adiado para 04/01/2027.
+
+## Liga Portugal, pesquisa de 13/12/2026 (ainda NÃO criada)
+- Pesquisa salva em `dados/ligas_pendente_campeonato-portugues.json`: 18 times (com título provável da pt.wikipedia, NÃO conferido um a um),
+  jornadas 10 a 13 completas (placar e fontes; 10 placares com 1 fonte só, listados em "notas") e 6 jogos da 14.
+- Zonas 1-5 confirmadas só em matéria da Lusa (Notícias ao Minuto); 16 (playoff) citado pela RTP; 17-18 (descida) só na Wikipedia.
+  Falta conferir no ligaportugal.pt (página dinâmica, não abriu) antes do `criar`. Falta a jornada 9 para fechar o bloco de 5.
+- Wiki já usada em dados/jogos_mundo.json (conferida): Benfica, Porto, Sporting, Famalicão, Gil Vicente, Moreirense, Alverca, Académico de Viseu.
