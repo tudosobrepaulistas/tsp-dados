@@ -169,3 +169,6 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
   - MEI só acima de R$ 1.000.
   - Técnico da Ferroviária (Copinha F): Anderson Clayton (nome da escalação). Matéria 553143 corrigida (texto, título, SEO, FAQ, tag) com o novo `maquina.py corrigir`.
   - Comunicado atualizado com o quadro de pós-jogos.
+- 14h10 (Thiago): COLETIVAS = 5 MATÉRIAS. Cada vídeo de coletiva/entrevista: 1 geral (publica direto) + 4 desdobramentos (rascunho com revisão humana; ao publicar, o plugin TSP Máquina 2.0.0 agenda sozinho no horário marcado). Agenda: 2+2 (08h e 18h, 10h no mesmo dia) se o clube joga em até 4 dias, senão 1 por dia às 10h (≥18h). Ferramenta `ferramentas/coletivas.py` (plano + transcricao). Transcrição: painel "Transcrição" do YouTube lido no navegador do app (funciona), gravada em maquina/transcricoes/. Fotos: quadros maxres1/2/3 do vídeo (miniatura e sddefault costumam ser arte do clube: não valem).
+  - Piloto: Rio Branco, coletiva de Carlos Corrêa (5aLTR2rr5VY): 4 desdobramentos revisados pelo Chefe e no site como rascunho (ids 553332, 553334, 553336, 553338) para 14, 15, 16 e 17/12 às 10h07.
+  - Pendente: aplicar às outras coletivas da semana (São Bento/Marcelo Cordeiro é um vídeo curto de 1 min: rende menos).
