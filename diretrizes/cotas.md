@@ -173,7 +173,7 @@ Ferramenta: `python3 ferramentas/coletivas.py` (leia o topo do arquivo).
 4. **Matérias 2 a 5, os DESDOBRAMENTOS:** um tema forte e diferente em cada (mercado/reforços, elenco, planejamento/calendário,
    estilo de jogo, torcida/estádio, história pessoal, meta da temporada, frase forte), tipo `coletiva` com
    `"desdobramento": {"video": ID, "n": 2..5, "agendar_em": "..."}` (o `plano` imprime pronto). Vídeo no meio do texto
-   (`{"p": "https://www.youtube.com/watch?v=ID"}`), canal citado, foto = print do vídeo (`maxres1`, `maxres2`, `maxres3`, `sddefault`),
+   (`{"p": "https://www.youtube.com/watch?v=ID"}`), canal citado, foto = print do vídeo (`maxres1`, `maxres2`, `maxres3`; o 4º repete um quadro, porque miniatura e `sddefault` costumam ser arte do clube),
    crédito `Foto: Divulgação/<Clube> (reprodução do vídeo oficial)`. Ficam em **RASCUNHO com revisão humana**; quando o redator clica em
    Publicar, a matéria fica **agendada** sozinha para o horário marcado (plugin TSP Máquina 2.0.0). Vale R$ 2,50 ao redator.
 5. **Agenda:** `2+2` (2 no dia seguinte e 2 no outro, 10h entre as do mesmo dia: 08h e 18h) quando o clube joga nos próximos 4 dias;

@@ -13,7 +13,7 @@ Agenda dos 4 desdobramentos (a partir do dia seguinte ao vídeo):
   Padrão (`auto`): "2+2" se o clube joga nos próximos 4 dias (a fala esfria rápido), senão "1x4".
 
 Fotos: prints do próprio vídeo (YouTube gera quadros do vídeo em 1280x720): geral = maxresdefault,
-desdobramentos = maxres1, maxres2, maxres3 e sddefault. Crédito: "Foto: Divulgação/<Clube> (reprodução do vídeo oficial)".
+desdobramentos = maxres1, maxres2, maxres3 (o 4º repete um quadro: a miniatura e o sddefault costumam ser ARTE do clube, que não vale como foto). Crédito: "Foto: Divulgação/<Clube> (reprodução do vídeo oficial)".
 
 Aspas: só da transcrição do vídeo lida no navegador (painel "Transcrição" do YouTube), gravada antes em
 maquina/transcricoes/<ID>.txt (`coletivas.py transcricao ID < arquivo`). É legenda automática: corrija só pontuação e
@@ -33,7 +33,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 BR = datetime.timezone(datetime.timedelta(hours=-3))
 TRANS = RAIZ / "maquina" / "transcricoes"
-FOTOS = ["maxresdefault", "maxres1", "maxres2", "maxres3", "sddefault"]
+FOTOS = ["maxresdefault", "maxres1", "maxres2", "maxres3"]
 
 
 def opc(a, k, padrao=""):
@@ -88,10 +88,11 @@ def cmd_plano(a):
     print(f"Vídeo {vid} · clube {slug} · plano {plano} ({'clube joga nos próximos 4 dias' if plano == '2+2' else '1 por dia'})")
     print(f"Transcrição: {'OK em maquina/transcricoes/' + vid + '.txt' if tem_trans else 'FALTA: leia o painel Transcrição do YouTube no navegador e grave com `coletivas.py transcricao ' + vid + '`'}")
     print("1. GERAL (publica direto): tipo video, título terminado em 'assista', foto " + (f"https://i.ytimg.com/vi/{vid}/{fotos[0]}.jpg" if fotos else "?"))
-    for n, (h, f) in enumerate(zip(hs, (fotos[1:] + fotos[:1]) * 2), start=2):
+    quadros = [f for f in fotos if f.startswith("maxres") and f != "maxresdefault"] or fotos
+    for n, (h, f) in enumerate(zip(hs, quadros * 2), start=2):
         print(f"{n}. DESDOBRAMENTO (rascunho, revisão humana, agenda {h}): foto https://i.ytimg.com/vi/{vid}/{f}.jpg · "
               f"\"desdobramento\": {{\"video\": \"{vid}\", \"n\": {n}, \"agendar_em\": \"{h}\"}}")
-    print("Crédito das fotos: 'Foto: Divulgação/<Clube> (reprodução do vídeo oficial)'. Temas diferentes em cada desdobramento.")
+    print("Crédito das fotos: 'Foto: Divulgação/<Clube> (reprodução do vídeo oficial)'. Abra cada quadro antes (Read): arte/capa não vale. Temas diferentes em cada desdobramento.")
 
 
 def cmd_transcricao(a):

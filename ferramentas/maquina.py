@@ -366,7 +366,8 @@ def checar_mostra(foto, titulo, nome_clube, tipo=""):
         e.append(f"foto.mostra precisa citar o clube ({nome_clube}): a foto tem que ser do clube da matéria")
     if re.search(r"titulo|campe|acesso|conquist", t) and not re.search(r"decid|busca|pode |briga|sonha|disputa|rumo|luta|vai |precisa|chance", t) and not re.search(r"titulo|campe|taca|trofeu|comemor|festa|acesso|conquist", m):
         e.append("matéria de título/acesso/conquista: a foto tem que ser da conquista (taça, comemoração), não foto genérica")
-    if re.search(r" x |contra |decide|enfrenta|duelo|jogo|partida|rodada", t) and not re.search(r" x |jogo|partida|lance|disputa|gol|rodada|campo|treino|escala", m) and not re.search(r"titulo|campe|comemor", m):
+    if re.search(r" x |contra |decide|enfrenta|duelo|jogo|partida|rodada", t) and not re.search(r" x |jogo|partida|lance|disputa|gol|rodada|campo|treino|escala", m) and not re.search(r"titulo|campe|comemor", m) \
+            and not re.search(r"coletiva|entrevista", m):  # 13/12/2026: fala de coletiva (estilo de jogo etc.) usa o print da coletiva
         e.append("matéria de jogo: a foto tem que ser de jogo (de preferência entre os mesmos times), não retrato, estádio vazio ou arte")
     # 04/12/2026: em história de clube o escudo vale (regra 20); arte, montagem e card continuam proibidos em tudo
     if re.search(r"\barte\b|montagem|card |banner", m) or (tipo != "historia" and re.search(r"logo|escudo", m)):
