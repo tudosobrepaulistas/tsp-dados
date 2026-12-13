@@ -142,3 +142,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Cotas novas (maquina.py cotas): férias 4/dia, base feminina 5/dia, base masculina 8/dia, coletivas em vídeo 4 por divisão (`coletiva_divisao`), feminino e A4 viram 🚨 URGENTE. Diretriz em cotas.md.
 - Alerta diário 12h aos redatores (Neila, Cotrim, Jhonatan): `ferramentas/alerta_redatores.py` + tarefa agendada "Alerta de pós-jogo aos redatores (12h)" (só envia em dia com jogo de clube paulista).
 - Tema 1.28.x: matéria "AGENDA DE JOGOS PELO MUNDO" mostra cards (escudo, competição, hora, onde assistir) com forma dos times: últimos 5 e últimos 5 como mandante/visitante, com data, hora e placar (só jogos registrados com fonte: api/ligas.json + placares de jogos_mundo; recorte, regra 16). H3 por jogo, resposta direta (AEO) e ItemList de SportsEvent. Escudos que faltam: `dados/escudos_mundo.json` ("escudos" = arquivo direto; "wiki" = título da Wikipédia em outra língua) e, no site, /wp-admin/?tsp_escudos_mundo=1 baixa na hora.
+
+## 13/12/2026 (madrugada)
+- Mamelodi 0x0 Palmeiras (5x4 pên.) registrado. Especial: tabela com pênaltis + resumo + próximo jogo (tema 1.28.8/1.28.9); sai da home 14/12 12h (Palmeiras volta aos 4 grandes).
+- ATENÇÃO: o site estava no tema 1.29.1 (origem desconhecida, não está no repo) e foi sobrescrito pela 1.28.8. Thiago avisado; se restaurar a 1.29.1, reinstalar por cima a versão atual.
+- Tema 1.29.2: aba de vídeos abaixo do especial (especial.json "coletivas"). 1.29.3: blocos "Vídeos · ..." (sem "Coletivas"). 1.29.4: um vídeo do YouTube por matéria, no meio (inc/video-meio.php). 1.29.5: fotos enquadradas pelo rosto.
+- Foco das fotos: `python3 ferramentas/foco_fotos.py --n 60` depois de publicar (grava api/foco_fotos.json; commit + /wp-admin/?tsp_reler=foco_fotos.json).
