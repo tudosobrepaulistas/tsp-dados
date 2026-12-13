@@ -166,3 +166,6 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     **Pós-jogo é do redator:** quadro de pós-jogos (menu ⚽ Pós-jogos, `api/posjogos.json` gerado pelo `tsp.py calcular`); prazo = fim do
     jogo + 30 min; status LIVRE / NO PRAZO / ATRASADO / PUBLICADO; bônus R$ 0,50 no prazo. A Máquina só faz pós-jogo com `"pedido": true`
     (Thiago ou Vinicius decidem o que ninguém pegou).
+    **Coletivas e entrevistas em vídeo (13/12/2026):** cada vídeo rende 5 matérias: 1 GERAL (publica direto) + 4 DESDOBRAMENTOS
+    (rascunho com revisão humana, agendados: 2+2 com 10h no mesmo dia, ou 1 por dia com 18h ou mais). Aspas só da transcrição do
+    YouTube lida no navegador (`maquina/transcricoes/`). Como fazer: `ferramentas/coletivas.py` e `diretrizes/cotas.md`.

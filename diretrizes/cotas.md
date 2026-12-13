@@ -159,23 +159,25 @@ O padrão é o bloco escuro "Coletivas" da home. Cada matéria traz o vídeo da 
    Clube sem canal cadastrado: ache o canal oficial (link no site oficial do clube) e grave com `maquina.py youtube-canal SLUG URL`.
    Placar: `python3 ferramentas/maquina.py cotas`, linha "Coletivas em vídeo".
 
-## Desdobramento de coletivas (13/12/2026, regra do Thiago)
+## Desdobramento de coletivas (13/12/2026, regra do Thiago; refeita às 14h)
 
-Pedido do Thiago: "precisamos explorar as coletivas para que durante a semana rendam pautas; pegue o conteúdo das coletivas e repercuta durante a semana".
+Pedido do Thiago: todo vídeo de coletiva ou entrevista do canal oficial de um clube rende PELO MENOS 5 matérias na semana.
+Ferramenta: `python3 ferramentas/coletivas.py` (leia o topo do arquivo).
 
-1. **Quanto rende:** toda coletiva ou entrevista em vídeo de clube paulista que a Máquina publicar rende de **2 a 4 matérias de desdobramento**,
-   agendadas ao longo da semana: **dia seguinte, +2 dias e +4 dias** (horários livres entre 09h e 21h; 1 a 2 por clube por dia).
-2. **Um tema por matéria, todos diferentes:** mercado/reforços, elenco/lesões, planejamento/calendário, torcida/estádio, frase forte,
-   comparação com a temporada anterior. Antes de cada uma: `maquina.py historico CLUBE` e `maquina.py ja-tem "palavras"` (não repetir ângulo nem foco).
-3. **Vídeo no meio do texto:** o vídeo da coletiva entra incorporado no meio da matéria, como parágrafo só com o link
-   (`{"p": "https://www.youtube.com/watch?v=ID"}`), e o canal é citado no texto.
-4. **Foto:** um quadro DIFERENTE do vídeo, não a miniatura principal: `https://i.ytimg.com/vi/ID/maxres1.jpg` (ou `maxres2`, `maxres3`),
-   crédito `Foto: Reprodução/YouTube <Canal>`. Abra a imagem antes (Read) e descreva em `foto.mostra` o que aparece.
-5. **Aspas só literais**, tiradas de matéria jornalística aceita (CLAUDE.md, regra 3, e jornais regionais) que cobriu a coletiva, ou de
-   transcrição enviada pela redação. **A Máquina não ouve o vídeo**: título e descrição do vídeo não viram fala. Paráfrase fica fora das aspas.
-6. **Sem fala confirmada, não há desdobramento.** A coletiva fica registrada em `maquina/coletivas_semana.json` com o pedido de
-   transcrição para a redação (status `aguardando_transcricao`). Quando a transcrição chegar, os desdobramentos são feitos e agendados.
-7. **Regra 30:** cada desdobramento marca só o clube do personagem que falou.
-8. **Controle da semana:** `maquina/coletivas_semana.json` lista as coletivas com clube, personagem, vídeo, data, fontes das falas,
-   pautas planejadas (tema, data, status) e status geral (`desdobrada`, `em_andamento`, `aguardando_transcricao`, `sem_fala`).
-   Atualize o arquivo a cada matéria publicada ou transcrição recebida.
+1. **Transcrição primeiro:** abra o vídeo no navegador (painel do app Claude), clique em "Mostrar transcrição" e copie o texto do painel.
+   Grave com `python3 ferramentas/coletivas.py transcricao ID < texto.txt` (fica em `maquina/transcricoes/ID.txt`). É legenda automática:
+   aspas só com as palavras da transcrição (corrija pontuação e maiúsculas); trecho duvidoso vira paráfrase fora das aspas.
+   Sem navegador (sessão sem o app aberto): a coletiva fica `aguardando_transcricao` em `maquina/coletivas_semana.json`.
+2. **Plano:** `python3 ferramentas/coletivas.py plano ID --clube SLUG` dá os horários e as fotos.
+3. **Matéria 1, a GERAL:** sobre o vídeo, tipo `video`, título terminado em "assista", foto = `maxresdefault` do vídeo. **Publica direto.**
+4. **Matérias 2 a 5, os DESDOBRAMENTOS:** um tema forte e diferente em cada (mercado/reforços, elenco, planejamento/calendário,
+   estilo de jogo, torcida/estádio, história pessoal, meta da temporada, frase forte), tipo `coletiva` com
+   `"desdobramento": {"video": ID, "n": 2..5, "agendar_em": "..."}` (o `plano` imprime pronto). Vídeo no meio do texto
+   (`{"p": "https://www.youtube.com/watch?v=ID"}`), canal citado, foto = print do vídeo (`maxres1`, `maxres2`, `maxres3`, `sddefault`),
+   crédito `Foto: Divulgação/<Clube> (reprodução do vídeo oficial)`. Ficam em **RASCUNHO com revisão humana**; quando o redator clica em
+   Publicar, a matéria fica **agendada** sozinha para o horário marcado (plugin TSP Máquina 2.0.0). Vale R$ 2,50 ao redator.
+5. **Agenda:** `2+2` (2 no dia seguinte e 2 no outro, 10h entre as do mesmo dia: 08h e 18h) quando o clube joga nos próximos 4 dias;
+   senão `1x4` (1 por dia, 4 dias seguidos, 24h entre uma e outra, nunca menos de 18h). Forçar: `--plano 2+2` ou `--plano 1x4`.
+6. **Chefe de Redação:** confere as aspas contra `maquina/transcricoes/ID.txt` (diga isso no pedido a ele) e o resto contra as fontes.
+7. **Regra 30:** marca só o clube de quem falou. Antes de cada uma: `maquina.py ja-tem "palavras"` (não repetir ângulo nem foco).
+8. **Controle:** registre a coletiva e as 5 pautas (tema, data, status) em `maquina/coletivas_semana.json`.

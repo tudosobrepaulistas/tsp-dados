@@ -115,6 +115,8 @@ PRIORIDADE = "4 grandes → feminino → A1 → A2 → A3 → A4 → base (bloco
 
 def e_direto(it):
     """13/12/2026 (Thiago): exceções que publicam direto: coletiva/vídeo do clube e pré-jogo (página pilar, melhorada até o jogo)."""
+    if it.get("desdobramento"):
+        return False  # 13/12/2026: desdobramento de coletiva = rascunho com revisão humana, agendado ao aprovar
     return bool((it.get("tipo") in ("coletiva", "video") and (it.get("video") or {}).get("id"))
                 or it.get("intencao") or it.get("jm_tipo") == "pre" or it.get("tipo") == "prejogo")
 
@@ -762,6 +764,24 @@ def cmd_adicionar(a):
         nt, ini_t = turno_atual()
         if nt >= TURNO_MAX:
             raise SystemExit(f"ERRO: o turno de {ini_t:%Hh} já tem {nt} matérias novas (máximo {TURNO_MAX} por turno de 4h). Espere o próximo turno.")
+    dd = it.get("desdobramento") or {}
+    if dd:
+        # 13/12/2026 (Thiago): 4 desdobramentos por vídeo de coletiva/entrevista (ferramentas/coletivas.py)
+        if it.get("tipo") != "coletiva":
+            erros.append("desdobramento: tipo 'coletiva'")
+        if not (RAIZ / "maquina" / "transcricoes" / f"{dd.get('video', '')}.txt").exists():
+            erros.append("desdobramento: falta a transcrição em maquina/transcricoes/<ID>.txt (`coletivas.py transcricao ID`)")
+        try:
+            ag = datetime.datetime.strptime(dd.get("agendar_em", ""), "%Y-%m-%d %H:%M").replace(tzinfo=BR)
+            if ag < agora() + datetime.timedelta(hours=2):
+                erros.append("desdobramento: agendar_em precisa estar pelo menos 2h no futuro (use `coletivas.py plano`)")
+            it["publish_at"] = dd["agendar_em"]
+        except ValueError:
+            erros.append("desdobramento: agendar_em = 'AAAA-MM-DD HH:MM' (use `coletivas.py plano`)")
+        if f"i.ytimg.com/vi/{dd.get('video', '')}/" not in str((it.get("foto") or {}).get("url", "")):
+            erros.append("desdobramento: foto = print do próprio vídeo (i.ytimg.com/vi/ID/maxres1.jpg, maxres2, maxres3 ou sddefault)")
+        if not any(f"youtube.com/watch?v={dd.get('video', '')}" in json.dumps(b) for b in it.get("corpo", [])):
+            erros.append("desdobramento: o vídeo entra no meio do texto ({\"p\": \"https://www.youtube.com/watch?v=ID\"})")
     if posjogo:
         c, erro_pj = checar_posjogo(it)
         erros += erro_pj
@@ -1054,7 +1074,7 @@ def cmd_adicionar(a):
     gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
     escrever_indice()
     d = historico()
-    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": None if it.get("publicar_direto") else True, "direto": True if it.get("publicar_direto") else None, "criado": agora().strftime("%Y-%m-%d %H:%M"), "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None})
+    d["itens"].append({"id": it["id"], "clube": c["slug"], "titulo": it["titulo"], "foco": it["foco"], "tipo": it["tipo"], "publish_at": slot, "foto": bool(foto) or bool(it.get("foto_do_jogo")), "rascunho": None if it.get("publicar_direto") else True, "direto": True if it.get("publicar_direto") else None, "criado": agora().strftime("%Y-%m-%d %H:%M"), "jogo": it.get("jogo"), "pedido": pedido or None, "video": (it.get("video") or {}).get("id"), "efemeride": (it.get("efemeride") or {}).get("data"), "intencao": (it.get("intencao") or {}).get("tipo"), "intencao_jogo": (it.get("intencao") or {}).get("jogo"), "jogo_mundo": it.get("jogo_mundo"), "jm_tipo": it.get("jm_tipo"), "agenda_mundo": it.get("agenda_mundo"), "revisao_humana": True if it.get("revisao_humana") else None, "desdobramento": (it.get("desdobramento") or {}).get("video")})
     d["itens"] = d["itens"][-2000:]
     gravar(M / "historico.json", d)
     if it.get("pauta_evergreen"):
