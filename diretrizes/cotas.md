@@ -133,6 +133,12 @@ Se a redação não fez, a Máquina faz. A Máquina nunca passa da conta: só co
 - **Feminino profissional:** mínimo de 3 por dia, e a falta vira 🚨 URGENTE no placar (o Thiago cobrou dois dias sem feminino).
 - **A4:** 1 por clube por dia. Com 8 ou mais clubes sem matéria, vira 🚨 URGENTE.
 
+## Matéria de vídeo x matéria de texto (13/12/2026, regra do Thiago: "colocou como vídeo, porém é matéria; isso não pode mais acontecer")
+- O site (tema 1.30.0) só põe nos blocos "Vídeos · ..." e só mostra o botão de play quando a matéria TEM o vídeo (YouTube ou reel) E o
+  título TERMINA em "assista" ("...; assista" ou "...: assista"). Isso é exclusivo do item de vídeo.
+- Matéria de texto (desdobramento, repercussão, entrevista com vídeo no meio) NUNCA termina o título em "assista": continua matéria,
+  mesmo com o vídeo incorporado.
+
 ## Coletivas em vídeo (10/12/2026, regra do Thiago)
 
 São 4 por dia de CADA divisão: A1 (os 16 da A1, Palmeiras incluído, todas as competições masculinas profissionais), A2, A3, A4 e feminino.
