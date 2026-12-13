@@ -154,7 +154,7 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Copinha F: Ferroviária campeã (4x0 Fluminense, 12/12); pós-jogo + 4 matérias + Anderson de Oliveira (cargo a confirmar: fontes dizem técnico "Anderson Clayton").
 - foco_fotos.py: 1.507 fotos analisadas (951 com rosto); rodar `python3 ferramentas/foco_fotos.py --n 200` depois de publicar (threads ok). Ajuste manual em api/foco_fotos.json → "manual".
 - Escudo Ferroviária: enviado à mão (Ferramentas → Escudos), versão quadrada com fundo branco.
-- Pendente: vídeos A3/A4 (União São João, São Caetano, Grêmio São-Carlense, América) na revisão do Chefe; tema 1.29.1 de origem desconhecida foi sobrescrito (Thiago avisado).
+- (13/12 tarde: técnico da Ferroviária resolvido = Anderson Clayton.) Pendente: vídeos A3/A4 (União São João, São Caetano, Grêmio São-Carlense, América) na revisão do Chefe; tema 1.29.1 de origem desconhecida foi sobrescrito (Thiago avisado).
 
 ## 13/12/2026 (tarde)
 - Conferido: tema no ar 1.30.1 (igual ao repo). Cotas 12h48: faltavam 53 (A4 🚨 12 clubes).
@@ -162,3 +162,10 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Pautas da Ponte Preta (19 reforços) e Portuguesa Santista já estavam publicadas; guias de Copinha de Botafogo-SP e Juventus já existem (27/11).
 - foco_fotos.py --n 200: +67 fotos (994 com rosto de 1.574); site relido.
 - 13h30 (Thiago): REGRA 31. A Máquina não publica nada; tudo em rascunho para o redator validar + pôr foto (R$ 2,50). Plugin TSP Máquina 1.9.8 instalado: 14 agendadas da Máquina viraram rascunho (só ficaram agendadas 4 da Neila). Pagamento novo no TSP Relatório 1.10.0 (instalado): própria R$ 5,50 (até 10/dia), Máquina R$ 2,50, teto R$ 70/dia e R$ 2.035/fechamento; fechamento passa a 11→10 (o de 10/11 foi até 10/12 para não perder o dia 10). MEI (R$ 85 acima de R$ 1.000) mantido. Comunicado aos redatores: https://claude.ai/artifact/26jbcBzsiHHPiKQYn2jqxy
+- 13h50 (Thiago): ESTOQUE e EXCEÇÕES. Máquina 1.9.9 + relatório 1.11.0 instalados.
+  - Estoque: máx. 100 matérias da Máquina esperando redator (site: /wp-json/tsp-maquina/v1/estoque; às 13h47 = 40) e até 25 novas por turno de 4h; `cotas` mostra e o `adicionar` recusa. Prioridade: 4 grandes → feminino → A1 → A2 → A3 → A4 → base, o mais carente primeiro.
+  - Publicam direto: coletiva/vídeo do clube (print do vídeo, crédito Divulgação) e pré-jogo (intenções raio-x/escalações/onde assistir, 4 dias antes; a Máquina pode melhorar com `atualiza`). Confrontos: 4 dias antes.
+  - Pós-jogo de clube paulista é do redator: menu ⚽ Pós-jogos (api/posjogos.json, gerado no `tsp.py calcular`), pegar/soltar/atribuir, status LIVRE/NO PRAZO/ATRASADO/PUBLICADO, prazo = fim estimado (início + 1h55; base + 1h40) + 30 min, bônus R$ 0,50 no prazo (fora do teto). Máquina só com "pedido": true.
+  - MEI só acima de R$ 1.000.
+  - Técnico da Ferroviária (Copinha F): Anderson Clayton (nome da escalação). Matéria 553143 corrigida (texto, título, SEO, FAQ, tag) com o novo `maquina.py corrigir`.
+  - Comunicado atualizado com o quadro de pós-jogos.
