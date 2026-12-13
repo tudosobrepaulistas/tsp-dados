@@ -253,22 +253,31 @@
    "data": "2026-12-13T16:00:00-03:00",
    "casa": "palmeiras",
    "fora": "sao-paulo",
-   "status": "atrasado",
+   "status": "encerrado",
    "rodada": "",
    "fase": "Semifinal - volta",
    "grupo": "",
    "estadio": "Arena Barueri",
    "cidade": "Barueri",
-   "gols_casa": null,
-   "gols_fora": null,
-   "penaltis": "",
-   "minuto": 0,
-   "gols": [],
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "penaltis": "4x3",
+   "minuto": 90,
+   "gols": [
+    {
+     "lado": "casa",
+     "jogador": "Fê Palermo",
+     "minuto": "17",
+     "tipo": "normal"
+    }
+   ],
    "obs": "Sem matéria de resultado publicada até 18h35; reconferir na próxima hora",
    "fontes": [
-    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "https://www.terra.com.br/esportes/palmeiras/palmeiras-vence-o-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino,7e518309d2d097bac65891e84cc20f0480jkkmse.html"
    ],
-   "atualizado": "2026-12-13T18:29:00-03:00",
+   "atualizado": "2026-12-13T20:09:00-03:00",
    "prejogo": {
     "onde_assistir": {
      "canais": [

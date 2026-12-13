@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T18:29:00-03:00",
+ "gerado": "2026-12-13T20:09:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -71144,7 +71144,9 @@
    "temporada": 2026,
    "obs": "Sem matéria de resultado publicada até 18h35; reconferir na próxima hora",
    "fontes": [
-    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/"
+    "https://palmeiras.com.br/noticias/palmeiras-visita-sao-paulo-em-jogo-de-ida-da-semifinal-do-paulistao-f/",
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "https://www.terra.com.br/esportes/palmeiras/palmeiras-vence-o-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino,7e518309d2d097bac65891e84cc20f0480jkkmse.html"
    ],
    "sem_hora": false,
    "fonte_calendario": "",
@@ -71152,8 +71154,8 @@
     "id": 91001025,
     "timestamp": 1797188400,
     "status": {
-     "short": "NS",
-     "elapsed": null
+     "short": "PEN",
+     "elapsed": 90
     },
     "venue": {
      "name": "Arena Barueri",
@@ -71175,10 +71177,10 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
-   "penaltis": "",
+   "penaltis": "4x3",
    "prejogo": {
     "onde_assistir": {
      "canais": [
@@ -71271,7 +71273,24 @@
    },
    "escalacoes": {},
    "previsao": null,
-   "events": []
+   "events": [
+    {
+     "time": {
+      "elapsed": 17,
+      "extra": null,
+      "texto": "17"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Fê Palermo"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
   },
   {
    "liga": "fem_copa_do_brasil",
@@ -92138,6 +92157,12 @@
   ],
   "fem_paulistao": [
    {
+    "jogador": "Fê Palermo",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
+   },
+   {
     "jogador": "Júlia Beatriz",
     "time": "Ferroviária",
     "time_id": 900110,
@@ -94777,10 +94802,13 @@
        ],
        "agregado": [
         1,
-        0
+        1
        ],
-       "penaltis": null,
-       "vencedor": null,
+       "penaltis": [
+        3,
+        4
+       ],
+       "vencedor": 900002,
        "jogos": [
         {
          "id": 91001023,
@@ -94799,10 +94827,10 @@
          "data": "2026-12-13T16:00",
          "casa": 900002,
          "fora": 900009,
-         "gc": null,
-         "gf": null,
-         "pen": "",
-         "status": "atrasado",
+         "gc": 1,
+         "gf": 0,
+         "pen": "4x3",
+         "status": "encerrado",
          "estadio": "Arena Barueri",
          "cidade": "Barueri"
         }
@@ -95485,7 +95513,7 @@
   },
   {
    "nome": "Paulistão Feminino 2026",
-   "fase": "Semifinais: Ferroviária na final (3 x 0 no agregado sobre o Bragantino); São Paulo x Palmeiras, volta dom. 13/12",
+   "fase": "Final: Palmeiras x Ferroviária (16/12 e 20/12). Semifinais: Ferroviária 3 x 0 no agregado sobre o Bragantino; Palmeiras eliminou o São Paulo nos pênaltis (4 x 3)",
    "classificacao_titulo": "Paulistão Feminino · classificação final da 1ª fase",
    "classificacao": [
     [
@@ -95635,25 +95663,34 @@
      "fase": "Semifinal",
      "casa": "Palmeiras",
      "fora": "São Paulo",
-     "quando": "Ida: qui. 10/12, Brinco de Ouro (Campinas), mando do São Paulo. Gol: Mylena (SAO). Volta: dom. 13/12, 16h, Arena Barueri",
-     "obs": "São Paulo venceu a ida por 1 a 0 e joga pelo empate; Palmeiras precisa vencer por 2 gols (1 gol de diferença leva aos pênaltis)",
+     "quando": "Ida: qui. 10/12, Brinco de Ouro (Campinas), mando do São Paulo. Gol: Mylena (SAO). Volta: dom. 13/12, Arena Barueri. Gol: Fê Palermo (PAL)",
+     "obs": "Palmeiras classificado para a final: 1 x 1 no agregado e 4 x 3 nos pênaltis",
      "fontes": [
       "https://www.saopaulofc.net/sao-paulo-vence-palmeiras-na-partida-de-ida-da-semifinal-do-paulistao-f/",
-      "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-vence-o-palmeiras-e-larga-na-frente-na-semifinal-do-paulista-feminino/"
+      "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-vence-o-palmeiras-e-larga-na-frente-na-semifinal-do-paulista-feminino/",
+      "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+      "https://www.terra.com.br/esportes/palmeiras/palmeiras-vence-o-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino,7e518309d2d097bac65891e84cc20f0480jkkmse.html"
      ],
      "placar": {
       "j1": [
        0,
        1
+      ],
+      "j2": [
+       1,
+       0
       ]
      }
     },
     {
      "fase": "Final",
-     "casa": "Vencedor da semifinal",
-     "fora": "Vencedor da semifinal",
+     "casa": "Palmeiras",
+     "fora": "Ferroviária",
      "quando": "16/12 e 20/12",
-     "obs": "Datas-base da FPF"
+     "obs": "Datas-base da FPF; mandos a confirmar",
+     "fontes": [
+      "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+     ]
     }
    ],
    "fontes": [
