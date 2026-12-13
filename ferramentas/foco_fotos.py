@@ -15,7 +15,15 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 ARQ = os.path.join(AQUI, '..', 'api', 'foco_fotos.json')
 SITE = 'https://tudosobrepaulista.com.br/wp-json/wp/v2'
 UA = {'User-Agent': 'Mozilla/5.0 (TSP foco)'}
-CASC = [cv2.CascadeClassifier(os.path.join(AQUI, 'modelos', f'haarcascade_{n}.xml')) for n in ('frontalface_default', 'profileface')]
+import threading
+_TL = threading.local()
+
+
+def casc():
+    # um par de detectores por linha de execução (o detector do OpenCV não pode ser dividido entre threads)
+    if not hasattr(_TL, 'c'):
+        _TL.c = [cv2.CascadeClassifier(os.path.join(AQUI, 'modelos', f'haarcascade_{n}.xml')) for n in ('frontalface_default', 'profileface')]
+    return _TL.c
 
 
 def pega(url, binario=False):
@@ -33,7 +41,7 @@ def rosto(img):
     gh, gw = g.shape
     minimo = max(24, int(min(gh, gw) * 0.06))
     achados = []
-    for i, c in enumerate(CASC):
+    for i, c in enumerate(casc()):
         for flip in ((False, True) if i == 1 else (False,)):
             gg = cv2.flip(g, 1) if flip else g
             for (x, y, fw, fh) in c.detectMultiScale(gg, 1.1, 6, minSize=(minimo, minimo)):
@@ -85,7 +93,9 @@ def main():
         k, u = item
         try:
             img = cv2.imdecode(np.frombuffer(pega(u, True), np.uint8), cv2.IMREAD_COLOR)
-            return k, (rosto(img) if img is not None else None), None
+            if img is None or min(img.shape[:2]) < 60:
+                return k, None, None
+            return k, rosto(img), None
         except Exception as e:
             return k, None, str(e)
 
