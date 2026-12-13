@@ -39,7 +39,7 @@ def rosto(img):
             for (x, y, fw, fh) in c.detectMultiScale(gg, 1.1, 6, minSize=(minimo, minimo)):
                 if flip:
                     x = gw - x - fw
-                achados.append((fw * fh, x + fw / 2, y + fh / 2))
+                achados.append((fw * fh, x + fw / 2, y + fh / 2, fh))
     if not achados:
         return None
     # Vários rostos de tamanho parecido (lance com várias jogadoras): centro na média e altura da cabeça mais alta,
@@ -47,41 +47,62 @@ def rosto(img):
     maior = max(a[0] for a in achados)
     bons = [a for a in achados if a[0] >= 0.4 * maior]
     cx = sum(a[1] for a in bons) / len(bons)
-    cy = min(a[2] for a in bons)
-    return [round(100 * cx / gw, 1), round(100 * cy / gh, 1)]
+    alto = min(bons, key=lambda a: a[2])  # rosto mais alto da foto
+    # [x do centro, y do rosto mais alto, altura do rosto] em % da foto: o tema usa a altura para nunca cortar o topo da cabeça
+    return [round(100 * cx / gw, 1), round(100 * alto[2] / gh, 1), round(100 * alto[3] / gh, 1)]
 
 
 def main():
+    from concurrent.futures import ThreadPoolExecutor
     ap = argparse.ArgumentParser()
     ap.add_argument('--n', type=int, default=100)
     ap.add_argument('--refazer', action='store_true')
     a = ap.parse_args()
     d = json.load(open(ARQ)) if os.path.exists(ARQ) else {'_leia': __doc__.strip().split('\n')[0], 'fotos': {}}
     fotos = d.setdefault('fotos', {})
-    ids, pag = [], 1
-    while len(ids) < a.n:
-        lote = pega(f'{SITE}/materia?per_page=100&page={pag}&_fields=id,featured_media')
+    manual = set(d.get('manual', []))
+    # URLs das fotos de 100 em 100 matérias (com _embed), sem uma chamada por foto
+    alvos, pag = {}, 1
+    while len(alvos) < a.n:
+        try:
+            lote = pega(f'{SITE}/materia?per_page=100&page={pag}&_fields=id,featured_media,_links,_embedded&_embed=wp:featuredmedia')
+        except Exception as e:
+            print('parou na página', pag, e, file=sys.stderr)
+            break
         if not lote:
             break
-        ids += [x['featured_media'] for x in lote if x.get('featured_media')]
+        for x in lote:
+            mid = x.get('featured_media')
+            emb = ((x.get('_embedded') or {}).get('wp:featuredmedia') or [{}])[0]
+            if not mid or not emb.get('source_url'):
+                continue
+            tam = (emb.get('media_details') or {}).get('sizes') or {}
+            alvos[str(mid)] = (tam.get('large') or tam.get('medium_large') or {}).get('source_url') or emb['source_url']
         pag += 1
-    ids = ids[:a.n]
-    novos = 0
-    for mid in ids:
-        if str(mid) in d.get('manual', []) or (str(mid) in fotos and not a.refazer):
-            continue
+    fila = [(k, u) for k, u in list(alvos.items())[:a.n] if k not in manual and (a.refazer or k not in fotos)]
+
+    def um(item):
+        k, u = item
         try:
-            m = pega(f'{SITE}/media/{mid}?_fields=source_url,media_details')
-            tam = (m.get('media_details') or {}).get('sizes') or {}
-            url = (tam.get('large') or tam.get('medium_large') or {}).get('source_url') or m['source_url']
-            img = cv2.imdecode(np.frombuffer(pega(url, True), np.uint8), cv2.IMREAD_COLOR)
-            fotos[str(mid)] = rosto(img) if img is not None else None
+            img = cv2.imdecode(np.frombuffer(pega(u, True), np.uint8), cv2.IMREAD_COLOR)
+            return k, (rosto(img) if img is not None else None), None
+        except Exception as e:
+            return k, None, str(e)
+
+    novos = 0
+    with ThreadPoolExecutor(8) as ex:
+        for k, r, err in ex.map(um, fila):
+            if err:
+                print('pulou', k, err, file=sys.stderr)
+                continue
+            fotos[k] = r
             novos += 1
-        except Exception as e:  # foto que não abre: tenta de novo na próxima
-            print('pulou', mid, e, file=sys.stderr)
+            if novos % 100 == 0:
+                json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0)
+                print('...', novos, flush=True)
     json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0)
     com = sum(1 for v in fotos.values() if v)
-    print(f'OK: {novos} fotos novas analisadas; {com} com rosto de {len(fotos)} no arquivo')
+    print(f'OK: {novos} fotos analisadas; {com} com rosto de {len(fotos)} no arquivo')
 
 
 if __name__ == '__main__':
