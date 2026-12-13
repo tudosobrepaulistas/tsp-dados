@@ -146,4 +146,9 @@ O padrão é o bloco escuro "Coletivas" da home. Cada matéria traz o vídeo da 
    frases curtas que estejam no vídeo ou numa matéria que o cite. Diga o canal: "no canal oficial do clube no YouTube (TV Xxx)".
 4. Foto: a miniatura do próprio vídeo, `https://i.ytimg.com/vi/ID/sddefault.jpg` (nunca maxresdefault, porque sai cinza em vídeo novo), com o crédito `Foto: Reprodução/YouTube <Canal>`.
 5. Não achou vídeo novo da divisão? Passe para o próximo clube da divisão. Não invente nem repita um vídeo que já tem matéria (a ferramenta recusa).
+6. **Blocos "Vídeos · <divisão>" sempre cheios (13/12/2026, regra do Thiago: "preciso dos últimos vídeos desses 16 clubes"):** quando a
+   divisão não tiver coletiva de até 3 dias, vale o ÚLTIMO vídeo do canal oficial de cada clube que ainda não está no bloco, de qualquer
+   tipo (entrevista, coletiva, bastidores, apresentação, treino, pré-temporada), um por clube, até o bloco ter 5. Não vale transmissão de jogo
+   da base nem shorts. Vídeo com mais de 7 dias leva a data no título ou no lide ("em vídeo de 19/11") e nunca é tratado como novidade.
+   Clube sem canal cadastrado: ache o canal oficial (link no site oficial do clube) e grave com `maquina.py youtube-canal SLUG URL`.
    Placar: `python3 ferramentas/maquina.py cotas`, linha "Coletivas em vídeo".
