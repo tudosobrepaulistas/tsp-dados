@@ -42,7 +42,12 @@ def rosto(img):
                 achados.append((fw * fh, x + fw / 2, y + fh / 2))
     if not achados:
         return None
-    _, cx, cy = max(achados)
+    # Vários rostos de tamanho parecido (lance com várias jogadoras): centro na média e altura da cabeça mais alta,
+    # para nenhuma cabeça ficar cortada.
+    maior = max(a[0] for a in achados)
+    bons = [a for a in achados if a[0] >= 0.4 * maior]
+    cx = sum(a[1] for a in bons) / len(bons)
+    cy = min(a[2] for a in bons)
     return [round(100 * cx / gw, 1), round(100 * cy / gh, 1)]
 
 
@@ -63,7 +68,7 @@ def main():
     ids = ids[:a.n]
     novos = 0
     for mid in ids:
-        if str(mid) in fotos and not a.refazer:
+        if str(mid) in d.get('manual', []) or (str(mid) in fotos and not a.refazer):
             continue
         try:
             m = pega(f'{SITE}/media/{mid}?_fields=source_url,media_details')
