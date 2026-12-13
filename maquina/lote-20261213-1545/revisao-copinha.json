@@ -1,0 +1,138 @@
+{
+ "10.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Botafogo-SP no Grupo 14, sede Cravinhos, com Coritiba-PR, I9-SP e União ABC-MS",
+    "fonte": "https://correiodoestado.com.br/esportes/2026/11/26/times-de-ms-conhecem-seus-adversarios-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 14 igual na Tribuna de Jundiaí e no ABC do ABC (G14 Cravinhos: I9, Coritiba, Botafogo-SP, União ABC)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação da 57ª Copa SP em 24/11/2026; 128 equipes em 32 grupos; final em 25 de janeiro, tradicionalmente no Pacaembu",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copa-sao-paulo-futebol-junior-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Edifício Pelé, sede da FPF, como local da apresentação",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha 2027 de 2 a 25 de janeiro (abertura em 2 de janeiro)",
+    "fonte": "https://correiodoestado.com.br/esportes/2026/11/26/times-de-ms-conhecem-seus-adversarios-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A sede do Grupo 14 é Cravinhos, cidade do interior paulista vizinha a Ribeirão Preto, o que deve facilitar o deslocamento da delegação e o acompanhamento da torcida. As fontes consultadas não detalham estádios nem horários dos jogos.",
+    "certo": "A sede do Grupo 14 é Cravinhos, cidade do interior paulista. As fontes consultadas não detalham estádios nem horários dos jogos.",
+    "fonte": "https://correiodoestado.com.br/esportes/2026/11/26/times-de-ms-conhecem-seus-adversarios-da-copinha-2027.html"
+   },
+   {
+    "trecho": "O desafio mais pesado no papel é o Coritiba, clube de camisa do futebol brasileiro. I9 e União ABC-MS completam uma chave em que o time de Ribeirão Preto terá de somar pontos desde a estreia para sonhar com a fase seguinte.",
+    "certo": "Duas equipes de cada grupo avançam ao mata-mata, segundo o Diário do Nordeste.",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copa-sao-paulo-futebol-junior-2027-apos-sorteio-veja-adversarios-1.3807989"
+   },
+   {
+    "trecho": "As matérias que trazem a divisão dos grupos não informam a data de abertura nem o calendário de cada partida. Elas só lembram que a final costuma ser disputada em 25 de janeiro, aniversário da cidade de São Paulo, tradicionalmente no Pacaembu. A programação completa depende de divulgação oficial da FPF.",
+    "certo": "A Copinha 2027 será disputada de 2 a 25 de janeiro, segundo o Correio do Estado, e a final cai em 25 de janeiro, aniversário da cidade de São Paulo, tradicionalmente no Pacaembu. O calendário de cada partida depende de divulgação oficial da FPF.",
+    "fonte": "https://correiodoestado.com.br/esportes/2026/11/26/times-de-ms-conhecem-seus-adversarios-da-copinha-2027.html"
+   },
+   {
+    "trecho": "O Botafogo-SP, que na temporada de 2027 também disputa o Paulistão A1, chega ao torneio de olho na revelação de talentos formados em casa.",
+    "certo": "O Botafogo-SP também disputa o Paulistão A1 em 2027.",
+    "fonte": "https://tudosobrepaulista.com.br/materia/botafogo-sp-fara-37-treinos-e-tres-jogos-treinos-ate-a-estreia-no-paulistao-contra-o-primavera/"
+   }
+  ],
+  "motivo": "Grupo, sede e adversarios confirmados por Correio do Estado (grande jornal regional de MS, via Grupo 14 do Uniao ABC), alem de Tribuna e ABC do ABC; FPF nao abriu (bloqueio). Tiradas especulacao (vizinhanca facilita torcida, 'desafio mais pesado', 'olho em talentos') e a frase de que a abertura nao e informada (2 de janeiro consta no Correio do Estado). Site ja tem 'Copinha 2027: veja clubes, grupos...' (24/11) e 'Quando comeca...' (02/12): pagina por clube e complementar, sem copia. Titulo/resumo/FAQ seguem coerentes; FAQ da final diz 'costuma ocorrer em 25 de janeiro', aceitavel.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Grupo confirmado so por fonte regional de MS e fontes locais; FPF/ge nao lidos",
+    "Cobertura parcialmente repetida do que o site ja publicou em 24/11"
+   ],
+   "motivo": "Texto proprio, sem aspas, tema nao sensivel. Foto pendente com credito de divulgacao."
+  }
+ },
+ "11.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 29 (sede São Paulo/Nacional): Nacional-SP, Sport-PE, São Bernardo FC-SP, Patriotas-PR",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 30: Juventus-SP, Criciúma-SC, EC São Bernardo-SP, Canaã-DF",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação 24/11/2026, 128 equipes, 32 grupos",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copa-sao-paulo-futebol-junior-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Nenhuma fonte aceita confirmou o Grupo 29 (São Bernardo FC). Tribuna de Jundiaí e ABC do ABC concordam entre si, mas sao locais, fora da regra 3; Diario do Nordeste (aceito) so lista grupos de clubes cearenses; site da FPF bloqueado na conferencia; buscas por ge/Gazeta/Lance nao trouxeram a pagina de 2027. Sede 'Nacional' tem apoio so em portal de prefeituras (Estadio Nicolau Alayon), tambem fora da lista. Reabrir se achar FPF, ge, Gazeta Esportiva, Lance! ou o clube com o grupo.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato (grupo) sem fonte da regra 3",
+    "Fontes regionais pequenas concordam entre si"
+   ],
+   "motivo": "Conteudo coerente e sem copia, mas sem fonte aceita para o grupo."
+  }
+ },
+ "12.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 2 (José Bonifácio): José Bonifácio-SP, América-RJ, Guarani-SP, Olímpico-SE",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo grupo no ABC do ABC",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação 24/11/2026, 128 equipes, 32 grupos",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copa-sao-paulo-futebol-junior-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Nenhuma fonte aceita confirmou o Grupo 2 (Guarani). Tribuna de Jundiaí e ABC do ABC concordam entre si, mas sao locais, fora da regra 3; Diario do Nordeste (aceito) so lista grupos de clubes cearenses; site da FPF bloqueado na conferencia; buscas por ge/Gazeta/Lance nao trouxeram a pagina de 2027. Corrigir, se reaberta: abertura em 2 de janeiro consta no Correio do Estado e a materia diz que nao ha data. Reabrir se achar FPF, ge, Gazeta Esportiva, Lance! ou o clube com o grupo.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato (grupo) sem fonte da regra 3",
+    "Fontes regionais pequenas concordam entre si"
+   ],
+   "motivo": "Conteudo coerente e sem copia, mas sem fonte aceita para o grupo."
+  }
+ }
+}
