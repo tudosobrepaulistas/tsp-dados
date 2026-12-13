@@ -152,3 +152,24 @@ O padrão é o bloco escuro "Coletivas" da home. Cada matéria traz o vídeo da 
    da base nem shorts. Vídeo com mais de 7 dias leva a data no título ou no lide ("em vídeo de 19/11") e nunca é tratado como novidade.
    Clube sem canal cadastrado: ache o canal oficial (link no site oficial do clube) e grave com `maquina.py youtube-canal SLUG URL`.
    Placar: `python3 ferramentas/maquina.py cotas`, linha "Coletivas em vídeo".
+
+## Desdobramento de coletivas (13/12/2026, regra do Thiago)
+
+Pedido do Thiago: "precisamos explorar as coletivas para que durante a semana rendam pautas; pegue o conteúdo das coletivas e repercuta durante a semana".
+
+1. **Quanto rende:** toda coletiva ou entrevista em vídeo de clube paulista que a Máquina publicar rende de **2 a 4 matérias de desdobramento**,
+   agendadas ao longo da semana: **dia seguinte, +2 dias e +4 dias** (horários livres entre 09h e 21h; 1 a 2 por clube por dia).
+2. **Um tema por matéria, todos diferentes:** mercado/reforços, elenco/lesões, planejamento/calendário, torcida/estádio, frase forte,
+   comparação com a temporada anterior. Antes de cada uma: `maquina.py historico CLUBE` e `maquina.py ja-tem "palavras"` (não repetir ângulo nem foco).
+3. **Vídeo no meio do texto:** o vídeo da coletiva entra incorporado no meio da matéria, como parágrafo só com o link
+   (`{"p": "https://www.youtube.com/watch?v=ID"}`), e o canal é citado no texto.
+4. **Foto:** um quadro DIFERENTE do vídeo, não a miniatura principal: `https://i.ytimg.com/vi/ID/maxres1.jpg` (ou `maxres2`, `maxres3`),
+   crédito `Foto: Reprodução/YouTube <Canal>`. Abra a imagem antes (Read) e descreva em `foto.mostra` o que aparece.
+5. **Aspas só literais**, tiradas de matéria jornalística aceita (CLAUDE.md, regra 3, e jornais regionais) que cobriu a coletiva, ou de
+   transcrição enviada pela redação. **A Máquina não ouve o vídeo**: título e descrição do vídeo não viram fala. Paráfrase fica fora das aspas.
+6. **Sem fala confirmada, não há desdobramento.** A coletiva fica registrada em `maquina/coletivas_semana.json` com o pedido de
+   transcrição para a redação (status `aguardando_transcricao`). Quando a transcrição chegar, os desdobramentos são feitos e agendados.
+7. **Regra 30:** cada desdobramento marca só o clube do personagem que falou.
+8. **Controle da semana:** `maquina/coletivas_semana.json` lista as coletivas com clube, personagem, vídeo, data, fontes das falas,
+   pautas planejadas (tema, data, status) e status geral (`desdobrada`, `em_andamento`, `aguardando_transcricao`, `sem_fala`).
+   Atualize o arquivo a cada matéria publicada ou transcrição recebida.

@@ -1,0 +1,344 @@
+{
+ "atualizado": "2026-12-13 03:40",
+ "semana": "2026-12-14 a 2026-12-18",
+ "regra": "diretrizes/cotas.md, seção 'Desdobramento de coletivas (13/12/2026, regra do Thiago)'",
+ "coletivas": [
+  {
+   "clube": "palmeiras",
+   "personagem": "Abel Ferreira",
+   "video": "https://www.youtube.com/watch?v=whfOVwXr-Sg",
+   "canal": "TV Palmeiras",
+   "data": "2026-12-12",
+   "fontes_falas": [
+    "matérias já usadas nos 4 desdobramentos publicados"
+   ],
+   "pautas": [
+    {
+     "tema": "frase forte",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Palmeiras: Abel chama 2026 de sua melhor temporada e diz que o Mamelodi foi um justo vencedor"
+    },
+    {
+     "tema": "bastidor/família",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Palmeiras: Abel revela que ouviu da mulher \"tanto sacrifício para isto\" após a queda no Catar"
+    },
+    {
+     "tema": "planejamento/calendário",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Palmeiras: Abel avisa que não estará nos primeiros jogos do Paulistão de 2027"
+    },
+    {
+     "tema": "repercussão",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Palmeiras: imprensa portuguesa trata queda como vitória de Miguel Cardoso sobre Abel Ferreira"
+    }
+   ],
+   "status": "desdobrada",
+   "obs": "4 desdobramentos; não repetir."
+  },
+  {
+   "clube": "santos",
+   "personagem": "Marcelo Teixeira (presidente)",
+   "video": "https://www.youtube.com/watch?v=FZJhcls0oS8",
+   "canal": "SantosTV",
+   "data": "2026-12-12",
+   "fontes_falas": [
+    "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-cuca-renovacoes-santos-2027/",
+    "https://www.lance.com.br/santos/reeleito-no-santos-marcelo-teixeira-mira-permanencia-de-cuca-e-renovacoes-no-elenco.html",
+    "https://www.atribuna.com.br/esportes/santos-fc/teixeira-reduzir-dividas-e-ter-time-competitivo-as-prioridades-do-santos-para-2027-1.540016"
+   ],
+   "pautas": [
+    {
+     "tema": "dívidas/finanças",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Santos: Marcelo Teixeira é reeleito até 2029 e diz que maior desafio é equacionar as dívidas"
+    },
+    {
+     "tema": "mercado/elenco",
+     "data": "2026-12-13",
+     "status": "publicada",
+     "titulo": "Santos em 2027: Teixeira prioriza Cuca, renovações no elenco e novo contrato de Neymar Pai"
+    },
+    {
+     "tema": "item de vídeo da coletiva",
+     "data": "ao publicar (tipo video sai na hora)",
+     "status": "pronta_para_revisao",
+     "titulo": "Santos: Marcelo Teixeira dá coletiva após a reeleição e fala de dívidas, Cuca e elenco; assista",
+     "arquivo_teste": "/tmp/desd/01.json"
+    }
+   ],
+   "status": "desdobrada",
+   "obs": "As falas publicadas pela imprensa já foram usadas nas 2 matérias de 13/12; novo desdobramento só com transcrição de outros trechos (Vila Belmiro, Fifa, base)."
+  },
+  {
+   "clube": "guarani",
+   "personagem": "Marquinhos Santos (técnico)",
+   "video": "",
+   "canal": "",
+   "data": "2026-12-07",
+   "fontes_falas": [
+    "https://horacampinas.com.br/marquinhos-santos-projeta-guarani-sem-invencao-futebol-e-feijao-com-arroz-bem-temperado/",
+    "https://www.band.com.br/esportes/marquinhos-santos-fala-em-reconstrucao-e-pede-confianca-da-torcida-bugrina"
+   ],
+   "pautas": [
+    {
+     "tema": "estilo/base",
+     "data": "2026-12-09",
+     "status": "publicada",
+     "titulo": "Marquinhos Santos prega futebol \"feijão com arroz\" e quer a base mais perto do time do Guarani"
+    },
+    {
+     "tema": "planejamento/comparação (Série C, exemplo do Juventude)",
+     "data": "2026-12-15 12:40",
+     "status": "pronta_para_revisao",
+     "titulo": "Guarani na Série C de 2027: Marquinhos Santos evita meta e cita o Juventude como referência",
+     "arquivo_teste": "/tmp/desd/02.json"
+    }
+   ],
+   "status": "em_andamento",
+   "obs": "Entrevista de apresentação sem vídeo achado no YouTube (o Guarani não tem canal cadastrado em maquina/clubes.json): a matéria vai sem vídeo no meio e com foto_pendente."
+  },
+  {
+   "clube": "capivariano",
+   "personagem": "Élio Sizenando (técnico)",
+   "video": "https://www.youtube.com/watch?v=DLpFAPmPIaM",
+   "canal": "TSP Exclusiva",
+   "data": "2026-12-07",
+   "fontes_falas": [
+    "transcrição do TSP Exclusiva #175"
+   ],
+   "pautas": [
+    {
+     "tema": "8 desdobramentos já agendados até 22/12",
+     "data": "2026-12-08 a 2026-12-22",
+     "status": "agendada"
+    }
+   ],
+   "status": "desdobrada",
+   "obs": "Não acrescentar."
+  },
+  {
+   "clube": "votuporanguense",
+   "personagem": "Marcus Viola (técnico)",
+   "video": "https://www.youtube.com/watch?v=s-v1m3W8gYc",
+   "canal": "",
+   "data": "2026-12-11",
+   "fontes_falas": [
+    "transcrição já usada"
+   ],
+   "pautas": [
+    {
+     "tema": "10 desdobramentos já agendados até 12/01/2027",
+     "data": "2026-12-11 a 2027-01-12",
+     "status": "agendada"
+    }
+   ],
+   "status": "desdobrada",
+   "obs": "Não acrescentar."
+  },
+  {
+   "clube": "ituano",
+   "personagem": "Vini Oliveira (jogador)",
+   "video": "https://www.youtube.com/watch?v=N0m8plYv974",
+   "canal": "Ituano Futebol Clube",
+   "data": "2026-12-04",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "elenco/estreia como titular",
+     "data": "2026-12-14",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "frase forte (\"honrar o manto\")",
+     "data": "2026-12-16",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas."
+  },
+  {
+   "clube": "ituano",
+   "personagem": "Fausto Dias (técnico)",
+   "video": "https://www.youtube.com/watch?v=7jPbnCMATug",
+   "canal": "Ituano Futebol Clube",
+   "data": "2026-12-03",
+   "fontes_falas": [
+    "https://jornalopiniao.net/fausto-ve-evolucao-na-preparacao-do-ituano-para-a-a2-e-destaca-integracao-de-auxiliar-chileno/ (outra entrevista, de 06/12, já usada)"
+   ],
+   "pautas": [
+    {
+     "tema": "planejamento/calendário 2027",
+     "data": "2026-12-15",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "comparação com 2026",
+     "data": "2026-12-17",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas. As falas da imprensa são de outra entrevista (06/12) e já viraram matérias."
+  },
+  {
+   "clube": "marilia",
+   "personagem": "Pedro Estevam (atacante)",
+   "video": "https://www.youtube.com/watch?v=KOvIid7heLs",
+   "canal": "MAC TV",
+   "data": "2026-12-07",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "mercado/reforço",
+     "data": "2026-12-14",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "comparação com a Ferroviária",
+     "data": "2026-12-16",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas."
+  },
+  {
+   "clube": "marilia",
+   "personagem": "Henrique Guedes (goleiro)",
+   "video": "https://www.youtube.com/watch?v=IQVUVtWE9AA",
+   "canal": "MAC TV",
+   "data": "2026-12-04",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "elenco/disputa no gol",
+     "data": "2026-12-15",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "torcida/Abreuzão em obras",
+     "data": "2026-12-17",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas."
+  },
+  {
+   "clube": "portuguesa",
+   "personagem": "Cesinha (meia)",
+   "video": "",
+   "canal": "",
+   "data": "2026-11-10",
+   "fontes_falas": [
+    "https://www.futebolinterior.com.br/portuguesa-confirma-o-armador-cezinha/ (frase curta já usada)"
+   ],
+   "pautas": [
+    {
+     "tema": "reencontro com Zanardi",
+     "data": "2026-12-09",
+     "status": "publicada",
+     "titulo": "Cesinha reencontra Zanardi na Portuguesa e leva ao Canindé a experiência de São Bernardo"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: indicar o vídeo da entrevista de Cesinha (a Portuguesa não tem canal cadastrado) e enviar a transcrição. Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas."
+  },
+  {
+   "clube": "botafogosp",
+   "personagem": "Reverson (lateral)",
+   "video": "https://www.youtube.com/watch?v=gjex-a8YHQ4",
+   "canal": "TV Botafogo",
+   "data": "2026-12-11",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "mercado/chegada",
+     "data": "2026-12-14",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "comparação (Novorizontino, Paysandu, CRB)",
+     "data": "2026-12-16",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "planejamento Paulistão 2027",
+     "data": "2026-12-18",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas."
+  },
+  {
+   "clube": "red-bull-bragantino-feminino",
+   "personagem": "Humberto Simão (técnico)",
+   "video": "https://www.youtube.com/watch?v=Xc3sVIiEHu0",
+   "canal": "Massa Bruta TV",
+   "data": "2026-12-12",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "balanço da temporada / eliminação",
+     "data": "2026-12-14",
+     "status": "aguardando_transcricao"
+    },
+    {
+     "tema": "planejamento 2027",
+     "data": "2026-12-16",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas. Também vale a coletiva da ida (DpVCpUtWTwQ, 09/12)."
+  },
+  {
+   "clube": "red-bull-bragantino-feminino",
+   "personagem": "Marzia (jogadora)",
+   "video": "https://www.youtube.com/watch?v=ZuCnGeQdT_c",
+   "canal": "Massa Bruta TV",
+   "data": "2026-12-11",
+   "fontes_falas": [],
+   "pautas": [
+    {
+     "tema": "frase forte",
+     "data": "2026-12-15",
+     "status": "aguardando_transcricao"
+    }
+   ],
+   "status": "aguardando_transcricao",
+   "pedido_transcricao": "Redação: enviar transcrição (ou trechos com minutagem) das falas; a Máquina não ouve o vídeo e não achou matéria de veículo aceito com as falas. Atenção: Marzia foi expulsa no jogo de volta (12/12); a fala é anterior ao jogo."
+  },
+  {
+   "clube": "santos-feminino",
+   "personagem": "bastidores do título da Copa Paulista Feminina",
+   "video": "https://www.youtube.com/watch?v=ZlOGgevhIu0",
+   "canal": "",
+   "data": "2026-12-10",
+   "fontes_falas": [],
+   "pautas": [],
+   "status": "sem_fala",
+   "obs": "Vídeo de bastidores, não é coletiva; só rende desdobramento com transcrição de falas."
+  },
+  {
+   "clube": "corinthians-feminino",
+   "personagem": "último treino antes da final da Copa Paulista",
+   "video": "https://www.youtube.com/watch?v=dDdIBI_g05A",
+   "canal": "",
+   "data": "2026-12-10",
+   "fontes_falas": [],
+   "pautas": [],
+   "status": "sem_fala",
+   "obs": "Vídeo de treino, sem entrevista."
+  }
+ ]
+}
