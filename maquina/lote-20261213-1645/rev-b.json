@@ -1,0 +1,326 @@
+{
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Corinthians x Primavera, 7ª rodada, 06/02/2027 (sábado)",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulitao-2027-tera-classicos-nas-primeiras-rodadas-veja-os-jogos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians mandante, Neo Química Arena; horário não definido (FPF divulgará)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-no-paulista-2027-veja-detalhes-da-tabela/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primavera visita o Corinthians como penúltimo jogo (7ª de 8 rodadas)",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulitao-2027-tera-classicos-nas-primeiras-rodadas-veja-os-jogos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Oito melhores às quartas em jogo único; dois últimos caem para a Série A2 de 2028 (atribuído ao Comando Notícia)",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-conhece-seus-adversarios-no-paulistao-a1-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sorteio em 10 de novembro; 2027 é o centenário do Primavera",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-conhece-seus-adversarios-no-paulistao-a1-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sequência de adversários Botafogo-SP, São Bernardo, Palmeiras, Noroeste, Mirassol, Capivariano bate com o Lance, mas o Comando Notícia lista outros adversários (Ferroviária, Botafogo-RP, sem Noroeste): fontes discordam, trecho sai",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulitao-2027-tera-classicos-nas-primeiras-rodadas-veja-os-jogos.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Antes do Corinthians, o calendário do Primavera passa por Botafogo-SP, São Bernardo, Palmeiras, Noroeste, Mirassol e Capivariano. A visita a Itaquera chega quando boa parte da campanha já estará definida.",
+    "certo": "Antes de visitar o Corinthians, o Primavera faz seis jogos na primeira fase; a ida a Itaquera é a sétima das oito rodadas.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulitao-2027-tera-classicos-nas-primeiras-rodadas-veja-os-jogos.html"
+   },
+   {
+    "trecho": ", que luta para ficar entre os oito melhores e evitar a queda",
+    "certo": ", que celebra o centenário em 2027",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-conhece-seus-adversarios-no-paulistao-a1-2027/"
+   },
+   {
+    "trecho": "Para o Primavera, evitar a queda e brigar por uma vaga entre os oito primeiros é o objetivo de um ano especial, o do centenário do clube. Um ponto contra um dos grandes na penúltima rodada pode pesar na classificação final.",
+    "certo": "Na primeira fase, os oito primeiros avançam às quartas e os dois últimos caem, em um ano especial para o Primavera, o do centenário do clube.",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-conhece-seus-adversarios-no-paulistao-a1-2027/"
+   },
+   {
+    "trecho": "divulgada pela Federação Paulista de Futebol (FPF) em 25 de novembro,",
+    "certo": "divulgada pela Federação Paulista de Futebol (FPF),",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulitao-2027-tera-classicos-nas-primeiras-rodadas-veja-os-jogos.html"
+   }
+  ],
+  "motivo": "Placar de data/rodada/mando confirmado por Lance e Itatiaia. Lista de adversários: Lance e Comando Notícia discordam, então sai. Objetivo do clube (evitar queda) era dedução do TSP. Data 25/11 não confirmada pelas fontes abertas (Placar bloqueou). Sem duplicata do assunto no site (ja-tem só achou matéria do Noroeste, outro tema).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Data 25/11 da tabela-base retirada por falta de confirmação",
+    "Horário ainda não definido"
+   ],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 10/1 fora contra o Primavera, em Indaiatuba",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-estreia-fora-de-casa-no-paulistao-2027-e-fecha-1a-fase-contra-o-corinthians-no-santa-cruz/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas e dias da semana dos 8 jogos (Tribuna chama de datas-base)",
+    "fonte": "https://www.tribunaribeirao.com.br/botafogo-pega-sao-paulo-fora-e-corinthians-em-casa-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mando e estádios: Santa Cruz (Juventus, Guarani, Novorizontino, Corinthians), Mirassol, Morumbis, Primeiro de Maio fora",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-estreia-fora-de-casa-no-paulistao-2027-e-fecha-1a-fase-contra-o-corinthians-no-santa-cruz/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rodadas 2 e 3 seguidas em casa; 31/1 Morumbis é a 6ª rodada; 14/2 fecha em casa",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-estreia-fora-de-casa-no-paulistao-2027-e-fecha-1a-fase-contra-o-corinthians-no-santa-cruz/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem horários; dependem das TVs",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-estreia-fora-de-casa-no-paulistao-2027-e-fecha-1a-fase-contra-o-corinthians-no-santa-cruz/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Brasil, 2ª fase, 27 de janeiro",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-chega-a-30-jogadores-no-elenco-para-temporada-2027-e-aguarda-chegada-de-mais-reforcos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians como último jogo, no Santa Cruz (Itatiaia confirma Botafogo-SP x Corinthians 14/2)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-no-paulista-2027-veja-detalhes-da-tabela/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "divulgou em 25 de novembro a tabela-base",
+    "certo": "divulgou a tabela-base",
+    "fonte": "https://www.tribunaribeirao.com.br/botafogo-pega-sao-paulo-fora-e-corinthians-em-casa-no-paulistao/"
+   },
+   {
+    "trecho": "Pelo regulamento, os oito melhores colocados avançam às quartas de final, em jogo único, e os dois últimos caem para a Série A2 de 2028. Antes disso, o Botafogo-SP também estreia na Copa do Brasil, na segunda fase, em 27 de janeiro, segundo a CBN Ribeirão.",
+    "certo": "O Botafogo-SP também estreia na Copa do Brasil, na segunda fase, em 27 de janeiro, segundo a CBN Ribeirão.",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-chega-a-30-jogadores-no-elenco-para-temporada-2027-e-aguarda-chegada-de-mais-reforcos/"
+   }
+  ],
+  "motivo": "Calendário e mando confirmados por Tribuna Ribeirão e CBN Ribeirão (mando afirmado pelas fontes, não deduzido). Regra de classificação/rebaixamento não está em nenhuma fonte listada desta matéria (só no Comando Notícia, que não consta aqui): sai. Data 25/11 não confirmada. Observação: as datas são 'base' e podem mudar, o texto já ressalva horários. Sem duplicata no site.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Datas-base podem mudar por pedido das TVs ou da PM"
+   ],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Nota 7,5 ao próprio trabalho (entrevistas de 24/11)",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Treinador completa um ano; 17 vitórias e 18 derrotas (as duas fontes batem; total de jogos e empates divergem: 45/10 x 46/11)",
+    "fonte": "https://cbnribeirao.com.br/claudio-tencati-completa-um-ano-no-botafogo-sp-e-clube-anuncia-terceiro-reforco-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão 10º lugar; Série B 12º com 51 pontos, melhor pontuação do clube nos pontos corridos",
+    "fonte": "https://cbnribeirao.com.br/claudio-tencati-completa-um-ano-no-botafogo-sp-e-clube-anuncia-terceiro-reforco-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro treinador da era SAF a completar uma temporada inteira",
+    "fonte": "https://cbnribeirao.com.br/claudio-tencati-completa-um-ano-no-botafogo-sp-e-clube-anuncia-terceiro-reforco-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato renovado em maio até o fim de 2027",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação sobre zona de segurança: 'Não digo que é uma zona de conforto, mas uma zona de segurança para você ousar mais'",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Fui especulado por outros clubes, mas tomei a decisão de permanecer (não diz 'recusei sondagens')",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Pré-temporada em 7/12; apresentação do elenco na segunda, 7, 14h30 no Santa Cruz",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-chega-a-30-jogadores-no-elenco-para-temporada-2027-e-aguarda-chegada-de-mais-reforcos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia no Paulistão em 10/1 contra o Primavera, fora",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-estreia-fora-de-casa-no-paulistao-2027-e-fecha-1a-fase-contra-o-corinthians-no-santa-cruz/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "diz ter recusado sondagens para ficar em 2027",
+    "certo": "diz ter decidido ficar em 2027 apesar do interesse de outros clubes",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": "confirmou que seguirá no clube em 2027 e disse ter recusado sondagens de outras equipes.",
+    "certo": "confirmou que seguirá no clube em 2027 e disse que foi especulado por outros clubes, mas decidiu permanecer.",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": "No período, o Botafogo-SP teve 17 vitórias e 18 derrotas, entre Paulistão e Série B.",
+    "certo": "No período, o Botafogo-SP teve 17 vitórias e 18 derrotas.",
+    "fonte": "https://cbnribeirao.com.br/claudio-tencati-completa-um-ano-no-botafogo-sp-e-clube-anuncia-terceiro-reforco-para-temporada-2027/"
+   },
+   {
+    "trecho": "Segundo o Jornal Opinião, o contrato que iria até o fim de 2026 foi estendido até o fim de 2027 em maio. O treinador afirmou que recusou sondagens de outros clubes e que a renovação deu confiança à comissão técnica.",
+    "certo": "Segundo o Jornal Opinião, o contrato foi renovado em maio e vai até o fim de 2027. O treinador afirmou: \"Fui especulado por outros clubes, mas tomei a decisão de permanecer\".",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": "Tencati falou em ter uma 'zona de segurança' que permita ao grupo arriscar mais, sem o temor de ser demitido a cada derrota. A ideia é usar a continuidade para ousar no campo.",
+    "certo": "Sobre 2027, Tencati disse, segundo o Jornal Opinião: \"Não digo que é uma zona de conforto, mas uma zona de segurança para você ousar mais\".",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": " O elenco já conta com reforços como Heron e Gustavo Barreto, além de jogadores da base.",
+    "certo": "",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-chega-a-30-jogadores-no-elenco-para-temporada-2027-e-aguarda-chegada-de-mais-reforcos/"
+   },
+   {
+    "trecho": "Ele segue no clube em 2027 e diz ter recusado sondagens de outras equipes.",
+    "certo": "Ele segue no clube em 2027 e diz ter sido especulado por outros clubes, mas decidiu ficar.",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": "Sim. O contrato foi estendido até o fim de 2027, e ele diz ter recusado sondagens de outros clubes.",
+    "certo": "Sim. O contrato foi renovado até o fim de 2027, e ele diz que, mesmo especulado por outros clubes, decidiu permanecer.",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   },
+   {
+    "trecho": "diz ter recusado sondagens e segue no clube em 2027.",
+    "certo": "diz ter sido especulado por outros clubes e segue no Botafogo-SP em 2027.",
+    "fonte": "https://jornalopiniao.net/tencati-completa-um-ano-de-botafogo-sp-e-projeta-2027-seguranca-para-ousar-mais/"
+   }
+  ],
+  "motivo": "Tencati não disse que 'recusou sondagens': disse que foi especulado e decidiu permanecer (CBN: 'confirmou interesse, mas escolheu ficar'). 'Contrato até fim de 2026', 'renovação deu confiança à comissão', 'temor de ser demitido' e 'Heron e Gustavo Barreto como reforços' não estão nas fontes. A CBN não diz quais competições entram nas 45 partidas. Divergência de jogos/empates já está tratada no texto. Matéria de 24/11 tratada com data explícita no lide. Sem duplicata no site.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Entrevista de 24/11: a data está explícita no lide",
+    "Total de jogos e empates divergem entre CBN e Jornal Opinião (texto não informa)"
+   ],
+   "motivo": ""
+  }
+ },
+ "08.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Noroeste fechou com o lateral-direito Weverton, de 27 anos, que já está em Bauru treinando (94 FM, 01/12/2026)",
+    "fonte": "https://www.94fm.com.br/noticias/noroeste-fecha-com-lateral-direito-ex-vasco/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Passagens: Cruzeiro (revelado), Inter, Red Bull Bragantino, Vasco, Goiás, Ponte Preta, Figueirense, Ferroviária; 2026 em CRB e Londrina (rebaixado da Série B)",
+    "fonte": "https://www.94fm.com.br/noticias/noroeste-fecha-com-lateral-direito-ex-vasco/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Revelado pelo Cruzeiro; apresentado no Londrina em 30/03/2026",
+    "fonte": "https://www.folhadelondrina.com.br/esporte/weverton-explica-caracteristicas-e-mira-estreia-pelo-londrina-3292702e.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação: 'Sou um jogador muito ofensivo' (Folha de Londrina)",
+    "fonte": "https://www.folhadelondrina.com.br/esporte/weverton-explica-caracteristicas-e-mira-estreia-pelo-londrina-3292702e.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Começou como atacante e evolui na parte defensiva; forte é apoiar o ataque (o texto diz 'atacante de velocidade'; a Folha diz só 'atacante')",
+    "fonte": "https://www.folhadelondrina.com.br/esporte/weverton-explica-caracteristicas-e-mira-estreia-pelo-londrina-3292702e.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Eduardo Souza (chegou em outubro); diretoria prevê cerca de 28 jogadores (diretor Harlei Menezes); estreia fora, contra o Red Bull Bragantino, em 10/1",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-lanca-passaporte-de-ingressos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste x Corinthians em 13/1, Estádio Alfredo de Castilho (mandante Noroeste)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-no-paulista-2027-veja-detalhes-da-tabela/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela divulgada pela FPF em 25/11 (Placar): página bloqueada na conferência; as demais fontes não trazem a data",
+    "fonte": "https://placar.com.br/campeonatos-estaduais/fpf-divulga-tabela-completa-da-primeira-fase-do-paulistao-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Noroeste encaminhou mais uma peça para o Paulistão 2027. Segundo a Rádio 94 FM, de Bauru, o clube fechou com o lateral-direito Weverton, de 27 anos, que já está na cidade e trabalha com o grupo.",
+    "certo": "Segundo a Rádio 94 FM, de Bauru, em 1º de dezembro, o Noroeste fechou com o lateral-direito Weverton, de 27 anos, que já estava na cidade e trabalhava com o grupo.",
+    "fonte": "https://www.94fm.com.br/noticias/noroeste-fecha-com-lateral-direito-ex-vasco/"
+   },
+   {
+    "trecho": "começou a carreira como atacante de velocidade",
+    "certo": "começou a carreira como atacante",
+    "fonte": "https://www.folhadelondrina.com.br/esporte/weverton-explica-caracteristicas-e-mira-estreia-pelo-londrina-3292702e.html"
+   },
+   {
+    "trecho": "A chegada dá ao técnico Eduardo Souza uma opção a mais para a faixa direita e mais experiência em um elenco que o clube planeja fechar com cerca de 28 jogadores.",
+    "certo": "A chegada dá ao técnico Eduardo Souza uma opção a mais para a faixa direita. Segundo o Futebol Interior, a diretoria prevê um elenco de cerca de 28 jogadores.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-lanca-passaporte-de-ingressos/"
+   }
+  ],
+  "motivo": "Contratação atribuída à 94 FM (rádio regional de Bauru; fonte única confiável basta, sem anúncio oficial do clube, e o texto já diz que o TSP atualiza quando o clube oficializar). Lide dizia 'encaminhou' e depois 'fechou': unificado e datado. 'Atacante de velocidade' não está na Folha. Eduardo Souza e os 28 jogadores só aparecem no Futebol Interior, que não está na lista de fontes da matéria: acrescentar Futebol Interior (https://www.futebolinterior.com.br/noroeste-lanca-passaporte-de-ingressos/) em fontes. Mando: Noroeste mandante contra o Corinthians confirmado pelo Itatiaia; a estreia contra o Bragantino não afirma mando no texto. Idade 27 (94 FM) x 26 na Folha de março: compatível com aniversário, mantida a da 94 FM. Sem duplicata no site.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação baseada em uma rádio regional, sem anúncio oficial do Noroeste",
+    "Adicionar Futebol Interior à lista de fontes",
+    "Data 25/11 da tabela (Placar) não conferida: página bloqueada"
+   ],
+   "motivo": ""
+  }
+ }
+}
