@@ -431,6 +431,22 @@ def cmd_despublicar(a):
     print(f"OK: {nome}. Commit, push e avisar-site.")
 
 
+def cmd_corrigir(a):
+    """corrigir MAQ_ID --de "texto" --para "texto": troca um nome/termo errado em matéria da Máquina (texto, título, resumo,
+    FAQ, fontes, SEO e alt da foto). Só com pedido do Thiago ou do Vinicius (plugin 1.9.9+)."""
+    alvo = a[0]
+    de, para = a[a.index("--de") + 1], a[a.index("--para") + 1]
+    if not any(i["id"] == alvo for i in historico()["itens"]):
+        raise SystemExit(f"ERRO: {alvo} não é matéria da Máquina")
+    slot = agora().strftime("%Y-%m-%d %H:%M")
+    it = {"id": "c" + hashlib.md5((alvo + de + para).encode()).hexdigest()[:12], "tipo": "corrigir_texto", "alvo": alvo, "de": de, "para": para}
+    z = base64.b64encode(gzip.compress(json.dumps(it, ensure_ascii=False).encode("utf-8"))).decode()
+    nome = f"{slot.replace('-', '').replace(' ', '-').replace(':', '')}-corrigir-{alvo}-{it['id'][:5]}.json"
+    gravar(FILA / nome, {"v": 1, "id": it["id"], "publish_at": slot, "z": z})
+    escrever_indice()
+    print(f"OK: {nome}. Commit, push e avisar-site.")
+
+
 def foto_escolhida_por_redator(titulo):
     """01/12/2026 (Thiago: "atualizamos a foto e você voltou pra antiga"): a Máquina NUNCA troca uma foto que uma pessoa
     da redação pôs na matéria. Foto enviada pela Máquina tem autor 0 na biblioteca; qualquer outro autor = foto de gente.
@@ -1642,4 +1658,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     {"proximo": cmd_proximo, "historico": cmd_historico, "adicionar": cmd_adicionar, "sem-pauta": cmd_sem_pauta,
      "clube": cmd_clube, "limpar": cmd_limpar,
-     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "despublicar": cmd_despublicar, "grandes": cmd_grandes, "cotas-mundo": cmd_cotas_mundo, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])
+     "posjogo-pendentes": cmd_posjogo_pendentes, "avisar-site": cmd_avisar_site, "versoes-pendentes": cmd_versoes_pendentes, "original": cmd_original, "trocar-foto": cmd_trocar_foto, "cobertura-6h": cmd_cobertura, "youtube-canal": cmd_youtube_canal, "videos": cmd_videos, "lixeira": cmd_lixeira, "despublicar": cmd_despublicar, "corrigir": cmd_corrigir, "grandes": cmd_grandes, "cotas-mundo": cmd_cotas_mundo, "cotas": cmd_cotas, "intencoes": cmd_intencoes, "ja-tem": cmd_ja_tem, "evergreen": cmd_evergreen, "publicar-rascunhos": cmd_publicar_rascunhos}.get(cmd, lambda a: print(__doc__))(sys.argv[2:])
