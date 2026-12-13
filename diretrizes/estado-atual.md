@@ -155,3 +155,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - foco_fotos.py: 1.507 fotos analisadas (951 com rosto); rodar `python3 ferramentas/foco_fotos.py --n 200` depois de publicar (threads ok). Ajuste manual em api/foco_fotos.json → "manual".
 - Escudo Ferroviária: enviado à mão (Ferramentas → Escudos), versão quadrada com fundo branco.
 - Pendente: vídeos A3/A4 (União São João, São Caetano, Grêmio São-Carlense, América) na revisão do Chefe; tema 1.29.1 de origem desconhecida foi sobrescrito (Thiago avisado).
+
+## 13/12/2026 (tarde)
+- Conferido: tema no ar 1.30.1 (igual ao repo). Cotas 12h48: faltavam 53 (A4 🚨 12 clubes).
+- A4: nenhuma notícia nova de 7 dias nos 12 clubes; evergreen bloqueado (14 dias por clube; Lemense 11h30 e Barretos 15h já na fila). `sem-pauta` registrado para os 12, com sugestão à redação. Thiago avisado (URGENTE).
+- Pautas da Ponte Preta (19 reforços) e Portuguesa Santista já estavam publicadas; guias de Copinha de Botafogo-SP e Juventus já existem (27/11).
+- foco_fotos.py --n 200: +67 fotos (994 com rosto de 1.574); site relido.
