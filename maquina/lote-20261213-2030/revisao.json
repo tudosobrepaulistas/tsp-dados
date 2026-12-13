@@ -1,0 +1,252 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação",
+  "conferidos": [
+   {
+    "fato": "Napoli 1 x 1 Milan, 13/12/2026, Maradona, 15ª rodada",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pulisic aos 46', de três dedos, batendo Milinkovic-Savic",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "McTominay aos 52', lançado por De Bruyne",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro tempo 0 x 0; gols no início do 2º tempo",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Antes do jogo: Milan 4º com 33, empatado com Roma e Inter; Napoli 9º com 19",
+    "fonte": "https://www.fanpage.it/sport/live/napoli-milan-diretta-live-serie-a-orari-tv-formazioni-e-risultati/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Milan chega a 34; Napoli a 20, em 9º",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnicos Allegri e Rúben Amorim; escalações oficiais",
+    "fonte": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/napoli-milan/risultato-gol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h45 de Brasília e ESPN",
+    "fonte": "dados/jogos_mundo.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "segundo os números publicados pelo Fanpage antes do jogo e pelo Cinque Colonne depois dele.",
+    "certo": "segundo o Fanpage, antes do jogo, e a Adnkronos e o Cinque Colonne, depois dele.",
+    "fonte": "https://www.adnkronos.com/sport/serie-a-napoli-milan_4DPnXDTQDzo7UQf6HbkB8w"
+   }
+  ],
+  "motivo": "Fatos conferem; atribuição dos pontos pós-jogo ajustada (Adnkronos).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, sem aspas, foto = card próprio do jogo (Arte: TSP), jogo de hoje (13/12/2026), sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação",
+  "conferidos": [
+   {
+    "fato": "Lyon 1 x 2 Olympique de Marseille, 13/12/2026, Groupama Stadium, Ligue 1",
+    "fonte": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gouiri aos 18', chute cruzado no canto",
+    "fonte": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/lyon-1-2-marseille-gouiri-double-keeps-visitors-in-ligue-1-title-hunt-2026-12-13",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Athekame aos 27', chute da entrada da área após escanteio",
+    "fonte": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pênalti aos 35': Tagliafico derruba Gouiri, que converte",
+    "fonte": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "OM 2º, 8 pontos atrás do PSG",
+    "fonte": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/lyon-1-2-marseille-gouiri-double-keeps-visitors-in-ligue-1-title-hunt-2026-12-13",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "3 pontos à frente do Paris FC e 4 do Lyon, 4º",
+    "fonte": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h45 de Brasília; CazéTV e XSports",
+    "fonte": "dados/jogos_mundo.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Gouiri abriu o placar aos 18 minutos: recebeu de Pierre-Emile Højbjerg e bateu de fora da área, no canto, de acordo com a beIN Sports.",
+    "certo": "Gouiri abriu o placar aos 18 minutos, com um chute cruzado no canto, de acordo com o Foot Mercato e a beIN Sports.",
+    "fonte": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match"
+   }
+  ],
+  "motivo": "Fontes descrevem a jogada do 1º gol de forma diferente; detalhe removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, sem aspas, foto = card próprio do jogo (Arte: TSP), jogo de hoje (13/12/2026), sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "revisor": "Chefe de Redação",
+  "conferidos": [
+   {
+    "fato": "Real Madrid 5 x 0 Osasuna, 13/12/2026, Santiago Bernabéu",
+    "fonte": "https://espndeportes.espn.com/futbol/nota/_/id/17637753/real-madrid-vs-osasuna-resultado-claves-victoria-laliga",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16ª rodada",
+    "fonte": "https://www.tudn.com/futbol/la-liga/real-madrid-golea-al-osasuna-en-laliga-para-mantener-ritmo-del-barcelona",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mbappé de pênalti que ele sofreu, no 1º tempo",
+    "fonte": "https://www.tudn.com/futbol/la-liga/real-madrid-golea-al-osasuna-en-laliga-para-mantener-ritmo-del-barcelona",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bernardo Silva, Arda Güler e Vinicius Júnior no 2º tempo",
+    "fonte": "https://www.tudn.com/futbol/la-liga/real-madrid-golea-al-osasuna-en-laliga-para-mantener-ritmo-del-barcelona",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Autor do 5º gol: Espí (prenome diverge entre as fontes; só sobrenome)",
+    "fonte": "https://espndeportes.espn.com/futbol/nota/_/id/17637753/real-madrid-vs-osasuna-resultado-claves-victoria-laliga",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gol de Espí revisado pelo VAR e validado",
+    "fonte": "https://www.tudn.com/futbol/la-liga/real-madrid-golea-al-osasuna-en-laliga-para-mantener-ritmo-del-barcelona",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "40 pontos em 17 jogos, 2º, 8 atrás do Barcelona",
+    "fonte": "https://www.tudn.com/futbol/la-liga/real-madrid-golea-al-osasuna-en-laliga-para-mantener-ritmo-del-barcelona",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "17h de Brasília; CazéTV",
+    "fonte": "dados/jogos_mundo.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, sem aspas, foto = card próprio do jogo (Arte: TSP), jogo de hoje (13/12/2026), sem tema sensível."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação",
+  "conferidos": [
+   {
+    "fato": "Porto 3 x 2 Estrela da Amadora, 13/12/2026, Dragão, 14ª rodada",
+    "fonte": "https://www.dn.pt/desporto/golo-tardio-de-samu-garante-triunfo-do-fc-porto-por-3-2-na-receo-ao-estrela",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gol do Estrela aos 30', falta desviada para o meio da área",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-estrela-amadora-campeonato-portugues/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kevin Höög Jansson é o nome completo do jogador (Hoog/Jansson nas fontes)",
+    "fonte": "https://www.sabado.pt/desporto/detalhe/estrela-da-amadora-contrata-medio-sueco-kevin-hoog-jansson-ate-2028",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Froholdt de cabeça aos 39' e aos 48', após cruzamento de Pepê",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-estrela-amadora-campeonato-portugues/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Stoica aos 67' (22' do 2º tempo)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-estrela-amadora-campeonato-portugues/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Samu aos 85' após erro da defesa",
+    "fonte": "https://www.dn.pt/desporto/golo-tardio-de-samu-garante-triunfo-do-fc-porto-por-3-2-na-receo-ao-estrela",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Porto líder com 40, 6 a mais que o Benfica, que recebe o Braga na segunda, na Luz",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-estrela-amadora-campeonato-portugues/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estrela 14º com 14 pontos",
+    "fonte": "https://www.dn.pt/desporto/golo-tardio-de-samu-garante-triunfo-do-fc-porto-por-3-2-na-receo-ao-estrela",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "17h30 de Brasília; Disney+ Premium e YouTube da ESPN Brasil",
+    "fonte": "dados/jogos_mundo.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Victor Froholdt",
+    "certo": "Viktor Froholdt",
+    "fonte": "https://www.dn.pt/desporto/golo-tardio-de-samu-garante-triunfo-do-fc-porto-por-3-2-na-receo-ao-estrela"
+   }
+  ],
+  "motivo": "Grafia Viktor Froholdt (DN) em todas as ocorrências; Sábado incluída nas fontes para o nome Kevin Höög Jansson.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, sem aspas, foto = card próprio do jogo (Arte: TSP), jogo de hoje (13/12/2026), sem tema sensível."
+  }
+ }
+}
