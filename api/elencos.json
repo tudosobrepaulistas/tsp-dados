@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T00:55:00-03:00",
+ "gerado": "2026-12-13T07:01:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -3990,21 +3990,6 @@
      "posicao": "Atacante"
     },
     {
-     "nome": "Nicolas Careca",
-     "posicao": "Atacante",
-     "numeros": {
-      "jogos": 2,
-      "gols": 1,
-      "minutos": 112,
-      "minutos_estimados": true,
-      "clube": "Novorizontino",
-      "clubes": [
-       "Novorizontino"
-      ],
-      "fonte": "Base TSP (fichas técnicas conferidas)"
-     }
-    },
-    {
      "nome": "Reidiney",
      "posicao": "Atacante",
      "numeros": {
@@ -4101,7 +4086,15 @@
     }
    ],
    "chegaram": [],
-   "sairam": []
+   "sairam": [
+    {
+     "nome": "Nicolas Careca",
+     "para": "Ceará",
+     "tipo": "Saída",
+     "data": "2026-12-04",
+     "estava_no_elenco": true
+    }
+   ]
   },
   "palmeiras": {
    "atualizado": "2026-11-12T03:54:00-03:00",
@@ -7115,7 +7108,7 @@
    "sairam": []
   },
   "paulista-jundiai": {
-   "atualizado": "2026-12-04",
+   "atualizado": "2026-12-07",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -7585,6 +7578,20 @@
       ]
      },
      "comissao": true
+    },
+    {
+     "nome": "Jean Carlos",
+     "posicao": "Lateral",
+     "renovou": false,
+     "segue": true,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {
+      "idade": 24,
+      "idade_em": "2026-12-07"
+     },
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -10131,7 +10138,7 @@
    "sairam": []
   },
   "noroeste": {
-   "atualizado": "2026-10-20",
+   "atualizado": "2026-12-12",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -10165,6 +10172,36 @@
       ]
      },
      "comissao": true
+    },
+    {
+     "nome": "Lucas Fernandes",
+     "posicao": "Meia",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 2,
+      "gols": 0,
+      "minutos": 136,
+      "minutos_estimados": false,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "São Bernardo",
+     "ficha": {
+      "idade": 29,
+      "idade_em": "2026-12-12",
+      "clubes_anteriores": [
+       "São Paulo",
+       "São Bernardo"
+      ]
+     },
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -10173,6 +10210,12 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-10-20"
+    },
+    {
+     "nome": "Lucas Fernandes",
+     "de": "São Bernardo",
+     "tipo": "Contratação",
+     "data": "2026-12-12"
     }
    ],
    "sairam": []

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T00:55:00-03:00",
+ "gerado": "2026-12-13T07:01:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,62 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-12-lucas-fernandes-noroeste",
+   "data": "2026-12-12",
+   "jogador": "Lucas Fernandes",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Revelado pelo São Paulo; em 2026 jogou pelo São Bernardo (Copa Sul-Sudeste e Série B). Reforço para o Paulistão 2027.",
+   "de": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Noroeste",
+    "slug": "noroeste",
+    "id": 900085,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.futebolinterior.com.br/noroeste-traz-meia-revelado-no-tricolor/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 2,
+    "gols": 0,
+    "minutos": 136,
+    "minutos_estimados": false,
+    "clube": "São Bernardo",
+    "clubes": [
+     "São Bernardo"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 29,
+    "idade_em": "2026-12-12",
+    "clubes_anteriores": [
+     "São Paulo",
+     "São Bernardo"
+    ]
+   },
+   "comissao": false,
+   "dono": "noroeste"
+  },
   {
    "id": "2026-12-11-erick-conceicao-sao-caetano",
    "data": "2026-12-11",
@@ -2162,6 +2218,66 @@
    },
    "comissao": false,
    "dono": "itapirense"
+  },
+  {
+   "id": "2026-12-04-nicolas-careca-ceara",
+   "data": "2026-12-04",
+   "jogador": "Nicolas Careca",
+   "posicao": "Atacante",
+   "tipo": "saida",
+   "tipo_nome": "Saída",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Anunciado pelo Ceará como primeiro reforço de 2027 (pré-contrato até dezembro de 2027).",
+   "de": {
+    "nome": "Novorizontino",
+    "slug": "novorizontino",
+    "id": 900021,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Ceará",
+    "slug": "",
+    "id": 900035,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://diariodonordeste.verdesmares.com.br/jogada/ceara-anuncia-nicolas-careca-como-primeiro-reforco-para-a-temporada-2027-1.3809967",
+    "https://jornalopiniao.net/contratacoes-do-novorizontino-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 2,
+    "gols": 1,
+    "minutos": 112,
+    "minutos_estimados": true,
+    "clube": "Novorizontino",
+    "clubes": [
+     "Novorizontino"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [
+    {
+     "texto": "Campeão Brasileiro Série B 2026",
+     "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-anuncia-nicolas-careca-como-primeiro-reforco-para-a-temporada-2027-1.3809967"
+    }
+   ],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {
+    "idade": 29,
+    "idade_em": "2026-12-04",
+    "contrato": "Ceará até dezembro de 2027"
+   },
+   "comissao": false,
+   "dono": "novorizontino"
   },
   {
    "id": "2026-12-04-luiz-guanabara-itapirense",
