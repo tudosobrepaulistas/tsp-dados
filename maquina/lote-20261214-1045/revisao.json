@@ -1,0 +1,82 @@
+{
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final em 16/12 (quarta, ida, horário e estádio a definir) e 20/12, com a volta em Araraquara",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "DGABC cita as datas 16 e 20/12 como 'previstas' e a volta em Araraquara, sem horário",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374093/palmeiras-vence-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal de volta: Palmeiras 1x0 São Paulo, 13/12, Arena Barueri, gol de Fê Palermo; ida 1x0 para o São Paulo; agregado 1x1; pênaltis 4x3 Palmeiras",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 1x0 e pênaltis 4x3 (segunda fonte)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374093/palmeiras-vence-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária eliminou o Red Bull Bragantino com agregado de 3 a 0",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374093/palmeiras-vence-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Ferroviária venceu o Red Bull Bragantino por 1 a 0 em Bragança Paulista, na ida da semifinal, e por 2 a 0 na Fonte Luminosa, na volta, em 12 de dezembro. Os gols de Luana e Júlia Beatriz definiram a classificação da equipe de Araraquara.",
+    "certo": "A Ferroviária eliminou o Red Bull Bragantino na outra semifinal, com placar agregado de 3 a 0.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374093/palmeiras-vence-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino"
+   },
+   {
+    "trecho": "O Palmeiras perdeu a ida para o São Paulo por 1 a 0, em Campinas, e venceu",
+    "certo": "O Palmeiras perdeu a ida para o São Paulo por 1 a 0 e venceu",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "A Ferroviária eliminou o Red Bull Bragantino (1 a 0 e 2 a 0); o Palmeiras passou pelo São Paulo nos pênaltis (4 a 3).",
+    "certo": "A Ferroviária eliminou o Red Bull Bragantino (agregado de 3 a 0); o Palmeiras passou pelo São Paulo nos pênaltis (4 a 3).",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374093/palmeiras-vence-sao-paulo-nos-penaltis-e-vai-a-final-do-paulista-feminino"
+   },
+   {
+    "trecho": "ainda constam como \"a definir\", segundo a Gazeta Esportiva.",
+    "certo": "ainda constam como \"a definir\".",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "indica que o segundo jogo será",
+    "certo": "indica que o jogo de volta será",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "venceram por 4 a 3, conforme a Gazeta Esportiva.",
+    "certo": "venceram por 4 a 3.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "ainda consta como a definir, segundo a Gazeta Esportiva.",
+    "certo": "ainda consta como a definir.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   }
+  ],
+  "motivo": "Núcleo confere nas duas fontes; detalhes sem fonte retirados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Datas e horários ainda dependem da FPF; DGABC diz 'previstas'"
+   ],
+   "motivo": "Com as correções, todos os fatos têm fonte; texto original; sem foto de terceiros; sem tema sensível."
+  }
+ }
+}
