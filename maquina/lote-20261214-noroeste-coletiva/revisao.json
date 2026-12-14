@@ -1,0 +1,50 @@
+{
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": ["Aspas de Harlei Menezes conferidas com a transcrição (21:40, 21:09, 23:49)", "Fala sobre time com fome do técnico Eduardo Souza (21:40), escolha dos reforços (20:43), documentação (20:19), emprestados de volta (23:25), consultas do Brasileiro (22:56)", "Perfil de Harlei (ex-goleiro, ídolo e ex-diretor do Goiás, executivo do Santa Cruz-PE) conferido no Mais Goiás", "11/12/2026 foi sexta-feira", "Foto: print do vídeo oficial da TV Norusca, crédito Divulgação/Noroeste"],
+  "correcoes": [
+   {"trecho": "um time com fome. Segundo o dirigente, essa é a cara que o clube quer mostrar desde a estreia.", "certo": "um time com fome."},
+   {"trecho": " Harlei não citou nomes e disse que o grupo ainda pode receber mais alguém se aparecer uma oportunidade de mercado.", "certo": ""},
+   {"trecho": "Harlei elogiou o trabalho que encontrou ao chegar e destacou a volta dos jogadores que estavam emprestados a outros clubes em 2026. Segundo ele, todos já estão em Bauru e treinando, o que ajuda numa competição curta que pede arrancada forte.", "certo": "Harlei destacou o trabalho para segurar os jogadores que estavam emprestados e fizeram boas campanhas em outros clubes. Segundo ele, todos estão de volta, já treinam em Bauru e chegam com vontade de defender a camisa alvirrubra numa competição que pede arrancada forte."},
+   {"trecho": ", o que, para ele, mostra a vitrine que o clube ganhou.", "certo": "."},
+   {"trecho": " Ele não citou nomes e disse que o elenco ainda pode receber mais um reforço se surgir uma oportunidade de mercado.", "certo": ""}
+  ],
+  "motivo": "Tirados trechos sem base na transcrição: 'cara desde a estreia', 'pode receber mais alguém se aparecer oportunidade' (texto e FAQ), 'elogiou o trabalho que encontrou', 'competição curta' e a interpretação 'vitrine'.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": [], "motivo": ""}
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": ["Aspas de Reinaldo Mandaliti conferidas com a transcrição (28:54, 25:44, 28:45); citação da indenização termina antes de 'que é a remuneração total', parafraseado no parágrafo seguinte", "14º lugar e gol aos 49 do 2º tempo (27:22), Palmeiras/Paulo Nobre (25:44), crítica x virtude (25:29), bauruense desdenha (28:33), ano da vitória (29:20)", "Valor da indenização é declaração do dirigente, atribuída", "Foto: print do vídeo oficial, crédito Divulgação/Noroeste"],
+  "correcoes": [
+   {"trecho": "disse que o time ficou fora da Copa do Brasil e da Série D por um gol sofrido aos 49 minutos do segundo tempo contra o São Bernardo. Para ele, faltou sorte, e o trabalho cresce ano a ano.", "certo": "disse que o time só ficou fora da Copa do Brasil e da Série D por causa de um gol sofrido aos 49 minutos do segundo tempo. Para ele, o trabalho vem crescendo ano a ano."}
+  ],
+  "motivo": "Adversário (São Bernardo) e 'faltou sorte' não estão na fala nem nas fontes; retirados.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": [], "motivo": ""}
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": ["Aspas de Lela conferidas com a transcrição (2:08, 3:46, 4:41); 'norestino' = noroestino", "Nome Reinaldo Felisbino, nascido em Bauru em 1962, clubes (Inter de Limeira, Fluminense, Coritiba) e filhos Richarlyson e Alecsandro: Bem Paraná", "Final de 1985 contra o Bangu no Maracanã: Lance!", "Estreia aos 16 anos (1978), volta nos anos 1990, pedido aos filhos (5:11): transcrição", "Foto: print do vídeo oficial; redator confere se o quadro mostra o Lela"],
+  "correcoes": [
+   {"trecho": "foi homenageado no lançamento", "certo": "esteve no lançamento"},
+   {"trecho": "jejum de 11 jogos em Bauru", "certo": "jejum de 11 jogos sem gol"},
+   {"trecho": "O ex-ponta lembrou o empate por 1 a 1 com o Corinthians de Sócrates, em Bauru. Segundo ele, o Noroeste estava havia 11 jogos sem marcar, e o gol que ele fez acabou com o jejum.", "certo": "O ex-atacante lembrou um jogo contra o time de Sócrates: o adversário saiu na frente, e ele marcou o gol de empate do Noroeste. Segundo Lela, o time estava havia 11 jogos sem marcar, e o gol acabou com o jejum."},
+   {"trecho": "E foi uma felicidade total. Eu saí na cidade", "certo": "E foi uma felicidade total (...). Eu saí na cidade"},
+   {"trecho": "Na conversa, o apresentador da TV Norusca contou que o comércio de Bauru tinha feito uma promoção para premiar quem marcasse o gol que acabaria com a má fase.", "certo": "Depois do gol, contou Lela, ele saiu pela cidade recebendo prêmios."},
+   {"trecho": "Ele relembrou o gol no 1 a 1 com o Corinthians que acabou", "certo": "Ele relembrou o gol de empate contra o time de Sócrates que acabou"},
+   {"trecho": "Lela é Reinaldo Felisbino, ex-ponta-direita nascido em Bauru.", "certo": "Lela é Reinaldo Felisbino, ex-atacante nascido em Bauru em 1962."},
+   {"trecho": "O do empate por 1 a 1 com o Corinthians, em Bauru, no fim dos anos 1970. Segundo Lela, o Noroeste estava havia 11 jogos sem marcar, e o comércio da cidade premiou o autor do gol.", "certo": "O gol de empate contra o time de Sócrates, no fim dos anos 1970. Segundo Lela, o Noroeste estava havia 11 jogos sem marcar, e ele saiu pela cidade recebendo prêmios."},
+   {"trecho": "relembra o gol no Corinthians que acabou com 11 jogos sem gols em Bauru.", "certo": "relembra o gol que acabou com um jejum de 11 jogos sem gols do Noroeste."}
+  ],
+  "motivo": "Placar final (1 a 1), adversário Corinthians e local (Bauru) não são confirmados pela fala nem pelas fontes (Lela diz só 'contra o Sócrates', 'saíram ganhando de 1 a 0, nós conseguimos empatar'); promoção do comércio contada pelo apresentador não está na transcrição; 'homenageado' sem base; 'ponta-direita' não confere (Bem Paraná: ponta, ponta-de-lança e centroavante); aspa tinha corte sem marcação.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": [], "motivo": ""}
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": ["Aspas conferidas: Mandaliti (28:03) e Juninho Perez (16:08); 'Jump' = Junpe, 'a sociedade' = à sociedade", "Loja no Bauru Shopping aberta após o evento, produtos do Bauru Basquete e Sesi Vôlei (14:38, 14:54); três esportes de Bauru (27:48); tentativa de dois anos antes sem resposta (16:30); calendário anual (17:33)", "Physicus substituída e trilhos ferroviários: matéria do lançamento do TSP já revisada (fontes ge, Agência Razão); ge acrescentado às fontes", "Foto: print do vídeo oficial, crédito Divulgação/Noroeste"],
+  "correcoes": [
+   {"trecho": "Mandaliti agradeceu à antiga marca e disse que ela continua parceira do Noroeste em materiais e na academia.", "certo": "Segundo Mandaliti, a antiga marca continua parceira do Noroeste em materiais e na academia.", "fonte": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/12/noroeste-lanca-uniformes-para-2027-com-nova-fornecedora-e-referencias-a-ferrovia-veja-fotos.ghtml"}
+  ],
+  "motivo": "'Agradeceu à antiga marca' não está na transcrição; Physicus e trilhos ferroviários estavam sem fonte listada na matéria (acrescentado o ge, fonte da matéria do lançamento).",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": [], "motivo": ""}
+ }
+}
