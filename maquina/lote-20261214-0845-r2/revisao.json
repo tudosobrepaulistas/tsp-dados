@@ -1,0 +1,28 @@
+{
+"07.json": {
+ "veredito": "corrigir",
+ "conferidos": [
+  {"fato": "Ryan Augusto, lateral-direito, 19 anos, contrato até 31/01/2029 (Terra, 4/12)", "fonte": "https://www.terra.com.br/esportes/bragantino/quem-e-a-joia-do-bragantino-que-interessa-ao-barcelona-veja,bf15701c456a8daf88e95ae6424b85a49z6iqstv.html", "status": "ATRIBUIDO"},
+  {"fato": "Barcelona monitora há meses; Arsenal acompanha e fez consulta informal ao Bragantino", "fonte": "https://www.terra.com.br/esportes/bragantino/quem-e-a-joia-do-bragantino-que-interessa-ao-barcelona-veja,bf15701c456a8daf88e95ae6424b85a49z6iqstv.html", "status": "ATRIBUIDO"},
+  {"fato": "15 jogos em 2026, 11 como titular no Brasileirão, 1 assistência, cerca de 3 meses fora por lesão no menisco, 8 convocações para o Sub-20", "fonte": "https://www.terra.com.br/esportes/bragantino/quem-e-a-joia-do-bragantino-que-interessa-ao-barcelona-veja,bf15701c456a8daf88e95ae6424b85a49z6iqstv.html", "status": "ATRIBUIDO"},
+  {"fato": "Cruzeiro do Sul (2/12): Barcelona e Arsenal acompanham, sondagens sem fontes identificadas; contrato até 31/01/2029 renovado em 2026; perfil ofensivo, velocidade, bola parada, corredor e por dentro", "fonte": "https://www.jornalcruzeiro.com.br/trends/2026/12/768992-barcelona-e-arsenal-querem-jogador-do-bragantino-enquanto-chelsea-quer-defensor-do-palmeiras.html", "status": "ATRIBUIDO"}
+ ],
+ "correcoes": [
+  {"trecho": "O Bragantino não se manifestou publicamente sobre o assunto.", "certo": "As reportagens não trazem manifestação do Bragantino sobre o assunto.", "fonte": "https://www.terra.com.br/esportes/bragantino/quem-e-a-joia-do-bragantino-que-interessa-ao-barcelona-veja,bf15701c456a8daf88e95ae6424b85a49z6iqstv.html"}
+ ],
+ "motivo": "Nada novo sem fonte entrou; ajustes de forma conferem (título, 'anunciada', retirada das expressões de método). Única correção: as duas fontes só não trazem fala do clube, o texto afirmava que o clube não se manifestou. Rumor tratado como rumor, sem proposta oficial.",
+ "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Rumor de mercado: sem proposta oficial, texto deixa claro", "Apelido 'Massa Bruta' não consta nas fontes lidas (baixo risco)", "Foto pendente"], "motivo": "Atribuições presentes ao Terra e ao Cruzeiro do Sul; sem exclusiva do TSP; Transfermarkt (valor de mercado no Terra) não usado."}
+},
+"08.json": {
+ "veredito": "aprovado",
+ "conferidos": [
+  {"fato": "Grupo 14 (Botafogo-SP, I9, Coritiba, União ABC-MS), sede Cravinhos", "fonte": "https://cbnribeirao.com.br/copinha-2027-define-grupos-e-confirma-comercial-no-palma-travassos-e-botafogo-sp-jogando-em-cravinhos/", "status": "CONFIRMADO"},
+  {"fato": "Início em 2 de janeiro, final em 25 de janeiro; turno único, 3 jogos, dois melhores avançam; estádio de Cravinhos não informado", "fonte": "https://cbnribeirao.com.br/copinha-2027-define-grupos-e-confirma-comercial-no-palma-travassos-e-botafogo-sp-jogando-em-cravinhos/", "status": "CONFIRMADO"},
+  {"fato": "57ª edição, 128 equipes em 32 grupos; dois melhores avançam; estádio não nomeado", "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-comercial-e-botafogo-conhecem-adversarios-na-primeira-fase/", "status": "CONFIRMADO"},
+  {"fato": "Estreia do profissional no Paulistão contra o Primavera, em Indaiatuba, em 10/01, data provisória (FPF ainda não definiu dias e horários)", "fonte": "https://www.tribunaribeirao.com.br/botafogo-se-reapresenta-e-fara-tres-jogos-treinos-antes-do-paulistao/", "status": "ATRIBUIDO"}
+ ],
+ "correcoes": [],
+ "motivo": "Texto atual confere com as fontes; nada novo sem fonte. 'O nome do estádio ainda não foi informado' é compatível com CBN e ACidade ON. Estreia do profissional corretamente atribuída à Tribuna Ribeirão e como data prevista.",
+ "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Apelido 'Pantera' não consta nas fontes lidas (baixo risco)", "Foto pendente"], "motivo": "Sem exclusiva; fontes regionais citadas; base (Copinha) sem tema sensível."}
+}
+}
