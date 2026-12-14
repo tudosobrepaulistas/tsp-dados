@@ -241,14 +241,33 @@ def chave_jm(dia, j):
 
 
 def cmd_destacar(a):
-    """destacar --data D --jogos "Casa x Fora" "Casa2 x Fora2" ... (12 a 20 jogos: os da página Futebol internacional).
+    """destacar --data D --jogos "Casa x Fora" "Casa2 x Fora2" ... (6 a 20 jogos: os da página Futebol internacional).
+    14/12/2026: só entram jogos com ESCUDO e FICHA (página do time) dos dois lados.
     Ordem importa: os 12 PRIMEIROS são os mais badalados do dia e vão para a home.
     Os outros jogos do dia ficam só nas páginas dos campeonatos."""
     d = base_jogos()
     lista = d["dias"].get(a.data) or sys.exit(f"sem jogos em {a.data}: rode `jogos` antes")
     quer = [tuple(x.strip() for x in re.split(r"\s+x\s+", s, maxsplit=1)) for s in a.jogos]
-    if not 12 <= len(quer) <= 20:
-        sys.exit(f"escolha de 12 a 20 jogos (veio {len(quer)})")
+    if not 6 <= len(quer) <= 20:
+        sys.exit(f"escolha de 6 a 20 jogos (veio {len(quer)})")
+    # 14/12/2026 (Thiago): "só pode agendar os jogos se tiver os logos e criar as equipes".
+    # Cada time precisa de ESCUDO (dados/escudos_mundo.json: "escudos" = endereço oficial, ou "wiki" = nome do artigo da
+    # Wikipédia) e de FICHA (dados/clubes_mundo.json, `clubes_mundo.py adicionar`). Falta algo = o jogo não entra.
+    em = tsp.ler(DADOS / "escudos_mundo.json", {})
+    com_escudo = set(em.get("escudos", {})) | set(em.get("wiki", {}))
+    fichas = set(tsp.ler(DADOS / "clubes_mundo.json", {"clubes": {}}).get("clubes", {}))
+    faltas = []
+    for j in lista:
+        if (j["casa"], j["fora"]) not in quer:
+            continue
+        for lado in ("casa", "fora"):
+            n = j[lado]
+            if n not in com_escudo and not j.get("escudo_" + lado) and not j.get("wiki_" + lado):
+                faltas.append(f"{n}: sem escudo (ponha em dados/escudos_mundo.json)")
+            if slug(n) not in fichas:
+                faltas.append(f"{n}: sem página do time (crie a ficha {slug(n)} com `clubes_mundo.py adicionar`)")
+    if faltas:
+        sys.exit("NÃO AGENDADO (regra de 14/12/2026: só com escudo e página do time):\n- " + "\n- ".join(dict.fromkeys(faltas)))
     achados = 0
     for j in lista:
         j["destaque"] = (j["casa"], j["fora"]) in quer
@@ -421,6 +440,7 @@ def cmd_sem_escudo(a=None):
     """Times dos jogos de hoje em diante sem escudo garantido (sem endereço em dados/escudos_mundo.json).
     Confira no site se a Wikipédia deu o escudo; se aparecer só a inicial, ache o escudo no site oficial do clube."""
     esc = tsp.ler(DADOS / "escudos_mundo.json", {}).get("escudos", {})
+    esc = {**esc, **tsp.ler(DADOS / "escudos_mundo.json", {}).get("wiki", {})}  # 14/12/2026: nome da Wikipédia também conta
     hj = hoje().isoformat()
     vistos = set()
     for dia, lista in sorted(base_jogos()["dias"].items()):

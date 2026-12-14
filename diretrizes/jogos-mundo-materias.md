@@ -5,7 +5,11 @@
   nas páginas dos campeonatos (/campeonato/<liga>/, bloco "Jogos de hoje"), e a página internacional lista
   "Outros jogos por campeonato" com link para cada liga.
 - Escolha dos destaques (todo dia, depois de gravar a agenda com `pelo_mundo.py jogos`):
-  `python3 ferramentas/pelo_mundo.py destacar --data AAAA-MM-DD --jogos "Casa x Fora" ...` (de 12 a 20 jogos; os 12 PRIMEIROS são os mais badalados e vão para a home).
+  `python3 ferramentas/pelo_mundo.py destacar --data AAAA-MM-DD --jogos "Casa x Fora" ...` (de 6 a 20 jogos; os 12 PRIMEIROS são os mais badalados e vão para a home).
+  **14/12/2026 (Thiago): só agenda jogo com ESCUDO e PÁGINA DO TIME dos dois lados.** Antes do `destacar`:
+  `pelo_mundo.py sem-escudo` (ponha o nome do artigo da Wikipédia em `dados/escudos_mundo.json` → "wiki", ou o endereço do
+  escudo no site oficial → "escudos") e `clubes_mundo.py fila` (crie a ficha de cada time que falta). O `destacar` recusa
+  jogo sem os dois. No site (tema 1.31.0), jogo cujo escudo não carregou não aparece (nunca mais a inicial no lugar do escudo).
   Prioridade: jogo com paulista do Radar, grandes da Europa (Real, Barça, City, Liverpool, Bayern, PSG, Inter, Milan,
   Juventus...), Libertadores/Sul-Americana, mata-mata de copa, clássicos, seleções. Horários espalhados no dia.
 - O que falta escrever: `python3 ferramentas/pelo_mundo.py materias`.
