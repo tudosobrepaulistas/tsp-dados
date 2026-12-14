@@ -1,0 +1,62 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Matheus Freire, volante, 30 anos, anunciado em 11/12/2026; 145 jogos e 3 gols; títulos MS",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373852/sao-caetano-fecha-com-o-volante-matheus-freire-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Érick Conceição, zagueiro, 21 anos; base Cruzeiro-AL, Portuguesa Santista, Sergipe; Barcelona-SP; 13 jogos",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Raphael Pereira técnico, campeão A4 2024 e 2025; semifinal 2026 4 a 3 agregado",
+    "fonte": "https://www.dgabc.com.br/Noticia/4369293/sao-caetano-anuncia-raphael-pereira-como-novo-treinador-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reforços anteriores Renato Marola, Kaio Teixeira, Caio Egídio e permanência de Pedro Luiz Sanches",
+    "fonte": "https://www.dgabc.com.br/Noticia/4372267/sao-caetano-anuncia-renato-marola-como-primeiro-reforco-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A4 começa em 14/02; São Caetano no Grupo 2",
+    "fonte": "https://jogandojuntos.com.br/jacarei-abre-pre-temporada-com-novo-tecnico/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O São Caetano anunciou nesta sexta-feira (11) mais dois jogadores",
+    "certo": "O São Caetano anunciou na última sexta-feira (11) mais dois jogadores",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373852/sao-caetano-fecha-com-o-volante-matheus-freire-para-2027"
+   },
+   {
+    "trecho": "Os dois chegam ao Anacleto Campanella para a Série A4 do Campeonato Paulista e a Copa Paulista",
+    "certo": "Os dois chegam para a Série A4 do Campeonato Paulista e a Copa Paulista",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco"
+   },
+   {
+    "trecho": "O zagueiro ganhou visibilidade no Barcelona-SP, da capital, durante a Segunda Divisão do Paulista.",
+    "certo": "O zagueiro ganhou visibilidade no Barcelona-SP durante a Segunda Divisão do Paulista.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco"
+   }
+  ],
+  "motivo": "Fatos conferem com o Diário do Grande ABC; três ajustes de data relativa e detalhes sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Grupo 2 e início da A4 (14/02) com fonte única local (Jogando Juntos)"
+   ],
+   "motivo": "Texto próprio, sem aspas; foto pendente sugere Divulgação/São Caetano ou print da FPF."
+  }
+ }
+}
