@@ -176,3 +176,8 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 ## 14/12/2026
 - 00h20 (Thiago): JOGOS DO MUNDO SÓ COM ESCUDO E PÁGINA DO TIME. `pelo_mundo.py destacar` recusa jogo sem escudo (dados/escudos_mundo.json, "escudos" ou "wiki") e sem ficha (dados/clubes_mundo.json); mínimo agora 6 jogos. Tema 1.31.0: jogo cujo escudo não carregou some da página (nunca mais a inicial); agenda em cards fechados, mesma altura, forma só com 3+ jogos registrados, "pelo/pela" certo. Escudos (nome da Wikipédia) para 14 times de hoje: Obolon, Epitsentr, Kerala Blasters, Punjab, Karpaty, Kryvbas, Gaziantep, Kifisia, Piast, Zagłębie, Eldense, Andorra, Sochaux, Montpellier.
   - Pendente: fichas (página do time) dos times de hoje; o `destacar` de amanhã só passa com elas.
+
+### 14/12/2026 00h50 — escudos que faltavam
+- Escudos dos sites oficiais em `dados/escudos_mundo.json` → "escudos": Kerala Blasters, Punjab (punjabfc.com), Epitsentr (fcepicentr.com.ua), Kifisia (kifisiafc.gr) e Obolon (o servidor do TSP não baixa de fc.obolon.ua; usado o arquivo obolon.png do site oficial do Epitsentr).
+- Agenda de 14/12 no ar com os 13 jogos e 0 iniciais.
+- Pendente: fichas (`clubes_mundo.py adicionar`) dos times dos próximos dias; sem ficha, o `destacar` recusa o jogo.
