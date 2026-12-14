@@ -1,0 +1,75 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Primeiro jogo-treino da pré-temporada, manhã de sábado 12/12/2026, contra o Pouso Alegre",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Local: Estádio Waldir Mello, Borda da Mata (MG)",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pouco mais de duas semanas de trabalho; Pouso Alegre disputa o Módulo I do Mineiro e a Série D",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Placar não divulgado no release; matéria não traz placar",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas 1 de Anderson Márcio idênticas ao release",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aspas 2 de Anderson Márcio idênticas ao release (trecho inicial, sem a última frase)",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia na A3 em 24/01/2027 contra o União Barbarense, Estádio Coronel Francisco Vieira, Itapira; horário a definir pela FPF",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Itapirense faz o primeiro jogo-treino da pré-temporada contra o Pouso Alegre e técnico vê resultado acima do esperado",
+    "certo": "Itapirense faz primeiro jogo-treino contra o Pouso Alegre; técnico vê desempenho acima do esperado",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf"
+   },
+   {
+    "trecho": "o resultado ficou acima do esperado",
+    "certo": "o desempenho ficou acima do esperado",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf"
+   },
+   {
+    "trecho": "primeiro jogo-treino de 2027?",
+    "certo": "primeiro jogo-treino da pré-temporada?",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf"
+   },
+   {
+    "trecho": "Itapirense enfrenta o Pouso Alegre em Borda da Mata no primeiro jogo-treino de 2027",
+    "certo": "Itapirense enfrentou o Pouso Alegre em Borda da Mata no primeiro jogo-treino da pré-temporada",
+    "fonte": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/fotos_temp/press-release-itapirense-2026-12-12.pdf"
+   }
+  ],
+  "motivo": "Fatos e aspas batem com o release oficial de 12/12/2026; texto reescrito com palavras próprias. Corrigido: 'resultado' sugeria placar (o técnico falou do desempenho), 'jogo-treino de 2027' (foi em 12/12/2026) e verbo no presente na meta description. Título encurtado para o limite de 100 caracteres.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
