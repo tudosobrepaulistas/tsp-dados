@@ -1,0 +1,97 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [],
+  "correcoes": [],
+  "motivo": "As duas fontes (site oficial do Botafogo-SP e ACidade ON) nao puderam ser abertas na conferencia (WebFetch bloqueado por falta de permissao). Nada do texto foi confirmado e a materia inteira depende dessas duas fontes. Alem disso, os numeros de Derek (40 jogos e 4 gols em 2026, 30 partidas e 3 gols pelo Nautico, 38 jogos e 10 gols e 7 partidas pelo Guarani, 'levantamento do TSP no oGol') vieram do oGol, fonte retirada: precisam sair do corpo, do resumo, do FAQ e do campo 'resumo' (3o item), salvo se as duas fontes oficiais os trouxerem. Reenviar para nova conferencia quando as fontes abrirem; nesse caso, remover o paragrafo de numeros do oGol e a frase 'Os numeros de Derek citados nesta materia sao um recorte do levantamento do TSP', e deixar claro que o anuncio foi em 4 de dezembro (ja esta no lide).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": ["Fontes nao abertas na conferencia", "Numeros oriundos do oGol (fonte proibida em materia)"],
+   "motivo": "Impossivel conferir contra as fontes; dados do oGol precisam sair."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Felipe Azevedo, 39 anos, retorno ao Capivariano anunciado em 5 de dezembro de 2026", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Nascido em Ubatuba (SP)", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Clubes: XV de Piracicaba, Ponte Preta, Ituano, Juventude, Paulista de Jundiai, Santos, Sport, Ceara, America-MG (mais de 250 jogos entre 2019 e 2024), Botafogo-PB", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Exterior: Petrzalka, Busan IPark, Chiangrai United; artilheiro e campeao da Copa da Tailandia 2017 com seis gols", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Campeao cearense 2012 e 2018 (Ceara); Pernambucano e Copa do Nordeste 2014 (Sport)", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Gol no ultimo lance que garantiu a classificacao inedita as quartas do Paulistao 2026 (atribuido ao Futebol Interior)", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "ATRIBUIDO"},
+   {"fato": "Estreia no Paulistao 2027 em 10 de janeiro, contra o Palmeiras, no Carlos Colnaghi", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"},
+   {"fato": "Reforcos Ravanelli, Matheus Guilherme, Guilherme Nogueira e Daniel Baianinho; tecnico Elio Sizenando", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/", "status": "CONFIRMADO"}
+  ],
+  "correcoes": [
+   {"trecho": "e começou no XV de Piracicaba. Depois, jogou por Ponte Preta", "certo": "e, segundo o Futebol Interior, defendeu XV de Piracicaba, Ponte Preta", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/"},
+   {"trecho": "Também atuou no Botafogo-PB, de onde chega ao Capivariano.", "certo": "Também atuou no Botafogo-PB.", "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/"}
+  ],
+  "motivo": "Fatos confirmados pela unica fonte (Futebol Interior, veiculo regional confiavel, regra de 30/11). Duas afirmacoes iam alem da fonte: 'comecou no XV de Piracicaba' (a fonte so lista o clube) e 'Botafogo-PB, de onde chega' (a fonte nao diz o clube de origem). Anuncio de 5/12 ja esta datado no lide e no resumo. Clube e so o Capivariano (regra 30).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": ["Fonte unica (Futebol Interior); credito da foto Bruno Cruz/Capivariano deve ser checado no site ou rede oficial do clube"],
+   "motivo": "Sem aspas, sem tema sensivel; texto proprio."
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [],
+  "correcoes": [],
+  "motivo": "As duas fontes (Futebol Interior e Diario do Para) nao puderam ser abertas na conferencia (WebFetch bloqueado por falta de permissao). Nome, idade, contrato ate novembro de 2027, 21 jogos pelo Remo, Supercopa Grao-Para 2026, 'terceiro reforco', Rogerio Correa e Serie B 2027 nao foram confirmados, e a materia inteira depende dessas fontes. Reenviar para nova conferencia quando as fontes abrirem. Ao reenviar, conferir tambem: 'ex-camisa 10' como expressao atribuida ao Diario do Para, 'volta ao Paulistao e disputa a Serie B de 2027' (competicoes nao ligadas a fonte), 'treinador completou um ano no clube' (sem fonte listada) e a data do anuncio (4/12 ja esta no lide).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": ["Fontes nao abertas na conferencia", "Frases sobre Rogerio Correa e calendario 2027 sem fonte na lista"],
+   "motivo": "Impossivel conferir contra as fontes."
+  }
+ },
+ "11.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Kelme fornecera material esportivo da Ponte Preta de 2027 a 2029 (tres temporadas)", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Acordo anunciado pela diretoria na segunda-feira, 30 de novembro (materia do Correio da Manha de 2/12/2026)", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Diadora fornece desde 2024, apos a saida da 1900; contrato termina em dezembro (31/12/2026)", "fonte": "https://www.band.com.br/esportes/diadora-nao-continuara-com-a-ponte-preta-para-a-proxima-temporada", "status": "CONFIRMADO"},
+   {"fato": "Band noticiou em 26/09/2026 que a Diadora nao deveria renovar", "fonte": "https://www.band.com.br/esportes/diadora-nao-continuara-com-a-ponte-preta-para-a-proxima-temporada", "status": "CONFIRMADO"},
+   {"fato": "AEsportiva comercializara os produtos", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Colecao em janeiro, antes da Serie A2; modelo piloto recebido, versao final em finalizacao; camisa deve estrear na 1a rodada", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Kelme ja vestiu a Ponte em 2005 (Paulista e Serie A); mais de duas decadas depois", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Kelme veste Gama, Anapolis, America-RN, Brasil de Pelotas, Espanyol, Alaves, Watford, Boavista e vestiu o Real Madrid de 1994 a 1999", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"},
+   {"fato": "Mudancas na estrutura de marketing e novos acordos comerciais, sem detalhes", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html", "status": "CONFIRMADO"}
+  ],
+  "correcoes": [
+   {"trecho": "e volta ao clube 21 anos depois; nova camisa estreia na 1ª rodada da A2", "certo": "e volta ao clube depois de mais de duas décadas; coleção sai em janeiro", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "A diretoria anunciou, em Campinas, o acordo", "certo": "A diretoria anunciou em 30 de novembro o acordo", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "O jornal Correio da Manhã informa que o planejamento inclui uniformes de jogo e de treino, coleções casuais e peças personalizadas para parceiros do clube. A comercialização ficará com a rede AEsportiva.", "certo": "A comercialização dos produtos ficará com a rede AEsportiva, segundo o Correio da Manhã.", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "A estreia da camisa nova está prevista para a primeira rodada do campeonato, em Marília, no Abreuzão.", "certo": "A estreia da camisa nova está prevista para a primeira rodada do campeonato.", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "depois do fim da fase com a marca própria 1900", "certo": "depois da saída da 1900", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "a camisa nova deve estrear na 1ª rodada da Série A2, em Marília.", "certo": "a camisa nova deve estrear na 1ª rodada da Série A2.", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "A estreia da camisa está prevista para a 1ª rodada, contra o Marília.", "certo": "A estreia da camisa está prevista para a 1ª rodada.", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"},
+   {"trecho": "a camisa nova estreia na 1ª rodada da Série A2 de 2027.", "certo": "a camisa nova deve estrear na 1ª rodada da Série A2 de 2027.", "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/339623-ponte-preta-acerta-retorno-da-kelme-como-fornecedora-a-partir-de-2027.html"}
+  ],
+  "motivo": "Fato central confirmado pelo Correio da Manha e pela Band. Saem: 'Marilia/Abreuzao' e 'contra o Marilia' (a fonte nao cita adversario nem estadio da estreia), '21 anos' (a fonte diz 'mais de duas decadas'), 'em Campinas' (nao consta), 'marca propria 1900' (a fonte so diz saida da 1900) e a lista de produtos (uniformes, casuais, personalizadas) que nao foi confirmada. Data: o anuncio foi em 30/11 e a materia do jornal e de 2/12; o lide agora diz 'em 30 de novembro' para nao parecer novidade de hoje (13/12). Meta_desc segue com ate 160 caracteres, titulo e meta_title inalterados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": ["Anuncio de 30/11 publicado em 13/12: o lide agora traz a data", "Foto provisoria deve ter credito Divulgacao/Ponte Preta"],
+   "motivo": "Sem aspas, sem tema sensivel; texto proprio com atribuicao ao Correio da Manha e a Band."
+  }
+ }
+}
