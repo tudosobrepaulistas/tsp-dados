@@ -1,0 +1,40 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "AD Taubaté 25º no Ranking Nacional de Clubes 2027 feminino, entre 115; melhor da história; 1º do Vale",
+    "fonte": "https://www.portalr3.com.br/2026/12/10/futebol-feminino-ranking-da-cbf-coloca-ad-taubate-entre-as-25-principais-equipes-do-pais",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de 2026 (A2 quartas, Copa do Brasil 2ª vez, 6 competições, 7º Paulistão, semi Copa Paulista, Jogos Regionais, bronze Jogos Abertos após 10 anos)",
+    "fonte": "https://guiataubate.com.br/noticias/2026/12/ad-taubate-alcanca-25-posicao-no-ranking-nacional-do-futebol-feminino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ranking divulgado em 08/12; top 5 Corinthians 13.800, São Paulo 13.640, Internacional, Ferroviária, Flamengo",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-divulga-ranking-nacional-de-clubes-e-ranking-nacional-de-federacoes-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Corinthians segue em primeiro, com 13.800 pontos",
+    "certo": "O Corinthians lidera, com 13.800 pontos",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-divulga-ranking-nacional-de-clubes-e-ranking-nacional-de-federacoes-do-futebol-feminino-de-2027"
+   }
+  ],
+  "motivo": "Números e datas conferem; 'segue em primeiro' sem fonte vira 'lidera'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio; foto sugerida oficial do clube (Júnior Santos/AD Taubaté)."
+  }
+ }
+}
