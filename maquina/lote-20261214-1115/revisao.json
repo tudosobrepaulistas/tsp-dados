@@ -1,0 +1,431 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ferroviária 1x0 Bragantino na ida (Bragança Paulista) e 2x0 na volta, 12/12, Fonte Luminosa; agregado 3x0",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 1x0 São Paulo em 13/12, Arena Barueri, gol de Fê Palermo; 4x3 nos pênaltis; ida perdida por 1x0",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final Sub-20: Ferroviária 2x0 Corinthians, 15/11, Fonte Luminosa",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344312-ferroviaria-bate-corinthians-e-e-campea-do-paulista-f-sub-20-petrobras.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final Sub-17: São Paulo 4x2 Ferroviária, em Jaú (data 22/11 inferida de 'neste domingo')",
+    "fonte": "https://portalmorada.com.br/ferroviaria-e-vice-campea-do-paulista-feminino-sub-17-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha F: 4x0 no Fluminense, sábado 12/12, Canindé, título inédito",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeã Sub-13 e Sub-20, vice Sub-15 e Sub-17; campeã brasileira Sub-17 sobre o Internacional",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Final do Paulistão: ida 16/12 e volta 20/12; volta em Araraquara",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Ferroviária chega à final do Paulistão Feminino em ano de decisões em todas as categorias",
+    "certo": "Ferroviária chega à final do Paulistão Feminino em ano de seis finais na base",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   },
+   {
+    "trecho": "e o clube chega à reta final do ano com finalistas em todas as categorias do futebol feminino estadual.",
+    "certo": "e o clube chega à reta final do ano com seis finais disputadas em sete possíveis na base, segundo a Agência Brasil.",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   },
+   {
+    "trecho": "Fora de casa, venceu por 1 a 0, com gol de Thayslane aos 31 minutos, em Bragança Paulista, em 9 de dezembro. Na volta, em 12 de dezembro, na Fonte Luminosa, em Araraquara, fez 2 a 0, com gols de Luana, aos 61, e de Júlia Beatriz, aos 81. O agregado foi 3 a 0.",
+    "certo": "Fora de casa, venceu por 1 a 0, em Bragança Paulista. Na volta, em 12 de dezembro, na Fonte Luminosa, em Araraquara, fez 2 a 0, com gol de Luana. O agregado foi 3 a 0.",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   },
+   {
+    "trecho": "A Agência Brasil também registra o título brasileiro Sub-17, inédito, sobre o Internacional.",
+    "certo": "A Agência Brasil também registra o título brasileiro Sub-17, sobre o Internacional.",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   }
+  ],
+  "motivo": "Minutos e autores (Thayslane, Júlia Beatriz), data da ida (9/12) e 'inédito' no Brasileiro Sub-17 não constam nas fontes; 'finalistas em todas as categorias' é falso (Sub-20 do Brasileiro ficou na semifinal). Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Data 22/11 da final Sub-17 inferida de 'neste domingo'"
+   ],
+   "motivo": "Foto pendente pede só foto oficial do clube ou print da FPF."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 16/12 (quarta) e volta 20/12 (domingo); horários e locais a confirmar",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta em Araraquara",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 1x0 São Paulo em 13/12, Arena Barueri, gol de Fê Palermo, 4x3 nos pênaltis; ida perdida por 1x0",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária melhor campanha; FPF ainda divulgará datas, horários e locais",
+    "fonte": "https://portalmorada.com.br/palmeiras-sera-o-adversario-da-ferroviaria-na-final-do-paulistao-feminino",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ferroviária 1x0 e 2x0 no Bragantino, agregado 3x0; Luana marcou na volta",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha Feminina da Ferroviária em 12/12",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "venceu por 1 a 0, gol de Fê Palermo aos 17 minutos do primeiro tempo, e avançou",
+    "certo": "venceu por 1 a 0, gol de Fê Palermo no primeiro tempo, e avançou",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "O Palmeiras perdeu a ida da semifinal para o São Paulo por 1 a 0, em Campinas, em 10 de dezembro. Na volta, em 13 de dezembro, na Arena Barueri,",
+    "certo": "O Palmeiras perdeu a ida da semifinal para o São Paulo por 1 a 0. Na volta, em 13 de dezembro, na Arena Barueri,",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
+   },
+   {
+    "trecho": "A Ferroviária venceu o Red Bull Bragantino por 1 a 0, em Bragança Paulista, em 9 de dezembro, e por 2 a 0, em 12 de dezembro, na Fonte Luminosa, em Araraquara. Luana, aos 61 minutos, e Júlia Beatriz, aos 81, marcaram na volta. O agregado foi 3 a 0.",
+    "certo": "A Ferroviária venceu o Red Bull Bragantino por 1 a 0, em Bragança Paulista, e por 2 a 0, em 12 de dezembro, na Fonte Luminosa, em Araraquara. Luana marcou na volta. O agregado foi 3 a 0.",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   },
+   {
+    "trecho": "A Agência Brasil informou em 13 de dezembro que a ida",
+    "certo": "A Agência Brasil informou que a ida",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
+   }
+  ],
+  "motivo": "Minuto do gol (Gazeta 17, Portal Morada 18: fontes divergem), Campinas/10-12, 9-12 e minutos/autora dos gols da Ferroviária não constam nas fontes; data de publicação da Agência Brasil não confirmada. Foto: miniatura de vídeo do canal TV Palmeiras no YouTube; não consegui abrir o oEmbed para checar título/canal, e a regra 29 só aceita miniatura de vídeo do próprio TSP ou embed oficial.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Foto é miniatura (maxres2.jpg) de vídeo do YouTube da TV Palmeiras: confirmar que o vídeo é Palmeiras x São Paulo e se vale como foto oficial do clube",
+    "Confirmar a data de publicação da matéria da Agência Brasil (adversário ainda indefinido no texto)"
+   ],
+   "motivo": "Texto corrigido ok; dúvida de direitos da foto vai ao Thiago."
+  }
+ },
+ "21.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação em 28/01/1946; Antonio Tavares Pereira Lima e Vitor Buongermino; Hotel São Paulo; 53 esportistas",
+    "fonte": "https://www.americasp.com/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mário Alves Mendonça: inaugurado em 1948 contra o América-RJ, 15 mil lugares, Santos de Pelé em 1958, recorde 23.800 vs Corinthians em 1979, 'Caldeirão do Diabo'",
+    "fonte": "https://www.americasp.com/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Teixeirão inaugurado em 10/02/1996, derrota por 3x2 para o São Paulo, 55 mil; Birigui presidente por 23 anos desde 1972; Segunda Divisão em 1957",
+    "fonte": "https://www.americasp.com/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nome e escudo inspirados no América-RJ; Brasinha/Diabo, Mecão, Mequinha; 'assombrava os grandes'; campeão do Interior em 1973 com Rubens Minelli",
+    "fonte": "https://www.futebolinterior.com.br/timacos-do-interior-america-o-diabo-que-assustava-os-grandes-em-rio-preto/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lúcio Borges anunciado em 5/12; Série A4 2027 estreia em 14/02, Grupo 1 com os 7 adversários citados, 4 melhores às quartas",
+    "fonte": "https://www.americasp.com/artigo/lucio-borges-e-o-novo-tecnico-do-rubro",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "numa reunião de esportistas no centro da cidade.",
+    "certo": "numa reunião de esportistas em São José do Rio Preto.",
+    "fonte": "https://www.americasp.com/historia"
+   },
+   {
+    "trecho": "começou 80 anos antes",
+    "certo": "começou mais de 80 anos antes",
+    "fonte": "https://www.americasp.com/historia"
+   },
+   {
+    "trecho": "e o vermelho e o branco foram escolhidos ali mesmo.",
+    "certo": "e as cores do clube são o vermelho e o branco.",
+    "fonte": "https://www.americasp.com/historia"
+   },
+   {
+    "trecho": " Em novembro, o clube aprovou o Mecão como segundo mascote, ao lado do Brasinha, que segue como mascote histórico.",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/timacos-do-interior-america-o-diabo-que-assustava-os-grandes-em-rio-preto/"
+   },
+   {
+    "trecho": "no Mário Alves Mendonça, na Vila Santa Cruz, que chegou a ter 15 mil lugares.",
+    "certo": "no Mário Alves Mendonça, que chegou a ter 15 mil lugares.",
+    "fonte": "https://www.americasp.com/historia"
+   },
+   {
+    "trecho": "que foi ponta-esquerda do clube de 1946 a 1949 e presidiu o América por 23 anos, a partir de 1972.",
+    "certo": "que presidiu o América por 23 anos, a partir de 1972.",
+    "fonte": "https://www.americasp.com/historia"
+   },
+   {
+    "trecho": "com o técnico Rubens Minelli na comissão técnica da foto daquele elenco.",
+    "certo": "com Rubens Minelli como técnico.",
+    "fonte": "https://www.futebolinterior.com.br/timacos-do-interior-america-o-diabo-que-assustava-os-grandes-em-rio-preto/"
+   },
+   {
+    "trecho": "Depois de conquistar o acesso à Série A4 em 2026,",
+    "certo": "Depois de conquistar o acesso à Série A4 e o vice-campeonato da Segunda Divisão em 2026,",
+    "fonte": "https://www.americasp.com/artigo/lucio-borges-e-o-novo-tecnico-do-rubro"
+   },
+   {
+    "trecho": "O Mecão foi aprovado em novembro de 2026 como segundo mascote; o Brasinha segue como mascote histórico.",
+    "certo": "O Mecão era o apelido antigo do clube, e hoje os rivais usam Mequinha.",
+    "fonte": "https://www.futebolinterior.com.br/timacos-do-interior-america-o-diabo-que-assustava-os-grandes-em-rio-preto/"
+   }
+  ],
+  "motivo": "Mascote aprovado em novembro, Vila Santa Cruz, ponta-esquerda 1946-49 e escolha das cores na reunião não constam nas fontes. Restante confere. Matéria de história, sem notícia velha como nova.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Nota: o trecho do FAQ do Mecão e o do corpo são corrigidos juntos"
+   ],
+   "motivo": "Foto pendente pede só foto oficial/Commons."
+  }
+ },
+ "22.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Gustavo Marciano, 42 anos, natural de Ribeirão Preto",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/lobao-tem-novo-comandante-para-a-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anúncio em 11/12/2026 (PP 17h15; SCDN 16h39)",
+    "fonte": "https://saocarlosdiaenoite.com.br/noticia/gremio-sao-carlense-anuncia-gustavo-marciano-tecnico-temporada-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogador em São Bento, Inter de Bebedouro, Comercial e Noroeste",
+    "fonte": "https://saocarlosdiaenoite.com.br/noticia/gremio-sao-carlense-anuncia-gustavo-marciano-tecnico-temporada-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comercial: acesso à A3 em 2018 e à A2 em 2022; Tupy-GO 2023/2025; Barretos 2024/2026; Sertãozinho",
+    "fonte": "https://saocarlosdiaenoite.com.br/noticia/gremio-sao-carlense-anuncia-gustavo-marciano-tecnico-temporada-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 da A4 2027 (América, Barretos, Comercial, Lemense, Tanabi, Taquaritinga, Vocem e São-Carlense), início em 14/02, quatro melhores às quartas",
+    "fonte": "https://www.americasp.com/artigo/lucio-borges-e-o-novo-tecnico-do-rubro",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A expectativa divulgada pelo Jornal PP é de uma boa campanha na Série A4. O Grêmio São-Carlense chega embalado pelo que fez em 2026, quando disputou a semifinal da competição, e inicia 2027 no Grupo 1,",
+    "certo": "O Grêmio São-Carlense inicia 2027 no Grupo 1,",
+    "fonte": "https://www.americasp.com/artigo/lucio-borges-e-o-novo-tecnico-do-rubro"
+   },
+   {
+    "trecho": "O Lobão também reformou o gramado do Estádio Luisão para a temporada, e o novo técnico terá, no próprio grupo, dois clubes que já treinou: Comercial e Barretos.",
+    "certo": "O novo técnico terá, no próprio grupo, dois clubes que já treinou: Comercial e Barretos.",
+    "fonte": "https://saocarlosdiaenoite.com.br/noticia/gremio-sao-carlense-anuncia-gustavo-marciano-tecnico-temporada-2027"
+   }
+  ],
+  "motivo": "Sem fonte: 'boa campanha' atribuída ao PP (não consta), semifinal de 2026 na A4 e reforma do gramado do Luisão (nenhuma fonte listada diz). Removidos. Resto confere. 'Último clube que comandou' (Sertãozinho) não é explícito nas fontes; a fonte SCDN só lista o clube; mantido por ser a leitura do PP/SCDN, mas o redator pode checar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Corrigido; fatos de 11/12, atuais."
+  }
+ },
+ "23.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Pré-temporada em 4/01, presidente Manoel Monteiro, entrevista de 19/11",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seletiva 12/12 às 8h no Du Cambusano, 18 a 23 anos, profissional e Sub-20",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cerca de oito reforços apalavrados, seis com contrato, 4 a 5 do Sub-20 pela Lista B (declaração de 19/11)",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mercado de treinadores 'muito inflacionado' (aspas) e cinco profissionais",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sérgio Vinícius Pinto da Cunha, 34 anos, Salesópolis, auxiliar de Thales Camparati na Itapirense na A3; Ambrogi no Taquaritinga",
+    "fonte": "https://jogandojuntos.com.br/jacarei-abre-pre-temporada-com-novo-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2, 14/02 a 23/05, quatro melhores às quartas, dois últimos rebaixados",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Jacareí tem pré-temporada marcada para 4 de janeiro e oito reforços apalavrados para a Série A4",
+    "certo": "Jacareí marcou pré-temporada para 4 de janeiro; em novembro, presidente falava em oito reforços apalavrados",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "Clube fez seletiva no Du Cambusano em 12 de dezembro e estreia no Grupo 2 em 14 de fevereiro, com Sérgio Vinícius no comando",
+    "certo": "Clube marcou seletiva no Du Cambusano para 12 de dezembro e estreia no Grupo 2 em 14 de fevereiro, com Sérgio Vinícius no comando",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "e o clube fez uma avaliação técnica aberta no Estádio Du Cambusano no sábado, 12 de dezembro, às 8h, para jogadores de 18 a 23 anos.",
+    "certo": "e o clube marcou uma avaliação técnica aberta no Estádio Du Cambusano para sábado, 12 de dezembro, às 8h, para jogadores de 18 a 23 anos, segundo a CBN Vale (19 de novembro). O TSP não encontrou confirmação de que ela tenha sido realizada.",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "A seletiva do dia 12 foi aberta também a atletas sem clube e serviu para o profissional e o Sub-20.",
+    "certo": "A seletiva do dia 12 foi anunciada como aberta também a atletas sem clube, para o profissional e o Sub-20.",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "O TSP não encontrou, até agora, balanço do clube sobre quantos jogadores foram aprovados, e nenhum",
+    "certo": "O TSP não encontrou balanço do clube sobre a seletiva, e nenhum",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "O clube fez seletiva no Du Cambusano em 12/12 e falava em cerca de oito reforços apalavrados.",
+    "certo": "O clube marcou seletiva no Du Cambusano para 12/12 e, em novembro, falava em cerca de oito reforços apalavrados.",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/"
+   },
+   {
+    "trecho": "anunciado em 3 de dezembro. Ele foi auxiliar da Itapirense na Série A3 de 2026.",
+    "certo": "anunciado em 4 de dezembro. Ele foi auxiliar da Itapirense na Série A3 de 2026.",
+    "fonte": "https://jogandojuntos.com.br/jacarei-abre-pre-temporada-com-novo-tecnico/"
+   }
+  ],
+  "motivo": "Data/originalidade: reforços e seletiva vêm da entrevista de 19/11 (CBN Vale) e do anúncio de 4/12; o título e subtítulo os apresentam como situação atual e a seletiva como já realizada, sem confirmação. Recontextualizado como declaração de 19/11 e seletiva 'marcada'. Anúncio do técnico foi 4/12 no Jogando Juntos (não 3/12). Aspas 'muito inflacionado' confirmadas na CBN.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Notícia reaproveita informação de 19/11 e 04/12; sem fato novo de 11-14/12",
+    "Seletiva de 12/12 não confirmada como realizada",
+    "Redator deve conferir se há balanço da seletiva antes de publicar"
+   ],
+   "motivo": "Pouca novidade; texto corrigido para não passar declaração antiga como atual."
+  }
+ },
+ "24.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Érick Conceição, 21 anos, zagueiro; anúncio em 11/12",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bases de Cruzeiro-AL, Portuguesa Santista e Sergipe; Barcelona-SP, destaque na Segunda Divisão Paulista",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Brasil Sub-20 pelo Sergipe, derrota por 3 a 0 para o Sport; sem dados de contrato; objetivo do acesso à A3",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marola (lateral), Kaio Teixeira e Caio Egídio apresentados em 7/12; Pedro Luiz Sanches, o Gigante, 20 anos, permanece",
+    "fonte": "https://www.futebolinterior.com.br/sao-caetano-apresentar-elenco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2 da A4 2027 com Colorado Caieiras, Desportivo Brasil, ECUS, Jabaquara, Independente de Limeira, Jacareí e União Suzano; início 14/02",
+    "fonte": "https://www.cbnvale.com.br/jacarei-fc-tem-oito-reforcos-encaminhados-e-prepara-seletiva-para-a-serie-a4-de-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Érick será mais uma opção para o técnico Raphael Pereira, anunciado em 17 de novembro, e o objetivo",
+    "certo": "Érick será mais uma opção para o técnico Raphael Pereira, e o objetivo",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco"
+   },
+   {
+    "trecho": "Raphael Pereira, anunciado em 17 de novembro de 2026, ex-Comercial.",
+    "certo": "Raphael Pereira, segundo o Diário do Grande ABC.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco"
+   }
+  ],
+  "motivo": "Data de 17/11 e 'ex-Comercial' não constam em nenhuma fonte listada; removidos. Resto confere. Cuidado: o DGABC cita Copa Paulista; ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fato de 11/12, atribuído ao DGABC; foto pendente só pede foto do clube ou estádio, autorizada."
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Semifinal: Ferroviária 1x0 e 2x0 no Bragantino (gol de Luana na volta, 12/12, Araraquara), agregado 3x0",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 1x0 São Paulo em 13/12, Arena Barueri, Fê Palermo, 4x3 nos pênaltis, ida perdida por 1x0",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha Feminina Sub-20: 4x0 no Fluminense, sábado 12/12, Canindé",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis finais em sete possíveis; campeã Sub-13 e Sub-20, vice Sub-15 e Sub-17; Brasileiro Sub-17 sobre o Internacional",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final do Paulistão: ida 16/12 e volta 20/12; volta em Araraquara; horários e locais a definir",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-20 (2x0 Corinthians, 15/11) e Sub-17 (São Paulo 4x2, Jaú, 22/11) verificados na 1ª rodada",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344312-ferroviaria-bate-corinthians-e-e-campea-do-paulista-f-sub-20-petrobras.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título com Sub-20 e Copinha Feminina confere; 'até a publicação desta matéria' adequado. Sem pendências.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 16/12 (quarta) e volta 20/12 (domingo); horários e locais a confirmar",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta em Araraquara; Palmeiras 1x0 São Paulo em 13/12, Arena Barueri, Fê Palermo, pênaltis 4x3, ida perdida por 1x0",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FPF ainda divulgará datas, horários e locais",
+    "fonte": "https://portalmorada.com.br/palmeiras-sera-o-adversario-da-ferroviaria-na-final-do-paulistao-feminino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária tem 'melhor campanha' (garante decidir em casa); a fonte NÃO diz 'melhor campanha geral'",
+    "fonte": "https://portalmorada.com.br/palmeiras-sera-o-adversario-da-ferroviaria-na-final-do-paulistao-feminino",
+    "status": "CORRIGIR"
+   },
+   {
+    "fato": "Ferroviária 1x0 e 2x0 no Bragantino, agregado 3x0, Luana na volta",
+    "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: miniatura de vídeo do canal oficial TV Palmeiras (oEmbed confirmado), crédito adequado",
+    "fonte": "https://www.youtube.com/watch?v=Fb5LKos71EQ",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Portal Morada registra que a Federação Paulista ainda divulgaria datas, horários e locais, e que a Ferroviária tem a melhor campanha geral.",
+    "certo": "O Portal Morada registra que a Federação Paulista ainda divulgaria datas, horários e locais, e que a Ferroviária, por ter a melhor campanha, decide o título em casa.",
+    "fonte": "https://portalmorada.com.br/palmeiras-sera-o-adversario-da-ferroviaria-na-final-do-paulistao-feminino"
+   },
+   {
+    "trecho": "contra a Ferroviária, dona da melhor campanha geral do torneio, segundo o Portal Morada.",
+    "certo": "contra a Ferroviária, que, por ter a melhor campanha, decide o título em casa, segundo o Portal Morada.",
+    "fonte": "https://portalmorada.com.br/palmeiras-sera-o-adversario-da-ferroviaria-na-final-do-paulistao-feminino"
+   }
+  ],
+  "motivo": "A fonte diz 'melhor campanha' (com mando da volta em casa), não 'melhor campanha geral do torneio'. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
