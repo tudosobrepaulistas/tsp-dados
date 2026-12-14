@@ -1,0 +1,23 @@
+{
+ "veredito": "corrigir",
+ "conferidos": [
+  {"fato": "Eldense x Andorra, 18ª rodada da LaLiga Hypermotion, segunda-feira 14/12/2026, 20h30 na Espanha (16h30 de Brasília), Estádio Municipal Nuevo Pepico Amat, Elda", "fonte": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-eldense-fc-andorra-18", "status": "CONFIRMADO"},
+  {"fato": "Data, horário peninsular, estádio em Elda e rodada 18 (segunda fonte)", "fonte": "https://www.elperiodicodeceuta.es/eldense-andorra-horario-y-donde-ver/", "status": "CONFIRMADO"},
+  {"fato": "Transmissão do LaLiga Hypermotion TV na Espanha (atribuída ao guia Mundoplus; El Periódico de Ceuta ainda dizia 'pendiente de confirmar')", "fonte": "https://www.mundoplus.tv/calendario/cd-eldense-fc-andorra/", "status": "ATRIBUIDO"},
+  {"fato": "Eldense 15º, 21 pontos em 17 jogos, 6V 3E 8D, 19 gols pró e 24 contra", "fonte": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-eldense-fc-andorra-18", "status": "CONFIRMADO"},
+  {"fato": "Andorra 18º, 17 pontos em 17 jogos, 5V 2E 10D, 22 gols pró e 31 contra", "fonte": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-eldense-fc-andorra-18", "status": "CONFIRMADO"},
+  {"fato": "Últimos 5 do Eldense: Las Palmas 2x0 Eldense, Eldense 2x0 Sabadell, Castellón 2x0 Eldense, Eldense 3x2 Girona, Tenerife 1x1 Eldense em 05/12", "fonte": "https://www.laliga.com/clubes/eldense/resultados", "status": "CONFIRMADO"},
+  {"fato": "Últimos 5 do Andorra: derrotas para Almería (2x1), Leganés (3x1) e Las Palmas (4x1); vitórias por 1x0 sobre Real Oviedo (05/12) e Mallorca (09/12)", "fonte": "https://www.laliga.com/es-GB/clubes/fc-andorra/resultados", "status": "CONFIRMADO"},
+  {"fato": "Andorra 1x0 Mallorca em 09/12, em casa, gol de Hugo López aos 30 minutos", "fonte": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-hypermotion-fc-andorra-rcd-mallorca-13", "status": "CONFIRMADO"},
+  {"fato": "Eldense 0x2 Andorra em 06/04/2024, 34ª rodada de 2023/24, no Nuevo Pepico Amat, gols de Julen Lobete (35') e Jon Karrikaburu (72', pênalti), público de 4.300", "fonte": "https://www.laliga.com/partido/temporada-2023-2024-laliga-hypermotion-eldense-fc-andorra-34", "status": "CONFIRMADO"},
+  {"fato": "Andorra 1x3 Eldense em 12/11/2023 no Estádio Nacional de Andorra, gols de Chapela, Sergio Ortuño e Jesús Clemente; Álvaro Martín descontou", "fonte": "https://www.laliga.com/partido/temporada-2023-2024-laliga-hypermotion-fc-andorra-eldense-15", "status": "CONFIRMADO"},
+  {"fato": "Nomes completos dos autores dos gols de 12/11/2023 (Iván Chapela, Sergio Ortuño, Jesús Clemente, Álvaro Martín)", "fonte": "https://alicanteplaza.es/principes-de-andorra-por-un-dia", "status": "CONFIRMADO"},
+  {"fato": "Cálculo: vitória do Eldense abre 7 pontos (24 x 17); vitória do Andorra reduz para 1 ponto (21 x 20)", "fonte": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-eldense-fc-andorra-18", "status": "CONFIRMADO"}
+ ],
+ "correcoes": [
+  {"trecho": "Nas estatísticas oficiais da LaLiga, Jordi Cano aparece como artilheiro do Andorra na competição, com cinco gols, seguido por Hugo López, com quatro, e Lautaro, com três.", "certo": "Hugo López marcou o gol da vitória sobre o Mallorca, aos 30 minutos do primeiro tempo.", "fonte": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-hypermotion-fc-andorra-rcd-mallorca-13"},
+  {"trecho": " e ganha fôlego antes da pausa de fim de ano", "certo": "", "fonte": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-cd-eldense-fc-andorra-18"}
+ ],
+ "motivo": "Artilharia do Andorra veio de cópia da página da LaLiga de 09/12 às 11h15 UTC, antes do jogo contra o Mallorca (09/12, 20h), em que Hugo López marcou: os números (Cano 5, López 4) estão desatualizados, então a frase troca pelo gol confirmado. A 'pausa de fim de ano' depois desta rodada não tem fonte e sai. O resto (data, horário, estádio, tabela, últimos jogos, retrospecto) confere com as fontes.",
+ "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Canal na Espanha só pelo guia Mundoplus (atribuído no texto); El Periódico de Ceuta ainda dizia 'pendiente de confirmar'"], "motivo": "Texto próprio, sem aspas, foto é o card do TSP (Arte: TSP), data 'nesta segunda-feira (14)' bate com o publish_at de 14/12 01:05."}
+}
