@@ -1,0 +1,83 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Palmeiras eliminado da Copa Intercontinental e planejamento de 2027 aberto",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Prioridade: um meio-campista e um atacante; Danilo (Botafogo), Martinelli (Fluminense) e David Neres (Napoli) no radar",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Danilo revelado pelo Palmeiras; Botafogo rebaixado à Série B fixou 25 milhões de euros (cerca de R$ 154 milhões); jogador prefere voltar e representantes tentam baixar o valor (RTI Esporte via Terra, 10/12)",
+    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-fixa-preco-para-negociar-danilo-com-o-palmeiras,829afa8b89a09f85f2aec8d92706cbb3wo9noy6c.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato de Danilo com o Botafogo até dezembro de 2029; Botafogo pagou cerca de 22 milhões de euros em julho de 2025, na saída do Nottingham Forest",
+    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-fixa-preco-para-negociar-danilo-com-o-palmeiras,829afa8b89a09f85f2aec8d92706cbb3wo9noy6c.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Martinelli, 25 anos, desejo antigo de Abel Ferreira; ESPN em 11/12: Palmeiras ampliou contatos com o empresário antes de proposta ao Fluminense",
+    "fonte": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17628946/palmeiras-intensifica-contatos-reforca-interesse-martinelli-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Fluminense avalia Martinelli em 20 milhões de euros (cerca de R$ 124 milhões); 60% Fluminense, 40% Grêmio Prudente; contrato até 2030",
+    "fonte": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17628946/palmeiras-intensifica-contatos-reforca-interesse-martinelli-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas de Martinelli na Bola de Prata: \"Não chegou nada concreto para mim ainda, não\" (igual na fonte)",
+    "fonte": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17628946/palmeiras-intensifica-contatos-reforca-interesse-martinelli-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "David Neres, 29 anos, contrato com o Napoli até agosto de 2028; Leila Pereira procurou o empresário Giuliano Bertolucci; Napoli só libera se contratar substituto (apuração da ESPN)",
+    "fonte": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17608583/palmeiras-como-brasileiro-ex-corinthians-pode-influenciar-futuro-de-david-neres",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Flaco López, Giay e Arthur valorizados e podem receber propostas; direção quer manter os principais",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Defesa: quatro zagueiros profissionais e o jovem Benedetti; a fonte diz que a defesa TAMBÉM PODE SER REFORÇADA (o texto dizia o contrário)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Temporada 2027 começa em 10 de janeiro com o Paulistão",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na defesa, com quatro zagueiros profissionais e o jovem Benedetti, o clube pode não buscar reforço.",
+    "certo": "A defesa também pode ser reforçada, segundo a CNN Brasil: hoje o clube tem quatro zagueiros profissionais e o jovem Benedetti.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/"
+   }
+  ],
+  "motivo": "Um erro de sentido: a CNN Brasil diz que a defesa também pode ser reforçada, e o texto dizia que o clube pode não buscar zagueiro. Resto confere: valores, contratos, idades e aspas de Martinelli iguais às fontes. Mercado tratado como interesse e atribuído (CNN, ESPN, RTI/Terra), com 'nada foi anunciado'. Sem hoje/amanhã. Foto pendente (ok).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Mercado: interesse, não negócio fechado; manter a atribuição de cada valor ao veículo",
+    "Foto pendente: usar só foto oficial do Palmeiras com crédito do clube"
+   ],
+   "motivo": ""
+  }
+ }
+}
