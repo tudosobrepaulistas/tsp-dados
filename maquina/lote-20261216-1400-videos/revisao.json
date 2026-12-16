@@ -1,41 +1,35 @@
 {
- "03.json": {
-  "veredito": "corrigir",
+ "04.json": {
+  "veredito": "aprovado",
   "conferidos": [
    {
-    "fato": "Título 'COLETIVA DE APRESENTAÇÃO - RICHARD FRANCO E RICHARD ALEXANDRE', canal XVTV (oEmbed)",
-    "fonte": "https://www.youtube.com/watch?v=JK3J3FWCdVI",
+    "fato": "Título 'COLETIVA DE APRESENTAÇÃO - MAURÍCIO E GUSTAVO TALLES', canal XVTV (oEmbed)",
+    "fonte": "https://www.youtube.com/watch?v=d4WERZncni4",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Richard Franco: volante paraguaio, vem do ASA; passou por Retrô, Remo, Náutico, CSA, Avaí, General Caballero e Sol de América",
+    "fato": "Maurício Ribeiro: zagueiro, 35 anos, jogou pelo Caxias em 2026; passou por Guarani, Juventude, Figueirense e Inter de Limeira; está entre os 8 reforços com pré-contrato",
     "fonte": "https://sampi.net.br/piracicaba/noticias/3015980/cidade/2026/11/xv-de-piracicaba-anuncia-oito-reforcos-e-planeja-temporada-2027",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Richard Alexandre: atacante, 27 anos, vem do Água Santa; passou por Vila Nova, Ponte Preta, Portuguesa, Chapecoense, Portugal e Chipre",
+    "fato": "Gustavo Talles: lateral-direito, 23 anos, vem da Chapecoense; passou por Portuguesa, Avaí e pela base do Juventus",
     "fonte": "https://sampi.net.br/piracicaba/noticias/3015980/cidade/2026/11/xv-de-piracicaba-anuncia-oito-reforcos-e-planeja-temporada-2027",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Oito reforços com pré-contrato, anunciados em 03/11/2026; XV disputa a Série D de 2027",
-    "fonte": "https://sampi.net.br/piracicaba/noticias/3015980/cidade/2026/11/xv-de-piracicaba-anuncia-oito-reforcos-e-planeja-temporada-2027",
+    "fato": "O outro Maurício, Maurício Oliveira (meio-campista), foi emprestado ao Novo Hamburgo",
+    "fonte": "https://agoralitoral.com.br/2026/12/06/xv-de-piracicaba-amplia-lista-de-reforcos-para-2027-veja/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "A2 começa em 17 de janeiro; o XV estreia fora de casa contra o Osasco Sporting",
+    "fato": "A2 começa em 17/01, com estreia fora contra o Osasco Sporting",
     "fonte": "https://agoralitoral.com.br/2026/12/06/xv-de-piracicaba-amplia-lista-de-reforcos-para-2027-veja/",
     "status": "CONFIRMADO"
    }
   ],
-  "correcoes": [
-   {
-    "trecho": "Richard Franco chega do ASA, que conquistou o acesso à Série C em 2026.",
-    "certo": "Richard Franco chega do ASA.",
-    "fonte": "https://sampi.net.br/piracicaba/noticias/3015980/cidade/2026/11/xv-de-piracicaba-anuncia-oito-reforcos-e-planeja-temporada-2027"
-   }
-  ],
-  "motivo": "Acesso do ASA sem fonte precisa: sai do texto.",
+  "correcoes": [],
+  "motivo": "Identificação de Maurício Ribeiro consistente com as fontes.",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -43,7 +37,9 @@
    "aspas_conferidas": true,
    "foto_direitos": true,
    "data_correta": true,
-   "riscos": [],
+   "riscos": [
+    "O título do vídeo diz só 'Maurício'; o sobrenome Ribeiro é dedução da redação (o redator que validar deve confirmar no vídeo)"
+   ],
    "motivo": "Sem aspas; quadro do vídeo oficial."
   }
  }
