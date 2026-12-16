@@ -1,0 +1,62 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Vídeo 'MAC EM CAMPO | ENTREVISTA COM ENZO BAZAN' publicado em 16/12/2026 na MAC TV, canal do Marília",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "MAC em Campo apresentado por Roberto Marcondes, de segunda a sexta, às 17h30, com as notícias do dia a dia do MAC",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia na A2 de 2027 em 17/01, Marília x Ponte Preta, no Bento de Abreu Sampaio Vidal",
+    "fonte": "https://www.band.com.br/esportes/ponte-preta-estreia-fora-de-casa-contra-o-marilia-na-serie-a2-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeira fase com 16 clubes em turno único",
+    "fonte": "https://www.band.com.br/esportes/ponte-preta-estreia-fora-de-casa-contra-o-marilia-na-serie-a2-de-2027",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "vai ao ar de segunda a sexta, às 17h30. Nas últimas semanas, o quadro recebeu reforços e jogadores do elenco que se prepara para o Paulistão A2.",
+    "certo": "vai ao ar de segunda a sexta, às 17h30.",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE"
+   },
+   {
+    "trecho": "A conversa faz parte da cobertura da pré-temporada do clube para a Série A2 de 2027, e o vídeo está no alto desta página.",
+    "certo": "O vídeo está no alto desta página.",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE"
+   },
+   {
+    "trecho": "e um jogador com a camisa de treino do clube",
+    "certo": "e o entrevistado com a camisa de treino do clube",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE"
+   },
+   {
+    "trecho": "e um jogador com a camisa de treino azul-marinho e laranja do Marília",
+    "certo": "e o entrevistado com a camisa de treino azul-marinho e laranja do Marília",
+    "fonte": "https://www.youtube.com/watch?v=PQMZ3vaqgtE"
+   }
+  ],
+  "motivo": "Retirar afirmações sem fonte sobre o programa e sobre o entrevistado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Matéria curta, com pouca informação sobre o entrevistado: nenhuma fonte sobre quem é Enzo Bazan"
+   ],
+   "motivo": "Sem aspas, foto é miniatura do vídeo oficial, texto próprio."
+  }
+ }
+}
