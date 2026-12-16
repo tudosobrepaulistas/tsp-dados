@@ -1,40 +1,41 @@
 {
- "01.json": {
-  "veredito": "aprovado",
+ "02.json": {
+  "veredito": "corrigir",
   "conferidos": [
    {
-    "fato": "Título do vídeo 'MAC EM CAMPO | ENTREVISTA COM GABRIEL OLIVEIRA', canal MAC TV (oEmbed)",
-    "fonte": "https://www.youtube.com/watch?v=rR0cWOXt4nc",
+    "fato": "Título 'BATE-PAPO | Derek - 15/12/2026', canal TV Botafogo (oEmbed)",
+    "fonte": "https://www.youtube.com/watch?v=MjfyoX7C-2s",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Zagueiro Gabriel Oliveira, 27 anos, contratado pelo Marília para a Série A2 de 2027",
-    "fonte": "https://agoralitoral.com.br/2026/11/04/marilia-contrata-zagueiro-gabriel-oliveira-para-a-serie-a2/",
+    "fato": "Atacante Derek, 29 anos, emprestado pelo Atlético-GO ao Botafogo-SP; anúncio em 4 de dezembro",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730781-ex-nautico-atacante-derek-e-anunciado-pelo-botafogo-sp-para-a-temporada-2027.html",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Base de Vitória e Santos; profissional por Ferroviária, CSA, Novo Hamburgo e Anapolina",
-    "fonte": "https://www.futebolinterior.com.br/marilia-contrata-zagueiro-serie-a2/",
+    "fato": "Pelo Náutico: 30 jogos, 3 gols e 1 assistência; começou como centroavante e foi para a ponta; saiu antes do fim da Série B",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730781-ex-nautico-atacante-derek-e-anunciado-pelo-botafogo-sp-para-a-temporada-2027.html",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Campeão da Copa Paulista 2026 pelo São José; 18 jogos em 2026 (15 pelo Grêmio São-Carlense na A4, 3 pelo São José)",
-    "fonte": "https://agoralitoral.com.br/2026/11/04/marilia-contrata-zagueiro-gabriel-oliveira-para-a-serie-a2/",
+    "fato": "Reencontro com o Náutico na Série B pelo segundo ano seguido",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730781-ex-nautico-atacante-derek-e-anunciado-pelo-botafogo-sp-para-a-temporada-2027.html",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Estreia em 17/01/2027 contra a Ponte Preta no Estádio Bento de Abreu Sampaio Vidal; 16 clubes, turno único, 8 às quartas",
-    "fonte": "https://www.band.com.br/esportes/ponte-preta-estreia-fora-de-casa-contra-o-marilia-na-serie-a2-de-2027",
+    "fato": "Paulistão 2027 começa em 10 de janeiro",
+    "fonte": "https://www.band.com.br/esportes/confira-fpf-sorteia-os-jogos-da-1a-fase-do-paulistao-para-times-da-regiao",
     "status": "CONFIRMADO"
-   },
-   {
-    "fato": "Programa MAC em Campo, com Roberto Marcondes, de segunda a sexta às 17h30 (descrição do vídeo)",
-    "fonte": "https://www.youtube.com/watch?v=rR0cWOXt4nc",
-    "status": "ATRIBUIDO"
    }
   ],
-  "correcoes": [],
-  "motivo": "Todos os fatos batem com as fontes.",
+  "correcoes": [
+   {
+    "trecho": "depois de 30 jogos e três gols pelo Náutico em 2026.",
+    "certo": "depois de 30 jogos e três gols pelo Náutico.",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730781-ex-nautico-atacante-derek-e-anunciado-pelo-botafogo-sp-para-a-temporada-2027.html"
+   }
+  ],
+  "motivo": "Números são da passagem inteira pelo Náutico, sem separar 2026.",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -43,7 +44,7 @@
    "foto_direitos": true,
    "data_correta": true,
    "riscos": [],
-   "motivo": "Sem aspas; miniatura do vídeo oficial; texto próprio."
+   "motivo": "Sem aspas; miniatura do vídeo oficial."
   }
  }
 }
