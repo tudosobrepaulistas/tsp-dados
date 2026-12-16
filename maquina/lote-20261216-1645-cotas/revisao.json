@@ -1,0 +1,267 @@
+{
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Marcelo Hermes, 31 anos, lateral-esquerdo, anunciado terça (15) por volta das 19h; contrato/valores não divulgados",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/clube-estreante-na-serie-a-anuncia-contratacao-de-lateral-ex-cruzeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 51 jogos, 49 titular, 5 gols, 4 assistências (Catarinense e Série B); cinco temporadas no Criciúma",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/clube-estreante-na-serie-a-anuncia-contratacao-de-lateral-ex-cruzeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Revelado pelo Grêmio; Cruzeiro por empréstimo em 2018; Benfica; Ponte Preta",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/clube-estreante-na-serie-a-anuncia-contratacao-de-lateral-ex-cruzeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lance! em 08/12 informou o acerto (atribuído ao ge); dez saídas; Enderson Moreira técnico e campeão da Série B; estreia no Paulistão em 10/01",
+    "fonte": "https://www.lance.com.br/futebol-nacional/novorizontino-encaminha-contratacao-de-ex-cruzeiro-e-gremio-para-a-serie-a.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Marcelo Hermes ficou cinco temporadas no Criciúma e foi um dos jogadores mais constantes do time catarinense. Em 2026, somou",
+    "certo": "Marcelo Hermes ficou cinco temporadas no Criciúma. Em 2026, somou",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/clube-estreante-na-serie-a-anuncia-contratacao-de-lateral-ex-cruzeiro/"
+   },
+   {
+    "trecho": "e a estreia na Série A do Brasileirão só vem a partir de 27 de janeiro. Com o time comandado por Enderson Moreira, campeão da Série B de 2026, o lateral terá a chance de disputar posição já na pré-temporada, que começou nesta quarta-feira (16).",
+    "certo": "e a Série A de 2027 será a primeira da história do clube. Com o time comandado por Enderson Moreira, campeão da Série B de 2026, o lateral terá a chance de disputar posição.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/novorizontino-encaminha-contratacao-de-ex-cruzeiro-e-gremio-para-a-serie-a.html"
+   },
+   {
+    "trecho": "Os números de 2026 indicam um jogador de presença constante, com 49 jogos como titular em 51 partidas, e que participou de gols em duas competições.",
+    "certo": "Em 2026, foram 49 jogos como titular em 51 partidas, com 5 gols e 4 assistências.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/clube-estreante-na-serie-a-anuncia-contratacao-de-lateral-ex-cruzeiro/"
+   },
+   {
+    "trecho": "O Paulistão começa em 10 de janeiro de 2027, e a estreia na Série A do Brasileirão será a partir de 27 de janeiro.",
+    "certo": "O Novorizontino estreia no Paulistão em 10 de janeiro de 2027.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/novorizontino-encaminha-contratacao-de-ex-cruzeiro-e-gremio-para-a-serie-a.html"
+   }
+  ],
+  "motivo": "Fato principal confirmado (Itatiaia e Lance!). Saem: 27 de janeiro (Série A), pré-temporada iniciada na quarta e adjetivo 'mais constantes', sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto pendente é oficial/Divulgação; sem fotos de agência."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Felipe Cruz, centroavante, 1,85 m, nascido em 2000, volta ao Primavera após Série C pelo Maranhão; 4 gols em 23 jogos em 2026; 8 em 21 em 2024; lista de clubes; Ramon Menezes técnico; 12º no Paulistão 2026; vaga na Série D; estreia 10/01 contra Botafogo-SP no Limongi",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Centroavante de 1,85 m, que já vestiu a camisa do Fantasma, marcou quatro gols em 23 jogos em 2026 e se junta ao elenco de Ramon Menezes",
+    "certo": "Centroavante de 1,85 m, que já defendeu o clube, marcou quatro gols em 23 jogos em 2026 pelo Maranhão e se junta ao elenco de Ramon Menezes",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/"
+   },
+   {
+    "trecho": "O treinador Ramon Menezes comanda o elenco do centenário do clube, que disputa o segundo Paulistão da elite depois de terminar 2026 na 12ª colocação. O Primavera também garantiu vaga na Série D de 2027 e na Copa do Brasil.",
+    "certo": "O treinador Ramon Menezes comanda o elenco do Primavera, que terminou o Paulistão de 2026 na 12ª colocação, com 8 pontos em 8 jogos. O clube também tem vaga na Série D.",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/"
+   },
+   {
+    "trecho": "Nas últimas semanas, o clube vinha anunciando retornos para a temporada, como o goleiro Victor Hugo, o lateral João Victor e o meia Matheus Anjos. Felipe Cruz é o nome de ataque nessa lista.",
+    "certo": "O elenco citado pela fonte inclui o goleiro Victor Hugo, o lateral João Victor e o meia Matheus Anjos.",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/"
+   },
+   {
+    "trecho": "O Fantasma estreia no Paulistão em 10 de janeiro",
+    "certo": "O Primavera estreia no Paulistão em 10 de janeiro",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/"
+   },
+   {
+    "trecho": "que comanda o elenco do centenário do clube no Paulistão",
+    "certo": "que comanda o elenco do clube no Paulistão",
+    "fonte": "https://boainformacao.com.br/2026/12/atacante-felipe-cruz-retorna-ao-primavera-apos-jogar-serie-c/"
+   }
+  ],
+  "motivo": "Futebol Interior NAO foi conferido: o WebFetch foi bloqueado por permissão e a busca não devolveu o link. A volta só está confirmada pelo Boa Informação (jornal local, fora da lista da regra 3; a matéria não cita comunicado oficial do clube). Por isso vai para o Thiago. Saem 'Fantasma', 'centenário', 'segundo Paulistão da elite', vaga na Copa do Brasil e 'retornos nas últimas semanas', sem fonte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação confirmada só por 1 veículo local fora da lista; Futebol Interior não aberto pelo Chefe",
+    "Se o Thiago não aceitar o Boa Informação como fonte única, barrar"
+   ],
+   "motivo": "Fonte única fora da lista aceita; segunda fonte não verificada."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Capivariano confirmou na terça (15) o retorno do lateral-direito Diogo Mateus, 33 anos; 28 jogos em 2026 (7 Capivariano, 21 Botafogo-PB: 19 Série C, 2 Copa do Nordeste); Guarani 2021-2024, 113 jogos, capitão; 2023: 46 jogos, 2 gols, 3 assistências; clubes; técnico Élio Sizenando; estreia 10/01 contra o Palmeiras no Colnaghi",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 10/01 contra o Palmeiras, em casa; técnico Elio Sizenando",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anúncio de 08/01/2026 (32 anos): carreira, ex-Ponte Preta e Vitória, Operário-PR em 2025. Só vale para carreira, não confirma a volta",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-anuncia-a-contratacao-do-lateral-diogo-mateus-para-o-paulistao-a1/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Jogador de 33 anos vestiu a camisa do Leão no Paulistão de 2026 e agora retorna",
+    "certo": "Jogador de 33 anos já defendeu o clube em 2026 e agora retorna",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "O jogador já tinha vestido a camisa do Leão no Paulistão de 2026 e volta",
+    "certo": "O jogador já tinha defendido o clube em 2026 e volta",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "No Capivariano, ele atuou na campanha que levou o clube às quartas de final do Paulistão e garantiu vagas na Copa do Brasil e na Série D de 2027.",
+    "certo": "No Capivariano, ele fez sete jogos em 2026.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "O reforço entra num elenco que o clube vem refazendo com retornos de nomes ligados ao acesso e ao Paulistão de 2026. A estreia",
+    "certo": "A estreia",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-etorno-de-atacante-ex-ponte/"
+   },
+   {
+    "trecho": "Diogo Mateus chega como opção experiente para a lateral direita, setor em que o clube não divulgou, até aqui, quem será o titular.",
+    "certo": "Diogo Mateus joga como lateral-direito.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "Ele jogou sete vezes pelo Leão no Paulistão de 2026 e fez",
+    "certo": "Ele jogou sete vezes pelo Capivariano em 2026 e fez",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "Foi capitão do Guarani e já defendeu o Leão no Paulistão de 2026.",
+    "certo": "Foi capitão do Guarani e já defendeu o clube em 2026.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   }
+  ],
+  "motivo": "A volta em dezembro está confirmada só pelo Futebol Interior (15/12/2026); a 2ª fonte (O Semanário, 08/01/2026) é do anúncio anterior e só vale para a carreira. Fonte única de portal fora da lista, então vai ao Thiago. Saem 'Leão' (apelido não confirmado), quartas de final/vagas 2027, 'elenco refeito' e titularidade da lateral, sem fonte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Volta confirmada por 1 portal (Futebol Interior); O Semanário é de janeiro de 2026",
+    "Foto da fonte é Arquivo Pessoal/Bruno Cruz: usar só foto do clube"
+   ],
+   "motivo": "Fonte única fora da lista aceita para o fato principal."
+  }
+ },
+ "09.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Vasco acertou com Henry Mosquera (Bragantino), segundo o Lance!, em 16/12/2026; informação inicial de Venê Casagrande",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Valor de cerca de 4,5 milhões de euros (R$ 27,9 milhões)",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato até dezembro de 2030 (quatro temporadas)",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mosquera é aguardado no Rio nos próximos dias para exames e assinatura",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Chegou ao Bragantino em 2023, vindo do Envigado (Colômbia)",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "negócio está fechado, mas ainda não foi oficializado pelos clubes",
+    "certo": "negócio está fechado, mas a reportagem não cita anúncio oficial dos clubes",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"
+   },
+   {
+    "trecho": "Até a publicação, nem Vasco nem Bragantino haviam divulgado nota sobre a venda.",
+    "certo": "A reportagem não cita comunicado oficial do Vasco nem do Bragantino sobre o negócio.",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"
+   },
+   {
+    "trecho": " A saída acontece depois de o Vasco aparecer como interessado em dezembro: o TSP já havia publicado, no dia 5, que o jogador recebera sondagem do clube carioca.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"
+   },
+   {
+    "trecho": "A venda abre uma vaga no setor ofensivo de um elenco que ainda tem outras indefinições. Lucas Barbosa, por exemplo, recebe propostas do exterior, e o clube avalia a negociação. O time de Vagner Mancini, que renovou até o fim de 2027, estreia no Paulistão contra o Noroeste e terá ainda a Sul-Americana pela frente.",
+    "certo": "A reportagem do Lance! não detalha como a saída afeta o elenco do Bragantino para 2027.",
+    "fonte": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"
+   }
+  ],
+  "motivo": "Fatos centrais (valor, contrato, exames, 'acertado') conferem no Lance! e estão atribuídos; texto não trata como oficial. Saem o 'TSP já publicou no dia 5', Lucas Barbosa, Mancini, Noroeste e Sul-Americana, que não constam na fonte. Fonte única do Lance! (lista da regra 3) basta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negócio só acertado, não oficial: atualizar quando houver comunicado",
+    "Fonte única (Lance!)"
+   ],
+   "motivo": "Atribuído ao Lance!, sem tratar como oficial."
+  }
+ },
+ "10.json": {
+  "veredito": "barrar",
+  "conferidos": [],
+  "correcoes": [],
+  "motivo": "Não consegui abrir o ge (WebFetch bloqueado por permissão, não reenviado; WebSearch não devolveu o link). Preços, parcelas, datas, lojas e taxas só existem nessa fonte e não foram confirmados. Reenviar ao Chefe quando o ge puder ser aberto.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": false,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte ge não aberta pelo Chefe; nenhum dado conferido",
+    "Menções a Mozart (8/12) e competições de 2027 sem fonte"
+   ],
+   "motivo": "Fatos não conferidos."
+  }
+ }
+}
