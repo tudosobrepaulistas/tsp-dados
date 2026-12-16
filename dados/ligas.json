@@ -3599,7 +3599,22 @@
       "casa": "Crystal Palace",
       "fora": "Manchester United",
       "estadio": "Selhurst Park",
-      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "placar": [
+       2,
+       1
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+       "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
+      ],
+      "fontes_stats": [
+       "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/"
+      ]
      },
      {
       "data": "2026-12-14",
@@ -3609,7 +3624,15 @@
       "estadio": "MKM Stadium",
       "fonte_calendario": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
       "tv": "Disney+",
-      "fonte_tv": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html"
+      "fonte_tv": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+      "placar": [
+       2,
+       0
+      ],
+      "fontes": [
+       "https://www.skysports.com/football/hull-city-vs-spurs/report/559589",
+       "https://www.irishexaminer.com/sport/soccer/arid-41950543.html"
+      ]
      }
     ],
     "16": [
@@ -3707,11 +3730,22 @@
     "17": [
      {
       "data": "2026-12-26",
+      "hora": "09:30",
+      "casa": "Aston Villa",
+      "fora": "Leeds United",
+      "fontes": [
+       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      ]
+     },
+     {
+      "data": "2026-12-26",
       "casa": "Everton",
       "fora": "Sunderland",
       "fontes": [
        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
-      ]
+      ],
+      "hora": "12:00",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
      },
      {
       "data": "2026-12-26",
@@ -3719,7 +3753,9 @@
       "fora": "Brighton",
       "fontes": [
        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
-      ]
+      ],
+      "hora": "12:00",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
      },
      {
       "data": "2026-12-26",
@@ -3727,7 +3763,9 @@
       "fora": "Brentford",
       "fontes": [
        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
-      ]
+      ],
+      "hora": "12:00",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
      },
      {
       "data": "2026-12-26",
@@ -3735,16 +3773,9 @@
       "fora": "Bournemouth",
       "fontes": [
        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "hora": "09:30",
-      "casa": "Aston Villa",
-      "fora": "Leeds United",
-      "fontes": [
-       "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
-      ]
+      ],
+      "hora": "12:00",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
      },
      {
       "data": "2026-12-26",
@@ -3790,6 +3821,150 @@
       "fontes": [
        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
       ]
+     }
+    ],
+    "18": [
+     {
+      "data": "2026-12-29",
+      "hora": "16:30",
+      "casa": "Hull City",
+      "fora": "Leeds United",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "16:30",
+      "casa": "Tottenham",
+      "fora": "Brighton",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "17:15",
+      "casa": "Everton",
+      "fora": "Manchester City",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "16:30",
+      "casa": "Coventry City",
+      "fora": "Brentford",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "16:30",
+      "casa": "Crystal Palace",
+      "fora": "Bournemouth",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "16:30",
+      "casa": "Fulham",
+      "fora": "Arsenal",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "16:30",
+      "casa": "Manchester United",
+      "fora": "Sunderland",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "16:30",
+      "casa": "Newcastle",
+      "fora": "Nottingham Forest",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "17:15",
+      "casa": "Aston Villa",
+      "fora": "Liverpool",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "17:15",
+      "casa": "Ipswich Town",
+      "fora": "Chelsea",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     }
+    ],
+    "19": [
+     {
+      "data": "2027-01-01",
+      "hora": "17:00",
+      "casa": "Leeds United",
+      "fora": "Everton",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "09:30",
+      "casa": "Brighton",
+      "fora": "Manchester United",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "casa": "Arsenal",
+      "fora": "Ipswich Town",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "casa": "Brentford",
+      "fora": "Crystal Palace",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "casa": "Liverpool",
+      "fora": "Coventry City",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "casa": "Nottingham Forest",
+      "fora": "Fulham",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "casa": "Sunderland",
+      "fora": "Hull City",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "14:30",
+      "casa": "Bournemouth",
+      "fora": "Aston Villa",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "11:00",
+      "casa": "Chelsea",
+      "fora": "Newcastle",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "13:30",
+      "casa": "Manchester City",
+      "fora": "Tottenham",
+      "fonte_calendario": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
      }
     ]
    },
@@ -5595,7 +5770,30 @@
       "hora": "17:00",
       "casa": "Real Madrid",
       "fora": "Osasuna",
-      "fonte_calendario": "https://www.laliga.com/en-GB/clubs/c-a-osasuna/next-matches"
+      "fonte_calendario": "https://www.laliga.com/en-GB/clubs/c-a-osasuna/next-matches",
+      "placar": [
+       5,
+       0
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "escanteios": [
+       10,
+       0
+      ],
+      "fontes": [
+       "https://www.laliga.com/en-MX/match/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16",
+       "https://kuwaittimes.com/article/55508/sports/football/real-madrid-beat-osasuna-5-0-as-atletico-held-by-valencia/amp"
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-MX/match/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16"
+      ]
      },
      {
       "data": "2026-12-14",
@@ -5604,7 +5802,26 @@
       "fora": "Celta",
       "fonte_calendario": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       1,
+       1
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "escanteios": [
+       11,
+       7
+      ],
+      "fontes": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
+       "https://en.ara.cat/sports/cursed-penalty-from-puado-waters-down-sarabia-s-first-big-night-at-home_1_5943442.html"
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"
+      ]
      }
     ],
     "17": [
@@ -11292,8 +11509,19 @@
       "casa": "Napoli",
       "fora": "Milan",
       "fontes": [
-       "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/",
-       "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+       "https://www.acmilan.com/it/news/articoli/serie_a/2026-12-13/pareggio-esterno-contro-il-napoli-1-1-al-maradona",
+       "https://www.livescore.com/en/news/football/serie-a/serie-a-napoli-1-1-milan-allegri-pumps-brakes-on-winning-streak-football-italia/"
+      ],
+      "placar": [
+       1,
+       1
+      ],
+      "cartoes": [
+       1,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.acmilan.com/it/news/articoli/serie_a/2026-12-13/pareggio-esterno-contro-il-napoli-1-1-al-maradona"
       ]
      },
      {
@@ -11302,8 +11530,19 @@
       "casa": "Atalanta",
       "fora": "Genoa",
       "fontes": [
-       "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/",
-       "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+       "https://www.calciomercato.com/notizie/serie-a-atalanta-genoa-live/bltfdb3aa1a57ee2eba",
+       "https://www.livescore.com/en/news/football/serie-a/serie-a-atalanta-3-0-genoa-krstovic-cant-stop-and-dea-leapfrog-napoli-football-italia/"
+      ],
+      "placar": [
+       3,
+       0
+      ],
+      "cartoes": [
+       1,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.calciomercato.com/notizie/serie-a-atalanta-genoa-live/bltfdb3aa1a57ee2eba"
       ]
      },
      {
@@ -11312,8 +11551,19 @@
       "casa": "Juventus",
       "fora": "Monza",
       "fontes": [
-       "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/",
-       "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+       "https://www.juventus.com/it/news/articoli/serie-a-juventus-monza-il-tabellino",
+       "https://www.juventus.com/en/news/articles/bianconeri-beaten-by-monza-at-the-allianz-stadium"
+      ],
+      "placar": [
+       1,
+       2
+      ],
+      "cartoes": [
+       1,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.juventus.com/it/news/articoli/serie-a-juventus-monza-il-tabellino"
       ]
      }
     ],
@@ -12156,7 +12406,19 @@
       "casa": "Werder Bremen",
       "fora": "Bayer Leverkusen",
       "fontes": [
-       "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13"
+       "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-bayer-leverkusen-match-report-highlights-matchday-13-40415",
+       "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen"
+      ],
+      "placar": [
+       0,
+       3
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "fontes_stats": [
+       "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen"
       ]
      }
     ],
@@ -14551,7 +14813,22 @@
       "hora": "16:45",
       "casa": "Lyon",
       "fora": "Olympique de Marseille",
-      "fonte_calendario": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      "fonte_calendario": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+      "placar": [
+       1,
+       2
+      ],
+      "intervalo": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://ligue1.com/fr/articles/l1_article_6192-",
+       "https://kuwaittimes.com/article/55545/sports/football/gouiris-double-fires-marseille-past-lyon-cuts-gap-to-psg/"
+      ],
+      "fontes_stats": [
+       "https://ligue1.com/fr/articles/l1_article_6192-"
+      ]
      }
     ],
     "15": [
@@ -15627,6 +15904,915 @@
       9
      ]
     ]
+   }
+  },
+  "campeonato-portugues": {
+   "times": {
+    "Benfica": {
+     "wiki": "Sport Lisboa e Benfica",
+     "slug": "benfica",
+     "escudo": ""
+    },
+    "Porto": {
+     "wiki": "Futebol Clube do Porto",
+     "slug": "porto",
+     "escudo": ""
+    },
+    "Sporting": {
+     "wiki": "Sporting Clube de Portugal",
+     "slug": "sporting",
+     "escudo": ""
+    },
+    "Braga": {
+     "wiki": "Sporting Clube de Braga",
+     "slug": "braga",
+     "escudo": ""
+    },
+    "Vitória de Guimarães": {
+     "wiki": "Vitória Sport Clube",
+     "slug": "vitoria-de-guimaraes",
+     "escudo": ""
+    },
+    "Famalicão": {
+     "wiki": "Futebol Clube de Famalicão",
+     "slug": "famalicao",
+     "escudo": ""
+    },
+    "Gil Vicente": {
+     "wiki": "Gil Vicente Futebol Clube",
+     "slug": "gil-vicente",
+     "escudo": ""
+    },
+    "Moreirense": {
+     "wiki": "Moreirense Futebol Clube",
+     "slug": "moreirense",
+     "escudo": ""
+    },
+    "Arouca": {
+     "wiki": "Futebol Clube de Arouca",
+     "slug": "arouca",
+     "escudo": ""
+    },
+    "Santa Clara": {
+     "wiki": "Clube Desportivo Santa Clara",
+     "slug": "santa-clara",
+     "escudo": ""
+    },
+    "Alverca": {
+     "wiki": "Futebol Clube de Alverca",
+     "slug": "alverca",
+     "escudo": ""
+    },
+    "Nacional": {
+     "wiki": "Clube Desportivo Nacional",
+     "slug": "nacional",
+     "escudo": ""
+    },
+    "Marítimo": {
+     "wiki": "Club Sport Marítimo",
+     "slug": "maritimo",
+     "escudo": ""
+    },
+    "Académico de Viseu": {
+     "wiki": "Académico de Viseu Futebol Clube",
+     "slug": "academico-de-viseu",
+     "escudo": ""
+    },
+    "Estoril": {
+     "wiki": "Grupo Desportivo Estoril Praia",
+     "slug": "estoril",
+     "escudo": ""
+    },
+    "Casa Pia": {
+     "wiki": "Casa Pia Atlético Clube",
+     "slug": "casa-pia",
+     "escudo": ""
+    },
+    "Rio Ave": {
+     "wiki": "Rio Ave Futebol Clube",
+     "slug": "rio-ave",
+     "escudo": ""
+    },
+    "Estrela da Amadora": {
+     "wiki": "Club Football Estrela da Amadora",
+     "slug": "estrela-da-amadora",
+     "escudo": ""
+    }
+   },
+   "rodadas": {
+    "14": [
+     {
+      "data": "2026-12-11",
+      "hora": "17:15",
+      "casa": "Académico de Viseu",
+      "fora": "Arouca",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       11,
+       3
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-12",
+      "hora": "12:30",
+      "casa": "Estoril",
+      "fora": "Santa Clara",
+      "placar": [
+       2,
+       0
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "escanteios": [
+       7,
+       10
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-12",
+      "hora": "15:00",
+      "casa": "Marítimo",
+      "fora": "Rio Ave",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       10,
+       2
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-12",
+      "hora": "17:30",
+      "casa": "Gil Vicente",
+      "fora": "Sporting",
+      "placar": [
+       0,
+       4
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "escanteios": [
+       1,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-13",
+      "hora": "12:30",
+      "casa": "Casa Pia",
+      "fora": "Nacional",
+      "placar": [
+       0,
+       1
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       0,
+       1
+      ],
+      "escanteios": [
+       6,
+       5
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-13",
+      "hora": "12:30",
+      "casa": "Moreirense",
+      "fora": "Famalicão",
+      "placar": [
+       2,
+       2
+      ],
+      "fontes": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ],
+      "intervalo": [
+       2,
+       1
+      ],
+      "escanteios": [
+       5,
+       6
+      ],
+      "fontes_stats": [
+       "https://www.record.pt/jogos-em-direto/169875/estrela-vs-gil-vicente/posjogo/cronica"
+      ]
+     },
+     {
+      "data": "2026-12-13",
+      "hora": "15:00",
+      "casa": "Vitória de Guimarães",
+      "fora": "Alverca",
+      "placar": [
+       2,
+       1
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/nova-era-nova-fortuna-no-castelo-vimaranense-cronica-2026121316360558833",
+       "https://www.abola.pt/noticias/v-guimaraes-goncalo-nogueira-acende-nova-chama-vimaranense-com-marca-especial-2026121416044818016"
+      ]
+     },
+     {
+      "data": "2026-12-13",
+      "hora": "17:30",
+      "casa": "Porto",
+      "fora": "Estrela da Amadora",
+      "placar": [
+       3,
+       2
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/na-noite-de-todos-os-sustos-so-resultado-alegrou-dragao-2026121323323043993",
+       "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-estrela-amadora-campeonato-portugues/"
+      ]
+     },
+     {
+      "data": "2026-12-14",
+      "hora": "17:15",
+      "casa": "Benfica",
+      "fora": "Braga",
+      "placar": [
+       3,
+       2
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/nunca-palhinha-esteve-em-sitio-tao-certo-a-hora-tao-certa-2026121423000990279",
+       "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/"
+      ],
+      "fontes_stats": [
+       "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/"
+      ]
+     }
+    ],
+    "13": [
+     {
+      "data": "2026-12-04",
+      "hora": "17:15",
+      "casa": "Sporting",
+      "fora": "Marítimo",
+      "placar": [
+       3,
+       2
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/o-melhor-onze-da-13a-jornada-da-liga-fotos-2026120812382056482",
+       "https://maisfutebol.iol.pt/liga/onze-ideal/estrela-da-amadora-domina-equipa-ideal-da-13-jornada-da-liga"
+      ]
+     },
+     {
+      "data": "2026-12-05",
+      "casa": "Santa Clara",
+      "fora": "Porto",
+      "placar": [
+       2,
+       2
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/o-melhor-onze-da-13a-jornada-da-liga-fotos-2026120812382056482",
+       "https://www.ojogo.pt/futebol/artigo/balde-de-agua-gelada-para-o-fc-porto-santa-clara-trava-serie-perfeita-dos-dragoes-ao-cair-do-pano/18155908"
+      ]
+     },
+     {
+      "data": "2026-12-05",
+      "hora": "12:30",
+      "casa": "Nacional",
+      "fora": "Benfica",
+      "placar": [
+       0,
+       4
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71171/liga-portugal-betclic-(13aj):-resumo-cd-nacional-0-4-sl-benfica",
+       "https://www.abola.pt/noticias/o-melhor-onze-da-13a-jornada-da-liga-fotos-2026120812382056482",
+       "https://maisfutebol.iol.pt/liga/onze-ideal/estrela-da-amadora-domina-equipa-ideal-da-13-jornada-da-liga"
+      ]
+     },
+     {
+      "data": "2026-12-05",
+      "hora": "17:30",
+      "casa": "Braga",
+      "fora": "Arouca",
+      "placar": [
+       3,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71205/liga-portugal-betclic-(13aj):-resumo-sc-braga-3-2-fc-arouca",
+       "https://www.ligaportugal.pt/news/29263/triunfo-arsenalista-num-duelo-com-cinco-golos"
+      ]
+     },
+     {
+      "data": "2026-12-06",
+      "hora": "12:30",
+      "casa": "Estrela da Amadora",
+      "fora": "Gil Vicente",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/onze-ideal/estrela-da-amadora-domina-equipa-ideal-da-13-jornada-da-liga"
+      ]
+     },
+     {
+      "data": "2026-12-06",
+      "hora": "12:30",
+      "casa": "Rio Ave",
+      "fora": "Casa Pia",
+      "placar": [
+       2,
+       2
+      ],
+      "fontes": [
+       "https://www.ojogo.pt/futebol/artigo/quatro-golos-e-divisao-de-pontos-rio-ave-e-casa-pia-continuam-em-zona-delicada/18156154",
+       "https://www.ligaportugal.pt/news/29269/igualdade-entre-rio-ave-fc-e-casa-pia-ac"
+      ]
+     },
+     {
+      "data": "2026-12-06",
+      "hora": "15:00",
+      "casa": "Estoril",
+      "fora": "Vitória de Guimarães",
+      "placar": [
+       0,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71251/liga-portugal-betclic-(13aj):-resumo-estoril-praia-0-0-vitoria-sc"
+      ]
+     },
+     {
+      "data": "2026-12-06",
+      "hora": "17:30",
+      "casa": "Famalicão",
+      "fora": "Académico de Viseu",
+      "placar": [
+       3,
+       1
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71268/liga-portugal-betclic-(13aj):-resumo-flash-fc-famalicao-3-1-academico",
+       "https://www.abola.pt/noticias/o-melhor-onze-da-13a-jornada-da-liga-fotos-2026120812382056482"
+      ]
+     },
+     {
+      "data": "2026-12-07",
+      "casa": "Alverca",
+      "fora": "Moreirense",
+      "placar": [
+       4,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71290/liga-portugal-betclic-(13aj):-resumo-flash-fc-alverca-4-2-moreirense-fc",
+       "https://www.abola.pt/noticias/o-melhor-onze-da-13a-jornada-da-liga-fotos-2026120812382056482"
+      ]
+     }
+    ],
+    "12": [
+     {
+      "data": "2026-11-27",
+      "casa": "Marítimo",
+      "fora": "Nacional",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70981/liga-portugal-betclic-(12aj):-resumo-maritimo-m.-1-2-cd-nacional"
+      ]
+     },
+     {
+      "data": "2026-11-28",
+      "casa": "Arouca",
+      "fora": "Rio Ave",
+      "placar": [
+       0,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/71023/liga-portugal-betclic-(12aj):-resumo-fc-arouca-0-0-rio-ave-fc",
+       "https://www.ojogo.pt/futebol/artigo/rio-ave-empata-em-arouca-e-prolonga-serie-sem-vitorias-na-i-liga/18153350"
+      ]
+     },
+     {
+      "data": "2026-11-28",
+      "casa": "Moreirense",
+      "fora": "Santa Clara",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://www.ojogo.pt/futebol/artigo/petit-para-o-santa-clara-sair-desta-posicao-tem-de-haver-muito-merito-dos-adversarios/18153374",
+       "https://www.ligaportugal.pt/news/29201/santa-clara-marca-dois-para-vencer-em-moreira-de-conegos"
+      ]
+     },
+     {
+      "data": "2026-11-28",
+      "casa": "Vitória de Guimarães",
+      "fora": "Estrela da Amadora",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/vitoria-guimaraes/v-guimaraes-estrela-1-1-cronica",
+       "https://www.ligaportugal.pt/news/29208/vitoria-sc-e-estrela-amadora-empatam-a-uma-bola"
+      ]
+     },
+     {
+      "data": "2026-11-28",
+      "hora": "15:00",
+      "casa": "Académico de Viseu",
+      "fora": "Alverca",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/ac-viseu/alverca/13838243"
+      ],
+      "cartoes": [
+       2,
+       2
+      ],
+      "fontes_stats": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/ac-viseu/alverca/13838243"
+      ]
+     },
+     {
+      "data": "2026-11-29",
+      "casa": "Gil Vicente",
+      "fora": "Estoril",
+      "placar": [
+       4,
+       1
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/o-melhor-onze-da-12a-jornada-da-liga-fotos-2026120111275099300"
+      ]
+     },
+     {
+      "data": "2026-11-29",
+      "casa": "Porto",
+      "fora": "Sporting",
+      "placar": [
+       2,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/29-11-2026/fc-porto-sporting-2-0-destaques-dos-dragoes"
+      ]
+     },
+     {
+      "data": "2026-11-30",
+      "casa": "Benfica",
+      "fora": "Famalicão",
+      "placar": [
+       4,
+       0
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/o-melhor-onze-da-12a-jornada-da-liga-fotos-2026120111275099300"
+      ]
+     },
+     {
+      "data": "2026-11-30",
+      "hora": "17:15",
+      "casa": "Casa Pia",
+      "fora": "Braga",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.ojogo.pt/futebol/artigo/golo-na-compensacao-salvou-o-braga-da-derrota-frente-ao-casa-pia-assista-ao-resumo/18154090",
+       "https://www.ligaportugal.pt/news/29229/sc-braga-sela-empate-ao-cair-do-pano"
+      ]
+     }
+    ],
+    "11": [
+     {
+      "data": "2026-11-06",
+      "casa": "Famalicão",
+      "fora": "Arouca",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70818/liga-portugal-betclic-(11aj):-resumo-fc-famalicao-1-0-fc-arouca",
+       "https://www.ojogo.pt/futebol/artigo/muita-chuva-um-golo-decisivo-mesmo-a-acabar-veja-o-resumo-do-famalicao-arouca/18145609"
+      ]
+     },
+     {
+      "data": "2026-11-07",
+      "casa": "Alverca",
+      "fora": "Casa Pia",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70850/liga-portugal-betclic-(11aj):-resumo-flash-fc-alverca-1-1-casa-pia-ac",
+       "https://ligatv.ligaportugal.pt/highlights/watch/20262027/LigaPortugalBetclic/11/1/133234"
+      ]
+     },
+     {
+      "data": "2026-11-07",
+      "casa": "Sporting",
+      "fora": "Moreirense",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70863/liga-portugal-betclic-(11aj):-resumo-sporting-cp-1-0-moreirense-fc"
+      ]
+     },
+     {
+      "data": "2026-11-08",
+      "casa": "Santa Clara",
+      "fora": "Gil Vicente",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/11/7?tab=match_timeline",
+       "https://www.ojogo.pt/futebol/artigo/gil-vicente-opera-reviravolta-para-vencer-santa-clara-nos-acores/18145991"
+      ]
+     },
+     {
+      "data": "2026-11-08",
+      "casa": "Vitória de Guimarães",
+      "fora": "Porto",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70907/liga-portugal-betclic-(11aj):-resumo-vitoria-sc-1-2-fc-porto"
+      ]
+     },
+     {
+      "data": "2026-11-08",
+      "casa": "Rio Ave",
+      "fora": "Braga",
+      "placar": [
+       0,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/sp-braga/rio-ave-sp-braga-0-1-cronica",
+       "https://www.ligaportugal.pt/video/70926/golo!-sc-braga-ricardo-horta-aos-67'-rio-ave-fc-0-1-sc-braga"
+      ]
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "12:30",
+      "casa": "Nacional",
+      "fora": "Académico de Viseu",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/nacional/ac-viseu/13838248",
+       "https://www.ojogo.pt/futebol/artigo/um-minuto-que-resume-o-essencial-do-nacional-academico-de-viseu-veja-o-video/18146010"
+      ]
+     },
+     {
+      "data": "2026-11-08",
+      "hora": "17:30",
+      "casa": "Estrela da Amadora",
+      "fora": "Benfica",
+      "placar": [
+       2,
+       3
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/e-amadora/benfica/13838251",
+       "https://www.ojogo.pt/futebol/artigo/cinco-golos-no-estrela-da-amadora-benfica-indecisao-ate-ao-ultimo-lance/18146131"
+      ]
+     },
+     {
+      "data": "2027-01-04",
+      "casa": "Estoril",
+      "fora": "Marítimo"
+     }
+    ],
+    "10": [
+     {
+      "data": "2026-10-30",
+      "hora": "17:15",
+      "casa": "Casa Pia",
+      "fora": "Sporting",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/10/4?tab=match_timeline",
+       "https://www.ojogo.pt/futebol/artigo/custou-mas-foi-sporting-vence-casa-pia-em-rio-maior/18142937"
+      ]
+     },
+     {
+      "data": "2026-10-31",
+      "casa": "Moreirense",
+      "fora": "Estrela da Amadora",
+      "placar": [
+       2,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/estrela-amadora/moreirense-estrela-2-1-cronica",
+       "https://www.ojogo.pt/futebol/artigo/golo-no-periodo-de-compensacao-da-vitoria-ao-moreirense-sobre-o-estrela-da-amadora/18143083"
+      ]
+     },
+     {
+      "data": "2026-10-31",
+      "casa": "Porto",
+      "fora": "Estoril",
+      "placar": [
+       4,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70709/liga-portugal-betclic-(10aj):-resumo-fc-porto-4-0-estoril-praia"
+      ]
+     },
+     {
+      "data": "2026-11-01",
+      "casa": "Marítimo",
+      "fora": "Santa Clara",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/maritimo/santa-clara/maritimo-santa-clara-0-2-cronica",
+       "https://www.ojogo.pt/futebol/artigo/santa-clara-triunfa-sobre-o-maritimo-no-derbi-insular-e-nao-descola-do-podio/18143406"
+      ]
+     },
+     {
+      "data": "2026-11-01",
+      "hora": "12:30",
+      "casa": "Arouca",
+      "fora": "Nacional",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/arouca/nacional/13838260",
+       "https://www.ojogo.pt/futebol/artigo/um-golo-bastou-para-o-arouca-triunfar-na-rececao-ao-nacional/18143353"
+      ]
+     },
+     {
+      "data": "2026-11-01",
+      "hora": "15:00",
+      "casa": "Académico de Viseu",
+      "fora": "Rio Ave",
+      "placar": [
+       2,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/jogo/aominuto/ac-viseu/rio-ave/13838261",
+       "https://www.ojogo.pt/futebol/artigo/academico-de-viseu-soma-sexta-vitoria-seguida-na-i-liga-ao-bater-o-rio-ave/18143404"
+      ]
+     },
+     {
+      "data": "2026-11-01",
+      "hora": "17:30",
+      "casa": "Braga",
+      "fora": "Famalicão",
+      "placar": [
+       3,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/10/3?tab=match_formations",
+       "https://www.ojogo.pt/futebol/artigo/braga-vinga-se-do-famalicao-com-tres-golos-sem-resposta/18143472"
+      ]
+     },
+     {
+      "data": "2026-11-02",
+      "casa": "Gil Vicente",
+      "fora": "Vitória de Guimarães",
+      "placar": [
+       0,
+       0
+      ],
+      "fontes": [
+       "https://www.ligaportugal.pt/video/70802/liga-portugal-betclic-(10aj):-resumo-gil-vicente-fc-0-0-vitoria-sc"
+      ]
+     },
+     {
+      "data": "2026-11-02",
+      "casa": "Benfica",
+      "fora": "Alverca",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.ojogo.pt/futebol/artigo/golo-anulado-penalti-e-mais-o-melhor-do-benfica-alverca-para-ver-neste-resumo/18143892",
+       "https://www.ojogo.pt/futebol/artigo/penalti-de-pavlidis-vale-triunfo-ao-benfica-na-rececao-ao-alverca/18143860"
+      ]
+     }
+    ],
+    "9": [
+     {
+      "data": "2026-10-23",
+      "hora": "16:45",
+      "casa": "Vitória de Guimarães",
+      "fora": "Marítimo",
+      "placar": [
+       5,
+       0
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/vitoria-de-guimaraes-maritimo-11216330/liveblog",
+       "https://maisfutebol.iol.pt/liga/vitoria-guimaraes/v-guimaraes-maritimo-5-0-cronica"
+      ]
+     },
+     {
+      "data": "2026-10-24",
+      "hora": "11:30",
+      "casa": "Estrela da Amadora",
+      "fora": "Casa Pia",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/liga/e-amadora/e-amadora-casa-pia-0-2-cronica",
+       "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-e-amadora-casa-pia-0-2-ganso-com-fome-ate-comeu-a-relva"
+      ]
+     },
+     {
+      "data": "2026-10-24",
+      "hora": "14:00",
+      "casa": "Alverca",
+      "fora": "Arouca",
+      "placar": [
+       0,
+       1
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/alverca-arouca-11216323",
+       "https://maisfutebol.iol.pt/liga/alverca/alverca-arouca-0-1-cronica"
+      ]
+     },
+     {
+      "data": "2026-10-24",
+      "hora": "16:30",
+      "casa": "Gil Vicente",
+      "fora": "Porto",
+      "placar": [
+       0,
+       1
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/gil-vicente-fc-porto-11216329",
+       "https://maisfutebol.iol.pt/fc-porto/liga/gil-vicente-fc-porto-0-1-cronica"
+      ]
+     },
+     {
+      "data": "2026-10-25",
+      "hora": "12:30",
+      "casa": "Estoril",
+      "fora": "Moreirense",
+      "placar": [
+       1,
+       3
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/moreirense-correr-muito-correu-muito-bem-2026102818405577604"
+      ]
+     },
+     {
+      "data": "2026-10-25",
+      "hora": "15:00",
+      "casa": "Nacional",
+      "fora": "Braga",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/nacional-sc-braga-11216328/liveblog"
+      ]
+     },
+     {
+      "data": "2026-10-25",
+      "hora": "15:00",
+      "casa": "Rio Ave",
+      "fora": "Famalicão",
+      "placar": [
+       0,
+       4
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/rio-ave-famalicao-11216327/liveblog",
+       "https://maisfutebol.iol.pt/liga/rio-ave/rio-ave-famalicao-0-4-cronica"
+      ]
+     },
+     {
+      "data": "2026-10-25",
+      "hora": "17:30",
+      "casa": "Sporting",
+      "fora": "Académico de Viseu",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/sporting-academico-de-viseu-11216325/liveblog",
+       "https://maisfutebol.iol.pt/liga/sporting/sporting-academico-de-viseu-1-2-cronica"
+      ]
+     },
+     {
+      "data": "2026-10-26",
+      "hora": "15:45",
+      "casa": "Santa Clara",
+      "fora": "Benfica",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://www.abola.pt/futebol/jogo/santa-clara-benfica-11216326/liveblog",
+       "https://maisfutebol.iol.pt/liga/benfica/santa-clara-benfica-1-2-cronica"
+      ]
+     }
+    ]
+   },
+   "nome": "Liga Portugal 2026/27",
+   "temporada": "2026/27",
+   "n_rodadas": 34,
+   "fonte_oficial": "https://www.ligaportugal.pt",
+   "zonas": {
+    "1-2": "Liga dos Campeões (fase de liga)",
+    "3": "Liga dos Campeões (3ª pré-eliminatória)",
+    "4": "Liga Europa (2ª pré-eliminatória)",
+    "5": "Liga Conferência (2ª pré-eliminatória)",
+    "16": "Playoff de permanência (contra o melhor da Liga 2 depois dos lugares de subida, normalmente o 3º; ida e volta)",
+    "17-18": "Descida à Liga Portugal 2"
    }
   }
  }

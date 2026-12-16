@@ -42,3 +42,12 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 - Zonas 1-5 confirmadas só em matéria da Lusa (Notícias ao Minuto); 16 (playoff) citado pela RTP; 17-18 (descida) só na Wikipedia.
   Falta conferir no ligaportugal.pt (página dinâmica, não abriu) antes do `criar`. Falta a jornada 9 para fechar o bloco de 5.
 - Wiki já usada em dados/jogos_mundo.json (conferida): Benfica, Porto, Sporting, Famalicão, Gil Vicente, Moreirense, Alverca, Académico de Viseu.
+
+## Liga Portugal CRIADA (16/12/2026)
+- `campeonato-portugues` criada com as jornadas 9 a 14 (Estoril x Marítimo, J11, adiado para 04/01/2027, sem placar).
+  Zonas: 1-5 (vagas UEFA) pela matéria da Lusa (Notícias ao Minuto); 16 (playoff) e 17-18 (descida) pelo Regulamento 2026/27
+  (https://www.ligaportugal.pt/backoffice/assets/20260701_RC_2026_27_f53785bcd4.pdf). Títulos da pt.wikipedia dos 18 clubes conferidos
+  pela busca (existem); o escudo da infobox não foi aberto um a um: se algum time aparecer sem escudo no site, use `--escudo`.
+- Próximo bloco: jornadas 8 a 4 (depois 3 a 1). Tabela ainda NÃO conferida (só dá com as 14 jornadas).
+- Premier League: rodadas 17 a 19 (26/12 a 03/01) gravadas com hora pela página oficial (premierleague.com); onde assistir
+  no Brasil dessas rodadas ainda sem agenda de veículo aceito. Itália 16-17, Alemanha 14-15 e França 15-16 seguem sem "tv".
