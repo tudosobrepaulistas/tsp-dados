@@ -1,0 +1,38 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {"fato": "Ida quarta (16/12), 20h30, Arena Crefisa Barueri", "fonte": "https://www.gazetaesportiva.com/times/palmeiras/fpf-detalha-tabela-final-paulistao-f-palmeiras-ferroviaria/", "status": "CONFIRMADO"},
+   {"fato": "Volta domingo (20), 15h30, Fonte Luminosa, Araraquara", "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html", "status": "CONFIRMADO"},
+   {"fato": "Ida: sportv, Record News, HBO Max e CazéTV; volta soma a TV Globo", "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html", "status": "CONFIRMADO"},
+   {"fato": "Ingresso gratuito, resgate a partir das 12h de terça (15) em ingressospalmeiras.com.br, reconhecimento facial, sem troca na bilheteria", "fonte": "https://jornaldebarueri.com.br/esportes/final-paulista-feminino-barueri", "status": "CONFIRMADO"},
+   {"fato": "Palmeiras: setor C1, portões 13 e 15, Rua Santos Dumont, 365; Ferroviária: setor D, portão 9, Rua Olavo Bilac", "fonte": "https://jornaldebarueri.com.br/esportes/final-paulista-feminino-barueri", "status": "CONFIRMADO"},
+   {"fato": "Primeira fase: ambas com 16 pontos e saldo +10; Ferroviária 15 gols x 13 e decide em casa", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/", "status": "CONFIRMADO"},
+   {"fato": "Palmeiras eliminou o São Paulo nos pênaltis (4 a 3) em 13/12", "fonte": "https://palmeiras.com.br/pt-br/noticias/palmeiras-vence-sao-paulo-nos-penaltis-e-esta-na-final-do-paulistao-f/", "status": "CONFIRMADO"},
+   {"fato": "Ferroviária passou pelo Bragantino na semifinal", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/", "status": "CONFIRMADO"},
+   {"fato": "Agregado empatado: título nos pênaltis (só a TVT News traz a regra; texto já atribui)", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos batem com as fontes. A regra do pênalti vem de uma única fonte (TVT News) e está atribuída no texto; Gazeta, Terra e o Palmeiras não mencionam. Quantidade de ingressos não é afirmada.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Regra de desempate da final só na TVT News (atribuída)", "Foto do site oficial do Palmeiras (Rebeca Reis / Palmeiras): não consegui abrir a página da foto para conferir a legenda"], "motivo": ""}
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Volta domingo (20), 15h30, Arena Fonte Luminosa, Araraquara", "fonte": "https://www.gazetaesportiva.com/times/palmeiras/fpf-detalha-tabela-final-paulistao-f-palmeiras-ferroviaria/", "status": "CONFIRMADO"},
+   {"fato": "Volta na TV Globo, sportv, Record News, HBO Max e CazéTV; ida nos quatro sem a Globo", "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html", "status": "CONFIRMADO"},
+   {"fato": "Ida quarta (16), 20h30, Arena Crefisa Barueri", "fonte": "https://www.gazetaesportiva.com/times/palmeiras/fpf-detalha-tabela-final-paulistao-f-palmeiras-ferroviaria/", "status": "CONFIRMADO"},
+   {"fato": "Empate em 16 pontos e saldo +10; Ferroviária 15 gols x 13 e melhor campanha", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/", "status": "CONFIRMADO"},
+   {"fato": "Palmeiras passou pelo São Paulo nos pênaltis em 13/12", "fonte": "https://palmeiras.com.br/pt-br/noticias/palmeiras-vence-sao-paulo-nos-penaltis-e-esta-na-final-do-paulistao-f/", "status": "CONFIRMADO"},
+   {"fato": "Ferroviária eliminou o Bragantino (placar: fontes discordam; Terra e TVT dizem 1 a 0 e 2 a 0, Gazeta diz 4 a 0 no agregado; nenhuma confirma 'por 2 a 0')", "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html", "status": "CONFIRMADO"},
+   {"fato": "Pênaltis se o agregado empatar (só TVT News; atribuído no texto)", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "A equipe araraquarense eliminou o Red Bull Bragantino por 2 a 0 na semifinal e chegou à decisão.", "certo": "A equipe araraquarense eliminou o Red Bull Bragantino na semifinal e chegou à decisão.", "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html"},
+   {"trecho": "A Federação Paulista de Futebol definiu os horários e os locais na segunda-feira (14).", "certo": "A Federação Paulista de Futebol definiu os horários e os locais.", "fonte": "https://www.gazetaesportiva.com/times/palmeiras/fpf-detalha-tabela-final-paulistao-f-palmeiras-ferroviaria/"},
+   {"trecho": "Guerreiras Grenás decidem em casa por terem feito mais gols (15 a 13) no desempate da primeira fase; jogo passa na TV Globo, sportv, Record News, HBO Max e CazéTV", "certo": "Ferroviária decide em casa por ter feito mais gols (15 a 13) no desempate da primeira fase; jogo passa na TV Globo, sportv, Record News, HBO Max e CazéTV", "fonte": "https://tvtnews.com.br/final-do-paulistao-feminino-2026-horarios-datas/"}
+  ],
+  "motivo": "O placar da semifinal da Ferroviária aparece com valores diferentes nas fontes (Gazeta: 4 a 0 no agregado; Terra e TVT: 1 a 0 e 2 a 0), e nenhuma traz 'por 2 a 0'; o placar sai. O dia da definição pela FPF (segunda, 14) e o apelido 'Guerreiras Grenás' não constam nas fontes e saem. Resto confirmado. Foto pendente (estádio, Commons CC BY-SA com crédito) é autorizada; o redator deve usar a foto provisória do clube.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Regra do pênalti só na TVT News (atribuída)", "Foto pendente: trocar por foto autorizada da Fonte Luminosa/Ferroviária"], "motivo": ""}
+ }
+}
