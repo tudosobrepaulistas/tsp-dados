@@ -1,0 +1,217 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Pedro Perotti, atacante, anunciado em 16/12/2026",
+    "fonte": "https://www.terra.com.br/esportes/furia-novorizontino-anuncia-contratacao-de-atacante,44119436306c4450a071783b3cbe1bf8gziwooax.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "29 anos; formado na Chapecoense, 49 gols, 3º maior artilheiro da história do clube; Nacional, FC Tokyo, Radomiak",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-contrato para 2027 e 2028; sexto reforço (segundo o Terra)",
+    "fonte": "https://www.terra.com.br/esportes/furia-novorizontino-anuncia-contratacao-de-atacante,44119436306c4450a071783b3cbe1bf8gziwooax.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "2026: 50 jogos, 18 gols, 6 assistências; 15 gols na Série B, 3º artilheiro empatado com Gustavo Coutinho (Atlético-GO)",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Robson recusou renovação e deixará o clube; Enderson Moreira segue como técnico",
+    "fonte": "https://placar.com.br/brasileirao/novorizontino-perde-artilheiro-do-clube-em-2026-apos-jogador-recusar-renovacao/?media=tv&content=geral",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Novorizontino campeão inédito da Série B 2026 e acesso à Série A",
+    "fonte": "https://www.opovo.com.br/esportes/2026/11/15/novorizontino-conquista-a-serie-b-e-sobe-junto-com-o-juventude.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A 2027 começa em 27/01; Paulistão 2027 vai de 10/01 a 07/03",
+    "fonte": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na Série B pelo Sport",
+    "certo": "na Série B",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/"
+   },
+   {
+    "trecho": "Segundo o próprio clube, ele assinou",
+    "certo": "Segundo o Terra, ele assinou",
+    "fonte": "https://www.terra.com.br/esportes/furia-novorizontino-anuncia-contratacao-de-atacante,44119436306c4450a071783b3cbe1bf8gziwooax.html"
+   },
+   {
+    "trecho": "Bem-vindo, guerreiro!",
+    "certo": "Seja bem-vindo à FURIA Novorizontino, Perotti!",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/"
+   },
+   {
+    "trecho": "escreveu a FURIA Novorizontino na apresentação",
+    "certo": "escreveu o clube em mensagem de boas-vindas no X",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/"
+   },
+   {
+    "trecho": " Ele deixou o Sport no fim de novembro, depois de não renovar o vínculo.",
+    "certo": "",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/"
+   },
+   {
+    "trecho": "O Novorizontino perdeu Robson, que recusou a proposta de renovação e ficou livre no mercado.",
+    "certo": "Segundo a Placar, o Novorizontino perde Robson, que recusou a proposta de renovação e deixará o clube.",
+    "fonte": "https://placar.com.br/brasileirao/novorizontino-perde-artilheiro-do-clube-em-2026-apos-jogador-recusar-renovacao/?media=tv&content=geral"
+   },
+   {
+    "trecho": ", depois de nomes como Carlos Eduardo, ex-Mirassol, e dos zagueiros Jefferson Maciel e Lucas Ribeiro.",
+    "certo": ".",
+    "fonte": "https://www.terra.com.br/esportes/furia-novorizontino-anuncia-contratacao-de-atacante,44119436306c4450a071783b3cbe1bf8gziwooax.html"
+   },
+   {
+    "trecho": "A estreia no Paulistão 2027 será em 10 de janeiro, contra o Corinthians, fora de casa, e a Série A vem depois, a partir de 27 de janeiro. Perotti terá pouco mais de três semanas para se integrar ao grupo antes do primeiro jogo oficial.",
+    "certo": "O Paulistão 2027 começa em 10 de janeiro e a Série A, a partir de 27 de janeiro. Perotti terá pouco mais de três semanas para se integrar ao grupo antes do início do estadual.",
+    "fonte": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+   },
+   {
+    "trecho": "Quando o Novorizontino estreia em 2027?",
+    "certo": "Quando começam o Paulistão e a Série A em 2027?",
+    "fonte": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+   },
+   {
+    "trecho": "O time estreia no Paulistão em 10 de janeiro, contra o Corinthians, fora de casa. A estreia na Série A será a partir de 27 de janeiro.",
+    "certo": "O Paulistão 2027 começa em 10 de janeiro, e a Série A do Brasileirão, em 27 de janeiro.",
+    "fonte": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+   },
+   {
+    "trecho": "(fontes) adicionar",
+    "certo": "Gazeta Esportiva (calendário CBF 2027) | https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/",
+    "fonte": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+   },
+   {
+    "trecho": "(fontes) adicionar",
+    "certo": "Tribuna de Jundiaí (Paulistão 2027) | https://tribunadejundiai.com.br/mais/esportes/corinthians-no-paulistao-veja-quem-serao-os-oponentes-da-primeira-fase-em-2027/",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-no-paulistao-veja-quem-serao-os-oponentes-da-primeira-fase-em-2027/"
+   },
+   {
+    "trecho": "(fontes) adicionar",
+    "certo": "O Povo (título da Série B) | https://www.opovo.com.br/esportes/2026/11/15/novorizontino-conquista-a-serie-b-e-sobe-junto-com-o-juventude.html",
+    "fonte": "https://www.opovo.com.br/esportes/2026/11/15/novorizontino-conquista-a-serie-b-e-sobe-junto-com-o-juventude.html"
+   }
+  ],
+  "motivo": "Núcleo confirmado (Terra e Gazeta). Saem: aspas 'Bem-vindo, guerreiro' (clube escreveu 'Seja bem-vindo à FURIA Novorizontino, Perotti!'), motivo da saída do Sport, nomes dos outros reforços (Terra não cita), estreia contra o Corinthians fora (só Boa Informação, fonte fraca; Tribuna de Jundiaí só lista o adversário sem data/local) e 'pelo Sport' no título (fonte não atribui os 15 gols ao Sport). Boa Informação (fraca) fica na lista de fontes mas nenhum fato depende só dela; pode ser removida.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto da Gazeta é do Sport: não usar; foto_pendente correto"
+   ],
+   "motivo": "Após as correções, tudo atribuído; sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Capivariano confirmou em 15/12 o RETORNO do lateral-direito Diogo Mateus, 33 anos, para 2027 (não permanência: ele jogou no Botafogo-PB)",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani 2021-2024, 113 jogos, capitão em diferentes momentos; 2023: 46 jogos, 2 gols, 3 assistências",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária, Coritiba, CRB, Criciúma, Operário-PR (2025)",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formado no Internacional; elenco campeão da J-League (Kawasaki Frontale)",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-anuncia-a-contratacao-do-lateral-diogo-mateus-para-o-paulistao-a1/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 7 jogos pelo Capivariano no Paulistão; 19 jogos na Série C e 2 na Copa do Nordeste pelo Botafogo-PB; Capivariano nas quartas",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Élio Sizenando; Felipe Azevedo, Bruno Silva, Gabriel Paris, Ligger e Douglas Ribeiro no elenco",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Capivariano confirma a permanência do lateral-direito Diogo Mateus para o Paulistão 2027",
+    "certo": "Capivariano confirma o retorno do lateral-direito Diogo Mateus para o Paulistão 2027",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "Aos 33 anos, ex-capitão do Guarani jogou sete vezes pelo clube de Capivari na volta à elite estadual e segue no elenco",
+    "certo": "Aos 33 anos, com quatro temporadas pelo Guarani, jogou sete vezes pelo clube de Capivari na volta à elite estadual e volta ao elenco",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "nesta terça-feira (15)",
+    "certo": "na terça-feira (15)",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "continua no clube para a temporada de 2027. A permanência do jogador, que chegou para o Paulistão A1 de 2026, entra no pacote de reforços e renovações para a segunda temporada seguida na elite do estadual.",
+    "certo": "volta ao clube para a temporada de 2027. O retorno do jogador, que chegou para o Paulistão A1 de 2026 e depois jogou pelo Botafogo-PB, vale para a segunda temporada seguida do clube na elite do estadual.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "O lateral se junta a uma lista grande de rostos conhecidos. Nas últimas semanas, o clube anunciou a volta de Felipe Azevedo, atacante de 39 anos, além de nomes como Bruno Silva, Octavio e Gabriel Paris, e trouxe o zagueiro Ligger e o goleiro Douglas Ribeiro. A aposta é manter a base que subiu e somar jogadores com rodagem.",
+    "certo": "Segundo o Futebol Interior, o elenco do Capivariano para 2027 inclui nomes como o atacante Felipe Azevedo, os volantes Bruno Silva e Gabriel Paris, o zagueiro Ligger e o goleiro Douglas Ribeiro.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "A comissão técnica é comandada por Élio Sizenando, que voltou ao Capivariano depois de passar pelo Guarani. Os termos",
+    "certo": "O técnico do Capivariano é Élio Sizenando. Os termos",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "O Capivariano confirmou a permanência do lateral-direito Diogo Mateus, de 33 anos, para 2027.",
+    "certo": "O Capivariano confirmou o retorno do lateral-direito Diogo Mateus, de 33 anos, para 2027.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "Sim. O Capivariano confirmou em 15 de dezembro a permanência do jogador para a temporada de 2027.",
+    "certo": "Sim. O Capivariano confirmou em 15 de dezembro o retorno do jogador para a temporada de 2027.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   },
+   {
+    "trecho": "confirmou a permanência do lateral-direito Diogo Mateus, de 33 anos, ex-capitão do Guarani, para",
+    "certo": "confirmou o retorno do lateral-direito Diogo Mateus, de 33 anos, que passou quatro temporadas no Guarani, para",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-retorno-lateral-direito/"
+   }
+  ],
+  "motivo": "Erro central: a fonte diz RETORNO (ele saiu para o Botafogo-PB), o texto dizia permanência. Também saem: 'ex-capitão' (a fonte diz capitão em alguns momentos), idade 39 de Felipe Azevedo e 'anunciou a volta/trouxe' (fonte só lista o elenco), e o histórico do Élio Sizenando (sem fonte). Dia da semana ajustado para publicação em 16/12.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto do Futebol Interior é Arquivo Pessoal: não usar; foto_pendente correto"
+   ],
+   "motivo": "Após as correções, tudo com fonte; sem tema sensível."
+  }
+ }
+}
