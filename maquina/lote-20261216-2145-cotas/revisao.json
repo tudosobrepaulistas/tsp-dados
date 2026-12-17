@@ -1,0 +1,842 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação em 20/12/2004; apelido Tigre",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos: A2 2012 e 2021, Copa Paulista 2013 e 2021, Taça Independência 2023",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final A2 2021 contra Água Santa: 0x0, 2x2, 4x3 nos pênaltis, Canindé (VAR)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empate 1x1 com o Londrina fora, acesso inédito à Série B, três temporadas na Série C perto do acesso",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas do Paulistão 2025 (0x3 Palmeiras) e vaga na Copa do Brasil 2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Naquele momento, o clube vivia o que o jornal chamou de melhor fase desde a criação.",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol"
+   },
+   {
+    "trecho": "Em outubro de 2025, o São Bernardo empatou por 1 a 1 com o Londrina, fora de casa, com gols de João Paulo e Wellington Gonzaga, e garantiu",
+    "certo": "Na rodada final do quadrangular da Série C de 2025, o São Bernardo empatou por 1 a 1 com o Londrina, fora de casa, e garantiu",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Na estreia na Série B, em 2026, o clube terminou em 11º lugar, com 53 pontos, e encerrou a participação com empate por 2 a 2 com o Athletic, no Primeiro de Maio.",
+    "certo": "Em 2026, o clube disputou a primeira Série B de sua história, em um calendário que também incluiu Paulistão, Copa do Brasil e Copa Sul-Sudeste, o mais cheio até então, segundo o Diário do Grande ABC.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O que vem pela frente em 2027?",
+    "certo": "Como foi a campanha de 2025?",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O São Bernardo terá Paulistão, Copa do Brasil e Série B em 2027, com Cauan de Almeida como técnico. O Primeiro de Maio é o estádio onde o time decidiu partidas importantes do Paulistão e da última temporada.",
+    "certo": "No Paulistão de 2025, segundo o Diário do Grande ABC, o time chegou às quartas de final, eliminado pelo Palmeiras por 3 a 0, e garantiu vaga na Copa do Brasil de 2026.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O acesso inédito à Série B veio em outubro de 2025, e o time terminou a estreia na competição em 11º lugar.",
+    "certo": "O acesso inédito à Série B veio em 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Em 2027, o Tigre disputa Paulistão, Copa do Brasil e Série B.",
+    "certo": "Em 2025, o Tigre chegou às quartas de final do Paulistão e garantiu vaga na Copa do Brasil de 2026.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Em outubro de 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "certo": "Em 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem itens sem fonte: gols de João Paulo e Wellington Gonzaga, mês de outubro, 11º lugar/53 pontos/2x2 com Athletic, 2027 e técnico Cauan de Almeida, melhor fase desde a criação.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Número de 22 anos é conta do redator a partir da data de fundação (na fonte)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 31/05/2021: 0x0 ida, 2x2 volta, 4x3 pênaltis, segundo título da A2",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canindé por falta de VAR na Arena Inamar; árbitra Edina Alves Batista",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Léo Castro (pên.), Lucas Ferron 45', Dadá Belmonte 21' e 38' (pên.)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pênaltis: convertidos e perdidos de cada time",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal contra o Oeste em Barueri (1x1, 5x3 nos pênaltis); ambos subiram à elite",
+    "fonte": "https://www.gazetaesportiva.com/?p=3030630",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos de 2012 e 2021 da A2",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Água Santa abriu o placar aos 6 minutos do primeiro tempo, mas o VAR anulou o gol por pênalti do goleiro na origem da jogada.",
+    "certo": "O Água Santa chegou a marcar com Bambam no primeiro tempo, mas o VAR anulou o gol por falta do goleiro Oliveira na origem da jogada.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600"
+   },
+   {
+    "trecho": "que garantiu ao clube e ao Água Santa a vaga na elite do Paulistão de 2022, segundo o Diário do Grande ABC e a Gazeta Esportiva.",
+    "certo": "que garantiu ao clube, assim como ao Água Santa, a vaga na elite do Paulistão, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3030630"
+   }
+  ],
+  "motivo": "Fato central confirmado. Minuto 6 do gol anulado não está na fonte; motivo da anulação era falta do goleiro, não pênalti. Ano 2022 e atribuição ao Diário não constam nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reforma R$ 6 a 8 milhões",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade 10 mil, cerca de 3 mil a mais, mínimo FPF",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gramado Tahoma 31, mesmo tipo do Mundial de Clubes",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Último jogo noturno 14/07/1995, Primavera 1x0 Andradina, final da B1-B",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Messi em jogo festivo em 2010",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras desde a segunda quinzena de julho; estreia de mandante 14/01/2026 contra o Mirassol",
+    "fonte": "https://www.nsctotal.com.br/esportes/a-um-mes-do-paulistao-estadio-de-cacula-ainda-esta-em-reformas-vai-dar-tempo",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Gigante da Vila Industrial ganhou",
+    "certo": "o estádio ganhou",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "O Estádio Ítalo Mário Limongi, o Gigante da Vila Industrial, em Indaiatuba,",
+    "certo": "O Estádio Ítalo Mário Limongi, em Indaiatuba,",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": " O clube mandará seus jogos ali também no Paulistão de 2027.",
+    "certo": "",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "Sim. Com o novo sistema de iluminação, o estádio voltou a receber partidas noturnas.",
+    "certo": "Sim. Com o novo sistema de iluminação, o estádio deve voltar a receber partidas noturnas, segundo o Seu Dinheiro.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "A reforma também incluiu camarotes, salas para a Polícia Militar, sala de antidoping, cabines de imprensa e cabines para o VAR.",
+    "certo": "Segundo o Seu Dinheiro, a elite exige estruturas como camarotes, salas para a Polícia Militar, sala de antidoping, cabines de imprensa e cabines para o VAR.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "a nova iluminação trouxe de volta os jogos noturnos, a primeira vez desde 14 de julho de 1995.",
+    "certo": "a nova iluminação permite a volta dos jogos noturnos, que não ocorriam desde 14 de julho de 1995.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem: apelido 'Gigante da Vila Industrial' e jogos de 2027 (sem fonte); a fonte diz que o jogo noturno 'vai' ocorrer e que camarotes/VAR são exigências da elite, não lista da reforma. Ano 2025 da reforma é inferido (NSC não traz o ano), aceitável pela estreia em jan/2026.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Ano 2025 da obra inferido do contexto"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 16, sede Paulínia: Paulinense, Avaí-SC, Noroeste, São José-RS",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo grupo",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lançamento terça 24/11/2026 pela FPF; 128 clubes, 32 grupos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final tradicionalmente 25/01; datas dos jogos não divulgadas",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-os-detalhes-do-lancamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste de Bauru (conhecimento geral, não consta nas fontes)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Equipe sub-20 do Alvirrubro terá sede",
+    "certo": "Equipe sub-20 do Noroeste terá sede",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   },
+   {
+    "trecho": "Como o Noroeste se prepara para 2027?",
+    "certo": "Qual é o formato da Copinha 2027?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   },
+   {
+    "trecho": "A Copinha é a vitrine da base, enquanto o time profissional se prepara para o Paulistão 2027, que o Noroeste abre em 10 de janeiro, fora de casa, contra o Red Bull Bragantino. O clube já fechou reforços como o lateral-direito Weverton e o meia Lucas Fernandes para a temporada.",
+    "certo": "A Copinha é a vitrine da base e reúne 128 clubes em 32 grupos de quatro equipes, segundo a Tribuna de Jundiaí.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem: estreia do Paulistão 2027 contra o Bragantino, reforços Weverton e Lucas Fernandes e apelido Alvirrubro (sem fonte). Matéria de 24/11 já tem 3 semanas, mas o texto data o fato.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato do sorteio é de 24/11; texto deixa a data clara"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Acesso em 7/4/2024 nos pênaltis sobre a Portuguesa Santista (1 a 1), semifinal da A2; volta à elite após 14 anos",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 0 a 0, sábado 30/3/2024, Alfredo de Castilho, Bauru",
+    "fonte": "https://www.gazetaesportiva.com/times/portuguesa-santista/noroeste-e-portuguesa-santista-empatam-pela-ida-da-semifinal-do-paulistao-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pedro Felipe de pênalti no 2º tempo; Caique e Franco perderam; última participação em 2011",
+    "fonte": "https://www.diariodolitoral.com.br/esportes/bateu-na-trave-portuguesa-santista-perde-nos-penaltis-e-nao-consegue/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Moisés Egert; 8º lugar com 21 pontos; 5 a 1 no Taubaté em casa; São Bento nas quartas (1 a 1 e 2 a 1)",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Último jogo contra o São Paulo, 10/4/2011, 4 a 1 são-paulino",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-e-sao-paulo-15-anos-amistoso/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Minuto do gol de Vavá: Trivela diz 31, Diário do Litoral diz 32 (fontes discordam, minuto sai)",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "empatou para a Portuguesa Santista aos 32 minutos",
+    "certo": "empatou para a Portuguesa Santista",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": ", em 5 vitórias, 6 empates e 4 derrotas",
+    "certo": "",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": "A vaga no mata-mata veio por saldo de gols sobre o Rio Claro, que empatou em pontos. Na rodada final, o Noroeste goleou",
+    "certo": "O Noroeste goleou",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": ", líder da fase de classificação com 32 pontos",
+    "certo": "",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": ", que começa em 10 de janeiro com a visita ao Red Bull Bragantino",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-e-sao-paulo-15-anos-amistoso/"
+   },
+   {
+    "trecho": "Agora, o Alvirrubro prepara",
+    "certo": "Agora, o Noroeste prepara",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-e-sao-paulo-15-anos-amistoso/"
+   }
+  ],
+  "motivo": "Fato central confere. Saem: minuto de Vavá (fontes discordam), campanha 5V/6E/4D, Rio Claro e 32 pontos do São Bento, estreia de 10/1 contra o Bragantino e apelido, que nenhuma fonte listada traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; sem aspas; foto pendente de fonte autorizada."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 em Ribeirão Preto: Comercial RP, Botafogo-RJ, Capivariano, QFC-RN",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo grupo e sede",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "128 clubes, 32 grupos; apresentação na terça 24/11/2026",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-os-detalhes-do-lancamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final tradicionalmente/prevista em 25/1; sem datas da fase de grupos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia do Capivariano no Paulistão 2027 contra o Palmeiras, em casa: nenhuma fonte traz",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", enquanto o time principal se prepara para o Paulistão 2027, em que o Capivariano estreia contra o Palmeiras, em casa",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   },
+   {
+    "trecho": "E o time profissional do Capivariano?",
+    "certo": "E a Copinha para o Capivariano?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   }
+  ],
+  "motivo": "Grupo, sede, adversários e números conferem. Sai a estreia no Paulistão 2027 contra o Palmeiras, ausente das fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; sem aspas; foto pendente de fonte autorizada."
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 1 a 1 em Maringá; volta sábado 24/10 na Fonte Luminosa, Maringá 2 a 1; agregado 3 a 2",
+    "fonte": "https://www.bemparana.com.br/esportes/maringa-e-campeao-da-serie-c-2026-apos-vitoria-e-confusao-em-araraquara/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols Lucas Bonifácio, Ronald Camarão (Maringá) e Denilson (Ferroviária); vaga do Maringá na 3ª fase da Copa do Brasil 2027; técnico Rogério Corrêa",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/maringa-e-campeao-da-serie-c-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária 2 a 0 Inter de Limeira na última rodada; rodada interrompida; CBF parou o jogo no intervalo; quatro promovidos; Inter 11 a 10 em gols marcados sobre o Brusque, ambos com 7 pontos",
+    "fonte": "https://acritica.net/esportes/futebol/ferroviaria-e-inter-de-limeira-sobem-a-serie-b-apos-rodada-interrompida-da-serie-c/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária na A2 2026 e no Paulistão 2027",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Interrupção de Brusque x Paysandu foi por problemas de segurança, não de estrutura",
+    "fonte": "https://acritica.net/esportes/futebol/ferroviaria-e-inter-de-limeira-sobem-a-serie-b-apos-rodada-interrompida-da-serie-c/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada no Botânico, reforços e estreia estadual em Araraquara: nenhuma fonte traz",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "problemas de estrutura em outro jogo do grupo",
+    "certo": "problemas de segurança em outro jogo do grupo",
+    "fonte": "https://acritica.net/esportes/futebol/ferroviaria-e-inter-de-limeira-sobem-a-serie-b-apos-rodada-interrompida-da-serie-c/"
+   },
+   {
+    "trecho": ", comandada pelo técnico Rogério Corrêa.",
+    "certo": ". O técnico da equipe na final era Rogério Corrêa.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/maringa-e-campeao-da-serie-c-2026"
+   },
+   {
+    "trecho": " A pré-temporada no Estádio do Botânico já começou, com reforços anunciados e a estreia estadual marcada para Araraquara.",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": "Em 2027, o time de Rogério Corrêa disputa Série B e Paulistão.",
+    "certo": "Em 2027, o time disputa Série B e Paulistão.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   }
+  ],
+  "motivo": "Placares, gols, datas e acesso conferem. Corrigido o motivo da interrupção (segurança); saem a pré-temporada/estreia sem fonte e a ligação do técnico a 2027.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; sem aspas; foto pendente de fonte autorizada."
+  }
+ },
+ "08.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final da A2 2026: ida 0 a 0 na Rua Javari; volta quarta 13/5 na Fonte Luminosa, Juventus 2 a 1; público 8.622",
+    "fonte": "https://www.band.com.br/esportes/juventus-marca-nos-acrescimos-vence-a-ferroviaria-e-conquista-o-titulo-do-paulistao-a-2-202605132206",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Elkin Muñoz de falta no início do 1º tempo, Vitor Barreto no 2º, Thomás Kayck de cabeça aos 47/48 do 2º",
+    "fonte": "https://www.band.com.br/esportes/juventus-marca-nos-acrescimos-vence-a-ferroviaria-e-conquista-o-titulo-do-paulistao-a-2-202605132206",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols e placar também confirmados (Gazeta: Muñoz 5', Kayck 48')",
+    "fonte": "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão 2027 com 16 equipes (14 que ficaram + Ferroviária e Juventus); Velo Clube e Ponte Preta rebaixados pelas duas últimas posições da fase inicial",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Título do Juventus: Band diz terceiro (1929, 2005), Gazeta diz bi; fontes discordam, frase sai",
+    "fonte": "https://www.band.com.br/esportes/juventus-marca-nos-acrescimos-vence-a-ferroviaria-e-conquista-o-titulo-do-paulistao-a-2-202605132206",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rebaixamento de 2023, acesso 'no fim de abril' e Rogério Corrêa: nenhuma fonte listada traz",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " e o rebaixamento de 2023",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": ", quatro anos depois de ter sido rebaixada em 2023",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": " no fim de abril,",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": "Foi o segundo título da A2 do Juventus, que já havia vencido a competição em 2005.",
+    "certo": "O Juventus foi o campeão da Série A2 de 2026.",
+    "fonte": "https://www.band.com.br/esportes/juventus-marca-nos-acrescimos-vence-a-ferroviaria-e-conquista-o-titulo-do-paulistao-a-2-202605132206"
+   },
+   {
+    "trecho": " Rogério Corrêa comanda o time, que também disputa a Série B no ano que vem.",
+    "certo": " O time também disputa a Série B no ano que vem.",
+    "fonte": "https://acritica.net/esportes/futebol/ferroviaria-e-inter-de-limeira-sobem-a-serie-b-apos-rodada-interrompida-da-serie-c/"
+   },
+   {
+    "trecho": ", depois do rebaixamento em 2023",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": "Quando a Ferroviária foi rebaixada do Paulistão?",
+    "certo": "Quantas equipes disputam o Paulistão 2027?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": "Em 2023, antes do retorno à elite estadual conquistado em 2026.",
+    "certo": "São 16 equipes: 14 que permaneceram na elite e os dois acessos da A2, Ferroviária e Juventus.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   },
+   {
+    "trecho": " depois do rebaixamento de 2023: vice da Série A2",
+    "certo": " como vice da Série A2",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-edicao-2027-tem-todos-os-participantes-definidos/"
+   }
+  ],
+  "motivo": "Final da A2 (placares, gols, público, datas) confere. Saem o rebaixamento de 2023 (título, texto, resumo, FAQ, meta), 'fim de abril', Rogério Corrêa e o 'bi' do Juventus (Band e Gazeta discordam).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; sem aspas; foto pendente de fonte autorizada."
+  }
+ },
+ "09.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 1978: 1x0 no Morumbi (10/8, pênalti de Zenon) e 1x0 no Brinco de Ouro (13/8, Careca, 17 anos)",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carlos Alberto Silva, vindo da Caldense; 32 jogos, 20V 8E 4D",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal Vasco 2x0 e 2x1, dois gols de Zenon no jogo do Maracanã; primeira final do clube",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Leão expulso por cotovelada em Careca; Zenon e Careca 13 gols; Taça das Bolinhas; único clube do interior",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Escalação citada: Neneca, Gomes, Miranda, Zé Carlos, Renato, Zenon, Capitão, Careca, Bozó (Mauro Cabeção e Édson só na Band, fora da regra 3)",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "No Morumbi, com 104.526 pagantes, o Guarani venceu por 1 a 0. Zenon converteu o pênalti do gol, marcado depois da expulsão do goleiro palmeirense Leão.",
+    "certo": "No Morumbi, o Guarani venceu por 1 a 0. Zenon converteu o pênalti do gol. O goleiro palmeirense Leão foi expulso por uma cotovelada em Careca.",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/"
+   },
+   {
+    "trecho": "por 2 a 1 no Maracanã, com dois gols de Zenon.",
+    "certo": "por 2 a 1 no Maracanã, jogo em que Zenon fez dois gols.",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/"
+   },
+   {
+    "trecho": "A equipe-base tinha Neneca no gol, a defesa com Mauro Cabeção, Gomes, Édson e Miranda, e o meio com Zé Carlos, Renato e Zenon. O ataque era formado por Capitão, Careca e Bozó.",
+    "certo": "A Gazeta Esportiva cita no time Neneca, Gomes, Miranda, Zé Carlos, Renato, Zenon, Capitão, Careca e Bozó.",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/"
+   },
+   {
+    "trecho": "Em 2027, o Guarani disputa a Série C e o Paulistão, mas a final de 1978 segue como a maior conquista de sua história e o único título brasileiro de um clube do interior.",
+    "certo": "A final de 1978 segue como a maior conquista da história do Guarani e o único título brasileiro de um clube do interior.",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/"
+   }
+  ],
+  "motivo": "Fato central confirmado pela Gazeta Esportiva. Saem: público 104.526 e Mauro Cabeção/Édson (só na Band, fora da regra 3), Série C 2027 (nenhuma fonte), ordem expulsão/pênalti (fonte não diz). Foto: aplicar foto provisória do clube.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Band fora da lista da regra 3: público e dois nomes da escalação retirados"
+   ],
+   "motivo": ""
+  }
+ },
+ "10.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ida 2x0 Portuguesa no Morumbi; volta 15/12/1996 no Olímpico, 2x0 Grêmio",
+    "fonte": "https://www.lance.com.br/portuguesa/finalistas-entristecem-com-situacao-apos-anos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulo Nunes aos 3 do 1T; Aílton aos 39 do 2T",
+    "fonte": "https://www.lance.com.br/portuguesa/finalistas-entristecem-com-situacao-apos-anos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Candinho (Portuguesa) e Felipão (Grêmio); Grêmio com melhor campanha e vantagem do empate",
+    "fonte": "https://www.lance.com.br/portuguesa/finalistas-entristecem-com-situacao-apos-anos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Falha de Clemer no 2º gol: Vice não confirma (diz que o goleiro tocou na bola) e Vice está fora da regra 3",
+    "fonte": "https://www.vice.com/pt/article/historia-oral-da-lusa-vice-campea-brasileira-de-1996/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " A Vice Brasil publicou em 2016 uma história oral daquela equipe e lembra a falha do goleiro Clemer no segundo gol gremista.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/portuguesa/finalistas-entristecem-com-situacao-apos-anos.html"
+   },
+   {
+    "trecho": " Três décadas depois, o clube prepara o Paulistão de 2027, em que estreia contra a Ferroviária, e carrega aquela final como parte de sua tradição.",
+    "certo": " Três décadas depois, a final segue como parte da tradição do clube.",
+    "fonte": "https://www.lance.com.br/portuguesa/finalistas-entristecem-com-situacao-apos-anos.html"
+   }
+  ],
+  "motivo": "Placares, datas, gols e técnicos confirmados pelo Lance!. Saem a falha de Clemer (a Vice não diz isso) e a estreia contra a Ferroviária em 2027 (sem fonte).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Vice fora da regra 3 e não confirma a frase sobre Clemer: removida"
+   ],
+   "motivo": ""
+  }
+ },
+ "11.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Bragantino campeão paulista 1990 sobre o Novorizontino na Final Caipira",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Título de 1990 lançou Vanderlei Luxemburgo; Série B 1989; vice brasileiro 1991 para o São Paulo de Telê Santana; fundação 8/1/1928 como Atlético Bragantino",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Placares 1x1, 26/8, gols, prorrogação, melhor campanha, Nelsinho, time-base, Parreira, 1x0/0x0 de 1991: só no Trivela, fora da regra 3",
+    "fonte": "https://trivela.com.br/imortais-do-futebol/imortais-do-futebol-o-bragantino-campeao-paulista-de-1990-e-vice-campeao-brasileiro-de-1991/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Dois empates por 1 a 1, em Novo Horizonte e em Bragança, deram o título estadual ao time da casa pela melhor campanha",
+    "certo": "Título de 1990 veio na chamada Final Caipira, contra o Novorizontino, e lançou o técnico Vanderlei Luxemburgo",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "O Bragantino foi campeão paulista de 1990 em 26 de agosto daquele ano, em Bragança Paulista, num empate por 1 a 1 com o Grêmio Novorizontino. A decisão ficou conhecida como a Final Caipira, por reunir dois clubes do interior.",
+    "certo": "O Bragantino foi campeão paulista de 1990 ao superar o Grêmio Novorizontino na decisão conhecida como a Final Caipira, entre dois clubes do interior.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "No jogo de ida, em Novo Horizonte, o Novorizontino saiu na frente com gol de Édson, e Gil Baiano empatou para o Bragantino. O jogo terminou 1 a 1.",
+    "certo": "Segundo a CBF, o título veio depois de o Bragantino superar o Novorizontino na Final Caipira.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "Na volta, em Bragança, o Novorizontino abriu o placar aos 21 minutos do segundo tempo, com Fernando. Cinco minutos depois, Tiba empatou. A prorrogação não teve gols, e o Bragantino ficou com a taça porque tinha melhor campanha: dois empates bastavam.",
+    "certo": "",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "O técnico era Vanderlei Luxemburgo, que havia levado o clube ao título da Série B do Campeonato Brasileiro em 1989. Do outro lado estava Nelsinho Baptista, no Novorizontino.",
+    "certo": "O título de 1990 lançou ao futebol o técnico Vanderlei Luxemburgo, segundo a CBF. Um ano antes, em 1989, o clube havia conquistado a Série B do Campeonato Brasileiro.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "O time-base citado pelo Trivela tinha Marcelo no gol e nomes como Biro-Biro, Mauro Silva, Mazinho, Tiba e Mário. A CBF também lembra o título paulista de 1990 entre os feitos do clube,",
+    "certo": "A CBF lembra o título paulista de 1990 entre os feitos do clube,",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "Em 1991, já com Carlos Alberto Parreira, o Bragantino chegou à final do Campeonato Brasileiro e foi vice-campeão, derrotado pelo São Paulo de Telê Santana, num 1 a 0 no Morumbi e um 0 a 0 em Bragança.",
+    "certo": "Em 1991, o Bragantino chegou à final do Campeonato Brasileiro e foi vice-campeão, derrotado pelo São Paulo de Telê Santana.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "O Bragantino foi campeão paulista de 1990 ao empatar por 1 a 1 com o Novorizontino em Bragança, em 26 de agosto.",
+    "certo": "O Bragantino foi campeão paulista de 1990 ao superar o Novorizontino na Final Caipira.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "A ida, em Novo Horizonte, também terminou 1 a 1.",
+    "certo": "",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "O time de Vanderlei Luxemburgo ficou com o título pela melhor campanha.",
+    "certo": "O título de 1990 lançou o técnico Vanderlei Luxemburgo.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "Em 1990. A final foi decidida em 26 de agosto de 1990, em Bragança Paulista.",
+    "certo": "Em 1990, na chamada Final Caipira.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "Os dois jogos terminaram 1 a 1, e o Bragantino levou o título pela melhor campanha.",
+    "certo": "A CBF cita a vitória do Bragantino sobre o Novorizontino na Final Caipira, sem informar o placar.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   },
+   {
+    "trecho": "o Bragantino de Luxemburgo empatou por 1 a 1 com o Novorizontino e foi campeão paulista pela melhor campanha.",
+    "certo": "o Bragantino de Luxemburgo superou o Novorizontino e foi campeão paulista.",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/red-bull-bragantino-completa-96-anos-de-existencia"
+   }
+  ],
+  "motivo": "Fato central (campeão de 1990 sobre o Novorizontino) confirmado pela CBF. Detalhes da final (placares, data, gols, melhor campanha, Nelsinho, time-base, Parreira, placares de 1991) só aparecem no Trivela, fora da regra 3: saem. Matéria fica enxuta; redator pode completar com ge/Lance!/FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trivela fora da lista: detalhes da final retirados; texto ficou curto"
+   ],
+   "motivo": ""
+  }
+ },
+ "12.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "R$ 8 milhões em melhorias; Rooftop do Leão acima de R$ 6 milhões, 13/8, ida das oitavas contra a LDU; 400 pessoas (500 em eventos); Soccer Hospitality; estúdio de tatuagem, cozinha, open food/bar, música, telão, elevador, banheiros privativos",
+    "fonte": "https://www.gazetaesportiva.com/?p=3835200",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia como mandante contra o Fortaleza; fachada e escudo luminoso; alambrado trocado por vidro; catracas com reconhecimento facial; banheiros, assentos, iluminação, camarotes; sem impedir uso do estádio",
+    "fonte": "https://www.nsctotal.com.br/noticias/confira-como-ficou-estadio-de-time-da-serie-a-apos-reforma",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade de 15 mil; Mirassol com pouco mais de 63 mil habitantes (Censo 2022); matéria de 26/11/2024",
+    "fonte": "https://www.lance.com.br/futebol-nacional/populacao-mirassol-estadios-serie-a-capacidade-brasileirao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Temporada 2027 com Paulistão, Copa do Brasil e Brasileirão: nenhuma fonte trata disso",
+    "fonte": "https://www.gazetaesportiva.com/?p=3835200",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Em 2027, o Maião recebe o time na temporada com Paulistão, Copa do Brasil e Brasileirão.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/futebol-nacional/populacao-mirassol-estadios-serie-a-capacidade-brasileirao.html"
+   },
+   {
+    "trecho": "e é operado pela Soccer Hospitality, que atua em outros estádios do país.",
+    "certo": "e é operado pela Soccer Hospitality, que opera espaços semelhantes em Allianz Parque, Morumbis, Neo Química Arena, Vila Belmiro e Arena Fonte Nova, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3835200"
+   }
+  ],
+  "motivo": "Fatos confirmados pelas três fontes da lista. Sai só a frase sobre a temporada 2027 (sem fonte). Nota: a Gazeta fala em Rooftop aberto em 13 de agosto sem ano no trecho conferido; o ano 2026 foi aceito pelo contexto da Libertadores 2026.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Conferir o ano (2026) da inauguração do Rooftop"
+   ],
+   "motivo": ""
+  }
+ }
+}

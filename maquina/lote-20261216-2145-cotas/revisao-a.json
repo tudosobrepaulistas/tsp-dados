@@ -1,0 +1,285 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação em 20/12/2004; apelido Tigre",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos: A2 2012 e 2021, Copa Paulista 2013 e 2021, Taça Independência 2023",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final A2 2021 contra Água Santa: 0x0, 2x2, 4x3 nos pênaltis, Canindé (VAR)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empate 1x1 com o Londrina fora, acesso inédito à Série B, três temporadas na Série C perto do acesso",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas do Paulistão 2025 (0x3 Palmeiras) e vaga na Copa do Brasil 2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Naquele momento, o clube vivia o que o jornal chamou de melhor fase desde a criação.",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol"
+   },
+   {
+    "trecho": "Em outubro de 2025, o São Bernardo empatou por 1 a 1 com o Londrina, fora de casa, com gols de João Paulo e Wellington Gonzaga, e garantiu",
+    "certo": "Na rodada final do quadrangular da Série C de 2025, o São Bernardo empatou por 1 a 1 com o Londrina, fora de casa, e garantiu",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Na estreia na Série B, em 2026, o clube terminou em 11º lugar, com 53 pontos, e encerrou a participação com empate por 2 a 2 com o Athletic, no Primeiro de Maio.",
+    "certo": "Em 2026, o clube disputou a primeira Série B de sua história, em um calendário que também incluiu Paulistão, Copa do Brasil e Copa Sul-Sudeste, o mais cheio até então, segundo o Diário do Grande ABC.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O que vem pela frente em 2027?",
+    "certo": "Como foi a campanha de 2025?",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O São Bernardo terá Paulistão, Copa do Brasil e Série B em 2027, com Cauan de Almeida como técnico. O Primeiro de Maio é o estádio onde o time decidiu partidas importantes do Paulistão e da última temporada.",
+    "certo": "No Paulistão de 2025, segundo o Diário do Grande ABC, o time chegou às quartas de final, eliminado pelo Palmeiras por 3 a 0, e garantiu vaga na Copa do Brasil de 2026.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "O acesso inédito à Série B veio em outubro de 2025, e o time terminou a estreia na competição em 11º lugar.",
+    "certo": "O acesso inédito à Série B veio em 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Em 2027, o Tigre disputa Paulistão, Copa do Brasil e Série B.",
+    "certo": "Em 2025, o Tigre chegou às quartas de final do Paulistão e garantiu vaga na Copa do Brasil de 2026.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   },
+   {
+    "trecho": "Em outubro de 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "certo": "Em 2025, com empate por 1 a 1 com o Londrina, fora de casa.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4277149/campanha-historica-do-tigre-na-serie-c-marca-temporada"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem itens sem fonte: gols de João Paulo e Wellington Gonzaga, mês de outubro, 11º lugar/53 pontos/2x2 com Athletic, 2027 e técnico Cauan de Almeida, melhor fase desde a criação.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Número de 22 anos é conta do redator a partir da data de fundação (na fonte)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 31/05/2021: 0x0 ida, 2x2 volta, 4x3 pênaltis, segundo título da A2",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canindé por falta de VAR na Arena Inamar; árbitra Edina Alves Batista",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Léo Castro (pên.), Lucas Ferron 45', Dadá Belmonte 21' e 38' (pên.)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pênaltis: convertidos e perdidos de cada time",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal contra o Oeste em Barueri (1x1, 5x3 nos pênaltis); ambos subiram à elite",
+    "fonte": "https://www.gazetaesportiva.com/?p=3030630",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos de 2012 e 2021 da A2",
+    "fonte": "https://www.dgabc.com.br/Noticia/4275707/sao-bernardo-comemora-21-anos-de-historia-no-futebol",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Água Santa abriu o placar aos 6 minutos do primeiro tempo, mas o VAR anulou o gol por pênalti do goleiro na origem da jogada.",
+    "certo": "O Água Santa chegou a marcar com Bambam no primeiro tempo, mas o VAR anulou o gol por falta do goleiro Oliveira na origem da jogada.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3032600"
+   },
+   {
+    "trecho": "que garantiu ao clube e ao Água Santa a vaga na elite do Paulistão de 2022, segundo o Diário do Grande ABC e a Gazeta Esportiva.",
+    "certo": "que garantiu ao clube, assim como ao Água Santa, a vaga na elite do Paulistão, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3030630"
+   }
+  ],
+  "motivo": "Fato central confirmado. Minuto 6 do gol anulado não está na fonte; motivo da anulação era falta do goleiro, não pênalti. Ano 2022 e atribuição ao Diário não constam nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reforma R$ 6 a 8 milhões",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade 10 mil, cerca de 3 mil a mais, mínimo FPF",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gramado Tahoma 31, mesmo tipo do Mundial de Clubes",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Último jogo noturno 14/07/1995, Primavera 1x0 Andradina, final da B1-B",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Messi em jogo festivo em 2010",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras desde a segunda quinzena de julho; estreia de mandante 14/01/2026 contra o Mirassol",
+    "fonte": "https://www.nsctotal.com.br/esportes/a-um-mes-do-paulistao-estadio-de-cacula-ainda-esta-em-reformas-vai-dar-tempo",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Gigante da Vila Industrial ganhou",
+    "certo": "o estádio ganhou",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "O Estádio Ítalo Mário Limongi, o Gigante da Vila Industrial, em Indaiatuba,",
+    "certo": "O Estádio Ítalo Mário Limongi, em Indaiatuba,",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": " O clube mandará seus jogos ali também no Paulistão de 2027.",
+    "certo": "",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "Sim. Com o novo sistema de iluminação, o estádio voltou a receber partidas noturnas.",
+    "certo": "Sim. Com o novo sistema de iluminação, o estádio deve voltar a receber partidas noturnas, segundo o Seu Dinheiro.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "A reforma também incluiu camarotes, salas para a Polícia Militar, sala de antidoping, cabines de imprensa e cabines para o VAR.",
+    "certo": "Segundo o Seu Dinheiro, a elite exige estruturas como camarotes, salas para a Polícia Militar, sala de antidoping, cabines de imprensa e cabines para o VAR.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   },
+   {
+    "trecho": "a nova iluminação trouxe de volta os jogos noturnos, a primeira vez desde 14 de julho de 1995.",
+    "certo": "a nova iluminação permite a volta dos jogos noturnos, que não ocorriam desde 14 de julho de 1995.",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem: apelido 'Gigante da Vila Industrial' e jogos de 2027 (sem fonte); a fonte diz que o jogo noturno 'vai' ocorrer e que camarotes/VAR são exigências da elite, não lista da reforma. Ano 2025 da reforma é inferido (NSC não traz o ano), aceitável pela estreia em jan/2026.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Ano 2025 da obra inferido do contexto"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 16, sede Paulínia: Paulinense, Avaí-SC, Noroeste, São José-RS",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo grupo",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lançamento terça 24/11/2026 pela FPF; 128 clubes, 32 grupos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final tradicionalmente 25/01; datas dos jogos não divulgadas",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-os-detalhes-do-lancamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste de Bauru (conhecimento geral, não consta nas fontes)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Equipe sub-20 do Alvirrubro terá sede",
+    "certo": "Equipe sub-20 do Noroeste terá sede",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   },
+   {
+    "trecho": "Como o Noroeste se prepara para 2027?",
+    "certo": "Qual é o formato da Copinha 2027?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   },
+   {
+    "trecho": "A Copinha é a vitrine da base, enquanto o time profissional se prepara para o Paulistão 2027, que o Noroeste abre em 10 de janeiro, fora de casa, contra o Red Bull Bragantino. O clube já fechou reforços como o lateral-direito Weverton e o meia Lucas Fernandes para a temporada.",
+    "certo": "A Copinha é a vitrine da base e reúne 128 clubes em 32 grupos de quatro equipes, segundo a Tribuna de Jundiaí.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/"
+   }
+  ],
+  "motivo": "Fato central confirmado. Saem: estreia do Paulistão 2027 contra o Bragantino, reforços Weverton e Lucas Fernandes e apelido Alvirrubro (sem fonte). Matéria de 24/11 já tem 3 semanas, mas o texto data o fato.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato do sorteio é de 24/11; texto deixa a data clara"
+   ],
+   "motivo": ""
+  }
+ }
+}
