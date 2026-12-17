@@ -219,3 +219,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     (casa/fora/geral, rodadas de-até, últimos N, contra os 5/10 primeiros ou últimos), placares que formam o número, gráfico jogo a jogo,
     média, mediana, desvio, confiabilidade (variação ≤35% alta, ≤70% média; poucos jogos = "amostra pequena"), faixa provável (Wilson 90%)
     e índice de dispersão (Poisson ≈ 1). Matérias de onde assistir seguem a mesma regra: indicador sem 100% dos dados não entra.
+41. **Probabilidade TSP (18/12/2026, regra do Thiago; tema 1.42):** toda probabilidade publicada (painel, cards, matérias) é a média
+    ponderada de 5 leituras: casa/fora (peso 5), geral (4), últimos 5 casa/fora (3), últimos 5 geral (2) e gols esperados do modelo
+    Dixon-Coles (6, o único que ajusta pela força dos adversários e pela vantagem de casa). Cada leitura junta os jogos dos dois times e soma
+    3 jogos na média real da liga (amostra pequena não exagera). Vitória/empate/derrota somam 100%. "Como chegamos" mostra a tabela das 5
+    leituras e a conta. Tabela de placares, combinação e simulador usam o modelo. `probabilidades.py` (padrão: temporada toda) faz a mesma conta.
