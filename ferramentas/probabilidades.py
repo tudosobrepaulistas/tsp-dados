@@ -170,6 +170,9 @@ def texto(L, casa, fora, n, html):
             print(f'  {nm}: {pc(p[i])}% (média da liga {pc(L.base[i])}%)')
         print('Placares mais prováveis: ' + ', '.join(f'{a}x{b} ({round(100*q)}%)' for a, b, q in m['placar']))
         print('Destaques: ' + ('; '.join(f'{a} {b}% (liga {c}%)' for a, b, c in dst) or 'nenhum acima da média'))
+        hc_, af_ = L.jogos(casa, 'casa', n), L.jogos(fora, 'fora', n)
+        if not all(g['ht'] is not None for g in hc_ + af_):
+            print('Aviso: 1º tempo sem 100% dos dados: NÃO publique os indicadores de 1º tempo (regra 40).')
         if min(m['nE']) == 0 or min(m['nC']) == 0:
             print('Aviso: escanteios/cartões com poucos jogos registrados: escreva "Em atualização" nesses indicadores.')
         return
@@ -180,7 +183,10 @@ def texto(L, casa, fora, n, html):
          f'{br(m["lh"])} para o {casa} e {br(m["la"])} para o {fora}.</p>']
     if dst:
         o.append('<p><strong>Indicadores que mais se destacam:</strong> ' + '; '.join(f'{a} {b}% (média da {L.nome}: {c}%)' for a, b, c in dst) + '.</p>')
-    o.append('<ul>' + ''.join(li(i) for i in ['btts', 'o15', 'o25', 'o35', 'ht05', 'mm', 'vm', 'mcs', 'vcs']) + '</ul>')
+    # Regra 40: só com 100% dos dados (1º tempo só se todos os jogos da amostra tiverem o placar do intervalo)
+    hc_, af_ = L.jogos(casa, 'casa', n), L.jogos(fora, 'fora', n)
+    ok_ht = all(g['ht'] is not None for g in hc_ + af_)
+    o.append('<ul>' + ''.join(li(i) for i in ['btts', 'o15', 'o25', 'o35'] + (['ht05'] if ok_ht else []) + ['mm', 'vm', 'mcs', 'vcs']) + '</ul>')
     o.append('<p><strong>Placares mais prováveis:</strong> ' + ', '.join(f'{a}x{b} ({round(100*q)}%)' for a, b, q in m['placar']) + '.</p>')
     F = m['F']
     o.append(f'<p><strong>Como chegamos nesses números:</strong> usamos o método-base do mercado para estimar resultados (modelo de Dixon-Coles), '
