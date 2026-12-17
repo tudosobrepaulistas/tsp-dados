@@ -197,3 +197,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     painel "Cliques WhatsApp"), link quebrado (o site confere os 33 convites 2x/dia) e membros/entradas/saídas (tarefa diária 23h37 no
     WhatsApp Web do Rodrigo → `ferramentas/whatsapp_grupos.py registrar` → api/whatsapp_grupos.json). Links dos 32 clubes conferidos em
     17/12 (tema 1.35.1). Nunca "Redefinir link" sem trocar no site no mesmo dia. Funil: doc do projeto claude/funil-grupos-whatsapp.md.
+38. **Máquina de leads (17/12/2026, regra do Thiago):** painel das ligas no tema 1.38.0 = modelo Dixon-Coles (força de ataque/defesa com
+    todos os jogos, peso maior aos recentes, vantagem de casa da liga), 5 indicadores que mais se destacam com contexto (classificação,
+    forma, ranking de ataque/defesa, onde assistir; campo opcional `contexto` + `contexto_fonte` no jogo da rodada), botão "Mandar no
+    WhatsApp" com o link do jogo e do TSP STATS, combinação com probabilidade real (placares em comum; escanteios/cartões independentes),
+    compartilhar filtro, convite ao TSP STATS e botão fixo "Grupos de WhatsApp dos times" em todas as páginas (leva a /forum/).
+    Relatório diário de KPIs e 3 melhorias às 8h47 (diretrizes/kpis-leads.md). `probabilidades.py` usa o mesmo modelo.
