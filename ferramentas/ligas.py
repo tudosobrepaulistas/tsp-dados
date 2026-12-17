@@ -325,6 +325,7 @@ def main():
     a.f(a)
     if a.cmd == "gerar":  # 17/12/2026: painel das competições para o tema
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import painel_comp; painel_comp.gerar()
+        import probabilidades; probabilidades.exportar()  # 18/12/2026: página de cada jogo (/jogo/<liga>/<casa>-x-<fora>/)
 
 
 if __name__ == "__main__":

@@ -106,11 +106,11 @@ class Liga:
                 break
             ht = None if j['hc'] is None else j['hc'] + j['hf']
             if lado == 'casa' and j['c'] == time:
-                out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car']))
+                out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car'], d=j['d'], adv=j['f'], pl=f"{j['gc']}x{j['gf']}", casa=True))
             if lado in ('fora', 'todos') and j['f'] == time:
-                out.append(dict(gp=j['gf'], gs=j['gc'], ht=ht, esc=j['esc'], car=j['car']))
+                out.append(dict(gp=j['gf'], gs=j['gc'], ht=ht, esc=j['esc'], car=j['car'], d=j['d'], adv=j['c'], pl=f"{j['gc']}x{j['gf']}", casa=False))
             elif lado == 'todos' and j['c'] == time:
-                out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car']))
+                out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car'], d=j['d'], adv=j['f'], pl=f"{j['gc']}x{j['gf']}", casa=True))
         return out
 
     def ajuste(self, N):
@@ -261,13 +261,93 @@ def texto(L, casa, fora, n, html):
     print('\n'.join(o))
 
 
+# ---------- Página do jogo (18/12/2026, Thiago): tudo sobre o confronto, para as buscas ----------
+def _slug(t):
+    import unicodedata, re
+    t = unicodedata.normalize('NFD', str(t)).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
+
+def _nome_ind(i, c, f):
+    n = dict(IND)[i]
+    return (n.replace('Vitória do mandante', f'Vitória do {c}').replace('Vitória do visitante', f'Vitória do {f}')
+             .replace('Mandante vence ou empata', f'{c} vence ou empata').replace('Visitante vence ou empata', f'{f} vence ou empata')
+             .replace('Mandante marca', f'{c} marca').replace('Visitante marca', f'{f} marca')
+             .replace('Mandante não sofre gol', f'{c} não sofre gol').replace('Visitante não sofre gol', f'{f} não sofre gol'))
+
+
+def exportar(dias=14):
+    """api/jogos_prob.json: próximos jogos de cada liga com Probabilidade TSP, 'como chegamos', forma, tabela e confronto direto."""
+    import datetime as dt
+    hoje = dt.date.today()
+    d = json.load(open(os.path.join(RAIZ, 'api', 'ligas.json')))['ligas']
+    out = {'gerado': dt.datetime.now().strftime('%Y-%m-%d %H:%M'), 'jogos': {}}
+    for chave, l in d.items():
+        try:
+            L = Liga(chave)
+        except SystemExit:
+            continue
+        nomes = {j['c'] for j in L.J} | {j['f'] for j in L.J}
+        tab = {x['time']: x for x in (l.get('tabela') or [])}
+        tms = l.get('times') or {}
+        for rod, js in (l.get('rodadas') or {}).items():
+            for j in js:
+                if j.get('placar') or not j.get('data'):
+                    continue
+                try:
+                    dd = dt.date.fromisoformat(j['data'][:10])
+                except ValueError:
+                    continue
+                if not (hoje - dt.timedelta(days=1) <= dd <= hoje + dt.timedelta(days=dias)):
+                    continue
+                c, f = j['casa'], j['fora']
+                if c not in nomes or f not in nomes:
+                    continue
+                m = L.modelo(c, f, 38)
+                hc_, af_, gA, gB = L.jogos(c, 'casa', 38), L.jogos(f, 'fora', 38), L.jogos(c, 'todos', 38), L.jogos(f, 'todos', 38)
+                tudo = lambda k: all(g[k] is not None for g in hc_ + af_ + gA + gB)
+                ok = {'ht': tudo('ht'), 'esc': tudo('esc'), 'car': tudo('car')}
+                disp = lambda i: ok['ht'] if i in ('ht05', 'ht15') else ok['esc'] if i == 'esc' else ok['car'] if i == 'car' else True
+                p = {i: round(100 * m['p'][i]) for i, _ in IND if disp(i)}
+                base = {i: round(100 * L.base[i]) for i, _ in IND}
+                cand = sorted([i for i in p if i != 'o05' and p[i] >= 55 and p[i] - base[i] >= 3], key=lambda i: -(p[i] - base[i] + 0.3 * (p[i] - 50)))
+                fam = {'v': 'r', 'e': 'r', 'd': 'r', '1x': 'r', 'x2': 'r', '12': 'r', 'o15': 'g', 'o25': 'g', 'o35': 'g', 'u25': 'g', 'btts': 'b',
+                       'mm': 'm', 'vcs': 'm', 'vm': 'n', 'mcs': 'n', 'ht05': 'h', 'ht15': 'h', 'esc': 'x', 'car': 'y'}
+                top, vistos = [], set()
+                for i in cand:
+                    if fam.get(i) not in vistos and len(top) < 6:
+                        vistos.add(fam.get(i)); top.append(i)
+                como = {}
+                for i in ('v', 'e', 'd', 'btts', 'o15', 'o25', 'o35', 'mm', 'vm'):
+                    x = m['comp'].get(i)
+                    if x and not x['falta']:
+                        como[i] = [[nm_, w, list(ra) if ra else None, list(rb) if rb else None, round(100 * pr)] for nm_, w, ra, rb, pr in x['linhas']]
+                ult = lambda lst: [dict(data=g.get('d', ''), adv=g.get('adv', ''), pl=g.get('pl', ''), casa=g.get('casa')) for g in lst[:5]]
+                h2h = [dict(data=x['d'], casa=x['c'], fora=x['f'], pl=f"{x['gc']}x{x['gf']}") for x in L.J if {x['c'], x['f']} == {c, f}]
+                tc, tf = tab.get(c, {}), tab.get(f, {})
+                sc, sf = (tms.get(c) or {}).get('slug') or _slug(c), (tms.get(f) or {}).get('slug') or _slug(f)
+                out['jogos'].setdefault(chave, {})[f'{sc}-x-{sf}'] = dict(
+                    liga=l.get('nome', chave), rodada=rod, data=j['data'][:10], hora=j.get('hora', ''), tv=j.get('tv', ''), fonte_tv=j.get('fonte_tv', ''),
+                    estadio=j.get('estadio', ''), casa=c, fora=f, sc=sc, sf=sf, esc_c=(tms.get(c) or {}).get('escudo', ''), esc_f=(tms.get(f) or {}).get('escudo', ''),
+                    lh=round(m['lh'], 2), la=round(m['la'], 2), p=p, base=base, nomes={i: _nome_ind(i, c, f) for i in p},
+                    top=top, como=como, ok=ok, placares=[[a, b, round(100 * q)] for a, b, q in m['placar']],
+                    tab_c=dict(pos=tc.get('pos'), pts=tc.get('pts'), j=tc.get('j'), v=tc.get('v'), e=tc.get('e'), d=tc.get('d'), gp=tc.get('gp'), gc=tc.get('gc')),
+                    tab_f=dict(pos=tf.get('pos'), pts=tf.get('pts'), j=tf.get('j'), v=tf.get('v'), e=tf.get('e'), d=tf.get('d'), gp=tf.get('gp'), gc=tf.get('gc')),
+                    ult_c=ult(L.jogos(c, 'casa', 5)), ult_f=ult(L.jogos(f, 'fora', 5)), h2h=h2h[-5:], fontes=j.get('fontes', []), fonte_cal=j.get('fonte_calendario', ''))
+    json.dump(out, open(os.path.join(RAIZ, 'api', 'jogos_prob.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest='cmd', required=True)
     a = sp.add_parser('jogo'); a.add_argument('--liga', required=True); a.add_argument('--casa', required=True)
     a.add_argument('--fora', required=True); a.add_argument('--n', type=int, default=38); a.add_argument('--html', action='store_true')
+    sp.add_parser('exportar')
     b = sp.add_parser('proximos'); b.add_argument('--liga', required=True); b.add_argument('--n', type=int, default=38)
     x = ap.parse_args()
+    if x.cmd == 'exportar':
+        o = exportar(); print('jogos:', sum(len(v) for v in o['jogos'].values())); return
     L = Liga(x.liga)
     if x.cmd == 'jogo':
         nomes = {j['c'] for j in L.J} | {j['f'] for j in L.J}
