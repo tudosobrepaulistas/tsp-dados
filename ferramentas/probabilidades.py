@@ -174,7 +174,7 @@ def texto(L, casa, fora, n, html):
         if not all(g['ht'] is not None for g in hc_ + af_):
             print('Aviso: 1º tempo sem 100% dos dados: NÃO publique os indicadores de 1º tempo (regra 40).')
         if min(m['nE']) == 0 or min(m['nC']) == 0:
-            print('Aviso: escanteios/cartões com poucos jogos registrados: escreva "Em atualização" nesses indicadores.')
+            print('Aviso: escanteios/cartões sem 100% dos dados: NÃO publique esses indicadores (regra 40).')
         return
     li = lambda i: f'<li>{dict(IND)[i]}: <strong>{pc(p[i])}%</strong></li>'
     o = [f'<h2>Probabilidades de {casa} x {fora}</h2>',
