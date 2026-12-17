@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T06:57:00-03:00",
+ "gerado": "2026-12-17T00:38:00-03:00",
  "versao": 1,
  "simulador": {
   "serie_a": {
@@ -26689,121 +26689,7 @@
    },
    "penaltis": "",
    "prejogo": {},
-   "escalacoes": {
-    "casa": {
-     "tecnico": "Rafael Guanaes",
-     "time": "Walter; Reinaldo, Willian Machado, João Victor, Igor Formiga; Denilson, Neto Moura, Eduardo; Edson Carioca, Bruno Santos, Shaylon",
-     "entraram": [
-      {
-       "jogador": "Wallisson Luiz",
-       "saiu": "Denilson",
-       "minuto": ""
-      },
-      {
-       "jogador": "Alesson",
-       "saiu": "Neto Moura",
-       "minuto": ""
-      },
-      {
-       "jogador": "Chico Kim",
-       "saiu": "Eduardo",
-       "minuto": ""
-      },
-      {
-       "jogador": "Fernandinho",
-       "saiu": "Edson Carioca",
-       "minuto": ""
-      },
-      {
-       "jogador": "André Luis",
-       "saiu": "Bruno Santos",
-       "minuto": ""
-      }
-     ],
-     "cartoes": {
-      "amarelos": [
-       {
-        "jogador": "Neto Moura",
-        "minuto": ""
-       },
-       {
-        "jogador": "André Luis",
-        "minuto": ""
-       }
-      ],
-      "vermelhos": []
-     }
-    },
-    "fora": {
-     "tecnico": "Eduardo Baptista",
-     "time": "Matheus Cunha; Bruno Gomes, Mercado, Juninho; Aguirre, Villagra, Thiago Maia, Matheus Bahia; Vitinho, Bernabei, Alerrandro",
-     "entraram": [
-      {
-       "jogador": "João Victor",
-       "saiu": "Juninho",
-       "minuto": ""
-      },
-      {
-       "jogador": "João Bezerra",
-       "saiu": "Thiago Maia",
-       "minuto": ""
-      },
-      {
-       "jogador": "Carbonero",
-       "saiu": "Matheus Bahia",
-       "minuto": ""
-      },
-      {
-       "jogador": "Kauan",
-       "saiu": "Bernabei",
-       "minuto": ""
-      },
-      {
-       "jogador": "Félix Torres",
-       "saiu": "Alerrandro",
-       "minuto": ""
-      }
-     ],
-     "cartoes": {
-      "amarelos": [
-       {
-        "jogador": "Vitinho",
-        "minuto": ""
-       },
-       {
-        "jogador": "Bruno Gomes",
-        "minuto": ""
-       },
-       {
-        "jogador": "Carbonero",
-        "minuto": ""
-       },
-       {
-        "jogador": "Mercado",
-        "minuto": ""
-       },
-       {
-        "jogador": "Kauan",
-        "minuto": ""
-       },
-       {
-        "jogador": "Villagra",
-        "minuto": ""
-       }
-      ],
-      "vermelhos": [
-       {
-        "jogador": "Matheus Cunha",
-        "minuto": "15"
-       }
-      ]
-     }
-    },
-    "fontes": [
-     "https://www.gazetaesportiva.com/times/internacional/mirassol-x-internacional-brasileirao-2026/"
-    ],
-    "atualizado": "2026-11-12T05:49:00-03:00"
-   },
+   "escalacoes": {},
    "previsao": null,
    "events": []
   },
@@ -71210,6 +71096,86 @@
    ]
   },
   {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-ferroviaria-empate-final-paulista-feminino/",
+    "https://www.terra.com.br/esportes/palmeiras/palmeiras-e-ferroviaria-deixam-decisao-do-paulistao-feminino-para-a-volta,fe36be68db3db30f91fa20f7c9e939d8he96bx4r.html",
+    "https://www.band.com.br/esportes/futebol/futebol-feminino/palmeiras-empata-com-ferroviaria-na-final-do-paulistao-feminino"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001037,
+    "timestamp": 1797463800,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Barueri",
+     "city": "Barueri"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Final - ida"
+   },
+   "teams": {
+    "home": {
+     "id": 900002,
+     "name": "Palmeiras"
+    },
+    "away": {
+     "id": 900110,
+     "name": "Ferroviária"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": [
+    {
+     "time": {
+      "elapsed": 58,
+      "extra": null,
+      "texto": "58"
+     },
+     "team": {
+      "id": 900110,
+      "name": "Ferroviária"
+     },
+     "player": {
+      "name": "Brena"
+     },
+     "type": "Goal",
+     "detail": "Own Goal"
+    },
+    {
+     "time": {
+      "elapsed": 78,
+      "extra": null,
+      "texto": "78"
+     },
+     "team": {
+      "id": 900002,
+      "name": "Palmeiras"
+     },
+     "player": {
+      "name": "Melanie Chirinos"
+     },
+     "type": "Goal",
+     "detail": "Normal Goal"
+    }
+   ]
+  },
+  {
    "liga": "fem_copa_do_brasil",
    "temporada": 2026,
    "obs": "",
@@ -92092,6 +92058,12 @@
     "gols": 1
    },
    {
+    "jogador": "Melanie Chirinos",
+    "time": "Palmeiras",
+    "time_id": 900002,
+    "gols": 1
+   },
+   {
     "jogador": "Mylena",
     "time": "São Paulo",
     "time_id": 900009,
@@ -94754,6 +94726,41 @@
        ]
       }
      ]
+    },
+    {
+     "nome": "Final",
+     "confrontos": [
+      {
+       "times": [
+        900002,
+        900110
+       ],
+       "nomes": [
+        "Palmeiras",
+        "Ferroviária"
+       ],
+       "agregado": [
+        1,
+        1
+       ],
+       "penaltis": null,
+       "vencedor": null,
+       "jogos": [
+        {
+         "id": 91001037,
+         "data": "2026-12-16T20:30",
+         "casa": 900002,
+         "fora": 900110,
+         "gc": 1,
+         "gf": 1,
+         "pen": "",
+         "status": "encerrado",
+         "estadio": "Arena Barueri",
+         "cidade": "Barueri"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -95430,7 +95437,7 @@
   },
   {
    "nome": "Paulistão Feminino 2026",
-   "fase": "Final: Palmeiras x Ferroviária (16/12 e 20/12). Semifinais: Ferroviária 3 x 0 no agregado sobre o Bragantino; Palmeiras eliminou o São Paulo nos pênaltis (4 x 3)",
+   "fase": "Final: Palmeiras x Ferroviária. Ida 1 x 1 (16/12, Barueri); volta dom. 20/12, na Fonte Luminosa",
    "classificacao_titulo": "Paulistão Feminino · classificação final da 1ª fase",
    "classificacao": [
     [
@@ -95603,11 +95610,19 @@
      "fase": "Final",
      "casa": "Palmeiras",
      "fora": "Ferroviária",
-     "quando": "16/12 e 20/12",
-     "obs": "Datas-base da FPF; mandos a confirmar",
+     "quando": "Ida: qua. 16/12, Arena Barueri. Gols: Brena (contra, PAL) e Melanie Chirinos (PAL). Volta: dom. 20/12, Fonte Luminosa (Araraquara)",
+     "obs": "1 x 1 na ida; quem vencer a volta é campeão; novo empate leva aos pênaltis",
      "fontes": [
-      "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-elimina-sao-paulo-e-vai-a-final-paulista-feminino/"
-     ]
+      "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-ferroviaria-empate-final-paulista-feminino/",
+      "https://www.terra.com.br/esportes/palmeiras/palmeiras-e-ferroviaria-deixam-decisao-do-paulistao-feminino-para-a-volta,fe36be68db3db30f91fa20f7c9e939d8he96bx4r.html",
+      "https://www.band.com.br/esportes/futebol/futebol-feminino/palmeiras-empata-com-ferroviaria-na-final-do-paulistao-feminino"
+     ],
+     "placar": {
+      "j1": [
+       1,
+       1
+      ]
+     }
     }
    ],
    "fontes": [
