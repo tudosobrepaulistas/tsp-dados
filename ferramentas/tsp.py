@@ -430,9 +430,13 @@ def simulador(classif, tm):
         chave = arq.stem
         cfg = ler(arq, {})
         g = (classif.get(chave) or {}).get("grupos") or []
-        if not g:
-            continue
-        tabela = [{"id": r[1], "nome": r[2], "pts": r[3], "j": r[4], "v": r[5], "e": r[6], "d": r[7], "gp": r[10], "gc": r[11]} for r in g[0]]
+        if g:
+            tabela = [{"id": r[1], "nome": r[2], "pts": r[3], "j": r[4], "v": r[5], "e": r[6], "d": r[7], "gp": r[10], "gc": r[11]} for r in g[0]]
+        else:  # 17/12/2026: competição que ainda não começou (Paulistão): tabela zerada com os times dos jogos, em ordem alfabética
+            ks = sorted({k for j in jogos_de(chave)["jogos"] for k in (j["casa"], j["fora"])}, key=lambda k: slug(tm[k]["nome"]))
+            if not ks:
+                continue
+            tabela = [{"id": tm[k]["id"], "nome": tm[k]["nome"], "pts": 0, "j": 0, "v": 0, "e": 0, "d": 0, "gp": 0, "gc": 0} for k in ks]
         por_slug = {slug(v["nome"]): k for k, v in tm.items()}
         for k, v in tm.items():
             for ap in v.get("apelidos", []):
