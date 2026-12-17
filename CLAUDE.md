@@ -213,3 +213,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Home: Paulistão A1/A2 (e A3/A4 quando a FPF divulgar e a tabela entrar na base) com classificação (A-Z antes do 1º jogo) e rodada
     navegável. Matéria: fora da temporada do Brasileirão, a lateral mostra o próximo jogo e a tabela do Paulistão do clube.
     Nunca usar palavra de aposta: é "simulador", "chance", "probabilidade".
+40. **Só com 100% dos dados + raio-x (18/12/2026, regra do Thiago; tema 1.41.0):** número só é publicado quando TODOS os jogos da amostra
+    têm o dado (1º/2º tempo = placar do intervalo; escanteios; cartões). Faltou um jogo → o indicador some (painel, cards, combinação,
+    simulador e matérias) com o aviso "só publicamos com 100% dos dados". Raio-x do confronto (página da liga, #raio-x): filtros por time
+    (casa/fora/geral, rodadas de-até, últimos N, contra os 5/10 primeiros ou últimos), placares que formam o número, gráfico jogo a jogo,
+    média, mediana, desvio, confiabilidade (variação ≤35% alta, ≤70% média; poucos jogos = "amostra pequena"), faixa provável (Wilson 90%)
+    e índice de dispersão (Poisson ≈ 1). Matérias de onde assistir seguem a mesma regra: indicador sem 100% dos dados não entra.
