@@ -183,3 +183,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 34. **Vídeos (17/12/2026, regra do Thiago):** todo bloco de vídeos da home tem 1 destaque + 4 menores. A Máquina transforma em matéria
     de vídeo ("...: assista") as entrevistas e coletivas dos canais oficiais de TODAS as divisões, pelo menos 1 por clube por dia quando
     o clube publicar, A1 primeiro (4 grandes + os outros 12). Grades da home nunca deixam espaço em branco (tema 1.32.0).
+35. **Probabilidades e TSP STATS (17/12/2026, regra do Thiago):** o painel das ligas calcula probabilidade pelo modelo de Poisson
+    (gols esperados = média da liga × ataque do mandante em casa × defesa do visitante fora, e vice-versa; amostra pequena puxada para
+    a média da liga), com simulador, filtro de 1 a 38 jogos, destaques do jogo e a conta explicada. Nunca odd: sempre probabilidade.
+    Toda matéria tem a chamada do grupo TSP STATS depois do 3º parágrafo ("Quer ver as estatísticas do <clube>?"), além do painel das ligas.
+    Ligas do mundo: atualização 1 vez por dia de madrugada (4h41). Competições paulistas: atualizam a cada resultado gravado na base.
