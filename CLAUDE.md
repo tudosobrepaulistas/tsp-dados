@@ -188,3 +188,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     a média da liga), com simulador, filtro de 1 a 38 jogos, destaques do jogo e a conta explicada. Nunca odd: sempre probabilidade.
     Toda matéria tem a chamada do grupo TSP STATS depois do 3º parágrafo ("Quer ver as estatísticas do <clube>?"), além do painel das ligas.
     Ligas do mundo: atualização 1 vez por dia de madrugada (4h41). Competições paulistas: atualizam a cada resultado gravado na base.
+36. **Probabilidades em todo onde assistir; Packball não (17/12/2026, regra do Thiago):** toda matéria de onde assistir (mundo e,
+    quando houver jogo, paulistas com liga na base) leva a seção "Probabilidades de X x Y" gerada por
+    `python3 ferramentas/probabilidades.py jogo --liga CHAVE --casa A --fora B --html` (mesma conta do painel, com a explicação e o
+    TSP STATS). Só probabilidade: nunca odd, aposta, palpite, mercado ou casa. **Packball:** os termos de uso proíbem copiar dados e
+    extração sistemática; não baixar, raspar nem copiar de lá (só referência visual de formato, como Sofascore e oGol).
