@@ -193,3 +193,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     `python3 ferramentas/probabilidades.py jogo --liga CHAVE --casa A --fora B --html` (mesma conta do painel, com a explicação e o
     TSP STATS). Só probabilidade: nunca odd, aposta, palpite, mercado ou casa. **Packball:** os termos de uso proíbem copiar dados e
     extração sistemática; não baixar, raspar nem copiar de lá (só referência visual de formato, como Sofascore e oGol).
+37. **Grupos de WhatsApp medidos (17/12/2026, regra do Thiago: "tudo tem que ser medido"):** cliques (contador próprio do tema 1.36.0,
+    painel "Cliques WhatsApp"), link quebrado (o site confere os 33 convites 2x/dia) e membros/entradas/saídas (tarefa diária 23h37 no
+    WhatsApp Web do Rodrigo → `ferramentas/whatsapp_grupos.py registrar` → api/whatsapp_grupos.json). Links dos 32 clubes conferidos em
+    17/12 (tema 1.35.1). Nunca "Redefinir link" sem trocar no site no mesmo dia. Funil: doc do projeto claude/funil-grupos-whatsapp.md.
