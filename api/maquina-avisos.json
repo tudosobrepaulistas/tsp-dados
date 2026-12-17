@@ -1,27 +1,6 @@
 {
- "gerado": "2026-12-16T22:07-03:00",
+ "gerado": "2026-12-16T22:57-03:00",
  "avisos": [
-  {
-   "clube": "josebonifacio",
-   "nome": "José Bonifácio",
-   "quando": "2026-12-14T10:56-03:00",
-   "motivo": "Sem notícia dos últimos 7 dias; evergreen do dia (sem divisão) esgotado",
-   "sugestao": "Técnico e elenco do José Bonifácio para a Segunda Divisão de 2027"
-  },
-  {
-   "clube": "audax",
-   "nome": "Audax",
-   "quando": "2026-12-14T10:56-03:00",
-   "motivo": "Site oficial sem posts desde 10/10; nenhuma notícia de dezembro em veículo aceito",
-   "sugestao": "Audax na Copinha 2027: elenco sub-20 e técnico depois da saída de Roberto Portuga Ballestero"
-  },
-  {
-   "clube": "santos",
-   "nome": "Santos",
-   "quando": "2026-12-14T11:13-03:00",
-   "motivo": "14/12 11h: nada novo em fonte aceita desde 13/12 à noite; reunião com Cuca sem resultado publicado; site santosfc.com.br bloqueado no shell (Wendy Candelo e collab Over The Pitch sem 2ª leitura); SantosTV só com shorts",
-   "sugestao": "Resultado da reunião com Cuca (permanência ou saída) e renovação de Wendy Candelo (Sereias, site oficial)"
-  },
   {
    "clube": "america-de-rio-preto",
    "nome": "América de Rio Preto",
@@ -420,6 +399,27 @@
    "quando": "2026-12-16T22:07-03:00",
    "motivo": "Rotina das 21h43 de 16/12: sem notícia nova em 48h nem Mercado; o adicionar recusa evergreen para clube da A1 (capivariano: notícia da Copinha 2027 pronta, mas sem foto de arquivo autorizada)",
    "sugestao": "Texto revisado pelo Chefe pronto em maquina/lote-20261216-2145-cotas/ok-12*.json (ou 12.json): a redação pode validar e publicar como matéria própria"
+  },
+  {
+   "clube": "america-de-rio-preto",
+   "nome": "América de Rio Preto",
+   "quando": "2026-12-16T22:57-03:00",
+   "motivo": "Texto pronto (renovação de Édipo Muniz, Futebol Interior 15/12 + site oficial), mas sem foto: americasp.com e futebolinterior bloqueados aqui e o clube não tem foto de arquivo nem no banco",
+   "sugestao": "Publicar o texto de maquina/lote-20261216-2245-cotas/sem-foto/04.json (aplicar as correções do Chefe no revisao.json do lote) com foto de Édipo Muniz do site/Instagram oficial do América"
+  },
+  {
+   "clube": "ecus",
+   "nome": "ECUS",
+   "quando": "2026-12-16T22:57-03:00",
+   "motivo": "Texto pronto (ECUS mantém 7, sobe 5 da base, temporada em 4/1; Diário de Suzano 16/12 + Jornal Opinião), mas sem foto autorizada: a do Diário é da Prefeitura e o ECUS não tem foto de arquivo nem no banco",
+   "sugestao": "Publicar o texto de maquina/lote-20261216-2245-cotas/sem-foto/05.json com foto oficial do ECUS (Divulgação) e cadastrar o site/Instagram do clube em clubes.json"
+  },
+  {
+   "clube": "sao-paulo-feminino",
+   "nome": "São Paulo Feminino",
+   "quando": "2026-12-16T22:57-03:00",
+   "motivo": "Só calendário geral da CBF 2027 (assunto de vários clubes, regra 30) e notícias de sites de torcida",
+   "sugestao": ""
   }
  ]
 }
