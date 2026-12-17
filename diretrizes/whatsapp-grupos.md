@@ -70,3 +70,7 @@ Próximos: A3 e A4 (64 clubes no total). Logos dos grupos: pendente.
 Grupo de estatísticas dos jogos do dia. Criado pelo Rodrigo Mattos (dono); admins Thiago (99830-4949) e Thiago Lima (5555).
 Link: https://chat.whatsapp.com/JA4aMdvP43R7rdVKgFyen6 (botão verde no painel "Estatísticas dos próximos jogos" das ligas, tema 1.33.2).
 Descrição: só estatística, sem propaganda nem divulgação de casas de apostas, conteúdo para maiores de 18 anos.
+
+
+## Links conferidos em 17/12/2026 (tema 1.35.1)
+Todos os 32 grupos de clube foram conferidos: 19 links enviados pelo Thiago (abrem o grupo certo) e 13 copiados do WhatsApp do Rodrigo (Velo Clube, Taubaté, São José, Santo André, Monte Azul, Marília, Linense, Ituano, Água Santa, Bragantino, Juventus, Capivariano, Osasco Sporting). Os links ficam em inc/whatsapp-grupos.php do tema. Nunca clicar em "Redefinir link".
