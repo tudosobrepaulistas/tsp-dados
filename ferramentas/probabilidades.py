@@ -30,6 +30,32 @@ def poi(l, k):
     return math.exp(-l) * l ** k / math.factorial(k)
 
 
+# Probabilidade TSP (18/12/2026, Thiago): média ponderada de 5 leituras (igual ao painel, tema 1.42.0)
+PESOS = dict(cf=5, ge=4, u5cf=3, u5ge=2, mod=6)
+K_FREQ = 3
+BLEND = ['v', 'e', 'd', 'btts', 'o05', 'o15', 'o25', 'o35', 'ht05', 'ht15', 'mm', 'vm', 'esc', 'car']
+_N = lambda f: (lambda g: None if g['ht'] is None else f(g))
+FREQ = {
+    'v': (lambda g: g['gp'] > g['gs'], lambda g: g['gp'] < g['gs']), 'e': (lambda g: g['gp'] == g['gs'],) * 2,
+    'd': (lambda g: g['gp'] < g['gs'], lambda g: g['gp'] > g['gs']), 'btts': (lambda g: g['gp'] > 0 and g['gs'] > 0,) * 2,
+    'o05': (lambda g: g['gp'] + g['gs'] > 0,) * 2, 'o15': (lambda g: g['gp'] + g['gs'] > 1,) * 2,
+    'o25': (lambda g: g['gp'] + g['gs'] > 2,) * 2, 'o35': (lambda g: g['gp'] + g['gs'] > 3,) * 2,
+    'ht05': (_N(lambda g: g['ht'] > 0),) * 2, 'ht15': (_N(lambda g: g['ht'] > 1),) * 2,
+    'mm': (lambda g: g['gp'] > 0, lambda g: g['gs'] > 0), 'vm': (lambda g: g['gs'] > 0, lambda g: g['gp'] > 0),
+    'esc': (lambda g: None if g['esc'] is None else g['esc'] > 9.5,) * 2, 'car': (lambda g: None if g['car'] is None else g['car'] > 4.5,) * 2,
+}
+
+
+def fr(lista, fn):
+    s = n = 0
+    for g in lista:
+        r = fn(g)
+        if r is None:
+            continue
+        n += 1; s += bool(r)
+    return (s, n)
+
+
 def tau(x, y, lh, la, r):
     if x == 0 and y == 0: return 1 - lh * la * r
     if x == 0 and y == 1: return 1 + lh * r
@@ -65,7 +91,13 @@ class Liga:
         self.ht = (sum(j['hc'] + j['hf'] for j in ht) / max(1, sum(j['gc'] + j['gf'] for j in ht))) if ht else 0.44
         self.esc = media([j['esc'] for j in J if j['esc'] is not None]) or 10
         self.car = media([j['car'] for j in J if j['car'] is not None]) or 4.5
+        Lh = [dict(gp=j['gc'], gs=j['gf'], ht=None if j['hc'] is None else j['hc'] + j['hf'], esc=j['esc'], car=j['car']) for j in J]
+        self.basee = {}
+        for idx in BLEND:
+            r = fr(Lh, FREQ[idx][0]); self.basee[idx] = r[0] / r[1] if r[1] else 0.5
         self.base = self.modelo('__c', '__f', 38)['p']
+        for idx in BLEND:
+            self.base[idx] = self.basee[idx]
 
     def jogos(self, time, lado, n):
         out = []
@@ -75,8 +107,10 @@ class Liga:
             ht = None if j['hc'] is None else j['hc'] + j['hf']
             if lado == 'casa' and j['c'] == time:
                 out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car']))
-            if lado == 'fora' and j['f'] == time:
+            if lado in ('fora', 'todos') and j['f'] == time:
                 out.append(dict(gp=j['gf'], gs=j['gc'], ht=ht, esc=j['esc'], car=j['car']))
+            elif lado == 'todos' and j['c'] == time:
+                out.append(dict(gp=j['gc'], gs=j['gf'], ht=ht, esc=j['esc'], car=j['car']))
         return out
 
     def ajuste(self, N):
@@ -148,7 +182,29 @@ class Liga:
                  mcs=p0a, vcs=p0h, ht05=1 - poi(lht, 0), ht15=mais(lht, 1), esc=mais(lesc, 9), car=mais(lcar, 4))
         p['1x'] = p['v'] + p['e']; p['x2'] = p['d'] + p['e']; p['12'] = p['v'] + p['d']; p['u25'] = 1 - p['o25']
         pl = sorted(((i, k, M[i][k]) for i in range(6) for k in range(6)), key=lambda z: -z[2])[:3]
-        return dict(lh=lh, la=la, p=p, placar=pl, nh=len(hc), na=len(af), nE=(len(eH), len(eA)), nC=(len(cH), len(cA)), F=F)
+        pm = dict(p); comp = {}
+        if not casa.startswith('__'):
+            gA, gB = self.jogos(casa, 'todos', n or 38), self.jogos(fora, 'todos', n or 38)
+            jan = [('Casa/fora', PESOS['cf'], hc, af), ('Geral', PESOS['ge'], gA, gB),
+                   ('Últimos 5 casa/fora', PESOS['u5cf'], self.jogos(casa, 'casa', 5), self.jogos(fora, 'fora', 5)),
+                   ('Últimos 5 geral', PESOS['u5ge'], self.jogos(casa, 'todos', 5), self.jogos(fora, 'todos', 5))]
+            for idx in BLEND:
+                fa, fb = FREQ[idx]
+                linhas, soma, pes, falta = [], 0.0, 0, False
+                for nome, w, la_, lb_ in jan:
+                    ra, rb = fr(la_, fa), fr(lb_, fb)
+                    if ra[1] < len(la_) or rb[1] < len(lb_) or not (ra[1] + rb[1]):
+                        falta = True; continue
+                    pr = (ra[0] + rb[0] + K_FREQ * self.basee[idx]) / (ra[1] + rb[1] + K_FREQ)
+                    linhas.append((nome, w, ra, rb, pr)); soma += w * pr; pes += w
+                linhas.append(('Gols esperados (modelo)', PESOS['mod'], None, None, pm[idx])); soma += PESOS['mod'] * pm[idx]; pes += PESOS['mod']
+                comp[idx] = dict(linhas=linhas, falta=falta, p=soma / pes)
+                if not falta:
+                    p[idx] = soma / pes
+            t = p['v'] + p['e'] + p['d']; p['v'] /= t; p['e'] /= t; p['d'] /= t
+            p['o15'] = min(p['o15'], p['o05']); p['o25'] = min(p['o25'], p['o15']); p['o35'] = min(p['o35'], p['o25']); p['ht15'] = min(p['ht15'], p['ht05'])
+            p['1x'] = p['v'] + p['e']; p['x2'] = p['d'] + p['e']; p['12'] = p['v'] + p['d']; p['u25'] = 1 - p['o25']; p['mcs'] = 1 - p['vm']; p['vcs'] = 1 - p['mm']
+        return dict(lh=lh, la=la, p=p, pm=pm, comp=comp, placar=pl, nh=len(hc), na=len(af), nE=(len(eH), len(eA)), nC=(len(cH), len(cA)), F=F)
 
     def destaques(self, p, qt=3):
         z = [(n, pc(p[i]), pc(self.base[i])) for i, n in IND if pc(p[i]) >= 55 and pc(p[i]) - pc(self.base[i]) >= 5]
@@ -188,8 +244,13 @@ def texto(L, casa, fora, n, html):
     ok_ht = all(g['ht'] is not None for g in hc_ + af_)
     o.append('<ul>' + ''.join(li(i) for i in ['btts', 'o15', 'o25', 'o35'] + (['ht05'] if ok_ht else []) + ['mm', 'vm', 'mcs', 'vcs']) + '</ul>')
     o.append('<p><strong>Placares mais prováveis:</strong> ' + ', '.join(f'{a}x{b} ({round(100*q)}%)' for a, b, q in m['placar']) + '.</p>')
+    cv = m['comp'].get('v')
+    if cv:
+        tab = ''.join(f"<tr><td>{nm_}</td><td>{w}</td><td>{(str(ra[0]) + ' de ' + str(ra[1])) if ra else '–'}</td><td>{(str(rb[0]) + ' de ' + str(rb[1])) if rb else '–'}</td><td>{round(100 * pr)}%</td></tr>" for nm_, w, ra, rb, pr in cv['linhas'])
+        o.append(f'<p><strong>Probabilidade TSP:</strong> média ponderada de 5 leituras: casa/fora (peso 5), geral (4), últimos 5 casa/fora (3), últimos 5 geral (2) e gols esperados do modelo (6). Exemplo, vitória do {casa}:</p>'
+                 f'<table><thead><tr><th>Leitura</th><th>Peso</th><th>{casa}</th><th>{fora}</th><th>Resultado</th></tr></thead><tbody>{tab}</tbody></table>')
     F = m['F']
-    o.append(f'<p><strong>Como chegamos nesses números:</strong> usamos o método-base do mercado para estimar resultados (modelo de Dixon-Coles), '
+    o.append(f'<p><strong>A leitura do modelo:</strong> usamos o método-base do mercado para estimar resultados (modelo de Dixon-Coles), '
              f'só com os jogos da {L.nome} registrados pelo TSP. A força de ataque e de defesa de cada time vem dos últimos {n} jogos dele, em casa e fora, '
              f'com mais peso para os recentes; jogar em casa nesta liga rende {round(100 * (F["H"] - 1))}% a mais de gols. '
              f'Ataque do {casa}: {round(100 * F["a"].get(casa, 1))}% da média; defesa do {fora}: deixa passar {round(100 * F["d"].get(fora, 1))}%. '
@@ -204,8 +265,8 @@ def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest='cmd', required=True)
     a = sp.add_parser('jogo'); a.add_argument('--liga', required=True); a.add_argument('--casa', required=True)
-    a.add_argument('--fora', required=True); a.add_argument('--n', type=int, default=10); a.add_argument('--html', action='store_true')
-    b = sp.add_parser('proximos'); b.add_argument('--liga', required=True); b.add_argument('--n', type=int, default=10)
+    a.add_argument('--fora', required=True); a.add_argument('--n', type=int, default=38); a.add_argument('--html', action='store_true')
+    b = sp.add_parser('proximos'); b.add_argument('--liga', required=True); b.add_argument('--n', type=int, default=38)
     x = ap.parse_args()
     L = Liga(x.liga)
     if x.cmd == 'jogo':
