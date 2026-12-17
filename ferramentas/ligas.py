@@ -32,6 +32,7 @@ import datetime
 import json
 import re
 import sys
+import os
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -322,6 +323,8 @@ def main():
     if getattr(a, "rodadas", None) is None and a.cmd == "criar":
         a.rodadas = 38
     a.f(a)
+    if a.cmd == "gerar":  # 17/12/2026: painel das competições para o tema
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import painel_comp; painel_comp.gerar()
 
 
 if __name__ == "__main__":

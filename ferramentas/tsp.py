@@ -931,3 +931,5 @@ if __name__ == "__main__":
     c, resto = sys.argv[1], sys.argv[2:]
     {"agenda": cmd_agenda, "jogo-novo": cmd_jogo_novo, "remarcar": cmd_remarcar, "resultado": cmd_resultado,
      "ocorrencia": cmd_ocorrencia, "prejogo": cmd_prejogo, "escalacao": cmd_escalacao, "elenco": cmd_elenco, "elencos-faltando": cmd_elencos_faltando, "competicao-nova": cmd_competicao_nova, "temporada": cmd_temporada, "jogo-passado": cmd_jogo_passado, "rodada-passada": cmd_rodada_passada, "rodadas-faltando": cmd_rodadas_faltando, "jogos-sem-escalacao": cmd_jogos_sem_escalacao, "calcular": cmd_calcular, "validar": cmd_validar}.get(c, lambda a: print(__doc__))(resto)
+    if c == "calcular":  # 17/12/2026: painel das competições (12 indicadores e tabelas do Paulistão) para o tema
+        sys.path.insert(0, str(Path(__file__).parent)); import painel_comp; painel_comp.gerar()
