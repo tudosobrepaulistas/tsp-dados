@@ -193,6 +193,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     `python3 ferramentas/probabilidades.py jogo --liga CHAVE --casa A --fora B --html` (mesma conta do painel, com a explicação e o
     TSP STATS). Só probabilidade: nunca odd, aposta, palpite, mercado ou casa. **Packball:** os termos de uso proíbem copiar dados e
     extração sistemática; não baixar, raspar nem copiar de lá (só referência visual de formato, como Sofascore e oGol).
+    **18/12/2026:** toda matéria de onde assistir de liga do mundo linka a página do jogo (`/jogo/<liga>/<casa>-x-<fora>/`, chave em
+    api/jogos_prob.json) com o texto "tudo sobre <Casa> x <Fora>: probabilidades, momento e confronto direto".
 37. **Grupos de WhatsApp medidos (17/12/2026, regra do Thiago: "tudo tem que ser medido"):** cliques (contador próprio do tema 1.36.0,
     painel "Cliques WhatsApp"), link quebrado (o site confere os 33 convites 2x/dia) e membros/entradas/saídas (tarefa diária 23h37 no
     WhatsApp Web do Rodrigo → `ferramentas/whatsapp_grupos.py registrar` → api/whatsapp_grupos.json). Links dos 32 clubes conferidos em
@@ -231,3 +233,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     "Mandar no WhatsApp" + TSP STATS. Onde assistir do Paulistão: só quando FPF/emissora confirmar (regra 18); até lá, a página do
     confronto já está no ar e é enriquecida 4 dias antes (tarefa de confrontos). "Como chegamos" mostra o que aconteceu puro (8 de 8 = 100%)
     e o valor na conta com o ajuste de amostra.
+43. **Página do jogo (18/12/2026, regra do Thiago; tema 1.44.0):** cada jogo dos próximos 14 dias das ligas do mundo tem a página
+    `/jogo/<liga>/<casa>-x-<fora>/` (indexável, com SportsEvent + FAQPage) respondendo todas as buscas da partida: onde assistir (com fonte),
+    horário e local, Probabilidade TSP com "como chegamos", indicadores (só com 100% dos dados), momento, últimos jogos, escalações (só com
+    fonte; senão "Em atualização"), confronto direto, perguntas, notícias e outros jogos da liga. Dados: api/jogos_prob.json, gerado por
+    `probabilidades.py exportar` no fim de `ligas.py gerar` (4h41). A página da liga lista os links ("Tudo sobre os próximos jogos") e
+    cada cartão tem o botão para a página. Jogos paulistas continuam na página /confronto/ do plugin TSP Jogos.
