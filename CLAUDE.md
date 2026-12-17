@@ -224,3 +224,10 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Dixon-Coles (6, o único que ajusta pela força dos adversários e pela vantagem de casa). Cada leitura junta os jogos dos dois times e soma
     3 jogos na média real da liga (amostra pequena não exagera). Vitória/empate/derrota somam 100%. "Como chegamos" mostra a tabela das 5
     leituras e a conta. Tabela de placares, combinação e simulador usam o modelo. `probabilidades.py` (padrão: temporada toda) faz a mesma conta.
+42. **Paulistão no padrão tabela + jogos e simulador (17/12/2026, regra do Thiago; tema 1.43 / TSP Jogos 1.9.10):** home e competições
+    mostram "Tabela" (escudo, P J V E D GP GC SG %, 8 primeiros às quartas em azul, 2 últimos em vermelho, A-Z até o 1º jogo) e "Jogos"
+    (rodada navegável, siglas e escudos, link de cada jogo para a página /confronto/ = onde assistir + escalações + retrospecto).
+    Simuladores: /simulador-paulistao/ (A1) e /simulador-paulistao-a2/ (`dados/simulador/paulistao_a1.json`, `paulistao_a2.json`), com
+    "Mandar no WhatsApp" + TSP STATS. Onde assistir do Paulistão: só quando FPF/emissora confirmar (regra 18); até lá, a página do
+    confronto já está no ar e é enriquecida 4 dias antes (tarefa de confrontos). "Como chegamos" mostra o que aconteceu puro (8 de 8 = 100%)
+    e o valor na conta com o ajuste de amostra.
