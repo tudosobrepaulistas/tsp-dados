@@ -65,3 +65,8 @@ Próximos: A3 e A4 (64 clubes no total). Logos dos grupos: pendente.
 - Texto com link, telefone ou palavra bloqueada vai para moderação (Fórum: tópicos > Pendentes; Comentários).
 - O torcedor apaga os próprios dados no botão "Apagar meus dados". Cadastro sem uso por 24 meses é apagado sozinho.
 - Pautas novas: criar em "Fórum: tópicos" com o campo personalizado _tsp_clube = slug e _tsp_pauta = 1.
+
+## TSP STATS (17/12/2026)
+Grupo de estatísticas dos jogos do dia. Criado pelo Rodrigo Mattos (dono); admins Thiago (99830-4949) e Thiago Lima (5555).
+Link: https://chat.whatsapp.com/JA4aMdvP43R7rdVKgFyen6 (botão verde no painel "Estatísticas dos próximos jogos" das ligas, tema 1.33.2).
+Descrição: só estatística, sem propaganda nem divulgação de casas de apostas, conteúdo para maiores de 18 anos.
