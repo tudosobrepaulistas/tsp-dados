@@ -118,7 +118,7 @@ def paulistas(comps, times):
             dt = datetime.datetime.fromisoformat(j['data'])
             rod.setdefault(str(j.get('rodada') or ''), []).append(dict(
                 id=j.get('id'), data=dt.strftime('%d/%m'), dia=DIAS[dt.weekday()], hora='' if j.get('sem_hora') else dt.strftime('%Hh%M'),
-                casa=nome(j['casa']), fora=nome(j['fora']), sc=slug(j['casa']), sf=slug(j['fora']),
+                casa=nome(j['casa']), fora=nome(j['fora']), sc=slug(j['casa']), sf=slug(j['fora']), ic=(times.get(j['casa']) or {}).get('id'), if_=(times.get(j['fora']) or {}).get('id'),
                 gc=j.get('gols_casa'), gf=j.get('gols_fora'), status=j.get('status'), estadio=j.get('estadio') or ''))
         chaves = sorted(rod, key=lambda x: int(x) if x.isdigit() else 999)
         atual = next((r for r in chaves if any(g['status'] != 'encerrado' for g in rod[r])), chaves[-1] if chaves else '')
