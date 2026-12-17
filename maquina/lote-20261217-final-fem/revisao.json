@@ -1,0 +1,38 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   "Placar 1x1, 16/12/2026, Arena Barueri (Gazeta, Terra, Band)",
+   "Horário 20h30 (Gazeta; Terra e Band não informam)",
+   "Gol contra de Brena aos 13 do 2º tempo (3 fontes; Terra grafa Brenda, divergência de grafia ignorada)",
+   "Melanie Chirinos aos 33 do 2º tempo (Gazeta e Terra; Band diz 32)",
+   "1º tempo sem gols (Terra e Band; Gazeta só lista gols no 2º)",
+   "Volta domingo 20/12, Fonte Luminosa, Araraquara (3 fontes)",
+   "Novo empate = pênaltis (Terra; as outras não contradizem)",
+   "Foto provisória do site oficial do Palmeiras"
+  ],
+  "correcoes": [
+   {
+    "trecho": "título sai em Araraquara",
+    "certo": "volta decide",
+    "motivo": "título ainda não foi decidido; evita exigência de foto de conquista"
+   },
+   {
+    "trecho": "Palmeiras x Ferroviária final Paulistão Feminino",
+    "certo": "Palmeiras Ferroviária empate ida final Paulistão Feminino resultado",
+    "motivo": "foco igual ao do pré-jogo já publicado"
+   }
+  ],
+  "motivo": "Fatos confirmados por pelo menos 2 fontes; divergências de minuto (32) e grafia (Brenda) vencidas por maioria.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
