@@ -447,7 +447,7 @@ def simulador(classif, tm):
         for j in sorted(base, key=lambda x: (x["data"], x["id"])):
             if j["status"] in ("encerrado", "cancelado"):
                 continue
-            jogos.append({"id": j["id"], "rodada": j.get("rodada", ""), "data": j["data"][:16], "casa": tm[j["casa"]]["id"], "fora": tm[j["fora"]]["id"], "a_confirmar": j["status"] in ("adiado", "suspenso")})
+            jogos.append({"id": j["id"], "rodada": j.get("rodada", ""), "data": j["data"][:16], "casa": tm[j["casa"]]["id"], "fora": tm[j["fora"]]["id"], "a_confirmar": j["status"] in ("adiado", "suspenso"), "sem_hora": bool(j.get("sem_hora"))})
         for i, x in enumerate(cfg.get("extras", [])):
             c, f = por_slug.get(slug(x["casa"])), por_slug.get(slug(x["fora"]))
             if not c or not f:
