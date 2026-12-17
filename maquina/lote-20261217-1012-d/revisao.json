@@ -1,0 +1,81 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Estreia Monte Azul x São José no domingo, 17/01/2027, 1ª rodada, Monte Azul mandante, horário e estádio não informados", "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2", "status": "CONFIRMADO"},
+   {"fato": "A2 2027: 16 clubes, turno único, 15 rodadas, 120 jogos, última rodada 20/03 às 15h, 8 às quartas, 2 últimos caem para a A3 de 2028", "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2", "status": "CONFIRMADO"},
+   {"fato": "Quartas 7 e 14/04, semis 21 e 28/04, final 5 e 12/05 em ida e volta; finalistas sobem; VAR/Desafio de Vídeo a partir das quartas mediante autorização", "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2", "status": "CONFIRMADO"},
+   {"fato": "Monte Azul 3x3 Ituano, 12 pontos, ficou na A2 por mais vitórias que o Grêmio Prudente (12 pontos, rebaixado)", "fonte": "https://www.gazetaesportiva.com/?p=3767097", "status": "CONFIRMADO"},
+   {"fato": "São José terminou a 1ª fase da A2 2026 em 4º lugar com 27 pontos (o texto dizia 3º)", "fonte": "https://www.gazetaesportiva.com/?p=3767097", "status": "CONFIRMADO"},
+   {"fato": "São José campeão da Copa Paulista nos pênaltis em 17/10/2026", "fonte": "nenhuma das fontes listadas", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "fez uma campanha melhor no ano passado: chegou à última rodada da primeira fase em 3º lugar, com 27 pontos, e depois conquistou a Copa Paulista nos pênaltis, em 17 de outubro de 2026.", "certo": "fez uma campanha melhor em 2026: terminou a primeira fase da Série A2 em 4º lugar, com 27 pontos, segundo a Gazeta Esportiva.", "fonte": "https://www.gazetaesportiva.com/?p=3767097"}
+  ],
+  "motivo": "Tudo confere, exceto: São José foi 4º (não 3º) e o título da Copa Paulista não está nas fontes (removido); 'ano passado' errado, a campanha é de 2026.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Foto ainda pendente: usar só foto oficial/Divulgação ou Commons com licença no crédito"], "motivo": ""}
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Água Santa 2x1 Osasco Sporting, sábado 07/03/2026, Estádio Distrital do Inamar, Diadema, última rodada da 1ª fase da A2, sob chuva", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting", "status": "CONFIRMADO"},
+   {"fato": "Gol de Juninho (Osasco) no 1º tempo; Nenê Bonilha empatou aos 15 do 2º tempo, bateu na trave na jogada e saiu machucado; Cristiano, que entrou no decorrer do jogo, fez o gol da virada aos 40 do 2º tempo", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting", "status": "CONFIRMADO"},
+   {"fato": "Água Santa terminou a 1ª fase com 31 pontos e a melhor campanha geral", "fonte": "https://www.gazetaesportiva.com/?p=3767097", "status": "CONFIRMADO"},
+   {"fato": "Água Santa lidera o grupo 2 da fase seguinte com Ituano, Votuporanguense e XV de Piracicaba", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting", "status": "CONFIRMADO"},
+   {"fato": "Juninho é 'atacante'; derrota do Osasco deixou o XV com a vaga no G-8; Sertãozinho, Juventus e XV garantidos naquela rodada; Kinho Forgiarini novo técnico do Osasco; estreia 2027 contra o XV", "fonte": "não constam das fontes listadas", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "com gol do atacante Juninho", "certo": "com gol de Juninho", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting"},
+   {"trecho": " Foi a última rodada da fase e o resultado ajudou a definir quem chegaria ao grupo dos oito melhores.", "certo": " Foi a última rodada da primeira fase.", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting"},
+   {"trecho": "Para o Osasco Sporting, a derrota deixou o XV de Piracicaba com a vaga no G-8, de acordo com a Gazeta Esportiva. Naquela rodada, Sertãozinho, Juventus e XV também se garantiram entre os classificados.", "certo": "Segundo o Diário do Grande ABC, o Netuno passou a liderar o grupo 2 da fase seguinte, ao lado de Ituano, Votuporanguense e XV de Piracicaba.", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting"},
+   {"trecho": "O que o clube faz agora?", "certo": "Como terminou a primeira fase?", "fonte": "https://www.gazetaesportiva.com/?p=3767097"},
+   {"trecho": "Passada a temporada, o Osasco Sporting trabalha para 2027 com novo técnico, Kinho Forgiarini, e já conhece o primeiro compromisso na Série A2: a estreia contra o XV de Piracicaba, definida na tabela básica da Federação Paulista.", "certo": "O Água Santa venceu por 2 a 1 em Diadema e fechou a primeira fase com 31 pontos, a melhor campanha geral, segundo o Diário do Grande ABC e a Gazeta Esportiva.", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting"},
+   {"trecho": ", e viu o XV de Piracicaba garantir vaga nas quartas", "certo": ", na última rodada da primeira fase", "fonte": "https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting"},
+   {"trecho": "O resultado deixou o XV de Piracicaba com a vaga no G-8 e o Água Santa com a melhor campanha, 31 pontos.", "certo": "O Água Santa fechou a primeira fase com a melhor campanha geral, 31 pontos.", "fonte": "https://www.gazetaesportiva.com/?p=3767097"}
+  ],
+  "motivo": "Placar, data, estádio e gols conferem. Removidos: 'atacante', a afirmação sobre XV/G-8 e demais classificados (não confirmada), e o técnico Kinho Forgiarini e a estreia contra o XV (não estão nas fontes).",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Matéria de história: jogo de 07/03/2026, data explícita no texto", "Foto pendente: só oficial/Divulgação, print da transmissão FPF ou Commons com crédito"], "motivo": ""}
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Sertãozinho venceu a ida da final da A3 2025 contra o Monte Azul por 3 a 1; decisão no sábado, 12 de abril", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/", "status": "CONFIRMADO"},
+   {"fato": "Três títulos da A3 (1971, 2004 e 2006); divide a liderança de títulos com o Nacional", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/", "status": "CONFIRMADO"},
+   {"fato": "Régis Villas Bôas Villela, gestor, responsável pela gestão desde 2021; não descartou mudar o clube de cidade; duas prefeituras fizeram abordagens em estágio inicial", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/", "status": "ATRIBUIDO"},
+   {"fato": "Prefeito Zezinho Gimenez presidiu o clube entre 1996 e 1998", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/", "status": "CONFIRMADO"},
+   {"fato": "Sertãozinho 2x1 São José na última rodada da 1ª fase da A2 2026, 25 pontos, 5º lugar", "fonte": "https://www.gazetaesportiva.com/?p=3767097", "status": "CONFIRMADO"},
+   {"fato": "Dois empresários sondaram; apoio da prefeitura 'não era o esperado'; 'fora de casa'; Nacional com três títulos (número); vitória isolaria o Touro", "fonte": "não confirmados nas fontes", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "Na época da final, o Nacional também somava três e dividia com o Sertãozinho o posto de maior campeão da divisão. Uma vitória na decisão isolaria o Touro no topo.", "certo": "Na época da final, o Sertãozinho dividia com o Nacional Atlético Clube o posto de clube com mais títulos da divisão, segundo a Trivela.", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/"},
+   {"trecho": "que o time não descartava mudar de cidade e que duas prefeituras e dois empresários haviam sondado o clube, mas que as conversas ainda estavam no início.", "certo": "que o clube não descartava mudar de cidade e que duas prefeituras haviam feito abordagens, ainda em estágio inicial.", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/"},
+   {"trecho": "O gestor também comentou que o apoio institucional da prefeitura de Sertãozinho não era o esperado. A matéria lembrou que o prefeito, Zezinho Gimenez, presidiu o clube entre 1996 e 1998.", "certo": "A matéria lembra que o prefeito de Sertãozinho, Zezinho Gimenez, presidiu o clube entre 1996 e 1998.", "fonte": "https://trivela.com.br/brasil/sertaozinho-final-serie-a3-paulista-mudanca-cidade/"},
+   {"trecho": "venceu o São José por 2 a 1, fora de casa, somou 25 pontos", "certo": "venceu o São José por 2 a 1, somou 25 pontos", "fonte": "https://www.gazetaesportiva.com/?p=3767097"}
+  ],
+  "motivo": "Títulos, ida 3x1 e campanha na A2 conferem. Saíram: segunda parte (empresários, apoio da prefeitura, 'fora de casa', Nacional com 'três' e 'isolaria') que as fontes não sustentam. Obs.: o resultado da final de 2025 não é dito na matéria; ela não afirma quem foi campeão.",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Trecho sobre gestão e possível mudança de cidade vem só da Trivela (abril de 2025), atribuído e datado", "Matéria de história: fatos de 2025 e 2026 com datas explícitas", "Foto pendente: só oficial/Divulgação ou Commons com crédito"], "motivo": ""}
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Johann Perea, zagueiro, 26 anos, 1,95 m, nascido em Hamburgo (Alemanha), filho de pais equatorianos", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027", "status": "ATRIBUIDO"},
+   {"fato": "Contratado pelo Água Santa até o fim do Paulistão A2 de 2027", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027", "status": "ATRIBUIDO"},
+   {"fato": "Clubes anteriores: América, Universitário, LDU Cuenca e Daquilema (Equador); chegou ao Jabaquara no fim do ano passado", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027", "status": "ATRIBUIDO"},
+   {"fato": "Em 28 de março, gol do próprio campo na vitória do Jabaquara por 2 a 1 sobre o Comercial (Ribeirão Preto), driblou dois marcadores e encobriu o goleiro Wendel; FPF formalizou consulta à Fifa para o Prêmio Puskás", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027", "status": "ATRIBUIDO"},
+   {"fato": "Adriano Piemonte, diretor da Piemonte Best Soccer e ex-treinador, liderou a transferência; frase citada na fonte: 'O Perea teve um grande destaque pelo gol de placa'", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027", "status": "ATRIBUIDO"},
+   {"fato": "Nacionalidade 'equatoriano'; Série A4 em 2026; nomes 'América de Ambato' e 'Universidad Técnica'; 'desarmou'; aspas 'um zagueiro de muita qualidade técnica'; agradecimento do jogador; 'reforços desde o início de dezembro'", "fonte": "não constam da fonte", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "Perea é equatoriano, nasceu em Hamburgo, na Alemanha, e tem 1,95 m.", "certo": "Perea é filho de pais equatorianos, nasceu em Hamburgo, na Alemanha, e tem 1,95 m.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Filho de pais equatorianos, o zagueiro tem 26 anos, de acordo com o ABC do ABC. Chegou ao Jabaquara no fim do ano passado e disputou a Série A4 do Paulistão de 2026. Antes, jogou no Equador por América de Ambato, Universidad Técnica, LDU Cuenca e Daquilema.", "certo": "O zagueiro tem 26 anos, de acordo com o ABC do ABC. Chegou ao Jabaquara no fim do ano passado. Antes, jogou no Equador por América, Universitário, LDU Cuenca e Daquilema, segundo a mesma matéria.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Ele desarmou, driblou dois marcadores e chutou por cima do goleiro Wendel. A Federação Paulista de Futebol consultou a Fifa para incluir o lance no Prêmio Puskás.", "certo": "Ele driblou dois marcadores e encobriu o goleiro Wendel. A Federação Paulista de Futebol formalizou uma consulta à Fifa para incluí-lo no Prêmio Puskás.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Ele definiu Perea como \"um zagueiro de muita qualidade técnica\". O jogador agradeceu ao Jabaquara e a Piemonte pela oportunidade.", "certo": "Segundo ele, \"o Perea teve um grande destaque pelo gol de placa\".", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "O Água Santa disputará a Série A2 de 2027 com uma sequência de reforços já anunciada desde o início de dezembro.", "certo": "O Água Santa disputará a Série A2 de 2027.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Equatoriano nascido na Alemanha, com 1,95 m, marcou do campo de defesa em março e teve o lance enviado pela FPF à análise do Prêmio Puskás", "certo": "Nascido na Alemanha, filho de equatorianos, com 1,95 m, marcou do campo de defesa em março e teve o lance levado pela FPF à consulta da Fifa para o Prêmio Puskás", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Equatoriano nascido na Alemanha, ele tem 1,95 m e jogou a Série A4 em 2026.", "certo": "Nascido na Alemanha, filho de equatorianos, ele tem 1,95 m e chegou ao Jabaquara no fim de 2025.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"},
+   {"trecho": "Zagueiro equatoriano, nascido em Hamburgo, na Alemanha, de 1,95 m, ex-Jabaquara.", "certo": "Zagueiro de 26 anos, nascido em Hamburgo, na Alemanha, filho de equatorianos, de 1,95 m, ex-Jabaquara.", "fonte": "https://abcdoabc.com.br/agua-santa-contrata-perea-ate-fim-serie-a2-2027"}
+  ],
+  "motivo": "Fonte única regional (ABC do ABC, regra 3), aceitável. Confere: idade 26, 1,95 m, Hamburgo, vínculo, gol de 28/03, Puskás. Corrigido: 'equatoriano' (a fonte diz filho de equatorianos), nomes de clubes, 'desarmou', série A4, aspas de Piemonte (frase real é outra) e frases sem fonte. ATENÇÃO: a página lida mostra publicação/alteração em 04/06/2026, não 3 dias atrás; a data da notícia precisa ser confirmada pelo Thiago antes de publicar.",
+  "compliance": {"status": "REVISAO_HUMANA", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": false, "data_correta": false, "riscos": ["Data da matéria-fonte aparece como 04/06/2026 (conflito com 'anunciou' em dezembro); confirmar se o anúncio é recente", "Fonte única (ABC do ABC, regional)", "Foto sugerida é 'Divulgação/Piemonte Best Soccer' (empresário): não usar sem autorização; preferir foto oficial do Água Santa ou embed do post oficial"], "motivo": "Dúvida sobre a data do anúncio e sobre a foto; vai ao Thiago."}
+ }
+}

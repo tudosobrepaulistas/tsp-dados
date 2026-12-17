@@ -1,0 +1,236 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Bruno Paula, meia, 30 anos, vem do Vitória de Sernache; clubes em Portugal e Brasil",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-meia-do-futebol-europeu/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "57 jogos, 19 gols, 12 assistências em duas temporadas; Bandeirante oficializou a contratação",
+    "fonte": "https://boainformacao.com.br/2026/12/bandeirante-contrata-meia-bruno-paula-vindo-do-futebol-europeu/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Paulo Schardong anunciado em 26/11/2026; fala em brigar pelas primeiras colocações",
+    "fonte": "https://www.futebolinterior.com.br/paulo-schardong-assume-o-bandeirante/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Série A3 2027: 16 clubes, início em 23/24 de janeiro, 8 às quartas, 2 caem, final 2 de maio",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "está sob o comando de Paulo Schardong, anunciado em novembro no lugar de Lúcio Borges.",
+    "certo": "está sob o comando de Paulo Schardong, anunciado em novembro.",
+    "fonte": "https://www.futebolinterior.com.br/paulo-schardong-assume-o-bandeirante/"
+   },
+   {
+    "trecho": "Os números são os divulgados na apresentação do jogador. O Bandeirante não informou, até agora, a duração do contrato nem valores.",
+    "certo": "As publicações consultadas não informam a duração do contrato nem valores.",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-meia-do-futebol-europeu/"
+   },
+   {
+    "trecho": "conforme o regulamento divulgado pela FPF.",
+    "certo": "segundo a tabela e o regulamento da competição, noticiados pelo TODODIA.",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "O Leão da Noroeste está sob",
+    "certo": "O Bandeirante está sob",
+    "fonte": "https://www.futebolinterior.com.br/paulo-schardong-assume-o-bandeirante/"
+   },
+   {
+    "trecho": "reforça o Leão da Noroeste na Série A3 de 2027",
+    "certo": "reforça o Bandeirante na Série A3 de 2027",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-meia-do-futebol-europeu/"
+   },
+   {
+    "trecho": "O clube não informou a duração do vínculo nem valores. O TSP atualiza se houver divulgação.",
+    "certo": "As publicações consultadas não informam a duração do vínculo nem valores. O TSP atualiza se houver divulgação.",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-meia-do-futebol-europeu/"
+   }
+  ],
+  "motivo": "Fato central e números confirmados em duas matérias independentes (Futebol Interior e Boa Informação, que diz que o clube oficializou). Saem: troca de técnico 'no lugar de Lúcio Borges' (fonte não cita), apelido não confirmado, e afirmação sobre a 'apresentação'. Fontes regionais fora da lista da regra 3: Thiago deve decidir.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação sustentada só por portais regionais (Futebol Interior, Boa Informação via agência AFI), fora da lista da regra 3; não achei comunicado do clube",
+    "Foto pendente: sem foto autorizada do jogador"
+   ],
+   "motivo": "Fonte fora da lista; decisão editorial do Thiago."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "4.032 km em 7 viagens; km por rodada (579, 804, 773, 642, 542, 473, 219; soma 4.032)",
+    "fonte": "https://www.futebolinterior.com.br/rio-preto-percorrera-mais-de-4-mil-km/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia sábado, 23/01, 19h, em Araras, contra o União São João; Hermínio Ometto",
+    "fonte": "https://www.futebolinterior.com.br/rio-preto-percorrera-mais-de-4-mil-km/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mesma data, horário e cidade; 4.032 km e 2.100 km com regionalização",
+    "fonte": "https://www.guilhermebaffi.com.br/post/rio-preto-ter%C3%A1-maratona-de-mais-de-4-mil-quil%C3%B4metros-no-paulist%C3%A3o-a3-de-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "José Eduardo Rodrigues, presidente do Rio Preto: 'Infelizmente, os clubes não optaram pela regionalização'",
+    "fonte": "https://www.futebolinterior.com.br/rio-preto-percorrera-mais-de-4-mil-km/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "8 jogos em casa no Britão (Victor Britto Bastos) e 7 fora",
+    "fonte": "https://www.futebolinterior.com.br/rio-preto-percorrera-mais-de-4-mil-km/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Série A3 2027: 16 clubes, 15 rodadas, 8 às quartas, 2 caem, final 2 de maio; rodada 1 em 23/01",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Datas, horário (23/01, sábado, 19h), km e citação batem em duas matérias regionais. A divergência 23 x 24/01 é só a abertura do fim de semana (rodada 1 em 23/01). O adversário da 3ª rodada (São Bento) é inferido por 'Sorocaba – São Bento' no Futebol Interior: o texto já atribui ao levantamento.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Levantamento e horário vêm de Futebol Interior e blog de Guilherme Baffi, fora da lista da regra 3; horário não foi achado em fonte oficial da FPF",
+    "Tabela pode sofrer ajustes (já avisado no texto)",
+    "Foto pendente"
+   ],
+   "motivo": "Fonte regional fora da lista; Thiago decide."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Volta domingo 20/12, 15h30, Fonte Luminosa, Araraquara; canais Globo, sportv, Record News, HBO Max, CazéTV",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ferroviária tem mando por ter marcado mais gols na 1ª fase (15 x 13)",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ida 1x1 na Arena Barueri em 16/12; Ferroviária abriu no 2º tempo; Melanie Chirinos empatou",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta e data/hora (20/12, 15h30, Fonte Luminosa); pênaltis se empatar no tempo normal",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 1x0 São Paulo na volta, pênaltis 4x3 (ida SP 1x0)",
+    "fonte": "https://palmeiras.com.br/pt-br/noticias/palmeiras-vence-sao-paulo-nos-penaltis-e-esta-na-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária 1x0 e 2x0 sobre o Bragantino na semifinal",
+    "fonte": "https://www.spacemoney.com.br/esportes/ferroviaria-final-paulista-feminino-2026/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Portal do Palestra também indica a TV Globo. O site oficial do Palmeiras não traz a lista de canais, e o TSP atualiza esta matéria se houver mudança.",
+    "certo": "O site oficial do Palmeiras não traz a lista de canais, e o TSP atualiza esta matéria se houver mudança.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "Segundo o site oficial do Palmeiras e o Portal do Palestra, se o placar do jogo de volta terminar empatado no tempo normal, ou seja, com novo empate no agregado, o campeão será definido nos pênaltis. Quem vencer o jogo de volta fica com o título.",
+    "certo": "Segundo o site oficial do Palmeiras, se o placar do jogo de volta terminar empatado no tempo normal, o campeão será definido nos pênaltis. Quem vencer o jogo de volta fica com o título.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "Segundo o Terra, o jogo passa na Globo, no sportv, na Record News, no HBO Max e na CazéTV. O Portal do Palestra também cita a TV Globo.",
+    "certo": "Segundo o Terra, o jogo passa na Globo, no sportv, na Record News, no HBO Max e na CazéTV.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-2026-datas-horarios-e-onde-assistir,268dd2d08cc50daa621783bdca88dd4e8x5z05nm.html"
+   },
+   {
+    "trecho": "Se houver novo empate no agregado, o campeão é definido nos pênaltis, segundo o site oficial do Palmeiras e o Portal do Palestra.",
+    "certo": "Se o jogo de volta terminar empatado no tempo normal, o campeão é definido nos pênaltis, segundo o site oficial do Palmeiras.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "Novo empate no agregado leva a decisão aos pênaltis.",
+    "certo": "Empate no tempo normal da volta leva a decisão aos pênaltis.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-empata-com-ferroviaria-no-jogo-de-ida-da-final-do-paulistao-f/"
+   }
+  ],
+  "motivo": "Data, hora, local e canais da volta confirmados (Terra e site do Palmeiras). Placar e minutos da ida, semifinais e mando conferidos. Saem as atribuições ao Portal do Palestra (não consegui abrir) e a ideia de 'agregado': o Palmeiras diz só 'empate no tempo normal'. Observação: a lista de jogos no rodapé do site do Palmeiras traz '1 x 0' para a ida, erro da própria página; o texto e o Terra dão 1 x 1. Foto de estádio já está no banco com licença CC BY-SA 3.0 (Wikimedia, Marcos Digital); não consegui abrir a página do Commons, mas o registro do banco bate com o crédito.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto do banco de imagens com autor e licença no crédito; só não pude revalidar o Commons."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 em Votuporanga: Votuporanguense, Fortaleza, Mirassol, Paulistano-MT",
+    "fonte": "https://www.lance.com.br/futebol-nacional/copinha-2027-fpf-divulga-grupos-sedes-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Votuporanguense x Paulistano-MT 03/01 16h; x Mirassol 06/01 18h45; x Fortaleza 09/01 18h15",
+    "fonte": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mesma tabela do Grupo 1 (Fortaleza x Mirassol 03/01 18h15; Paulistano-MT x Fortaleza 06/01 21h; Mirassol x Paulistano-MT 09/01 16h)",
+    "fonte": "https://jornalopiniao.net/copinha-2027-veja-tabela-detalhada-da-primeira-fase-com-datas-e-horarios-dos-jogos/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "128 clubes, 32 grupos, 2 a 25 de janeiro, final 25/01, dois por grupo, jogo único; CazéTV, YouTube Paulistão e Record",
+    "fonte": "https://www.lance.com.br/futebol-nacional/copinha-2027-fpf-divulga-grupos-sedes-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tabela do grupo bate nas duas fontes regionais e o formato e a transmissão no Lance!. Dias da semana (domingo 3, quarta 6, sábado 9) corretos. O texto já avisa que não há estádio nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: sem imagem autorizada ainda"
+   ],
+   "motivo": ""
+  }
+ }
+}

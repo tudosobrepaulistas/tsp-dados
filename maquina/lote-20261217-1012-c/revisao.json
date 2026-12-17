@@ -1,0 +1,90 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação 15/11/1914, jornaleiros espanhóis, nomes Afonso XIII/Nova Cintra, Hespanha, historiador diz outubro",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro jogo 1x1 com Afonso XIII",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1942 governo obrigou troca de nome, afastou colônia espanhola",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Fundador da FPF; elite 1927-1963, vice na estreia; A3 1993 e B-3 2002; Gylmar e Baltazar revelados",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A4 2026: 12º, 16 pts em 15 jogos; Grupo 2 2027, início 14/02; Samuel Maninho diretor",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Fundado em 1914 por jornaleiros espanhóis, o Leão da Caneleira perdeu o nome original por exigência do governo na Segunda Guerra e hoje se prepara",
+    "certo": "Fundado em 1914 por jornaleiros espanhóis, o clube perdeu o nome original por exigência do governo em 1942 e hoje se prepara",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html"
+   },
+   {
+    "trecho": "só ganhou o nome do bairro em 1942, quando uma determinação do governo, em plena Segunda Guerra Mundial, proibiu nomes de países estrangeiros nos clubes.",
+    "certo": "só ganhou o nome do bairro em 1942, quando o governo obrigou o clube a trocar de nome.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html"
+   },
+   {
+    "trecho": "Em 1942, com o Brasil envolvido na Segunda Guerra, uma determinação federal proibiu que clubes usassem nomes de países estrangeiros. O Hespanha passou a se chamar Jabaquara, em homenagem ao bairro onde nasceu.",
+    "certo": "Em 1942, o governo obrigou o clube a trocar de nome. O Hespanha passou a se chamar Jabaquara, em homenagem ao bairro onde nasceu.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html"
+   },
+   {
+    "trecho": " Em 1957, venceu o Santos de Pelé por 6 a 4 na Vila Belmiro.",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": " Também conquistou a Série A3 de 1993 e a então quinta divisão (B-3) de 2002.",
+    "certo": " Também conquistou a Série A3 de 1993 e a B-3 de 2002.",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": "foram revelados pelo clube e depois defenderam o Corinthians.",
+    "certo": "foram revelados pelo clube.",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": "Em 1942, uma determinação federal contra nomes de países estrangeiros fez o clube adotar o nome do bairro.",
+    "certo": "Em 1942, o governo obrigou o clube a trocar de nome, e ele adotou o do bairro.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html"
+   },
+   {
+    "trecho": "O Leão da Caneleira venceu a Série A3 em 1993 e a B-3 em 2002, e em 1957 bateu o Santos de Pelé por 6 a 4.",
+    "certo": "O clube venceu a Série A3 em 1993 e a B-3 em 2002.",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": "Em 1942, durante a Segunda Guerra, uma determinação do governo proibiu nomes de países estrangeiros nos clubes. O time adotou o nome do bairro.",
+    "certo": "Em 1942, o governo obrigou o clube a trocar de nome. O time adotou o nome do bairro.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/jabaquara-o-primo-pobre-de-santos-completa-100-anos,39b5aac93c1b9410VgnVCM3000009af154d0RCRD.html"
+   }
+  ],
+  "motivo": "Segunda Guerra e proibição de nomes estrangeiros não constam das fontes; 6x4 sobre o Santos em 1957 e carreira no Corinthians não confirmados; apelido e 'quinta divisão' sem fonte. Removidos. Obs.: título e meta ainda dizem 'mudou de nome em 1942' (confere).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto: escudo em domínio público (Commons), vale pela regra 20; Terra de 2014 usado só para história."
+  }
+ }
+}

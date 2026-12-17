@@ -1,0 +1,88 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Abel fora dos primeiros jogos do Paulistão e pediu expectativas baixas",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia contra o Capivariano fora, data-base fim de semana de 10 de janeiro, data/horário a definir",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tendência de time alternativo",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação 6 de janeiro, exames dia 7, Abel semanas depois, Leila atendeu pedido",
+    "fonte": "https://www.bnewssaopaulo.com.br/noticias/esportes/palmeiras-define-data-de-reapresentacao-do-elenco-para-temporada-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Quatro títulos de 2026 e Intercontinental 0x0, 5x4 nos pênaltis para o Mamelodi Sundowns",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Palmeiras terá time alternativo em 2027",
+    "certo": "Palmeiras deve ter time alternativo em 2027",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/"
+   }
+  ],
+  "motivo": "Fatos conferem. Título afirmava como certo o que a Tribuna chama de tendência.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fontes atribuídas; foto pendente (provisória autorizada)."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Retorno de empréstimo: Félix Torres (Internacional), Palacios (Universidad Católica), Ryan Gustavo (Fortaleza)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis nomes na lista de fim de contrato",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 26/12; estreia 10/01 contra o Novorizontino; técnico Seedorf",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Com as saídas possíveis e os retornos de empréstimo, o elenco do técnico Seedorf deve passar por reformulação nas próximas semanas.",
+    "certo": "",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/"
+   }
+  ],
+  "motivo": "Fatos conferem; a previsão de reformulação é opinião do redator, sem fonte, e sai.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fonte única confiável (CNN Brasil)."
+  }
+ }
+}
