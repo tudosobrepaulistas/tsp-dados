@@ -1,0 +1,272 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Arsenal x Manchester United: domingo (20/12), 13h30 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal Disney+ (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 7 jogos em casa do Arsenal (21/08 a 13/12): 6V 1E 0D, média 2,29 gols marcados; 8 jogos fora do Manchester United (22/08 a 13/12): 0V 3E 5D, média 2,00 sofridos; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Liverpool x Tottenham: sábado (19/12), 14h30 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal Disney+ (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 8 jogos em casa do Liverpool (29/08 a 12/12): 3V 3E 2D, 4 sem sofrer gol; 7 jogos fora do Tottenham (22/08 a 14/12): 2V 2E 3D, média 0,71 marcados; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Manchester City x Hull City: sábado (19/12), 12h00 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal Disney+ (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 8 jogos em casa do City (23/08 a 12/12): 5V 2E 1D, média 2,12 marcados; 7 jogos fora do Hull City (29/08 a 05/12): 3V 1E 3D, ambos marcam 3 de 7; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Chelsea x Aston Villa: segunda-feira (21/12), 17h00 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal Disney+ (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 8 jogos em casa do Chelsea (30/08 a 05/12): 5V 1E 2D, mais de 2,5 gols 6 de 8; 7 jogos fora do Aston Villa (23/08 a 13/12): 3V 3E 1D, mais de 3,5 gols 5 de 7; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-ingles)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Barcelona x Real Sociedad: sábado (19/12), 17h00 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal CazéTV (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 9 jogos em casa do Barcelona (27/08 a 05/12): 8V 0E 1D, média 3,67 marcados; 8 jogos fora da Real Sociedad (21/08 a 05/12): 3V 0E 5D, média 2,38 sofridos; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Deportivo La Coruña x Real Madrid: domingo (20/12), 17h00 (Brasília) bate com o jogo na rodada da liga em dados/ligas.json. A fonte de calendário (https://www.laliga.com/en-GB/clubs/rc-deportivo/next-matches) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal CazéTV (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/) não abriu por bloqueio de permissão; confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada por código a partir dos jogos com placar: 8 jogos em casa do Deportivo (17/08 a 13/12): 2V 4E 2D, 0 sem sofrer gol; 9 jogos fora do Real Madrid (22/08 a 06/12): 6V 1E 2D, média 0,89 sofridos; recorte e datas citados no texto conferem; escanteios/cartões sem dado estão como 'Em atualização' ou com a média registrada",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, placares prováveis, texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (19/12 sábado, 20/12 domingo, 21/12 segunda-feira de 2026); sem nenhum termo do vocabulário de apostas; números da base dizem que são recorte, sem 'na temporada'/'na carreira'",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas (calendário e transmissão) não abriram por bloqueio; dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (permissão); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio Cloudflare"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ }
+}
