@@ -1,0 +1,92 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Celta x Atlético de Madrid: domingo (20/12), 12h15 (Brasília) bate com o jogo da rodada 17 em dados/ligas.json. A fonte de calendário (https://www.atleticodemadrid.com/calendario-completo-primer-equipo/) não pôde ser aberta (WebFetch bloqueado); confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal CazéTV (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/) não pôde ser aberta (WebFetch bloqueado); confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada com a classe Liga: 8 jogos do Celta em casa (27/08 a 29/11): 2V 3E 3D, média 1,25 marcados, 1,00 sofridos, 3 sem sofrer gol; 9 jogos do Atlético fora (29/08 a 02/12): 7V 0E 2D, média 2,00 marcados, 1,00 sofridos, 4 sem sofrer gol; ambos marcam 4/8 e 4/9; +0,5 no 1º tempo 5/8 e 6/9; +1,5 6/8 e 8/9; +2,5 4/8 e 7/9; +3,5 1/8 e 2/9; escanteios médias 6,8 e 10,0; cartões do Celta 'Em atualização' (1 jogo sem dado) e Atlético média 3,8",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, indicadores, placares, tabela das 5 leituras e texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (20/12/2026 domingo, 21/12/2026 segunda-feira); texto sem conteúdo de jogo de azar conferido",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas não abriram (WebFetch bloqueado); dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (bloqueado); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Athletic Bilbao x Betis: segunda-feira (21/12), 17h00 (Brasília) bate com o jogo da rodada 17 em dados/ligas.json. A fonte de calendário (https://www.laliga.com/en-GB/clubs/real-betis/next-matches) não pôde ser aberta (WebFetch bloqueado); confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal CazéTV (campo tv do jogo) bate com o texto. A fonte de transmissão (https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/) não pôde ser aberta (WebFetch bloqueado); confirmação pelo dado gravado na base",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números recalculada com a classe Liga: 8 jogos do Athletic em casa (22/08 a 06/12): 3V 3E 2D, média 1,50 marcados, 0,88 sofridos, 3 sem sofrer gol; 8 jogos do Betis fora (25/08 a 06/12): 4V 3E 1D, média 1,88 marcados, 1,62 sofridos, 3 sem sofrer gol; ambos marcam 4/8 e 5/8; +0,5 no 1º tempo 3/8 e 4/8; +1,5 6/8 e 6/8; +2,5 4/8 e 3/8; +3,5 2/8 e 2/8; escanteios: Athletic 'Em atualização' (jogo sem dado), Betis média 11,8; cartões 'Em atualização' nos dois",
+    "fonte": "dados/ligas.json (campeonato-espanhol)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco Probabilidades igual à saída de probabilidades.py jogo --html (percentuais, gols esperados, indicadores, placares, tabela das 5 leituras e texto do método; lista virou tabela com os mesmos valores; só 'método-base do mercado' trocado por 'método clássico da estatística')",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dia da semana bate com a data (20/12/2026 domingo, 21/12/2026 segunda-feira); texto sem conteúdo de jogo de azar conferido",
+    "fonte": "verificação do texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, canal, tabela de números e probabilidades conferem com a base. Fontes externas não abriram (WebFetch bloqueado); dado confirmado só pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes externas de calendário e transmissão não abriram no WebFetch (bloqueado); conferência só contra dados/ligas.json",
+    "Card do TSP (crédito 'Arte: TSP') não pôde ser aberto por bloqueio"
+   ],
+   "motivo": "Texto próprio com estatística pura; foto é o card do TSP."
+  }
+ }
+}
