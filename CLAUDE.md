@@ -203,3 +203,5 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     WhatsApp" com o link do jogo e do TSP STATS, combinação com probabilidade real (placares em comum; escanteios/cartões independentes),
     compartilhar filtro, convite ao TSP STATS e botão fixo "Grupos de WhatsApp dos times" em todas as páginas (leva a /forum/).
     Relatório diário de KPIs e 3 melhorias às 8h47 (diretrizes/kpis-leads.md). `probabilidades.py` usa o mesmo modelo.
+    Matéria (tema 1.39.0): lateral com o grupo do clube + TSP STATS; tabela e simulador do Brasileirão só de abril a novembro; caixa do
+    fim leva ao grupo do clube; o contador mede também Telegram, ofertas, achadinhos, relacionadas, lateral e links do texto ("cta").
