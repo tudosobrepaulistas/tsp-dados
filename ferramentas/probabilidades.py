@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Probabilidades de um jogo da Central das ligas (mesma conta do painel do site, tema 1.34+).
 
-Modelo de Poisson (regra 35): gols esperados do mandante = média de gols do mandante na liga
-x ataque do mandante em casa x defesa do visitante fora (e o inverso para o visitante).
-Amostra pequena é puxada para a média da liga (K=3). Só jogos registrados pelo TSP (recorte, regra 16).
+Modelo de Dixon-Coles (método-base do mercado, tema 1.37.0): ataque e defesa de cada time com todos os jogos
+dele (casa e fora), peso maior para os recentes, vantagem de casa medida na liga e correção de placares baixos. Só jogos registrados pelo TSP (recorte, regra 16).
 Estatística pura: nunca odd, aposta, palpite, mercado ou casa de apostas (regra 33).
 
 Uso:
@@ -29,6 +28,14 @@ def media(a):
 
 def poi(l, k):
     return math.exp(-l) * l ** k / math.factorial(k)
+
+
+def tau(x, y, lh, la, r):
+    if x == 0 and y == 0: return 1 - lh * la * r
+    if x == 0 and y == 1: return 1 + lh * r
+    if x == 1 and y == 0: return 1 + la * r
+    if x == 1 and y == 1: return 1 - r
+    return 1
 
 
 def pc(x):
@@ -58,7 +65,7 @@ class Liga:
         self.ht = (sum(j['hc'] + j['hf'] for j in ht) / max(1, sum(j['gc'] + j['gf'] for j in ht))) if ht else 0.44
         self.esc = media([j['esc'] for j in J if j['esc'] is not None]) or 10
         self.car = media([j['car'] for j in J if j['car'] is not None]) or 4.5
-        self.base = self.modelo('__c', '__f', 0)['p']
+        self.base = self.modelo('__c', '__f', 38)['p']
 
     def jogos(self, time, lado, n):
         out = []
@@ -72,29 +79,76 @@ class Liga:
                 out.append(dict(gp=j['gf'], gs=j['gc'], ht=ht, esc=j['esc'], car=j['car']))
         return out
 
+    def ajuste(self, N):
+        """Dixon-Coles (igual ao painel, tema 1.37.0): ataque/defesa de cada time com todos os jogos dele (casa e fora),
+        peso maior para os recentes (meia-vida 150 dias), vantagem de casa medida na liga e rho para placares baixos."""
+        if not hasattr(self, '_fits'):
+            self._fits = {}
+        if N in self._fits:
+            return self._fits[N]
+        import datetime as dt
+        conta, usa = {}, []
+        for j in reversed(self.J):
+            nc, nf = conta.get(j['c'], 0), conta.get(j['f'], 0)
+            if nc < N or nf < N:
+                usa.append(j)
+            conta[j['c']] = nc + 1; conta[j['f']] = nf + 1
+        times = sorted({j['c'] for j in usa} | {j['f'] for j in usa})
+        a = {t: 1.0 for t in times}; d = {t: 1.0 for t in times}
+        hoje = dt.date.fromisoformat(self.J[-1]['d']) if self.J else dt.date.today()
+        w = [0.5 ** (max(0, (hoje - dt.date.fromisoformat(j['d'])).days) / 150) for j in usa]
+        c, H, K2 = self.a, self.h / self.a, 2
+        for _ in range(60):
+            pr = K2 * c * math.sqrt(H)
+            na = {t: pr for t in times}; da = dict(na); nd = dict(na); dd = dict(na)
+            for j, W in zip(usa, w):
+                na[j['c']] += W * j['gc']; da[j['c']] += W * c * H * d[j['f']]
+                na[j['f']] += W * j['gf']; da[j['f']] += W * c * d[j['c']]
+                nd[j['f']] += W * j['gc']; dd[j['f']] += W * c * H * a[j['c']]
+                nd[j['c']] += W * j['gf']; dd[j['c']] += W * c * a[j['f']]
+            for t in times:
+                a[t] = na[t] / da[t]; d[t] = nd[t] / dd[t]
+            ga = math.exp(sum(math.log(a[t]) for t in times) / len(times)); gd = math.exp(sum(math.log(d[t]) for t in times) / len(times))
+            for t in times:
+                a[t] /= ga; d[t] /= gd
+            sh = sum(W * j['gc'] for j, W in zip(usa, w)); eh = sum(W * a[j['c']] * d[j['f']] for j, W in zip(usa, w))
+            sa = sum(W * j['gf'] for j, W in zip(usa, w)); ea = sum(W * a[j['f']] * d[j['c']] for j, W in zip(usa, w))
+            if ea > 0 and eh > 0 and sa > 0:
+                c = sa / ea; H = (sh / eh) / c
+        melhor, rho = -1e18, 0.0
+        for k in range(31):
+            r = -0.2 + k * 0.01; ll = 0
+            for j, W in zip(usa, w):
+                t = tau(j['gc'], j['gf'], c * H * a[j['c']] * d[j['f']], c * a[j['f']] * d[j['c']], r)
+                ll += W * math.log(t) if t > 0 else -1e9
+            if ll > melhor:
+                melhor, rho = ll, round(r, 2)
+        self._fits[N] = dict(a=a, d=d, c=c, H=H, rho=rho, n=len(usa))
+        return self._fits[N]
+
     def modelo(self, casa, fora, n):
-        enc = lambda s, m, lg: (s + K * lg) / (m + K)
-        hc, af = self.jogos(casa, 'casa', n), self.jogos(fora, 'fora', n)
-        atkH = enc(sum(g['gp'] for g in hc), len(hc), self.h) / self.h
-        defH = enc(sum(g['gs'] for g in hc), len(hc), self.a) / self.a
-        atkA = enc(sum(g['gp'] for g in af), len(af), self.a) / self.a
-        defA = enc(sum(g['gs'] for g in af), len(af), self.h) / self.h
-        lh, la = self.h * atkH * defA, self.a * atkA * defH
-        M = [[poi(lh, i) * poi(la, k) for k in range(11)] for i in range(11)]
+        F = self.ajuste(n or 38)
+        aH, dH, aA, dA = F['a'].get(casa, 1), F['d'].get(casa, 1), F['a'].get(fora, 1), F['d'].get(fora, 1)
+        lh, la = F['c'] * F['H'] * aH * dA, F['c'] * aA * dH
+        M = [[max(0.0, poi(lh, i) * poi(la, k) * tau(i, k, lh, la, F['rho'])) for k in range(11)] for i in range(11)]
+        tot = sum(map(sum, M)); M = [[x / tot for x in row] for row in M]
         soma = lambda fn: sum(M[i][k] for i in range(11) for k in range(11) if fn(i, k))
+        enc = lambda s, m, lg: (s + 3 * lg) / (m + 3)
+        hc, af = self.jogos(casa, 'casa', n), self.jogos(fora, 'fora', n)
         lht = (lh + la) * self.ht
         eH = [g['esc'] for g in hc if g['esc'] is not None]; eA = [g['esc'] for g in af if g['esc'] is not None]
         cH = [g['car'] for g in hc if g['car'] is not None]; cA = [g['car'] for g in af if g['car'] is not None]
         lesc = (enc(sum(eH), len(eH), self.esc) + enc(sum(eA), len(eA), self.esc)) / 2
         lcar = (enc(sum(cH), len(cH), self.car) + enc(sum(cA), len(cA), self.car)) / 2
         mais = lambda l, x: 1 - sum(poi(l, q) for q in range(x + 1))
-        p = dict(v=soma(lambda a, b: a > b), e=soma(lambda a, b: a == b), d=soma(lambda a, b: a < b),
-                 btts=soma(lambda a, b: a > 0 and b > 0), o05=soma(lambda a, b: a + b > 0), o15=soma(lambda a, b: a + b > 1),
-                 o25=soma(lambda a, b: a + b > 2), o35=soma(lambda a, b: a + b > 3), mm=1 - poi(lh, 0), vm=1 - poi(la, 0),
-                 mcs=poi(la, 0), vcs=poi(lh, 0), ht05=1 - poi(lht, 0), ht15=mais(lht, 1), esc=mais(lesc, 9), car=mais(lcar, 4))
+        p0h, p0a = soma(lambda i, k: i == 0), soma(lambda i, k: k == 0)
+        p = dict(v=soma(lambda x, y: x > y), e=soma(lambda x, y: x == y), d=soma(lambda x, y: x < y),
+                 btts=soma(lambda x, y: x > 0 and y > 0), o05=soma(lambda x, y: x + y > 0), o15=soma(lambda x, y: x + y > 1),
+                 o25=soma(lambda x, y: x + y > 2), o35=soma(lambda x, y: x + y > 3), mm=1 - p0h, vm=1 - p0a,
+                 mcs=p0a, vcs=p0h, ht05=1 - poi(lht, 0), ht15=mais(lht, 1), esc=mais(lesc, 9), car=mais(lcar, 4))
         p['1x'] = p['v'] + p['e']; p['x2'] = p['d'] + p['e']; p['12'] = p['v'] + p['d']; p['u25'] = 1 - p['o25']
         pl = sorted(((i, k, M[i][k]) for i in range(6) for k in range(6)), key=lambda z: -z[2])[:3]
-        return dict(lh=lh, la=la, p=p, placar=pl, nh=len(hc), na=len(af), nE=(len(eH), len(eA)), nC=(len(cH), len(cA)))
+        return dict(lh=lh, la=la, p=p, placar=pl, nh=len(hc), na=len(af), nE=(len(eH), len(eA)), nC=(len(cH), len(cA)), F=F)
 
     def destaques(self, p, qt=3):
         z = [(n, pc(p[i]), pc(self.base[i])) for i, n in IND if pc(p[i]) >= 55 and pc(p[i]) - pc(self.base[i]) >= 5]
@@ -128,11 +182,13 @@ def texto(L, casa, fora, n, html):
         o.append('<p><strong>Indicadores que mais se destacam:</strong> ' + '; '.join(f'{a} {b}% (média da {L.nome}: {c}%)' for a, b, c in dst) + '.</p>')
     o.append('<ul>' + ''.join(li(i) for i in ['btts', 'o15', 'o25', 'o35', 'ht05', 'mm', 'vm', 'mcs', 'vcs']) + '</ul>')
     o.append('<p><strong>Placares mais prováveis:</strong> ' + ', '.join(f'{a}x{b} ({round(100*q)}%)' for a, b, q in m['placar']) + '.</p>')
-    o.append(f'<p><strong>Como chegamos nesses números:</strong> usamos o modelo de Poisson com os últimos {n} jogos registrados pelo TSP '
-             f'na {L.nome} ({m["nh"]} do {casa} em casa e {m["na"]} do {fora} fora). Gols esperados do mandante = média de gols dos '
-             f'mandantes na liga ({br(L.h)}) × força de ataque do {casa} em casa × força de defesa do {fora} fora; o inverso para o '
-             'visitante (média da liga ' + br(L.a) + '). Com poucos jogos, o número é puxado para a média da liga. '
-             'É estatística, não garantia de resultado.</p>')
+    F = m['F']
+    o.append(f'<p><strong>Como chegamos nesses números:</strong> usamos o método-base do mercado para estimar resultados (modelo de Dixon-Coles), '
+             f'só com os jogos da {L.nome} registrados pelo TSP. A força de ataque e de defesa de cada time vem dos últimos {n} jogos dele, em casa e fora, '
+             f'com mais peso para os recentes; jogar em casa nesta liga rende {round(100 * (F["H"] - 1))}% a mais de gols. '
+             f'Ataque do {casa}: {round(100 * F["a"].get(casa, 1))}% da média; defesa do {fora}: deixa passar {round(100 * F["d"].get(fora, 1))}%. '
+             f'Ataque do {fora}: {round(100 * F["a"].get(fora, 1))}%; defesa do {casa}: {round(100 * F["d"].get(casa, 1))}%. '
+             'Desses números saem os gols esperados e a chance de cada placar. É probabilidade pura, sem margem, e não garantia de resultado.</p>')
     o.append(f'<p>Quer as estatísticas de {casa} x {fora} e dos outros jogos do dia? <a href="{WG}" target="_blank" rel="noopener">'
              'Entre no grupo TSP STATS no WhatsApp</a>. Todos os números da liga, com filtros, estão na aba "Números dos jogos" da página do campeonato.</p>')
     print('\n'.join(o))
