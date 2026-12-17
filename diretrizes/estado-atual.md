@@ -181,3 +181,9 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Escudos dos sites oficiais em `dados/escudos_mundo.json` → "escudos": Kerala Blasters, Punjab (punjabfc.com), Epitsentr (fcepicentr.com.ua), Kifisia (kifisiafc.gr) e Obolon (o servidor do TSP não baixa de fc.obolon.ua; usado o arquivo obolon.png do site oficial do Epitsentr).
 - Agenda de 14/12 no ar com os 13 jogos e 0 iniciais.
 - Pendente: fichas (`clubes_mundo.py adicionar`) dos times dos próximos dias; sem ficha, o `destacar` recusa o jogo.
+
+### 17/12/2026 01h20 — economia, tema 1.32.0 e final feminina
+- Tarefas agendadas: 4 turnos de 20 matérias (10h/14h/18h/22h, 8 grandes + 12 demais, pós internacional como extra), conferência 3x/dia (pré-temporada: só final feminina), onde assistir internacional 4 dias antes com estatística (9h23/15h23), vídeos 2x/dia em todas as divisões; 16 tarefas pausadas (4 vencidas + redundantes); quase tudo em Sonnet. Regras 32 a 34 no CLAUDE.md.
+- Tema 1.32.0 INSTALADO: grades sem espaço vazio, vídeos 1+4 (completa com vídeos até 365 dias), Copinha F só em /campeonato/copinha-feminina/.
+- Final do Paulistão Feminino (ida): Palmeiras 1x1 Ferroviária gravado (base + painel) e pós-jogo publicado (553892, foto provisória).
+- Pendente: plugin com limite dos redatores (15/dia, 8 em 7h, 10 agendadas); filtros das matérias de estatística; Mercado da Bola por lista enviada pelo Thiago.
