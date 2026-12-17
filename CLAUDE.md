@@ -205,3 +205,11 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Relatório diário de KPIs e 3 melhorias às 8h47 (diretrizes/kpis-leads.md). `probabilidades.py` usa o mesmo modelo.
     Matéria (tema 1.39.0): lateral com o grupo do clube + TSP STATS; tabela e simulador do Brasileirão só de abril a novembro; caixa do
     fim leva ao grupo do clube; o contador mede também Telegram, ofertas, achadinhos, relacionadas, lateral e links do texto ("cta").
+39. **Padrão das competições (17/12/2026, regra do Thiago; tema 1.40):** toda página de competição = classificação → "Estatísticas da
+    <competição>" (12 cards em pares: ambas marcam sim/não, mais/menos de 0,5 no 1º tempo, de 1,5/2,5/3,5 no jogo e de 0,5 no 2º tempo,
+    só jogos concluídos) → (ligas do mundo) onde assistir da próxima rodada com os 6 indicadores de cada jogo + simulador de vários jogos
+    ("qual a chance de tudo isso acontecer?") → "Notícias da <competição>" (1 grande + 2 médias + 5 menores + Ver todas).
+    Dados: api/painel_comp.json, gerado por `ferramentas/painel_comp.py` no fim de `tsp.py calcular` e `ligas.py gerar`.
+    Home: Paulistão A1/A2 (e A3/A4 quando a FPF divulgar e a tabela entrar na base) com classificação (A-Z antes do 1º jogo) e rodada
+    navegável. Matéria: fora da temporada do Brasileirão, a lateral mostra o próximo jogo e a tabela do Paulistão do clube.
+    Nunca usar palavra de aposta: é "simulador", "chance", "probabilidade".
