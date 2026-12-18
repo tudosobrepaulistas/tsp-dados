@@ -1,0 +1,314 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Brentford x Newcastle, sábado 19/12, 9h30 (Brasília), Disney+ (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Nottingham Forest x Everton, sábado 19/12, 12h, Disney+ (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Bournemouth x Coventry City, sábado 19/12, 12h, Disney+ (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Brighton x Ipswich Town, domingo 20/12, 11h, Disney+ (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Sevilla x Racing Santander, sábado 19/12, 10h, CazéTV (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Valencia x Espanyol, sábado 19/12, 12h15, CazéTV (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Osasuna x Villarreal, sábado 19/12, 14h30, CazéTV (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ },
+ "08.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Rayo Vallecano x Málaga, domingo 20/12, 10h, CazéTV (bate com hora, canal e fontes da base)",
+    "fonte": "dados/ligas.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bloco Probabilidades idêntico à saída de probabilidades.py; 1º tempo só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Números e intervalo de datas recalculados com Liga.jogos; escanteios e cartões só com 100% dos dados",
+    "fonte": "ferramentas/probabilidades.py (Liga)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte explícito; sem linguagem de jogo de azar; foto = card do TSP",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e a ferramenta (tag </strong> duplicada corrigida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora e canal conferidos só pela base (WebFetch bloqueado)"
+   ],
+   "motivo": ""
+  }
+ }
+}
