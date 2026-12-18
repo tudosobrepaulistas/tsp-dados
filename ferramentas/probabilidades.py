@@ -328,7 +328,7 @@ def exportar(dias=14):
                 sc, sf = (tms.get(c) or {}).get('slug') or _slug(c), (tms.get(f) or {}).get('slug') or _slug(f)
                 out['jogos'].setdefault(chave, {})[f'{sc}-x-{sf}'] = dict(
                     liga=l.get('nome', chave), rodada=rod, data=j['data'][:10], hora=j.get('hora', ''), tv=j.get('tv', ''), fonte_tv=j.get('fonte_tv', ''),
-                    estadio=j.get('estadio', ''), casa=c, fora=f, sc=sc, sf=sf, esc_c=(tms.get(c) or {}).get('escudo', ''), esc_f=(tms.get(f) or {}).get('escudo', ''),
+                    estadio=j.get('estadio', ''), casa=c, fora=f, sc=sc, sf=sf, esc_c=(tms.get(c) or {}).get('escudo', ''), esc_f=(tms.get(f) or {}).get('escudo', ''), wk_c=(tms.get(c) or {}).get('wiki', ''), wk_f=(tms.get(f) or {}).get('wiki', ''),
                     lh=round(m['lh'], 2), la=round(m['la'], 2), p=p, base=base, nomes={i: _nome_ind(i, c, f) for i in p},
                     top=top, como=como, ok=ok, placares=[[a, b, round(100 * q)] for a, b, q in m['placar']],
                     tab_c=dict(pos=tc.get('pos'), pts=tc.get('pts'), j=tc.get('j'), v=tc.get('v'), e=tc.get('e'), d=tc.get('d'), gp=tc.get('gp'), gc=tc.get('gc')),
