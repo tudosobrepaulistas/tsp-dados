@@ -1,0 +1,478 @@
+{
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Acesso de 1968 invicto, o primeiro da história do clube",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vitória por 3 a 0 sobre o Barretos no Parque Antártica, em São Paulo",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mais de 13 mil jundiaienses foram a São Paulo acompanhar o jogo",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Guarani emprestou sete jogadores; Ponte Preta disputava o acesso; motivação de dificultar a vida do rival",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Livro '1968 O Ano que o Galo Cantou', Ivan Gottardo, editora Pontes, 251 páginas, fotos em preto e branco, fichas técnicas e fichas dos jogadores",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ideia do livro surgiu com o professor Hélio Maffia no Centro de Memória, 50 anos da conquista em 2018",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulista na Série A3 2027 (dado da base do TSP; a fonte é de 2019 e não cita 2027)",
+    "fonte": "dados/clubes_paulistas.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "número expressivo para a época e que ajuda a medir o tamanho da festa.",
+    "certo": "segundo a Tribuna de Jundiaí.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/"
+   },
+   {
+    "trecho": "Mais de 13 mil torcedores de Jundiaí foram ao Parque Antártica para acompanhar a partida,",
+    "certo": "Mais de 13 mil jundiaienses viajaram a São Paulo para acompanhar a partida,",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/"
+   },
+   {
+    "trecho": "em campo neutro, na capital paulista.",
+    "certo": "no Parque Antártica, na capital paulista.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/"
+   },
+   {
+    "trecho": "no Centro de Memória de Jundiaí,",
+    "certo": "no Centro de Memória,",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/"
+   },
+   {
+    "trecho": "Em 2027, o Paulista disputa a Série A3 do Paulistão, com a meta de buscar novo acesso. A história de 1968 segue como referência de um time que contou com o apoio de uma torcida disposta a lotar a viagem até a capital.",
+    "certo": "Em 2027, o Paulista disputa a Série A3 do Paulistão. A história de 1968 ficou como lembrança de um time que contou com uma torcida disposta a viajar até a capital.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/primeiro-acesso-do-paulista-em-1968-e-tema-de-livro/"
+   }
+  ],
+  "motivo": "Fatos centrais conferidos na Tribuna de Jundiaí (fonte única de portal regional confiável). Removidos: 'número expressivo para a época', 'campo neutro', 'Centro de Memória de Jundiaí' e a meta de novo acesso em 2027, que a fonte não traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (Tribuna de Jundiaí, matéria de 2019 atualizada em 2026); matéria histórica sem data de hoje",
+    "Sem foto: usar só escudo/foto autorizada"
+   ],
+   "motivo": "Texto próprio, atribuído, sem tema sensível."
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia em casa contra o Rio Preto em 24 de janeiro",
+    "fonte": "https://rca1.com.br/uniao-sao-joao-estreia-em-casa-na-serie-a3-de-2027-confira-a-tabela-completa-de-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16 clubes, 15 rodadas em turno único; 8 avançam; 2 últimos caem para a A4 de 2028; semifinalistas sobem à A2 de 2028; início em 24/01",
+    "fonte": "https://www.futebolinterior.com.br/quem-sobe-e-quem-cai-veja-o-regulamento-os-participantes-e-o-que-esperar-da-serie-a3-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última rodada em sábado, 27 de março, 15h; quartas 4 e 11/4; semis 18 e 25/4; finais 28/4 e 2/5; horários 16h/20h/15h; datas podem mudar por TV/PM",
+    "fonte": "https://rca1.com.br/uniao-sao-joao-estreia-em-casa-na-serie-a3-de-2027-confira-a-tabela-completa-de-jogos/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Vice da Copa Paulista 2026; presidente José Mário Pavan; manteve quase todo o elenco; técnico Paulo Roberto Santos, Rei do Acesso; meta de acesso à A2",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a3-uniao-mantem-base-vice-cam/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Clube sede da Copa São Paulo (Sub-20)",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a3-uniao-mantem-base-vice-cam/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Antes da estreia na A3, a Arara ainda tem a Copa São Paulo de Futebol Júnior, com jogos em Araras, e o amistoso de preparação contra o Capivariano.",
+    "certo": "O clube também foi anunciado como sede da Copa São Paulo de Futebol Júnior, que antecede o início da Série A3.",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a3-uniao-mantem-base-vice-cam/"
+   }
+  ],
+  "motivo": "Amistoso contra o Capivariano não aparece na fonte; removido. Datas do mata-mata vêm só do RCA1 (veículo regional, tabela da FPF), mantidas como atribuídas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Datas do mata-mata só no RCA1; conferir com a tabela oficial da FPF quando sair",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "08.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundado em 4/8/1913 por João Truzzi como Sport Club Arromba",
+    "fonte": "https://riobrancoesporteclube.com.br/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Em 1917 virou Rio Branco Football Club, provavelmente em homenagem ao Barão do Rio Branco",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "1961: Rio Branco Esporte Clube",
+    "fonte": "https://riobrancoesporteclube.com.br/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1947 a 1949 na Segunda Divisão, sem acesso, abandonou o profissional; fusão de 1979 com o Americana mantendo o nome",
+    "fonte": "https://riobrancoesporteclube.com.br/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1991: elite do futebol paulista",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1921 campeão da Região e da Zona Paulista; bicampeão do estado 1922/1923",
+    "fonte": "https://riobrancoesporteclube.com.br/historia",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Campeão da A3 2012 sobre o Grêmio Osasco e da primeira A4 em 2024 sobre a Francana",
+    "fonte": "https://riobrancoesporteclube.com.br/historia",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice estadual duas vezes diante do Corinthians (após 1922 e 1923)",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em 1917 chegou a haver uma proposta para chamar o clube de Villa Americana Foot Ball Club, mas ela não avançou. Em assembleia realizada em 16 de setembro daquele ano, o Sport Club Arromba virou Rio Branco Football Club, provavelmente em homenagem ao Barão do Rio Branco.",
+    "certo": "Em 1917, o Sport Club Arromba passou a se chamar Rio Branco Football Club, provavelmente em homenagem ao Barão do Rio Branco, segundo o SBNotícias.",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655"
+   },
+   {
+    "trecho": "O site oficial lista o título de campeão da Região e da Zona Paulista em 1921 e o bicampeonato do Estado em 1922 e 1923, época em que, de acordo com o SBNotícias, o clube foi vice-campeão estadual duas vezes, em ambas diante do Corinthians.",
+    "certo": "O site oficial lista o título de campeão da Região e da Zona Paulista em 1921 e o bicampeonato em 1922 e 1923. De acordo com o SBNotícias, nesses dois anos o clube foi campeão do interior e vice-campeão estadual, em ambas as finais diante do Corinthians.",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655"
+   },
+   {
+    "trecho": "Em 2027, o Tigre volta a disputar a Série A3 do Paulistão, sob comando do técnico Carlos Corrêa.",
+    "certo": "Os títulos da Série A3 e da primeira Série A4 marcam a história recente do Tigre.",
+    "fonte": "https://riobrancoesporteclube.com.br/historia"
+   },
+   {
+    "trecho": "O nome Rio Branco Football Club veio em assembleia de 16 de setembro de 1917;",
+    "certo": "O nome Rio Branco Football Club veio em 1917;",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655"
+   },
+   {
+    "trecho": "Em 1917, uma assembleia mudou o nome para Rio Branco Football Club",
+    "certo": "Em 1917, o clube passou a se chamar Rio Branco Football Club",
+    "fonte": "https://sbnoticias.com.br/noticia/Campeao-Paulista-da-A-4-Rio-Branco-de-Americana-completa-111-anos-de-historia/214655"
+   },
+   {
+    "trecho": "mudou de nome e chegou à Série A3 de 2027.",
+    "certo": "mudou de nome e conquistou títulos na Série A3 e na Série A4.",
+    "fonte": "https://riobrancoesporteclube.com.br/historia"
+   }
+  ],
+  "motivo": "Removidos: proposta 'Villa Americana' e assembleia de 16/9/1917 (não constam nas fontes), técnico Carlos Corrêa e a afirmação de que o clube disputa a A3 de 2027 (sem fonte; o clube passa por recuperação judicial e parceria com o Sertãozinho em análise na Justiça, segundo o Correio da Manhã).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Situação do clube em 2027 incerta (recuperação judicial, parceria com Sertãozinho suspensa por juiz em 23/11); não afirmar A3 2027",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Texto próprio e atribuído; tema judicial fora do texto após correção."
+  }
+ },
+ "09.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundado em 16/11/1944 por Godofredo Viana, primeiro presidente, após convite de Fernandópolis para amistoso; cores da bandeira da cidade; filiação à FPF em 1951",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2007 acesso à A3; 2011 título da A3 e acesso à A2 com estrela; 2012 elite (meta era 2015)",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2013 quartas, derrota por 1 a 0 para o São Paulo no Morumbi",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2014: Narciso dos Santos, eliminou o São Paulo nos pênaltis (5 a 4 após 0 x 0), semifinal perdida para o Santos por 3 a 2 na Vila Belmiro, Campeão do Interior, segunda estrela, vaga na Série D",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2015 rebaixado à A2; descensos às A3 e A4",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão da A4 2026 (final contra Inter de Bebedouro) e acesso à A3 2027",
+    "fonte": "https://www.futebolinterior.com.br/presidente-do-penapolense-pede-uniao-da-cidade-com-foco-na-serie-a3/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Tenente Carriço",
+    "fonte": "https://www.futebolinterior.com.br/presidente-do-penapolense-pede-uniao-da-cidade-com-foco-na-serie-a3/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Penapolense: de 1944 ao Paulistão da elite, a trajetória da Pantera da Noroeste",
+    "certo": "Penapolense: de 1944 ao Paulistão da elite, a trajetória do clube de Penápolis",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "Conhecido como Pantera da Noroeste, o clube vai disputar",
+    "certo": "O clube vai disputar",
+    "fonte": "https://www.futebolinterior.com.br/presidente-do-penapolense-pede-uniao-da-cidade-com-foco-na-serie-a3/"
+   },
+   {
+    "trecho": "é conhecido como Pantera da Noroeste.",
+    "certo": "é um clube do interior paulista.",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "história da Pantera da Noroeste, de 1944 a 2027",
+    "certo": "história do clube de Penápolis, de 1944 a 2027",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "\"Série A3\", \"Pantera da Noroeste\", \"Penápolis\"",
+    "certo": "\"Série A3\", \"Penápolis\"",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "[\"Qual é o apelido do Penapolense?\", \"O clube é chamado de Pantera da Noroeste e também de CAP. A pantera é o mascote.\"],",
+    "certo": "",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": " A Wikipédia em inglês registra que a fundação veio cerca de dez anos depois do fim de dois clubes locais, o Esporte Clube Corinthians e o Penápolis Futebol Clube.",
+    "certo": "",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": " O resultado ainda garantiu vaga na Série D do Brasileiro.",
+    "certo": "",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "Foi o melhor momento da história recente. Sob o comando de Narciso dos Santos, o Penapolense eliminou o São Paulo no Morumbi nos pênaltis (5 a 4, após 0 a 0)",
+    "certo": "Foi a campanha de maior destaque do clube na elite. Sob o comando de Narciso dos Santos, o Penapolense eliminou o São Paulo nos pênaltis (5 a 4, após empate sem gols no tempo normal)",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "Em 2015, o clube foi rebaixado à Série A2, na qual permaneceu nos anos seguintes. Depois, caiu para a A3 e a A4.",
+    "certo": "Em 2015, o clube foi rebaixado à Série A2 e, depois, passou pelas Séries A3 e A4, segundo o Diário de Penápolis.",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   },
+   {
+    "trecho": "O time manda seus jogos no Estádio Municipal Tenente Carriço, o Tenentão. Para 2027, o CAP é comandado por Thiago Oliveira e já anunciou reforços para a disputa da Série A3.",
+    "certo": "O time manda seus jogos no Estádio Tenente Carriço.",
+    "fonte": "https://www.futebolinterior.com.br/presidente-do-penapolense-pede-uniao-da-cidade-com-foco-na-serie-a3/"
+   },
+   {
+    "trecho": "\"No Estádio Municipal Tenente Carriço, o Tenentão, em Penápolis.\"",
+    "certo": "\"No Estádio Tenente Carriço, em Penápolis.\"",
+    "fonte": "https://www.futebolinterior.com.br/presidente-do-penapolense-pede-uniao-da-cidade-com-foco-na-serie-a3/"
+   },
+   {
+    "trecho": "{\"nome\": \"Wikipédia (apoio histórico)\", \"url\": \"https://en.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Penapolense\"},",
+    "certo": "",
+    "fonte": "https://app.diariodepenapolis.com.br/esportes.php?id=29707"
+   }
+  ],
+  "motivo": "Removidos por falta de fonte aceita: apelido Pantera da Noroeste/mascote, Thiago Oliveira e reforços, 'Tenentão', clubes extintos (só Wikipédia, que não é fonte da regra 3), local do jogo de 2014 e causalidade da vaga na Série D em 2013.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Presidente disse em 2026 que a A3 dependia de apoio da prefeitura; confirmar participação em 2027 na tabela da FPF",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Texto próprio e atribuído."
+  }
+ },
+ "10.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Anderson Márcio anunciado em 2/12/2026 para a A3 2027; primeiro comando profissional",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carreira: base do Corinthians e do Noroeste; União Barbarense, Oeste, Vitória, Leganés; formação do São Paulo em Cotia; sub-20 do Brusque",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lucas Vargas: São Caetano, Lemense, Nacional; Licença B de preparação física da CBF",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Declaração: muito entusiasmo; grupo qualificado para fazer boa competição",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rodada 1: Itapirense (mandante) x União Barbarense, 23 ou 24/1/2027, tabela-base, sem horário",
+    "fonte": "https://sbnoticias.com.br/noticia/FPF-divulga-tabela-da-A3-2027-Uniao-Barbarense-estreia-fora-de-casa-contra-a-Itapirense-Derbi-contra-o-Rio-Branco-sera-na-segunda-rodada-em-Santa-Barbara/233624",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na apresentação, Anderson Márcio demonstrou entusiasmo com o desafio e afirmou que quer montar um elenco qualificado, capaz de competir bem. Prometeu trabalho e empolgação no dia a dia.",
+    "certo": "Segundo o Futebol Interior, Anderson Márcio disse estar com muito entusiasmo e que a equipe está montando um grupo qualificado para fazer uma boa competição.",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/"
+   },
+   {
+    "trecho": "A comissão tem pouco mais de um mês para montar o time. A diretoria já anunciou reforços e retornos, e o grupo já fez jogo-treino na pré-temporada.",
+    "certo": "As datas e os horários da estreia ainda podem mudar, segundo a FPF.",
+    "fonte": "https://sbnoticias.com.br/noticia/FPF-divulga-tabela-da-A3-2027-Uniao-Barbarense-estreia-fora-de-casa-contra-a-Itapirense-Derbi-contra-o-Rio-Branco-sera-na-segunda-rodada-em-Santa-Barbara/233624"
+   }
+  ],
+  "motivo": "Removidos: promessa de trabalho no dia a dia, 'na apresentação', reforços, retornos e jogo-treino (nada disso consta nas fontes).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Anúncio de 2 de dezembro; matéria sai 16 dias depois, mas a data está explícita no texto",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "11.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Nome do estádio em homenagem a José Maria Magalhães de Almeida Prado, presidente do clube e prefeito nos anos 1950",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Artur Simões construído em 10 dias em 1951, em área doada pela família do homenageado",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obra de 1971 a 1973; inauguração 15/8/1973, XV 1x2 Juventus (amistoso); primeiro gol Dejair Godoy",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "78 refletores em 4 torres, 700 lux; inauguração em 5/11/1978 contra o Cerro Porteño, 3 a 0",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade de 9.999 seguindo o Estatuto do Torcedor; estrutura para 13 mil; gramado restaurado anualmente",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cabines, vestiários, musculação, alojamentos, refeitório, lavanderia, administração; parceria com a Prefeitura de Jaú; 9.483 em 18/9/2016",
+    "fonte": "https://xvdejau.com.br/estadio/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Galo da Comarca vai usá-lo na preparação para a Série A3 de 2027, e a história do local começa bem antes da inauguração, em 1973.",
+    "certo": "A história do local começa bem antes da inauguração, em 1973.",
+    "fonte": "https://xvdejau.com.br/estadio/"
+   },
+   {
+    "trecho": "ao estádio com 78 refletores que o Galo da Comarca leva para a Série A3 de 2027.",
+    "certo": "ao estádio com 78 refletores que é a casa do Galo da Comarca.",
+    "fonte": "https://xvdejau.com.br/estadio/"
+   },
+   {
+    "trecho": "limite adotado para cumprir o Estatuto do Torcedor.",
+    "certo": "número que, segundo o clube, segue as exigências do Estatuto do Torcedor.",
+    "fonte": "https://xvdejau.com.br/estadio/"
+   },
+   {
+    "trecho": "O maior público recente citado pelo clube foi de 9.483 pessoas",
+    "certo": "O clube cita o público de 9.483 pessoas",
+    "fonte": "https://xvdejau.com.br/estadio/"
+   },
+   {
+    "trecho": "O clube informa 9.999 lugares, por causa do Estatuto do Torcedor, embora",
+    "certo": "O clube informa 9.999 lugares, seguindo as exigências do Estatuto do Torcedor, embora",
+    "fonte": "https://xvdejau.com.br/estadio/"
+   }
+  ],
+  "motivo": "Fatos do estádio batem com o site oficial. Removidos: uso do Jauzão na preparação para a A3 2027 (não consta) e a causa do limite de 9.999 e o 'maior público recente' (fonte só cita o jogo de 2016; há registro de público maior em 1977, só na Wikipédia).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Capacidade e público dependem só do site do clube (fonte oficial, atribuída)",
+    "Sem foto: usar Commons ou divulgação"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ }
+}
