@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T06:54:00-03:00",
+ "gerado": "2026-12-18T14:25:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -73421,6 +73421,51 @@
    ]
   },
   {
+   "liga": "fem_paulistao",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://palmeiras.com.br/noticias/palmeiras-enfrenta-ferroviaria-na-abertura-da-final-do-paulistao-f/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001044,
+    "timestamp": 1797791400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "Fonte Luminosa",
+     "city": "Araraquara"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Final - volta"
+   },
+   "teams": {
+    "home": {
+     "id": 900110,
+     "name": "Ferroviária"
+    },
+    "away": {
+     "id": 900002,
+     "name": "Palmeiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
    "liga": "fem_copa_do_brasil",
    "temporada": 2026,
    "obs": "",
@@ -97461,6 +97506,18 @@
          "status": "encerrado",
          "estadio": "Arena Barueri",
          "cidade": "Barueri"
+        },
+        {
+         "id": 91001044,
+         "data": "2026-12-20T15:30",
+         "casa": 900110,
+         "fora": 900002,
+         "gc": null,
+         "gf": null,
+         "pen": "",
+         "status": "agendado",
+         "estadio": "Fonte Luminosa",
+         "cidade": "Araraquara"
         }
        ]
       }
