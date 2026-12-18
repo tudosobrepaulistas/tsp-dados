@@ -1,0 +1,87 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   "Weverton, lateral-direito, 27 anos (96FM e Jornal Opinião)",
+   "anúncio em 15/12/2026 (terça), ambas as fontes",
+   "Londrina em 2026; CRB, Ferroviária, Goiás, Ponte Preta, Internacional, Vasco, Bragantino",
+   "técnico Eduardo Souza (96FM)",
+   "Lucas Fernandes, meia, 2º reforço (Opinião)",
+   "contrato só 'para 2027', sem duração/valores",
+   "foto_pendente: crédito Divulgação/Noroeste, sem agência; redator confere",
+   "fato com 3 dias, atual"
+  ],
+  "correcoes": [
+   {
+    "trecho": "anunciou na segunda-feira (14)",
+    "certo": "anunciou na terça-feira (15)"
+   },
+   {
+    "trecho": "para a temporada de 2027. O jogador chega para a disputa do Paulistão, em que o clube de Bauru volta a jogar a Série A1.",
+    "certo": "para a temporada de 2027. O jogador chega para a disputa do Paulistão 2027."
+   },
+   {
+    "trecho": "na volta à elite estadual",
+    "certo": "para o Paulistão 2027"
+   },
+   {
+    "trecho": "um dos pontos que fazem da contratação um reforço de peso para a competição",
+    "certo": "um dos pontos que destacam a contratação"
+   },
+   {
+    "trecho": "que chegou para dirigir a equipe na preparação para o Paulistão",
+    "certo": "que comanda a equipe e ganha mais opções com o reforço"
+   },
+   {
+    "trecho": "como o meio-campista Lucas Fernandes, ex-São Paulo",
+    "certo": "como o meia Lucas Fernandes, primeiro reforço anunciado para 2027"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   "sete reforços e posições (Gazeta Esportiva)",
+   "estreia em casa contra São Bernardo, 10/01 (Gazeta)",
+   "jogo-treino 6/12 na Rua Javari, placar não divulgado, técnico Thiago Carvalho (Futebol Interior)",
+   "18 x 19 anos de ausência divergem: número removido",
+   "nacionalidade de Zuluaga não confirmada: removida",
+   "acesso por título da A2 não confirmado: removido",
+   "foto_pendente: Divulgação/Juventus, sem agência"
+  ],
+  "correcoes": [
+   {
+    "trecho": "conquistou o acesso em 2026 ao vencer a Série A2 e volta",
+    "certo": "volta"
+   },
+   {
+    "trecho": "Zuluaga, colombiano, é o nome estrangeiro do grupo. ",
+    "certo": ""
+   },
+   {
+    "trecho": "resumiu o momento ao falar do retorno: \"Voltar à Série A1 depois de 18 anos é um marco muito importante para o Juventus.\"",
+    "certo": "destacou o retorno à Série A1 como \"um marco muito importante para o Juventus\". Os veículos divergem sobre quantos anos o clube ficou fora da elite, por isso o número não é citado aqui."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

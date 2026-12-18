@@ -1,0 +1,112 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos confirmados; ajustes de atribuição e remoção de remissão não verificável.",
+  "conferidos": [
+   {
+    "fato": "94 contra, 6 a favor, 4 abstenções, segunda 14/12",
+    "fonte": "https://acritica.net/esportes/conselho-corinthians-reprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Receita R$ 719 mi, superávit ~R$ 2 mi, venda >R$ 300 mi (R$ 325 mi na Agência Estado)",
+    "fonte": "https://abcdoabc.com.br/conselho-do-corinthians-rejeita-orcamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tuma Jr., presidente do Conselho; citação 'Que jogador você vai vender...'",
+    "fonte": "https://acritica.net/esportes/conselho-corinthians-reprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Meta de R$ 150 mi em transferências 2026 não atingida; déficit R$ 392,2 mi até outubro",
+    "fonte": "https://abcdoabc.com.br/conselho-do-corinthians-rejeita-orcamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Prazo 15/12 da agência de fair play da CBF; clube enviou proposta rejeitada com motivos",
+    "fonte": "https://acritica.net/esportes/conselho-corinthians-reprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nova gestão elaborará novo orçamento",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-pode-ser-punido-por-reprovacao-do-orcamento/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(R$ 325 milhões, segundo uma das fontes)",
+    "certo": "(R$ 325 milhões, segundo a Agência Estado)",
+    "fonte": "https://acritica.net/esportes/conselho-corinthians-reprova-orcamento-2027/"
+   },
+   {
+    "trecho": " As possíveis consequências da entrega nessas condições estão explicadas em outra matéria do TSP sobre o tema.",
+    "certo": "",
+    "fonte": ""
+   },
+   {
+    "trecho": "Um novo orçamento deve ser elaborado pela próxima gestão.",
+    "certo": "Segundo a Tribuna de Jundiaí, um novo orçamento deve ser elaborado pela próxima gestão.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-pode-ser-punido-por-reprovacao-do-orcamento/"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Assunto financeiro (déficit, orçamento); escrito com atribuição, sem adjetivo",
+    "Foto provisória de estádio (Commons CC0); trocar por oficial"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "motivo": "Todos os fatos batem com Correio da Manhã, A Crítica e Tribuna de Jundiaí.",
+  "conferidos": [
+   {
+    "fato": "Supercopa 24/01/2027, jogo único; sede/horário não oficializados; Mané Garrincha candidato",
+    "fonte": "https://acritica.net/esportes/flamengo-e-palmeiras-disputarao-a-supercopa-rei-2027-confira-data-e-historico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras campeão da Copa do Brasil, 2 a 1 no Grêmio em 6/12",
+    "fonte": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/341309-flamengo-e-palmeiras-se-enfrentarao-na-supercopa-rei-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2021: Flamengo 6x5 nos pênaltis após 2x2; 2023: Palmeiras 4x3",
+    "fonte": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/341309-flamengo-e-palmeiras-se-enfrentarao-na-supercopa-rei-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Brasileirão começa 27/01; premiação 2026 R$ 6,35 mi + US$ 1 mi ao campeão",
+    "fonte": "https://acritica.net/esportes/flamengo-e-palmeiras-disputarao-a-supercopa-rei-2027-confira-data-e-historico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "19 títulos nacionais cada",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-flamengo-fazem-supercopa-2027-valendo-hegemonia-nacional-veja-quando-acontece-o-jogo/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória: trocar por oficial"
+   ],
+   "motivo": ""
+  }
+ }
+}

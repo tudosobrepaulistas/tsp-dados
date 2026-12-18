@@ -1,0 +1,62 @@
+{
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Resultados dos brasileiros ambíguos/errados e nacionalidades sem fonte. Não sobrepõe a 03 (perfil histórico x sorteio/datas): mantida.",
+  "conferidos": [
+   {
+    "fato": "Fundado 24/06/1909 em Valparaíso; Sausalito inaugurado em 1929, Copa de 1962; títulos; Ribonetto 52 anos desde março; Medina 16, Montiel 13; Católica 3x1",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/conheca-everton-chile-adversario-santos-libertadores-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Único jogo: amistoso 1989, Everton 1x0; quinto lugar em 2026, melhor desde 2009; cinco brasileiros",
+    "fonte": "https://www.terra.com.br/esportes/santos/everton-chi-esta-invicto-contra-o-santos-antes-da-pre-libertadores-e-ja-enfrentou-cinco-brasileiros,90c1e33963f34e665574b1a495938fbea2x8b11s.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Brasileiros enfrentados: Fluminense 0x0 (1976), Inter 1x0 (1978), Botafogo 1x0 (2005), São Paulo 2x0 e 0x0 (2022)",
+    "fonte": "https://www.terra.com.br/esportes/santos/everton-chi-esta-invicto-contra-o-santos-antes-da-pre-libertadores-e-ja-enfrentou-cinco-brasileiros,90c1e33963f34e665574b1a495938fbea2x8b11s.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O técnico é o argentino Walter Ribonetto",
+    "certo": "O técnico é Walter Ribonetto",
+    "fonte": ""
+   },
+   {
+    "trecho": "o uruguaio Alan Medina",
+    "certo": "Alan Medina",
+    "fonte": ""
+   },
+   {
+    "trecho": "o argentino Nicolás Montiel",
+    "certo": "Nicolás Montiel",
+    "fonte": ""
+   },
+   {
+    "trecho": "O argentino Walter Ribonetto",
+    "certo": "Walter Ribonetto",
+    "fonte": ""
+   },
+   {
+    "trecho": "Internacional (derrota por 1 a 0 em 1978), Botafogo (vitória por 1 a 0 em 2005) e São Paulo, na Sul-Americana de 2022 (2 a 0 e 0 a 0 para os brasileiros)",
+    "certo": "Internacional (1 a 0 para os gaúchos em 1978), Botafogo (1 a 0 para o Botafogo em 2005) e São Paulo, na Sul-Americana de 2022 (vitória são-paulina por 2 a 0 no Morumbis e empate por 0 a 0 no Sausalito)",
+    "fonte": "https://www.terra.com.br/esportes/santos/everton-chi-esta-invicto-contra-o-santos-antes-da-pre-libertadores-e-ja-enfrentou-cinco-brasileiros,90c1e33963f34e665574b1a495938fbea2x8b11s.html"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto sem autorização ainda: foto_pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}
