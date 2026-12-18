@@ -218,6 +218,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     Home: Paulistão A1/A2 (e A3/A4 quando a FPF divulgar e a tabela entrar na base) com classificação (A-Z antes do 1º jogo) e rodada
     navegável. Matéria: fora da temporada do Brasileirão, a lateral mostra o próximo jogo e a tabela do Paulistão do clube.
     Nunca usar palavra de aposta: é "simulador", "chance", "probabilidade".
+    **18/12/2026 (Thiago: "não use a palavra apostas pra nada"):** nem para negar ("sem apostas", "não é aposta", "nada de apostas"
+    nas regras dos grupos): a palavra não aparece em NENHUM texto do site, matéria, chamada ou mensagem de WhatsApp (tema 1.47.1). Diga só
+    "estatística" e "probabilidade". A trava interna que barra conteúdo de aposta continua.
 40. **Só com 100% dos dados + raio-x (18/12/2026, regra do Thiago; tema 1.41.0):** número só é publicado quando TODOS os jogos da amostra
     têm o dado (1º/2º tempo = placar do intervalo; escanteios; cartões). Faltou um jogo → o indicador some (painel, cards, combinação,
     simulador e matérias) com o aviso "só publicamos com 100% dos dados". Raio-x do confronto (página da liga, #raio-x): filtros por time
