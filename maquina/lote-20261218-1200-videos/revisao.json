@@ -1,0 +1,369 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título do vídeo: 'Coletiva de Imprensa - Atacante Osman Junior - 17/12/2026'; canal Rio Branco Esporte Clube",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Osman Júnior é atacante e o Rio Branco o 'apresentou'/'para 2027'",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw",
+    "status": "NAO_VERIFICADO: título diz só 'Coletiva de Imprensa - Atacante'; 'apresenta' e '2027' dependem da descrição, que não pôde ser lida"
+   },
+   {
+    "fato": "Publicação na quinta-feira 17/12",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw",
+    "status": "NAO_VERIFICADO: 17/12/2026 está no título (data da coletiva); data de upload não lida"
+   },
+   {
+    "fato": "Divisão A3",
+    "fonte": "-",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "Miniatura do vídeo oficial: homem de cabelo crespo, camisa grená, sorrindo, painel 'Rio Branco Esporte Clube', bola Penalty ao lado; alt/mostra batem",
+    "fonte": "https://i.ytimg.com/vi/KlYAQ1Q1gUw/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Rio Branco apresentou o atacante Osman Júnior para a temporada 2027. A coletiva foi publicada na quinta-feira, 17 de dezembro, no canal oficial",
+    "certo": "O Rio Branco divulgou a coletiva de imprensa do atacante Osman Júnior, datada de 17 de dezembro de 2026 no título do vídeo, no canal oficial",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw"
+   },
+   {
+    "trecho": "O clube apresenta o atacante Osman Júnior, que atende a imprensa em coletiva para a temporada 2027, segundo a descrição do vídeo no canal oficial.",
+    "certo": "O vídeo do canal oficial traz a coletiva de imprensa do atacante Osman Júnior, segundo o título.",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw"
+   },
+   {
+    "trecho": "título/resumo/faq/meta: 'apresenta ... para 2027'",
+    "certo": "'Rio Branco divulga coletiva do atacante Osman Júnior: assista' (e ajustar resumo/FAQ/meta/foco)",
+    "fonte": "https://www.youtube.com/watch?v=KlYAQ1Q1gUw"
+   }
+  ],
+  "motivo": "Título do vídeo só confirma coletiva com o atacante Osman Junior em 17/12/2026; 'apresentação' e '2027' vêm da descrição, que não consegui abrir. Texto afirma além do verificado.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Divisão A3 do Rio Branco não confirmada por fonte lida (dados/jogos não tem paulistao_a3).",
+    "Descrição e data de upload do vídeo não conferidas"
+   ],
+   "motivo": "Miniatura de vídeo oficial ok; faltou ler descrição/data de upload."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título do vídeo: 'Coletiva de Imprensa - Thiago Gentil - 17/12/2026'; canal Rio Branco Esporte Clube",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0 (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Thiago Gentil é diretor executivo de futebol do Rio Branco",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0",
+    "status": "NAO_VERIFICADO: o título não traz cargo; vem da descrição (não lida). Grafia 'Thiago Gentil' confirmada pelo título"
+   },
+   {
+    "fato": "Assunto: planejamento para 2027",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0",
+    "status": "NAO_VERIFICADO (descrição)"
+   },
+   {
+    "fato": "Publicado na quinta 17/12",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0",
+    "status": "NAO_VERIFICADO: 17/12/2026 só no título"
+   },
+   {
+    "fato": "Divisão A3",
+    "fonte": "-",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "Miniatura do vídeo oficial: homem de cabelo escuro, camisa branca com gola/mangas pretas, painel do clube, bola ao lado; alt/mostra batem (a identificação como Gentil vem do título)",
+    "fonte": "https://i.ytimg.com/vi/A6KlEBzNKm0/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O diretor executivo de futebol do Rio Branco, Thiago Gentil, atendeu a imprensa. A coletiva foi publicada na quinta-feira, 17 de dezembro",
+    "certo": "Thiago Gentil, do Rio Branco, concedeu coletiva de imprensa, datada de 17 de dezembro de 2026 no título do vídeo",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0"
+   },
+   {
+    "trecho": "Segundo a descrição do vídeo, Thiago Gentil atende a imprensa para explicar o planejamento do Rio Branco para a temporada 2027.",
+    "certo": "O vídeo do canal oficial traz a coletiva de imprensa de Thiago Gentil, segundo o título.",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0"
+   },
+   {
+    "trecho": "título/subtitulo/resumo/faq/meta com 'diretor executivo de futebol' e 'planejamento para 2027'",
+    "certo": "'Rio Branco divulga coletiva de Thiago Gentil: assista', sem cargo nem assunto, salvo se a descrição os confirmar",
+    "fonte": "https://www.youtube.com/watch?v=A6KlEBzNKm0"
+   }
+  ],
+  "motivo": "Cargo e assunto (planejamento 2027) não aparecem no título do vídeo e a descrição não foi lida.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Divisão A3 do Rio Branco não confirmada por fonte lida (dados/jogos não tem paulistao_a3).",
+    "Cargo de dirigente sem confirmação",
+    "Descrição e data de upload não conferidas"
+   ],
+   "motivo": "Cargo atribuído sem fonte lida."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título do vídeo: 'Coletiva de Imprensa - Goleiro Thiago Passos - 17/12/2026'; canal Rio Branco Esporte Clube",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Thiago Passos é goleiro (grafia confere)",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U",
+    "status": "CONFIRMADO (título)"
+   },
+   {
+    "fato": "Rio Branco 'apresentou' o goleiro para 2027",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U",
+    "status": "NAO_VERIFICADO (depende da descrição)"
+   },
+   {
+    "fato": "Publicado na quinta 17/12",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U",
+    "status": "NAO_VERIFICADO: data só no título"
+   },
+   {
+    "fato": "Divisão A3",
+    "fonte": "-",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "Miniatura oficial: homem de barba, camiseta cinza, painel do clube, bola e garrafas sobre a mesa; alt/mostra batem",
+    "fonte": "https://i.ytimg.com/vi/x5TcmfDKU5U/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Rio Branco apresentou o goleiro Thiago Passos para a temporada 2027. A coletiva foi publicada na quinta-feira, 17 de dezembro",
+    "certo": "O Rio Branco divulgou a coletiva de imprensa do goleiro Thiago Passos, datada de 17 de dezembro de 2026 no título do vídeo",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U"
+   },
+   {
+    "trecho": "O clube apresenta o goleiro Thiago Passos para a temporada 2027, segundo a descrição do vídeo no canal oficial.",
+    "certo": "O vídeo do canal oficial traz a coletiva de imprensa do goleiro Thiago Passos, segundo o título.",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U"
+   },
+   {
+    "trecho": "título/resumo/faq/meta: 'apresenta ... para 2027'",
+    "certo": "'Rio Branco divulga coletiva do goleiro Thiago Passos: assista'",
+    "fonte": "https://www.youtube.com/watch?v=x5TcmfDKU5U"
+   }
+  ],
+  "motivo": "Mesmo caso da 01: título só confirma coletiva com o goleiro; 'apresentação' e '2027' não verificados.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Divisão A3 do Rio Branco não confirmada por fonte lida (dados/jogos não tem paulistao_a3).",
+    "Descrição e data de upload não conferidas"
+   ],
+   "motivo": "Foto ok; texto além do título."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título: 'Apresentação meio-campista Rafael Longuine e atacante Oliver'; canal XVTV",
+    "fonte": "https://www.youtube.com/watch?v=ZMPu5YeVT6E (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nomes e posições (meio-campista Rafael Longuine, atacante Oliver)",
+    "fonte": "https://www.youtube.com/watch?v=ZMPu5YeVT6E",
+    "status": "CONFIRMADO (título)"
+   },
+   {
+    "fato": "Anfiteatro Pecege / Estádio Municipal Barão da Serra Negra / manhã de quinta 17/12 / 'recém-contratados'",
+    "fonte": "https://www.youtube.com/watch?v=ZMPu5YeVT6E",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "XV de Piracicaba na Série A2",
+    "fonte": "dados/jogos/paulistao_a2.json (base do TSP) contém XV de Piracicaba",
+    "status": "ATRIBUIDO (base interna, não fonte externa)"
+   },
+   {
+    "fato": "Miniatura oficial: dois atletas com camisa listrada preta e branca do XV (Kappa), camisa exposta na mesa, parede com desenho em preto e branco; alt/mostra batem",
+    "fonte": "https://i.ytimg.com/vi/ZMPu5YeVT6E/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os atletas concederam entrevista coletiva na manhã de quinta-feira, 17 de dezembro, no Anfiteatro Pecege do Estádio Municipal Barão da Serra Negra, segundo a descrição do vídeo",
+    "certo": "O vídeo de apresentação foi publicado na XVTV, canal oficial do XV de Piracicaba (remover local, período do dia e data até conferir a descrição)",
+    "fonte": "https://www.youtube.com/watch?v=ZMPu5YeVT6E"
+   },
+   {
+    "trecho": "h2 'Onde foi a apresentação?' + parágrafo, resumo e FAQ sobre o Anfiteatro Pecege; subtitulo 'recém-contratados'",
+    "certo": "Remover ou trocar por 'Quem foi apresentado?' (Rafael Longuine e Oliver) e 'Onde assistir?' (XVTV)",
+    "fonte": "https://www.youtube.com/watch?v=ZMPu5YeVT6E"
+   }
+  ],
+  "motivo": "Título confirma só nomes e posições. Local (Anfiteatro Pecege, Estádio Barão da Serra Negra), 'manhã de 17/12' e 'recém-contratados' vêm da descrição, não lida.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Local e data do evento não conferidos",
+    "Desfecho: se a descrição confirmar, restituir os detalhes"
+   ],
+   "motivo": "Foto oficial ok; detalhes factuais sem confirmação."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título: 'Apresentação atacante Rafael Silva e lateral-esquerdo Fábio'; canal XVTV",
+    "fonte": "https://www.youtube.com/watch?v=VNmFPAOtyuk (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nomes e posições (atacante Rafael Silva, lateral-esquerdo Fábio)",
+    "fonte": "https://www.youtube.com/watch?v=VNmFPAOtyuk",
+    "status": "CONFIRMADO (título)"
+   },
+   {
+    "fato": "Anfiteatro Pecege / Barão da Serra Negra / manhã de 17/12 / 'recém-contratados'",
+    "fonte": "https://www.youtube.com/watch?v=VNmFPAOtyuk",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "XV na Série A2",
+    "fonte": "dados/jogos/paulistao_a2.json",
+    "status": "ATRIBUIDO (base interna)"
+   },
+   {
+    "fato": "Miniatura oficial: dois atletas sorrindo, camisa listrada do XV, camisa na mesa; alt/mostra batem",
+    "fonte": "https://i.ytimg.com/vi/VNmFPAOtyuk/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os atletas concederam entrevista coletiva na manhã de quinta-feira, 17 de dezembro, no Anfiteatro Pecege do Estádio Municipal Barão da Serra Negra, segundo a descrição do vídeo",
+    "certo": "O vídeo de apresentação foi publicado na XVTV, canal oficial do XV de Piracicaba (sem local/data até conferir a descrição)",
+    "fonte": "https://www.youtube.com/watch?v=VNmFPAOtyuk"
+   },
+   {
+    "trecho": "h2 'Onde foi a apresentação?', resumo, FAQ e subtitulo 'recém-contratados'",
+    "certo": "Remover ou trocar por 'Quem foi apresentado?' e 'Onde assistir?'",
+    "fonte": "https://www.youtube.com/watch?v=VNmFPAOtyuk"
+   }
+  ],
+  "motivo": "Título confirma só nomes e posições. Local (Anfiteatro Pecege, Estádio Barão da Serra Negra), 'manhã de 17/12' e 'recém-contratados' vêm da descrição, não lida.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Local e data do evento não conferidos"
+   ],
+   "motivo": "Foto oficial ok; detalhes factuais sem confirmação."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título: 'MAC EM CAMPO | ENTREVISTA COM ALAN LEITE'; canal MAC TV",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8 (oEmbed)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alan Leite é o entrevistado e o programa se chama MAC em Campo",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8",
+    "status": "CONFIRMADO (título)"
+   },
+   {
+    "fato": "Publicado em 18/12 (sexta-feira)",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8",
+    "status": "NAO_VERIFICADO (data de upload não lida; 18/12/2026 de fato é sexta)"
+   },
+   {
+    "fato": "Apresentador Roberto Marcondes; programa diário, segunda a sexta, 17h30; 'principais notícias do dia a dia'",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8",
+    "status": "NAO_VERIFICADO (página do vídeo/descrição inacessível: WebFetch sem permissão e YouTube bloqueado por consentimento; só oEmbed leu)"
+   },
+   {
+    "fato": "Marília na Série A2",
+    "fonte": "dados/jogos/paulistao_a2.json",
+    "status": "ATRIBUIDO (base interna)"
+   },
+   {
+    "fato": "Miniatura: apresentador de óculos com camisa azul-celeste e microfone MAC TV, entrevistado de camisa azul-marinho e laranja, fundo azul com logo MAC TV; alt/mostra batem (miniatura também traz QR code e logo de patrocinador Gala Café)",
+    "fonte": "https://i.ytimg.com/vi/6tuaPDcvBl8/maxres2.jpg (baixada e vista)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O programa, apresentado por Roberto Marcondes, traz as principais notícias do dia a dia do Marília e vai ao ar de segunda a sexta, às 17h30.",
+    "certo": "MAC em Campo é um programa da MAC TV, canal oficial do Marília (remover apresentador e horário até conferir a descrição)",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8"
+   },
+   {
+    "trecho": "resumo e FAQ: 'com Roberto Marcondes ... de segunda a sexta, às 17h30'; subtitulo 'Programa diário'",
+    "certo": "Remover o nome do apresentador, a periodicidade e o horário",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8"
+   }
+  ],
+  "motivo": "Título confirma programa e entrevistado; apresentador, grade e horário não verificados (descrição não lida).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Nome do apresentador e grade não conferidos",
+    "Data de upload não conferida",
+    "Miniatura traz logo de patrocinador (não recortado, ok)"
+   ],
+   "motivo": "Foto oficial ok; detalhes do programa sem confirmação."
+  }
+ }
+}
