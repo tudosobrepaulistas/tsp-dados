@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T06:57:00-03:00",
+ "gerado": "2026-12-18T06:54:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -10138,7 +10138,7 @@
    "sairam": []
   },
   "noroeste": {
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-15",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -10202,6 +10202,24 @@
       ]
      },
      "comissao": false
+    },
+    {
+     "nome": "Weverton",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "clubes": [
+       "Londrina"
+      ],
+      "fonte": "https://96fmbauru.com.br/weverton-e-o-novo-reforco-do-noroeste-para-o-paulistao-sil-2027",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Londrina",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -10216,6 +10234,12 @@
      "de": "São Bernardo",
      "tipo": "Contratação",
      "data": "2026-12-12"
+    },
+    {
+     "nome": "Weverton",
+     "de": "Londrina",
+     "tipo": "Contratação",
+     "data": "2026-12-15"
     }
    ],
    "sairam": []
@@ -11982,18 +12006,12 @@
     {
      "nome": "Vitor Braga",
      "posicao": "Meia",
-     "foto": {
-      "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-04-vitor-braga-rio-claro.webp",
-      "credito": "Montagem com IA (ilustrativa) · TSP",
-      "fonte": "https://www.futebolinterior.com.br/paulistao-a3-rio-claro-vitor-braga/",
-      "ia": true,
-      "em": "2026-11-15T04:40:32-03:00"
-     },
+     "foto": null,
      "novo": true,
      "numeros": {},
      "selos": [],
      "nascimento": "",
-     "de": "",
+     "de": "Rio Claro",
      "ficha": {},
      "comissao": false
     },
@@ -12443,8 +12461,8 @@
     },
     {
      "nome": "Vitor Braga",
-     "de": "",
-     "tipo": "Contratação",
+     "de": "Rio Claro",
+     "tipo": "Volta de empréstimo",
      "data": "2026-11-04"
     },
     {
@@ -18772,7 +18790,7 @@
    "sairam": []
   },
   "portuguesasantista": {
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-17",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -18938,6 +18956,30 @@
      "comissao": false
     },
     {
+     "nome": "Pilar",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Atlético Tubarão-SC",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Guedes",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Maguary-PE",
+     "ficha": {},
+     "comissao": false
+    },
+    {
      "nome": "Sérgio Guedes",
      "posicao": "Treinador",
      "foto": {
@@ -19003,6 +19045,18 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-12-12"
+    },
+    {
+     "nome": "Pilar",
+     "de": "Atlético Tubarão-SC",
+     "tipo": "Contratação",
+     "data": "2026-12-14"
+    },
+    {
+     "nome": "Guedes",
+     "de": "Maguary-PE",
+     "tipo": "Contratação",
+     "data": "2026-12-17"
     }
    ],
    "sairam": []

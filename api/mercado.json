@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T06:57:00-03:00",
+ "gerado": "2026-12-18T06:54:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,126 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-17-guedes-portuguesa-santista",
+   "data": "2026-12-17",
+   "jogador": "Guedes",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Jogou 24 partidas pelo Maguary em 2026 (recorte: o que a matéria cita). Passou por Santa Cruz, Barra-SC e Sergipe.",
+   "de": {
+    "nome": "Maguary-PE",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.ocuriosodofutebol.com.br/2026/12/portuguesa-santista-contrata-zagueiro-guedes-paulistao-a2-2027.html"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
+  {
+   "id": "2026-12-15-weverton-noroeste",
+   "data": "2026-12-15",
+   "jogador": "Weverton",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Jogou no Londrina em 2026. Já passou por CRB, Ferroviária, Goiás, Ponte Preta, Internacional, Vasco e Bragantino.",
+   "de": {
+    "nome": "Londrina",
+    "slug": "",
+    "id": 900038,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Noroeste",
+    "slug": "noroeste",
+    "id": 900085,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://96fmbauru.com.br/weverton-e-o-novo-reforco-do-noroeste-para-o-paulistao-sil-2027"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "clubes": [
+     "Londrina"
+    ],
+    "fonte": "https://96fmbauru.com.br/weverton-e-o-novo-reforco-do-noroeste-para-o-paulistao-sil-2027",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "noroeste"
+  },
+  {
+   "id": "2026-12-14-pilar-portuguesa-santista",
+   "data": "2026-12-14",
+   "jogador": "Pilar",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "",
+   "de": {
+    "nome": "Atlético Tubarão-SC",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.ocuriosodofutebol.com.br/2026/12/portuguesa-santista-contrata-atacante-pilar-paulistao-a2-2027.html"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
   {
    "id": "2026-12-12-otavio-portuguesa-santista",
    "data": "2026-12-12",
@@ -30862,13 +30982,13 @@
    "data": "2026-11-04",
    "jogador": "Vitor Braga",
    "posicao": "Meia",
-   "tipo": "contratacao",
-   "tipo_nome": "Contratação",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
    "situacao": "oficial",
    "feminino": false,
-   "obs": "Primeiro reforço do Rio Claro para 2027; volta ao clube",
+   "obs": "31 anos. Primeiro reforço do Rio Claro para 2027; segunda passagem pelo clube (31 jogos e 1 gol em 2019). Passou por Bragantino e XV de Piracicaba. O clube diz que outros 15 jogadores já estão contratados. (clube de origem não informado; \"de\" repete o Rio Claro por ser retorno)",
    "de": {
-    "nome": "",
+    "nome": "Rio Claro",
     "slug": "",
     "id": 0,
     "escudo": ""
@@ -30882,16 +31002,9 @@
    "blocos": [
     "d3"
    ],
-   "foto": {
-    "url": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/figurinhas/2026-11-04-vitor-braga-rio-claro.webp",
-    "credito": "Montagem com IA (ilustrativa) · TSP",
-    "fonte": "https://www.futebolinterior.com.br/paulistao-a3-rio-claro-vitor-braga/",
-    "ia": true,
-    "em": "2026-11-15T04:40:32-03:00"
-   },
+   "foto": {},
    "fontes": [
-    "https://www.futebolinterior.com.br/paulistao-a3-rio-claro-vitor-braga/",
-    "https://www.futebolinterior.com.br/rio-claro-reforcando-elenco-para-2027/"
+    "https://www.futebolinterior.com.br/paulistao-a3-rio-claro-vitor-braga/"
    ],
    "nascimento": "",
    "numeros": {},
