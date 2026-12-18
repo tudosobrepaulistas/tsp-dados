@@ -1,0 +1,52 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "motivo": "Matéria repetida: a base já tem 'Bandeirante contrata o meia Bruno Paula...' (foco 'Bruno Paula Bandeirante').",
+  "conferidos": [],
+  "correcoes": []
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Números conferem com Informa Noroeste (soma 4.032 km). Removido 'Conselho Técnico', que a fonte não cita.",
+  "conferidos": [
+   {
+    "fato": "4.032 km nos 7 jogos fora; 804 Sorocaba (3ª), 773 Jundiaí (5ª), 642 Americana (8ª), 542 Prudente, 473 Jaú, 219 Bebedouro (14ª), 579 Araras (1ª); soma = 4.032",
+    "fonte": "https://informanoroeste.com.br/rio-preto-percorrera-mais-de-4-mil-km-na-primeira-fase-do-paulistao-a3/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regionalização reduziria para cerca de 2.100 km; 16 clubes, 15 jogos, 8 em casa e 7 fora",
+    "fonte": "https://informanoroeste.com.br/rio-preto-percorrera-mais-de-4-mil-km-na-primeira-fase-do-paulistao-a3/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia contra o União São João em Araras; data 23/1 (Informa Noroeste) x 24/1 (RCA1)",
+    "fonte": "https://informanoroeste.com.br/rio-preto-percorrera-mais-de-4-mil-km-na-primeira-fase-do-paulistao-a3/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na votação do Conselho Técnico",
+    "certo": "na votação"
+   },
+   {
+    "trecho": "A rodada de abertura é em janeiro; a data exata aparece com um dia de diferença entre as fontes consultadas e, por isso, o TSP aguarda a confirmação da FPF.",
+    "certo": "A rodada de abertura é em janeiro, e o dia exato depende da confirmação da Federação Paulista."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Data da estreia diverge entre fontes (23/1 x 24/1); texto já trata",
+    "Foto: usar foto autorizada"
+   ],
+   "motivo": ""
+  }
+ }
+}

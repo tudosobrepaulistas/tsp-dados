@@ -1,0 +1,160 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Gustavo Santana, 20 anos, recusou Udinese, contrato até 2028, 10 jogos e 1 gol em 2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375069/sao-paulo-trava-interesse-em-g-santana-mas-deve-perder-outro-atacante",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Apuração de Valentin Furlan (De Primeira, UOL); Ryan Francisco; André Silva até dez/2027, folha",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375069/sao-paulo-trava-interesse-em-g-santana-mas-deve-perder-outro-atacante",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Gustavo Santana formado em Cotia; Guanaes novo técnico; Calleri",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375069/sao-paulo-trava-interesse-em-g-santana-mas-deve-perder-outro-atacante",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com o DGABC (única fonte), atribuídos a ele e ao UOL. Dúvida se DGABC é 'grande jornal regional' da regra 3: vai ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única: DGABC (jornal regional do Grande ABC), que atribui a apuração ao repórter do Canal UOL; não está claro que equivale aos grandes jornais regionais da regra 3",
+    "Assunto de mercado (sondagem e saída de atacante) só em uma fonte"
+   ],
+   "motivo": "Decisão de fonte para o Thiago."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Auxiliares Rainer Oliveira e Marcelo Mendes; modelo de jogo; Cícero Souza; Lucas Moura, Arboleda, folha ~R$ 18 mi; Danielzinho e Lucas Ramon",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-assina-com-guanaes-para-implantar-novo-modelo-e-reformular-elenco,65e44e854c7b3663b233f75d5d3f6641m372dzaq.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato até fim de 2028 e apresentação em 4/01",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-assina-com-o-sao-paulo-ate-o-fim-de-2028/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes ex-Mirassol com Danielzinho e Lucas Ramon",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-assina-com-guanaes-para-implantar-novo-modelo-e-reformular-elenco,65e44e854c7b3663b233f75d5d3f6641m372dzaq.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que já trabalharam com ele. O treinador assinou contrato até o fim de 2028 e será apresentado oficialmente em 4 de janeiro, segundo o Terra e a Tribuna de Jundiaí.",
+    "certo": "que já trabalharam com ele. O treinador assinou contrato até o fim de 2028 (Tribuna de Jundiaí) e será apresentado oficialmente em 4 de janeiro, segundo o Terra.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-assina-com-o-sao-paulo-ate-o-fim-de-2028/"
+   },
+   {
+    "trecho": "Em 4 de janeiro de 2027, segundo o Terra e a Tribuna de Jundiaí.",
+    "certo": "Em 4 de janeiro de 2027, segundo o Terra.",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-assina-com-guanaes-para-implantar-novo-modelo-e-reformular-elenco,65e44e854c7b3663b233f75d5d3f6641m372dzaq.html"
+   }
+  ],
+  "motivo": "A Tribuna não cita os auxiliares; atribuição ajustada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Santos x Everton, 2ª fase preliminar, sorteio em Luque em 17/12",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-encara-everton-na-segunda-fase-preliminar-da-libertadores-2027,c5d68572aa074d5526b438980ee940849l4uumap.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas 16-18/02 e 23-25/02; 3ª fase 2-4/03 e 9-11/03; América de Cali x Coquimbo Unido",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/santos-athletico-pr-adversarios-pre-libertadores-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida no Chile, volta na Vila; 7º lugar e 4x0 no Botafogo",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-encara-everton-na-segunda-fase-preliminar-da-libertadores-2027,c5d68572aa074d5526b438980ee940849l4uumap.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Confirmado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Obra desde 7/12, 60 dias, volta em meados de fevereiro, R$ 13,5 mi, ~R$ 4,5 mi por superfície, World Sports, híbrido Bermuda 5% fibras",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CT Rei Pelé campo 2; liberado em ~1 semana; treino no Meninos da Vila; Ulrico Mursa descartado (Portuguesa Santista 17/01); Jabaquara",
+    "fonte": "https://www.lance.com.br/santos/trocas-de-gramado-no-ct-rei-pele-e-na-vila-belmiro-avancam-veja-detalhes-e-fotos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádios avaliados (Morumbi, Neo Química, Brinco de Ouro, Cícero de Souza Marques, Pacaembu)",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", e a drenagem, de 1996, será atualizada.",
+    "certo": ", e a drenagem será atualizada.",
+    "fonte": "https://www.lance.com.br/santos/trocas-de-gramado-no-ct-rei-pele-e-na-vila-belmiro-avancam-veja-detalhes-e-fotos.html"
+   },
+   {
+    "trecho": ", e o outro campo deve ser reformado em seguida.",
+    "certo": ", e o Terra informa que a obra inclui dois campos do CT.",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html"
+   },
+   {
+    "trecho": " O TSP já publicou que o Santos definiu o estádio Primeiro de Maio para a estreia no Paulistão.",
+    "certo": "",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html"
+   }
+  ],
+  "motivo": "Ano 1996 e 'em seguida' sem fonte; frase sobre Primeiro de Maio sem fonte listada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

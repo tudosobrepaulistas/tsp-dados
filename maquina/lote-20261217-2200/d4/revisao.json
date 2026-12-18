@@ -1,0 +1,59 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Datas, horários e adversários conferem em duas fontes. Removidos 'Ninho da Garça' e referências internas do TSP não confirmadas. Fontes chamam o clube de Atlético Guaratinguetá.",
+  "conferidos": [
+   {
+    "fato": "4/1 12h45 x Rio Grande-RN; 7/1 15h x São José; 10/1 11h x Vila Nova-GO; Grupo 24; Dario Rodrigues Leite",
+    "fonte": "https://sampi.net.br/ovale/noticias/3025651/esporte/2026/12/copinha-2027-sao-jose-taubate-e-guara-conhecem-tabela-de-jogos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos jogos, horários e estádio",
+    "fonte": "https://www.cbnvale.com.br/times-do-vale-do-paraiba-conhecem-datas-e-horarios-da-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atlético Guaratinguetá no Grupo 24, jogos no Dario Rodrigues Leite; dois melhores avançam",
+    "fonte": "https://www.cbnvale.com.br/times-do-vale-do-paraiba-conhecem-datas-e-horarios-da-copinha-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes escrevem 'Atlético Guaratinguetá'; conferir nome do clube",
+    "Foto: divulgação do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "motivo": "Matéria repetida: a base já tem 'Red Bull Bragantino goleia o Santos na Vila Belmiro e é campeão paulista Sub-15'; além disso, menores e sem foto autorizada.",
+  "conferidos": [
+   {
+    "fato": "Volta: Bragantino 5x0 Santos na Vila Belmiro em 6/12; agregado 7x0",
+    "fonte": "https://portalbrazuca.com.br/paulista-sub-15-red-bull-bragantino-campeao-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 2x0; volta com gols de Carlinhos, Calebe (contra), Dereck (2) e Iarley",
+    "fonte": "https://rapidonoar.com.br/red-bull-bragantino-sao-paulo-e-corinthians-sao-campeoes-na-base/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 28/11, minutos, regra sem vantagem do empate: só uma fonte",
+    "fonte": "https://portalbrazuca.com.br/paulista-sub-15-red-bull-bragantino-campeao-2026/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": []
+ }
+}
