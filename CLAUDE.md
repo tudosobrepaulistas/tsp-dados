@@ -206,7 +206,7 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     todos os jogos, peso maior aos recentes, vantagem de casa da liga), 5 indicadores que mais se destacam com contexto (classificação,
     forma, ranking de ataque/defesa, onde assistir; campo opcional `contexto` + `contexto_fonte` no jogo da rodada), botão "Mandar no
     WhatsApp" com o link do jogo e do TSP STATS, combinação com probabilidade real (placares em comum; escanteios/cartões independentes),
-    compartilhar filtro, convite ao TSP STATS e botão fixo "Grupos de WhatsApp dos times" em todas as páginas (leva a /forum/).
+    compartilhar filtro, convite ao TSP STATS e botão fixo "Grupos de WhatsApp dos times" em todas as páginas (leva a /grupos-de-whatsapp-dos-times-paulistas/; o antigo /forum/ redireciona com 301 desde 18/12/2026, tema 1.48).
     Relatório diário de KPIs e 3 melhorias às 8h47 (diretrizes/kpis-leads.md). `probabilidades.py` usa o mesmo modelo.
     Matéria (tema 1.39.0): lateral com o grupo do clube + TSP STATS; tabela e simulador do Brasileirão só de abril a novembro; caixa do
     fim leva ao grupo do clube; o contador mede também Telegram, ofertas, achadinhos, relacionadas, lateral e links do texto ("cta").
