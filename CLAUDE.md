@@ -183,6 +183,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
 34. **Vídeos (17/12/2026, regra do Thiago):** todo bloco de vídeos da home tem 1 destaque + 4 menores. A Máquina transforma em matéria
     de vídeo ("...: assista") as entrevistas e coletivas dos canais oficiais de TODAS as divisões, pelo menos 1 por clube por dia quando
     o clube publicar, A1 primeiro (4 grandes + os outros 12). Grades da home nunca deixam espaço em branco (tema 1.32.0).
+    **18/12/2026 (tema 1.46):** cada bloco de vídeos da home mostra matérias de vídeo dos últimos 3 dias e completa até 5 com os vídeos
+    mais novos (até 10 dias) dos CANAIS OFICIAIS dos clubes (RSS do YouTube, 1 por clube; canais em maquina/clubes.json, `maquina.py youtube-canal`).
+    Faltam canais da A1: Guarani, Portuguesa, Juventus, Noroeste, Capivariano e Primavera (cadastrar só o canal linkado no site oficial).
 35. **Probabilidades e TSP STATS (17/12/2026, regra do Thiago):** o painel das ligas calcula probabilidade pelo modelo de Poisson
     (gols esperados = média da liga × ataque do mandante em casa × defesa do visitante fora, e vice-versa; amostra pequena puxada para
     a média da liga), com simulador, filtro de 1 a 38 jogos, destaques do jogo e a conta explicada. Nunca odd: sempre probabilidade.
