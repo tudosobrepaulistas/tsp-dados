@@ -1,5 +1,5 @@
 {
- "_leia": "Simulador do Paulistão A1 2027 (1ª fase, 8 rodadas). Zonas: 8 primeiros às quartas; 2 últimos caem (confira no regulamento da FPF).",
+ "_leia": "Simulador do Paulistão A1 2027 (1ª fase, 8 rodadas, tabela única). 8 primeiros às quartas; 2 últimos caem para a A2. Mata-mata: quartas e semifinal em jogo único com mando da melhor campanha e pênaltis no empate (Estadão/O Liberal 10/11/2026, SBT News, DCI, Revista Oeste). Final: formato ainda a definir pela FPF (simulador usa jogo único).",
  "titulo": "Simulador do Paulistão 2027",
  "zonas": [
   {
@@ -14,5 +14,52 @@
    "nome": "Rebaixamento",
    "cor": "#C0392B"
   }
- ]
+ ],
+ "divisao": "A1",
+ "pagina": "simulador-paulistao",
+ "competicao": "/campeonato/paulistao/",
+ "mata": {
+  "quartas": {
+   "modo": "unico",
+   "pares": [
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "semi": {
+   "modo": "unico",
+   "pares": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  "final": {
+   "modo": "unico"
+  },
+  "desempate": "penaltis",
+  "titulo_final": "Campeão do Paulistão 2027",
+  "acesso": "",
+  "rebaixa": "Série A2 de 2028",
+  "nota": "Quartas e semifinal em jogo único, com mando da melhor campanha; empate vai para os pênaltis. A FPF ainda não definiu se a final será em jogo único ou ida e volta: o simulador usa jogo único. Na semifinal, a 1ª melhor campanha enfrenta a 4ª e a 2ª enfrenta a 3ª (como em 2026)."
+ }
 }

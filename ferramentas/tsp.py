@@ -457,7 +457,10 @@ def simulador(classif, tm):
                 continue
             jogos.append({"id": f"x{x['rodada']}-{i}", "rodada": x["rodada"], "data": x["data"], "casa": tm[c]["id"], "fora": tm[f]["id"], "a_confirmar": True})
         feitos = [[tm[j["casa"]]["id"], tm[j["fora"]]["id"], j["gols_casa"], j["gols_fora"]] for j in base if j["status"] == "encerrado" and j["gols_casa"] is not None]
-        out[chave] = {"titulo": cfg.get("titulo", ""), "zonas": cfg.get("zonas", []), "tabela": tabela, "jogos": jogos, "feitos": feitos}
+        out[chave] = {"titulo": cfg.get("titulo", ""), "zonas": cfg.get("zonas", []), "tabela": tabela, "jogos": jogos, "feitos": feitos,
+                      # 19/12/2026: mata-mata do simulador (chaveamento) e dados da página
+                      "mata": cfg.get("mata"), "divisao": cfg.get("divisao", ""), "pagina": cfg.get("pagina", ""), "competicao": cfg.get("competicao", ""),
+                      "rodadas": len({j["rodada"] for j in base}), "total_jogos": len(base)}
     return out
 
 

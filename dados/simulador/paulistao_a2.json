@@ -14,5 +14,52 @@
    "nome": "Rebaixamento",
    "cor": "#C0392B"
   }
- ]
+ ],
+ "divisao": "A2",
+ "pagina": "simulador-paulistao-a2",
+ "competicao": "/campeonato/paulistao-a2/",
+ "mata": {
+  "quartas": {
+   "modo": "ida_volta",
+   "pares": [
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "semi": {
+   "modo": "ida_volta",
+   "pares": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  "final": {
+   "modo": "ida_volta"
+  },
+  "desempate": "penaltis",
+  "titulo_final": "Campeão do Paulistão A2 2027",
+  "acesso": "Série A1 de 2028",
+  "rebaixa": "Série A3 de 2028",
+  "nota": "Quartas, semifinal e final em ida e volta: a melhor campanha joga a ida fora e decide em casa. Avança quem somar mais pontos nos dois jogos; empate em pontos: mais vitórias, depois saldo de gols na fase; persistindo, pênaltis logo após o jogo de volta. Os dois finalistas sobem para a A1."
+ }
 }

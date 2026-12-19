@@ -1,0 +1,65 @@
+{
+ "_leia": "Simulador do Paulistão A3 2027 (1ª fase, 15 rodadas, turno único). 8 primeiros às quartas; 2 últimos caem para a A4. Mata-mata em ida e volta; empate em pontos: vitórias, saldo na fase e melhor campanha (sem pênaltis). Fonte: regulamento e tabela FPF, https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+ "titulo": "Simulador do Paulistão A3 2027",
+ "zonas": [
+  {
+   "de": 1,
+   "ate": 8,
+   "nome": "Quartas de final",
+   "cor": "#1F4E9A"
+  },
+  {
+   "de": 15,
+   "ate": 16,
+   "nome": "Rebaixamento",
+   "cor": "#C0392B"
+  }
+ ],
+ "divisao": "A3",
+ "pagina": "simulador-paulistao-a3",
+ "competicao": "/campeonato/paulistao-a3/",
+ "mata": {
+  "quartas": {
+   "modo": "ida_volta",
+   "pares": [
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "semi": {
+   "modo": "ida_volta",
+   "pares": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  "final": {
+   "modo": "ida_volta"
+  },
+  "desempate": "campanha",
+  "titulo_final": "Campeão do Paulistão A3 2027",
+  "acesso": "Série A2 de 2028",
+  "rebaixa": "Série A4 de 2028",
+  "nota": "Quartas, semifinal e final em ida e volta: a melhor campanha joga a ida fora e decide em casa. Avança quem somar mais pontos nos dois jogos; empate em pontos: mais vitórias, depois saldo de gols na fase; persistindo, avança a melhor campanha somando todas as fases (não há pênaltis). Os dois finalistas sobem para a A2."
+ }
+}

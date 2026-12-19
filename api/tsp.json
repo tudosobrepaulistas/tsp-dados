@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T15:27:00-03:00",
+ "gerado": "2026-12-19T01:08:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -774,7 +774,56 @@
      "sem_hora": true
     }
    ],
-   "feitos": []
+   "feitos": [],
+   "mata": {
+    "quartas": {
+     "modo": "unico",
+     "pares": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    "semi": {
+     "modo": "unico",
+     "pares": [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    "final": {
+     "modo": "unico"
+    },
+    "desempate": "penaltis",
+    "titulo_final": "Campeão do Paulistão 2027",
+    "acesso": "",
+    "rebaixa": "Série A2 de 2028",
+    "nota": "Quartas e semifinal em jogo único, com mando da melhor campanha; empate vai para os pênaltis. A FPF ainda não definiu se a final será em jogo único ou ida e volta: o simulador usa jogo único. Na semifinal, a 1ª melhor campanha enfrenta a 4ª e a 2ª enfrenta a 3ª (como em 2026)."
+   },
+   "divisao": "A1",
+   "pagina": "simulador-paulistao",
+   "competicao": "/campeonato/paulistao/",
+   "rodadas": 8,
+   "total_jogos": 64
   },
   "paulistao_a2": {
    "titulo": "Simulador do Paulistão A2 2027",
@@ -2052,7 +2101,1383 @@
      "sem_hora": false
     }
    ],
-   "feitos": []
+   "feitos": [],
+   "mata": {
+    "quartas": {
+     "modo": "ida_volta",
+     "pares": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    "semi": {
+     "modo": "ida_volta",
+     "pares": [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    "final": {
+     "modo": "ida_volta"
+    },
+    "desempate": "penaltis",
+    "titulo_final": "Campeão do Paulistão A2 2027",
+    "acesso": "Série A1 de 2028",
+    "rebaixa": "Série A3 de 2028",
+    "nota": "Quartas, semifinal e final em ida e volta: a melhor campanha joga a ida fora e decide em casa. Avança quem somar mais pontos nos dois jogos; empate em pontos: mais vitórias, depois saldo de gols na fase; persistindo, pênaltis logo após o jogo de volta. Os dois finalistas sobem para a A1."
+   },
+   "divisao": "A2",
+   "pagina": "simulador-paulistao-a2",
+   "competicao": "/campeonato/paulistao-a2/",
+   "rodadas": 15,
+   "total_jogos": 120
+  },
+  "paulistao_a3": {
+   "titulo": "Simulador do Paulistão A3 2027",
+   "zonas": [
+    {
+     "de": 1,
+     "ate": 8,
+     "nome": "Quartas de final",
+     "cor": "#1F4E9A"
+    },
+    {
+     "de": 15,
+     "ate": 16,
+     "nome": "Rebaixamento",
+     "cor": "#C0392B"
+    }
+   ],
+   "tabela": [
+    {
+     "id": 900121,
+     "nome": "Bandeirante",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900128,
+     "nome": "Catanduva",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900120,
+     "nome": "EC São Bernardo",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900117,
+     "nome": "Francana",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900119,
+     "nome": "Grêmio Prudente",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900118,
+     "nome": "Inter de Bebedouro",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900124,
+     "nome": "Itapirense",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900122,
+     "nome": "Paulista",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900125,
+     "nome": "Penapolense",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900129,
+     "nome": "Rio Branco",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900126,
+     "nome": "Rio Claro",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900131,
+     "nome": "Rio Preto",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900095,
+     "nome": "São Bento",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900130,
+     "nome": "União Barbarense",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900127,
+     "nome": "União São João",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    },
+    {
+     "id": 900123,
+     "nome": "XV de Jaú",
+     "pts": 0,
+     "j": 0,
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "gp": 0,
+     "gc": 0
+    }
+   ],
+   "jogos": [
+    {
+     "id": 91001045,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900117,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001046,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900118,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001047,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900121,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001048,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900125,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001049,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900128,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001050,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900129,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001051,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900124,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001052,
+     "rodada": "1",
+     "data": "2027-01-24T12:00",
+     "casa": 900127,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001053,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900095,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001054,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900120,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001055,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900123,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001056,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900119,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001057,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900122,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001058,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900126,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001059,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900131,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001060,
+     "rodada": "2",
+     "data": "2027-01-31T12:00",
+     "casa": 900130,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001061,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900121,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001062,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900125,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001063,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900128,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001064,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900095,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001065,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900123,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001066,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900126,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001067,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900124,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001068,
+     "rodada": "3",
+     "data": "2027-02-03T12:00",
+     "casa": 900127,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001069,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900117,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001070,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900118,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001071,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900120,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001072,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900119,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001073,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900122,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001074,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900129,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001075,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900131,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001076,
+     "rodada": "4",
+     "data": "2027-02-06T12:00",
+     "casa": 900130,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001077,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900121,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001078,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900125,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001079,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900128,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001080,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900095,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001081,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900123,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001082,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900122,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001083,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900126,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001084,
+     "rodada": "5",
+     "data": "2027-02-14T12:00",
+     "casa": 900130,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001085,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900117,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001086,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900118,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001087,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900120,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001088,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900119,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001089,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900129,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001090,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900131,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001091,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900124,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001092,
+     "rodada": "6",
+     "data": "2027-02-17T12:00",
+     "casa": 900127,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001093,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900121,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001094,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900128,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001095,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900123,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001096,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900119,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001097,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900126,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001098,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900131,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001099,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900124,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001100,
+     "rodada": "7",
+     "data": "2027-02-21T12:00",
+     "casa": 900130,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001101,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900117,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001102,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900125,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001103,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900095,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001104,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900120,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001105,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900122,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001106,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900129,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001107,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900126,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001108,
+     "rodada": "8",
+     "data": "2027-02-24T12:00",
+     "casa": 900127,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001109,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900118,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001110,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900121,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001111,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900123,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001112,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900119,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001113,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900122,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001114,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900129,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001115,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900124,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001116,
+     "rodada": "9",
+     "data": "2027-02-28T12:00",
+     "casa": 900130,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001117,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900117,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001118,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900125,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001119,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900128,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001120,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900095,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001121,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900120,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001122,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900126,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001123,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900131,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001124,
+     "rodada": "10",
+     "data": "2027-03-07T12:00",
+     "casa": 900127,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001125,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900118,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001126,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900121,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001127,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900128,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001128,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900123,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001129,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900119,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001130,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900122,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001131,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900124,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001132,
+     "rodada": "11",
+     "data": "2027-03-10T12:00",
+     "casa": 900130,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001133,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900117,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001134,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900125,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001135,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900095,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001136,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900120,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001137,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900129,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001138,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900126,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001139,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900131,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001140,
+     "rodada": "12",
+     "data": "2027-03-14T12:00",
+     "casa": 900127,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001141,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900118,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001142,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900095,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001143,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900120,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001144,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900123,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001145,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900119,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001146,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900122,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001147,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900131,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001148,
+     "rodada": "13",
+     "data": "2027-03-17T12:00",
+     "casa": 900130,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001149,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900117,
+     "fora": 900130,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001150,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900118,
+     "fora": 900131,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001151,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900121,
+     "fora": 900119,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001152,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900125,
+     "fora": 900095,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001153,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900128,
+     "fora": 900120,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001154,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900129,
+     "fora": 900126,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001155,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900124,
+     "fora": 900122,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001156,
+     "rodada": "14",
+     "data": "2027-03-21T12:00",
+     "casa": 900127,
+     "fora": 900123,
+     "a_confirmar": false,
+     "sem_hora": true
+    },
+    {
+     "id": 91001157,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900095,
+     "fora": 900127,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001158,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900120,
+     "fora": 900117,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001159,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900123,
+     "fora": 900121,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001160,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900119,
+     "fora": 900129,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001161,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900122,
+     "fora": 900118,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001162,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900126,
+     "fora": 900124,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001163,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900131,
+     "fora": 900128,
+     "a_confirmar": false,
+     "sem_hora": false
+    },
+    {
+     "id": 91001164,
+     "rodada": "15",
+     "data": "2027-03-27T15:00",
+     "casa": 900130,
+     "fora": 900125,
+     "a_confirmar": false,
+     "sem_hora": false
+    }
+   ],
+   "feitos": [],
+   "mata": {
+    "quartas": {
+     "modo": "ida_volta",
+     "pares": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    },
+    "semi": {
+     "modo": "ida_volta",
+     "pares": [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    "final": {
+     "modo": "ida_volta"
+    },
+    "desempate": "campanha",
+    "titulo_final": "Campeão do Paulistão A3 2027",
+    "acesso": "Série A2 de 2028",
+    "rebaixa": "Série A4 de 2028",
+    "nota": "Quartas, semifinal e final em ida e volta: a melhor campanha joga a ida fora e decide em casa. Avança quem somar mais pontos nos dois jogos; empate em pontos: mais vitórias, depois saldo de gols na fase; persistindo, avança a melhor campanha somando todas as fases (não há pênaltis). Os dois finalistas sobem para a A2."
+   },
+   "divisao": "A3",
+   "pagina": "simulador-paulistao-a3",
+   "competicao": "/campeonato/paulistao-a3/",
+   "rodadas": 15,
+   "total_jogos": 120
   },
   "serie_a": {
    "titulo": "Simulador do Brasileirão 2026",
@@ -4586,7 +6011,13 @@
      0,
      3
     ]
-   ]
+   ],
+   "mata": null,
+   "divisao": "",
+   "pagina": "",
+   "competicao": "",
+   "rodadas": 38,
+   "total_jogos": 380
   }
  },
  "competicoes": [
@@ -6852,7 +8283,308 @@
    "nome": "Paulistão A3",
    "temporada": 2027,
    "formato": "pontos",
-   "status": "aguardando"
+   "status": "aguardando",
+   "nome_oficial": "Campeonato Paulista de Futebol Profissional da Primeira Divisão - Série A3 2027",
+   "inicio": "2027-01-24",
+   "fim": "2027-05-02",
+   "guia": {
+    "slug_site": "paulistao-a3",
+    "dado": "paulistao_a3",
+    "nome": "Paulistão A3",
+    "curto": "Paulistão A3",
+    "temporada": "2027",
+    "grupo": [
+     "d3"
+    ],
+    "conferido": "2026-12-19",
+    "fontes": [
+     "Regulamento Específico do Paulistão A3 2027 (FPF, https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+     "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026, https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)"
+    ],
+    "resposta_rapida": "O Paulistão A3 2027 vai de 24 de janeiro a 2 de maio de 2027, com 16 clubes. Na 1ª fase todos se enfrentam em turno único (15 rodadas): os 8 melhores vão às quartas e os 2 últimos caem para a A4. Os 2 finalistas sobem para a A2 de 2028.",
+    "resumo": "O Paulistão A3 2027, a Série A3 do Campeonato Paulista, é organizado pela Federação Paulista de Futebol e reúne 16 clubes de 24 de janeiro a 2 de maio de 2027. Na 1ª fase, todos jogam contra todos em turno único (15 rodadas, 120 jogos). Os 8 primeiros disputam quartas, semifinal e final, sempre em ida e volta. Os 2 finalistas sobem para a Série A2 de 2028 e os 2 últimos da 1ª fase caem para a Série A4 de 2028.",
+    "clubes": [
+     "Bandeirante",
+     "Catanduva",
+     "EC São Bernardo",
+     "Francana",
+     "Grêmio Prudente",
+     "Inter de Bebedouro",
+     "Itapirense",
+     "Paulista",
+     "Penapolense",
+     "Rio Branco",
+     "Rio Claro",
+     "Rio Preto",
+     "São Bento",
+     "União Barbarense",
+     "União São João",
+     "XV de Jaú"
+    ],
+    "formato": [
+     [
+      "Clubes",
+      "16"
+     ],
+     [
+      "Início",
+      "24 de janeiro de 2027 (domingo)"
+     ],
+     [
+      "Fim",
+      "2 de maio de 2027 (domingo), com o jogo de volta da final"
+     ],
+     [
+      "1ª fase",
+      "Todos contra todos em turno único: 15 rodadas e 120 jogos, de 24/01 a 27/03"
+     ],
+     [
+      "Quartas de final",
+      "1º x 8º, 2º x 7º, 3º x 6º e 4º x 5º, em ida e volta (4/4 e 11/4)"
+     ],
+     [
+      "Semifinal",
+      "1ª x 4ª e 2ª x 3ª melhor campanha, em ida e volta (18/4 e 25/4)"
+     ],
+     [
+      "Final",
+      "Ida e volta (28/4 e 2/5)"
+     ],
+     [
+      "Acesso",
+      "Os 2 finalistas sobem para a Série A2 de 2028"
+     ],
+     [
+      "Rebaixamento",
+      "Os 2 últimos da 1ª fase caem para a Série A4 de 2028"
+     ],
+     [
+      "Jogos por clube",
+      "De 15 a 21"
+     ]
+    ],
+    "fases": [
+     {
+      "nome": "Primeira fase",
+      "rodadas": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "inicio": "2027-01-24",
+      "fim": "2027-03-27",
+      "como": "Turno único, todos contra todos. Os 8 primeiros avançam; os 2 últimos são rebaixados."
+     },
+     {
+      "nome": "Quartas de final",
+      "rodadas": [
+       16,
+       17
+      ],
+      "datas": [
+       "2027-04-04",
+       "2027-04-11"
+      ],
+      "grupos": {
+       "2": [
+        "1º",
+        "8º"
+       ],
+       "3": [
+        "2º",
+        "7º"
+       ],
+       "4": [
+        "3º",
+        "6º"
+       ],
+       "5": [
+        "4º",
+        "5º"
+       ]
+      },
+      "como": "Ida e volta. O melhor colocado na 1ª fase joga a ida fora e a volta em casa."
+     },
+     {
+      "nome": "Semifinal",
+      "rodadas": [
+       18,
+       19
+      ],
+      "datas": [
+       "2027-04-18",
+       "2027-04-25"
+      ],
+      "grupos": {
+       "6": [
+        "1ª melhor campanha",
+        "4ª melhor campanha"
+       ],
+       "7": [
+        "2ª melhor campanha",
+        "3ª melhor campanha"
+       ]
+      },
+      "como": "Ida e volta. A melhor campanha (soma de todas as fases) joga a ida fora e a volta em casa. Os dois classificados à final sobem para a A2."
+     },
+     {
+      "nome": "Final",
+      "rodadas": [
+       20,
+       21
+      ],
+      "datas": [
+       "2027-04-28",
+       "2027-05-02"
+      ],
+      "como": "Ida e volta. A melhor campanha (soma de todas as fases) joga a ida fora e a volta em casa."
+     }
+    ],
+    "regras": [
+     "Mata-mata (quartas, semifinal e final): avança quem somar mais pontos nos dois jogos da fase. Empate em pontos: 1) mais vitórias na fase; 2) maior saldo de gols na fase; 3) melhor campanha somando todas as fases. Não há disputa de pênaltis nem gol fora de casa como critério.",
+     "Quem tem a melhor campanha joga a ida fora e decide em casa. Nas quartas vale a posição na 1ª fase; na semifinal e na final, a soma de pontos de todas as fases.",
+     "Desempate na 1ª fase, nesta ordem: 1) mais vitórias; 2) maior saldo de gols; 3) mais gols marcados; 4) menos cartões vermelhos; 5) menos cartões amarelos; 6) sorteio público na sede da FPF.",
+     "Inscrição: contratos dos atletas da 1ª rodada registrados até 20/01/2027; Lista A com até 26 atletas, com a primeira relação até 22/01/2027 e complemento até 09/03/2027. Não podem jogar atletas com menos de 16 anos.",
+     "Horários padrão: em estádio com iluminação, domingo às 16h e quarta às 20h; sem iluminação, domingo e quarta às 15h. A última rodada da 1ª fase é toda no sábado, 27/03, às 15h. Datas e horários podem mudar pela TV ou a pedido da Polícia Militar.",
+     "Se um dos classificados à A2 de 2028 não participar, o regulamento prevê o acesso do 3º melhor colocado entre os semifinalistas, desde que a desistência seja oficializada antes do Conselho Técnico."
+    ],
+    "datas": [
+     [
+      "2026-12-15",
+      "Prazo para os clubes enviarem à FPF data e horário de preferência para os jogos em casa"
+     ],
+     [
+      "2027-01-20",
+      "Prazo para registrar contratos dos atletas que jogarão a 1ª rodada"
+     ],
+     [
+      "2027-01-22",
+      "Entrega da primeira relação da Lista A (até 26 atletas)"
+     ],
+     [
+      "2027-01-24",
+      "1ª rodada (domingo)"
+     ],
+     [
+      "2027-03-09",
+      "Último dia para completar a Lista A"
+     ],
+     [
+      "2027-03-27",
+      "15ª e última rodada da 1ª fase (sábado, todos os jogos às 15h)"
+     ],
+     [
+      "2027-04-04",
+      "Quartas de final - ida"
+     ],
+     [
+      "2027-04-11",
+      "Quartas de final - volta"
+     ],
+     [
+      "2027-04-18",
+      "Semifinal - ida"
+     ],
+     [
+      "2027-04-25",
+      "Semifinal - volta"
+     ],
+     [
+      "2027-04-28",
+      "Final - ida (quarta-feira)"
+     ],
+     [
+      "2027-05-02",
+      "Final - volta"
+     ]
+    ],
+    "transmissao": "",
+    "faq_extra": [
+     [
+      "Quando começa o Paulistão A3 2027?",
+      "O Paulistão A3 2027 começa no domingo, 24 de janeiro de 2027, com os 8 jogos da 1ª rodada, e termina no domingo, 2 de maio, com a volta da final. Horários e estádios ainda serão definidos pela Federação Paulista."
+     ],
+     [
+      "Quantos times disputam o Paulistão A3 2027?",
+      "São 16 clubes: Bandeirante, Catanduva, EC São Bernardo, Francana, Grêmio Prudente, Inter de Bebedouro, Itapirense, Paulista, Penapolense, Rio Branco, Rio Claro, Rio Preto, São Bento, União Barbarense, União São João e XV de Jaú."
+     ],
+     [
+      "Quantos times sobem no Paulistão A3 2027?",
+      "Dois. Os dois finalistas do Paulistão A3 2027 garantem o acesso à Série A2 de 2028. O acesso é decidido na semifinal: quem chega à final já está na A2."
+     ],
+     [
+      "Quantos times caem no Paulistão A3 2027?",
+      "Dois. Os dois clubes com menos pontos ao fim da 1ª fase (15º e 16º colocados) são rebaixados para a Série A4 de 2028, com desempate por vitórias, saldo, gols marcados, cartões e sorteio."
+     ],
+     [
+      "Como funciona o Paulistão A3 2027?",
+      "Na 1ª fase, os 16 clubes jogam todos contra todos em turno único (15 rodadas). Os 8 primeiros vão às quartas (1º x 8º, 2º x 7º, 3º x 6º e 4º x 5º). Quartas, semifinal e final são em ida e volta. Os 2 últimos da 1ª fase caem."
+     ],
+     [
+      "Tem pênaltis no mata-mata do Paulistão A3 2027?",
+      "Não. Empatou em pontos na fase: vale quem tiver mais vitórias e, depois, maior saldo de gols nos dois jogos. Persistindo a igualdade, avança quem tem a melhor campanha somando todas as fases. Por isso a melhor campanha é uma vantagem grande."
+     ],
+     [
+      "Quais são os jogos da 1ª rodada do Paulistão A3 2027?",
+      "Domingo, 24/01/2027: Francana x São Bento, Inter de Bebedouro x Grêmio Prudente, Bandeirante x Paulista, Penapolense x Rio Claro, Catanduva x XV de Jaú, Rio Branco x EC São Bernardo, Itapirense x União Barbarense e União São João x Rio Preto. Horários e estádios a definir pela FPF."
+     ],
+     [
+      "Quando é a final do Paulistão A3 2027?",
+      "A final é em ida e volta: quarta-feira, 28 de abril, e domingo, 2 de maio de 2027. O finalista com melhor campanha somando todas as fases joga a ida fora e decide em casa."
+     ],
+     [
+      "Que horas são os jogos do Paulistão A3 2027?",
+      "Ainda a definir jogo a jogo. A tabela da FPF prevê horários padrão: com iluminação, domingo às 16h e quarta às 20h; sem iluminação, domingo e quarta às 15h. A última rodada da 1ª fase será toda no sábado, 27 de março, às 15h (Brasília)."
+     ],
+     [
+      "Quantos jogos cada time faz no Paulistão A3 2027?",
+      "De 15 a 21 partidas: 15 na 1ª fase e até 6 no mata-mata, porque quartas, semifinal e final são disputadas em ida e volta."
+     ],
+     [
+      "Onde assistir ao Paulistão A3 2027?",
+      "Em atualização. Os canais que vão transmitir a A3 2027 ainda não foram anunciados oficialmente pela Federação Paulista."
+     ],
+     [
+      "Quem é o atual campeão da Série A3 do Paulistão?",
+      "A Portuguesa Santista, campeã em 2026 com vitória por 2 a 0 sobre o Marília na volta da final, em 26 de abril de 2026. Foi o primeiro título da Briosa na A3, e os dois finalistas subiram para a Série A2 de 2027."
+     ]
+    ],
+    "ultimo_campeao": {
+     "clube": "Portuguesa Santista",
+     "ano": 2026,
+     "texto": "A Portuguesa Santista é a atual campeã da Série A3: venceu o Marília por 2 a 0 na volta da final, em 26 de abril de 2026, depois de empatar o jogo de ida, e conquistou o título inédito da divisão. Os dois finalistas subiram para a Série A2 de 2027.",
+     "ficha": [
+      [
+       "Final (volta)",
+       "Portuguesa Santista 2 x 0 Marília, 26/04/2026"
+      ],
+      [
+       "Final (ida)",
+       "Empate"
+      ],
+      [
+       "Acesso",
+       "Portuguesa Santista e Marília sobem para a Série A2 de 2027"
+      ]
+     ],
+     "fontes": [
+      "https://www.band.com.br/esportes/time-que-revelou-neymar-e-campeao-do-paulistao-a3-em-jogo-com-confusao-202604261225",
+      "https://www.cnnbrasil.com.br/tudo-sobre/campeonato-paulista-futebol/"
+     ]
+    }
+   }
   },
   {
    "chave": "paulistao_a4",
@@ -7662,6 +9394,96 @@
    "nome": "Auckland FC",
    "slug_tsp": "",
    "wiki": "Auckland FC"
+  },
+  "900117": {
+   "chave": "francana",
+   "nome": "Francana",
+   "slug_tsp": "francana",
+   "wiki": "Associação Atlética Francana"
+  },
+  "900118": {
+   "chave": "inter-de-bebedouro",
+   "nome": "Inter de Bebedouro",
+   "slug_tsp": "inter-de-bebedouro",
+   "wiki": "Associação Atlética Internacional (Bebedouro)"
+  },
+  "900119": {
+   "chave": "gremio-prudente",
+   "nome": "Grêmio Prudente",
+   "slug_tsp": "prudente",
+   "wiki": "Grêmio Prudente"
+  },
+  "900120": {
+   "chave": "ec-sao-bernardo",
+   "nome": "EC São Bernardo",
+   "slug_tsp": "ec-sao-bernardo",
+   "wiki": "Esporte Clube São Bernardo"
+  },
+  "900121": {
+   "chave": "bandeirante",
+   "nome": "Bandeirante",
+   "slug_tsp": "bandeirante",
+   "wiki": "Bandeirante Esporte Clube"
+  },
+  "900122": {
+   "chave": "paulista",
+   "nome": "Paulista",
+   "slug_tsp": "paulista-jundiai",
+   "wiki": "Paulista Futebol Clube"
+  },
+  "900123": {
+   "chave": "xv-de-jau",
+   "nome": "XV de Jaú",
+   "slug_tsp": "xv-de-jau",
+   "wiki": "Esporte Clube XV de Novembro (Jaú)"
+  },
+  "900124": {
+   "chave": "itapirense",
+   "nome": "Itapirense",
+   "slug_tsp": "itapirense",
+   "wiki": "Sociedade Esportiva Itapirense"
+  },
+  "900125": {
+   "chave": "penapolense",
+   "nome": "Penapolense",
+   "slug_tsp": "penapolense",
+   "wiki": "Clube Atlético Penapolense"
+  },
+  "900126": {
+   "chave": "rio-claro",
+   "nome": "Rio Claro",
+   "slug_tsp": "rioclaro",
+   "wiki": "Rio Claro Futebol Clube"
+  },
+  "900127": {
+   "chave": "uniao-sao-joao",
+   "nome": "União São João",
+   "slug_tsp": "uniao-sao-joao",
+   "wiki": "União São João Esporte Clube"
+  },
+  "900128": {
+   "chave": "catanduva",
+   "nome": "Catanduva",
+   "slug_tsp": "catanduva",
+   "wiki": "Catanduva Futebol Clube"
+  },
+  "900129": {
+   "chave": "rio-branco",
+   "nome": "Rio Branco",
+   "slug_tsp": "rio-branco",
+   "wiki": "Rio Branco Esporte Clube"
+  },
+  "900130": {
+   "chave": "uniao-barbarense",
+   "nome": "União Barbarense",
+   "slug_tsp": "uniao-barbarense",
+   "wiki": "União Agrícola Barbarense Futebol Clube"
+  },
+  "900131": {
+   "chave": "rio-preto",
+   "nome": "Rio Preto",
+   "slug_tsp": "rio-preto",
+   "wiki": "Rio Preto Esporte Clube"
   }
  },
  "jogos": [
@@ -83844,6 +85666,5166 @@
     "away": {
      "id": 900106,
      "name": "Osasco Sporting"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001045,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001046,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001047,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001048,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001049,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001050,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001051,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001052,
+    "timestamp": 1800802800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001053,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001054,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001055,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001056,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001057,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001058,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001059,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001060,
+    "timestamp": 1801407600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001061,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001062,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001063,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001064,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001065,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001066,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001067,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001068,
+    "timestamp": 1801666800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001069,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001070,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001071,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001072,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001073,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001074,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001075,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001076,
+    "timestamp": 1801926000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001077,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001078,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001079,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001080,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001081,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001082,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001083,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001084,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001085,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001086,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001087,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001088,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001089,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001090,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001091,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001092,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001093,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001094,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001095,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001096,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001097,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001098,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001099,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001100,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001101,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001102,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001103,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001104,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001105,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001106,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001107,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001108,
+    "timestamp": 1803481200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001109,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001110,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001111,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001112,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001113,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001114,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001115,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001116,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001117,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001118,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001119,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001120,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001121,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001122,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001123,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001124,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001125,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001126,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001127,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001128,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001129,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001130,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001131,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001132,
+    "timestamp": 1804690800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001133,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001134,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001135,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001136,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001137,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001138,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001139,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001140,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001141,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001142,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001143,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001144,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001145,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001146,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001147,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001148,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001149,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900117,
+     "name": "Francana"
+    },
+    "away": {
+     "id": 900130,
+     "name": "União Barbarense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001150,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    },
+    "away": {
+     "id": 900131,
+     "name": "Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001151,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900121,
+     "name": "Bandeirante"
+    },
+    "away": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001152,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900125,
+     "name": "Penapolense"
+    },
+    "away": {
+     "id": 900095,
+     "name": "São Bento"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001153,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900128,
+     "name": "Catanduva"
+    },
+    "away": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001154,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900129,
+     "name": "Rio Branco"
+    },
+    "away": {
+     "id": 900126,
+     "name": "Rio Claro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001155,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900124,
+     "name": "Itapirense"
+    },
+    "away": {
+     "id": 900122,
+     "name": "Paulista"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001156,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14"
+   },
+   "teams": {
+    "home": {
+     "id": 900127,
+     "name": "União São João"
+    },
+    "away": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001157,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900095,
+     "name": "São Bento"
+    },
+    "away": {
+     "id": 900127,
+     "name": "União São João"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001158,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900120,
+     "name": "EC São Bernardo"
+    },
+    "away": {
+     "id": 900117,
+     "name": "Francana"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001159,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900123,
+     "name": "XV de Jaú"
+    },
+    "away": {
+     "id": 900121,
+     "name": "Bandeirante"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001160,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900119,
+     "name": "Grêmio Prudente"
+    },
+    "away": {
+     "id": 900129,
+     "name": "Rio Branco"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001161,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900122,
+     "name": "Paulista"
+    },
+    "away": {
+     "id": 900118,
+     "name": "Inter de Bebedouro"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001162,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900126,
+     "name": "Rio Claro"
+    },
+    "away": {
+     "id": 900124,
+     "name": "Itapirense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001163,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900131,
+     "name": "Rio Preto"
+    },
+    "away": {
+     "id": 900128,
+     "name": "Catanduva"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a3",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela oficial do Paulistão A3 2027 (FPF, divulgada em 09/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692)",
+   "fixture": {
+    "id": 91001164,
+    "timestamp": 1806170400,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 15"
+   },
+   "teams": {
+    "home": {
+     "id": 900130,
+     "name": "União Barbarense"
+    },
+    "away": {
+     "id": 900125,
+     "name": "Penapolense"
     }
    },
    "goals": {
