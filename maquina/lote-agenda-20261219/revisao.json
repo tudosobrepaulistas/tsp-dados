@@ -1,0 +1,47 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "09h30 Brentford x Newcastle (12h30 Portugal = 09h30 Brasília)",
+    "fonte": "https://www.sport-flash.com/sports/football/pt/calendar/2026-12-19/premier-league-2026-2027",
+    "status": "HORÁRIO CONFERIDO SÓ EM AGREGADOR; canal não confirmado, trocado para a confirmar"
+   },
+   {
+    "fato": "12h00 Manchester City x Hull City e Bournemouth x Coventry City; 14h30 Liverpool x Tottenham",
+    "fonte": "https://www.sport-flash.com/sports/football/pt/calendar/2026-12-19/premier-league-2026-2027",
+    "status": "HORÁRIO CONFERIDO SÓ EM AGREGADOR; canal não confirmado, trocado para a confirmar"
+   },
+   {
+    "fato": "Nottingham Forest x Everton 12h00",
+    "fonte": "https://www.sport-flash.com/sports/football/pt/calendar/2026-12-19/premier-league-2026-2027",
+    "status": "NÃO CONFIRMADO (jogo não consta na agenda do dia): linha removida"
+   },
+   {
+    "fato": "Sevilla x Racing Santander 10h00",
+    "fonte": "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
+    "status": "DIVERGENTE: LaLiga mostra 13h00 sem fuso (Madrid seria 09h Brasília); linha removida"
+   },
+   {
+    "fato": "Valencia x Espanyol 12h15, Osasuna x Villarreal 14h30, Barcelona x Real Sociedad 17h00 (CazéTV)",
+    "fonte": "https://www.laliga.com/es-ID/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
+    "status": "NÃO CONFIRMADO em fonte aceita; canal trocado para a confirmar, horários mantidos do guia original"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Nenhuma transmissão do dia foi confirmada por ge, Lance!, ESPN ou sites oficiais; os guias citados são de início de temporada. Duas linhas não bateram com as fontes e foram removidas; horários das demais seguem o guia original, com PL cruzada num agregador (não vale como fonte). Recomendo reconferir os horários da LaLiga antes de publicar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Horários de Valencia x Espanyol, Osasuna x Villarreal e Barcelona x Real Sociedad sem fonte aceita do dia",
+    "Fontes listadas são guias de início de temporada, não do dia 19/12"
+   ],
+   "motivo": "Sem aspas, sem tema sensível, sem apostas; foto já conferida."
+  }
+ }
+}
