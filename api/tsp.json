@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T01:56:00-03:00",
+ "gerado": "2026-12-19T03:31:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -59824,6 +59824,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-b/novorizontino-e-crb-vencem-e-entram-no-g-6-da-serie-b",
+    "https://ohoje.com/2026/08/19/atletico-go-segura-pressao-e-empata-fora-de-casa-com-o-londrina/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001358,
+    "timestamp": 1787065200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Vitorino Gonçalves Dias",
+     "city": "Londrina"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 23"
+   },
+   "teams": {
+    "home": {
+     "id": 900038,
+     "name": "Londrina"
+    },
+    "away": {
+     "id": 900028,
+     "name": "Atlético-GO"
+    }
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://ohoje.com/2026/08/20/goias-perde-em-casa-nos-minutos-finais-e-ve-acesso-ficar-mais-distante/",
     "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/juventude-e-nautico-vencem-pela-serie-b"
    ],
@@ -59922,6 +59968,100 @@
    "goals": {
     "home": 6,
     "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-b/novorizontino-e-crb-vencem-e-entram-no-g-6-da-serie-b",
+    "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-empata-com-o-sao-bernardo-no-castelao-e-se-distancia-do-g2-da-serie-b-1.3785523",
+    "https://mais.opovo.com.br/jornal/esportes/2026/08/20/fortaleza-fica-no-empate-com-o-sao-bernardo-e-se-afasta-da-briga-pelo-g-2-da-serie-b.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001357,
+    "timestamp": 1787151600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Castelão",
+     "city": "Fortaleza"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 23"
+   },
+   "teams": {
+    "home": {
+     "id": 900024,
+     "name": "Fortaleza"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-b/novorizontino-e-crb-vencem-e-entram-no-g-6-da-serie-b",
+    "https://www.folhape.com.br/esportes/sport-perde-de-virada-para-o-avai-na-serie-b/507632/",
+    "https://www.diariodepernambuco.com.br/esportes-dp/sport/2026/08/11721697-sport-nao-sustenta-vantagem-na-ressacada-e-perde-de-virada-para-o-avai.html"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001359,
+    "timestamp": 1787151600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ressacada",
+     "city": "Florianópolis"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 23"
+   },
+   "teams": {
+    "home": {
+     "id": 900037,
+     "name": "Avaí"
+    },
+    "away": {
+     "id": 900027,
+     "name": "Sport"
+    }
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
    },
    "penaltis": "",
    "prejogo": {},
@@ -78266,7 +78406,7 @@
     "placar": "1x0",
     "gols_esperados": [
      1.68,
-     0.78
+     0.79
     ],
     "base": [
      34,
@@ -78583,7 +78723,7 @@
     "placar": "1x0",
     "gols_esperados": [
      1.33,
-     0.92
+     0.93
     ],
     "base": [
      41,
@@ -78965,11 +79105,11 @@
     "fora": 45,
     "placar": "1x1",
     "gols_esperados": [
-     1.11,
-     1.45
+     1.1,
+     1.44
     ],
     "base": [
-     33,
+     34,
      34
     ]
    },
@@ -79348,11 +79488,11 @@
     "fora": 26,
     "placar": "1x1",
     "gols_esperados": [
-     1.49,
-     1.01
+     1.48,
+     1.0
     ],
     "base": [
-     33,
+     34,
      41
     ]
    },
@@ -80045,11 +80185,11 @@
     "fora": 27,
     "placar": "1x1",
     "gols_esperados": [
-     1.42,
-     1.02
+     1.41,
+     1.01
     ],
     "base": [
-     33,
+     34,
      33
     ]
    },
@@ -80398,7 +80538,7 @@
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
-     1.79,
+     1.8,
      0.68
     ],
     "base": [
@@ -80454,7 +80594,7 @@
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.58,
+     1.59,
      0.69
     ],
     "base": [
@@ -99329,7 +99469,7 @@
      0.7
     ],
     "base": [
-     35,
+     36,
      49
     ]
    },
@@ -99677,17 +99817,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 53,
+    "casa": 52,
     "empate": 25,
-    "fora": 22,
+    "fora": 23,
     "placar": "1x0",
     "gols_esperados": [
-     1.62,
-     0.94
+     1.6,
+     0.97
     ],
     "base": [
-     30,
-     33
+     31,
+     34
     ]
    },
    "events": []
@@ -100826,7 +100966,7 @@
     "fora": 30,
     "placar": "1x1",
     "gols_esperados": [
-     1.27,
+     1.28,
      1.02
     ],
     "base": [
