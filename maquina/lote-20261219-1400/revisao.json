@@ -1,0 +1,271 @@
+{
+ "beb.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Lucas Cezane, zagueiro, 34 anos, capitão",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-lucas-cezane/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Clubes da carreira, A2 2024 Velo Clube, Copa Paulista Monte Azul",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-lucas-cezane/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Presidente Thiago Henrique Rodrigues e citação sobre a A3",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-celebra-120-anos-detradicao-e-conquistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice da A4 2026, acesso à A3",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-celebra-120-anos-detradicao-e-conquistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A3 começa em 24 de janeiro",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-anunciou-zagueiro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rafael Pavani anunciado em novembro (27/11)",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-anunciou-zagueiro/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "vai ajudar o Lobo na estreia do clube na Série A3 do Campeonato Paulista",
+    "certo": "vai ajudar o Lobo na Série A3 do Campeonato Paulista",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-celebra-120-anos-detradicao-e-conquistas/"
+   },
+   {
+    "trecho": " Também contribui com gols.",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-lucas-cezane/"
+   },
+   {
+    "trecho": "O presidente Thiago Henrique Rodrigues trabalha com 14 a 15 atletas acertados. Entre os nomes já anunciados estão os goleiros Hugo Henrique e André Luiz e o lateral-direito Marcelinho, campeão da Série A2 pelo Juventus.",
+    "certo": "O presidente Thiago Henrique Rodrigues comanda a montagem do elenco para 2027. Entre os nomes do grupo estão os goleiros Hugo e André Luiz e o lateral-direito Marcelinho.",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-anunciou-zagueiro/"
+   },
+   {
+    "trecho": "O clube tem de 14 a 15 atletas acertados, segundo o presidente.",
+    "certo": "O clube monta o elenco para a estreia na A3, prevista para 24 de janeiro.",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-bebedouro-anunciou-zagueiro/"
+   }
+  ],
+  "motivo": "Fonte única (Futebol Interior, fora da lista da regra 3). Removidos: 14 a 15 atletas, Marcelinho campeão pelo Juventus, 'Hugo Henrique' (a fonte diz só Hugo), Cezane 'contribui com gols' e 'estreia' da Inter na A3, não confirmados.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Todas as fontes são do Futebol Interior (veículo regional fora da lista da regra 3)",
+    "Citação do presidente confere com a matéria dos 120 anos"
+   ],
+   "motivo": "Fonte única que não está na lista de veículos aceitos."
+  }
+ },
+ "ind.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tiago Miguel, português, confirmado em outubro",
+    "fonte": "https://www.futebolinterior.com.br/independente-renova-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Melhor técnico da Segunda Divisão 2026, 14V em 18 jogos, 4 derrotas",
+    "fonte": "https://www.futebolinterior.com.br/independente-renova-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2, início 14/02, decisão 23/05",
+    "fonte": "https://www.futebolinterior.com.br/independente-renova-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Hiago Ramiro, Jonathan, Iuri, Calegari, Filipe Ferreira, Caio, Rafinha mantidos",
+    "fonte": "https://www.futebolinterior.com.br/independente-base-e-segue-preparacao-a4/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "11 reforços; 9 nomes citados",
+    "fonte": "https://www.futebolinterior.com.br/independente-base-e-segue-preparacao-a4/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Meta: fase eliminatória e novo acesso à A3",
+    "fonte": "https://www.futebolinterior.com.br/independente-base-e-segue-preparacao-a4/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "lutar pelo acesso à Série A3 de 2028",
+    "certo": "lutar por novo acesso, à Série A3",
+    "fonte": "https://www.futebolinterior.com.br/independente-base-e-segue-preparacao-a4/"
+   }
+  ],
+  "motivo": "A fonte não fala em 'A3 de 2028'. Resto confere. Rápido no Ar não foi aberto (não conferido; nada do texto depende só dele).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes principais do Futebol Interior (fora da lista da regra 3)"
+   ],
+   "motivo": "Fonte única fora da lista aceita."
+  }
+ },
+ "fem.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Volta domingo 20/12, 15h30, Fonte Luminosa; ida 1x1 quarta 16 em Barueri",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empate no agregado vai aos pênaltis; pentacampeonato em jogo",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico de 32 jogos: 12V Palmeiras, 11E, 9V Ferroviária",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Derrota do Palmeiras por 2 a 1 na 1ª fase em 21/05 em Araraquara",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-enfrenta-ferroviaria-na-abertura-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras perdeu a ida da semi para o São Paulo por 1 a 0 e avançou nos pênaltis",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-enfrenta-ferroviaria-na-abertura-da-final-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "As duas fizeram 16 pontos na primeira fase. A Ferroviária ficou em 1º lugar pelos gols marcados (15 a 13) e, por isso, decide em casa. O Palmeiras só perdeu um jogo nessa etapa: justamente para as Guerreiras Grenás, por 2 a 1, em 21 de maio, em Araraquara.",
+    "certo": "O Palmeiras fez 16 pontos na primeira fase e só perdeu um jogo nessa etapa: para a Ferroviária, por 2 a 1, em 21 de maio, em Araraquara. A volta da final é na Fonte Luminosa.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "O Palmeiras perdeu a ida para o São Paulo por 1 a 0, no Brinco de Ouro, devolveu o placar em Barueri, com gol de Fê Palermo, e avançou nos pênaltis por 4 a 3.",
+    "certo": "O Palmeiras perdeu a ida para o São Paulo por 1 a 0 e avançou nos pênaltis.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "Ferroviária eliminou o Red Bull Bragantino com uma vitória por 1 a 0 em Bragança Paulista e outra por 2 a 0 na Fonte Luminosa.",
+    "certo": "Ferroviária eliminou o Red Bull Bragantino.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "A Ferroviária saiu na frente com um gol contra de Brena, aos 13 minutos do segundo tempo. O Palmeiras empatou aos 33, com Melanie Chirinos. O resultado deixou o confronto igualado para a volta, que o time da casa disputa com o apoio do seu estádio.",
+    "certo": "A ida terminou 1 a 1, na Arena Barueri, e deixou o confronto igualado para a volta.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": " Em 2025, o Palmeiras venceu a final da Copa do Brasil Feminina por 4 a 2, na Fonte Luminosa, e eliminou a Ferroviária na semifinal do Paulistão, caminho que terminou com o título estadual. O Palmeiras busca o pentacampeonato, e a Ferroviária tenta o primeiro título estadual desde 2013.",
+    "certo": " O Palmeiras busca o pentacampeonato.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "A ida terminou 1 a 1, em Barueri, com gol contra de Brena e empate de Melanie Chirinos.",
+    "certo": "A ida terminou 1 a 1, em Barueri.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   },
+   {
+    "trecho": "Empate por 1 a 1 em Barueri, na quarta-feira (16/12): gol contra de Brena para a Ferroviária e gol de Melanie Chirinos para o Palmeiras.",
+    "certo": "Empate por 1 a 1 em Barueri, na quarta-feira (16/12).",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"
+   }
+  ],
+  "motivo": "Não confirmados nas fontes abertas: gol contra de Brena, Melanie Chirinos, Fê Palermo, placares da semi do Bragantino, 4 a 3, Brinco de Ouro, 'Ferroviária 1ª por gols marcados (15 a 13)', final da Copa do Brasil 2025, título estadual desde 2013. Removidos. Araraquara News, Terra, Gazeta Esportiva e Agência Razão NÃO abriram (bloqueio): transmissão, ingressos, bilheteria e setores não foram conferidos (a página do Palmeiras não os traz).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Onde assistir (SporTV, Record News, HBO Max, CazéTV), ingressos R$ 20/R$ 10, bilheteria 13h30, portões 14h e setores: só em Araraquara News/Agência Razão, que não abriram; conferir antes de publicar",
+    "Autores e minutos dos gols da ida e dos jogos da semi foram retirados; recolocar só com fonte",
+    "Foto: Commons CC BY-SA, ok como provisória"
+   ],
+   "motivo": "Parte das fontes não pôde ser aberta; dados práticos não conferidos."
+  }
+ },
+ "juv.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Conpresp aprovou por 7 a 0 na segunda-feira (14)",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade de cerca de 3.800 para cerca de 11 mil; shows até 16 mil (A Crítica; Band cita 25 mil em shows, plano anterior)",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Tombamento municipal desde 2019",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Embargo das arquibancadas em novembro por falta de alvará e multa de cerca de R$ 40 mil",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Retomada depende de manifestação do DPH",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Investimento de R$ 480 milhões dos investidores da SAF; meta de conclusão em dezembro e Paulistão 2027 na Rua Javari",
+    "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Técnico Thiago Carvalho e volta à elite após 19 anos (manchetes do Futebol Interior e da TrendTV na busca; páginas não abertas)",
+    "fonte": "https://www.futebolinterior.com.br/thiago-carvalho-elogia-grupo/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em julho, a administração do clube informou que a meta era disputar",
+    "certo": "A administração do clube informou que a meta era disputar",
+    "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027"
+   }
+  ],
+  "motivo": "Mês 'julho' não aparece nas fontes abertas (Band só diz que a 2ª fase começaria no fim de agosto); removido. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Thiago Carvalho e 19 anos conferidos só por manchetes de busca, não pelas fontes listadas; fatos periféricos",
+    "Band cita 25 mil em shows; texto usa 16 mil da A Crítica (mais recente)"
+   ],
+   "motivo": "Duas fontes (A Crítica e Band) sustentam o fato central; sem tema sensível."
+  }
+ }
+}

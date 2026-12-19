@@ -1,0 +1,427 @@
+{
+ "juv.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Conpresp aprovou por 7 a 0 na segunda-feira (14)",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade de cerca de 3.800 para cerca de 11 mil; shows até 16 mil (A Crítica; Band cita 25 mil em shows, plano anterior)",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Tombamento municipal desde 2019",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Embargo das arquibancadas em novembro por falta de alvará e multa de cerca de R$ 40 mil",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Retomada depende de manifestação do DPH",
+    "fonte": "https://acritica.net/esportes/conpresp-aprova-modernizacao-rua-javari-juventus/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Investimento de R$ 480 milhões dos investidores da SAF; meta de conclusão em dezembro e Paulistão 2027 na Rua Javari",
+    "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Técnico Thiago Carvalho e volta à elite após 19 anos (manchetes do Futebol Interior e da TrendTV na busca; páginas não abertas)",
+    "fonte": "https://www.futebolinterior.com.br/thiago-carvalho-elogia-grupo/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em julho, a administração do clube informou que a meta era disputar",
+    "certo": "A administração do clube informou que a meta era disputar",
+    "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027"
+   }
+  ],
+  "motivo": "Mês 'julho' não aparece nas fontes abertas (Band só diz que a 2ª fase começaria no fim de agosto); removido. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Thiago Carvalho e 19 anos conferidos só por manchetes de busca, não pelas fontes listadas; fatos periféricos",
+    "Band cita 25 mil em shows; texto usa 16 mil da A Crítica (mais recente)"
+   ],
+   "motivo": "Duas fontes (A Crítica e Band) sustentam o fato central; sem tema sensível."
+  }
+ },
+ "nor.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Acesso em 7/4/2024 após 14 anos, na semifinal da A2 contra a Portuguesa Santista nos pênaltis",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 0 a 0 e 1 a 1; Pedro Felipe de pênalti no 2º tempo; Vavá empatou no 2º tempo",
+    "fonte": "https://www.diariodolitoral.com.br/esportes/bateu-na-trave-portuguesa-santista-perde-nos-penaltis-e-nao-consegue/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pênalti contestado pela torcida da Portuguesa",
+    "fonte": "https://www.diariodolitoral.com.br/esportes/bateu-na-trave-portuguesa-santista-perde-nos-penaltis-e-nao-consegue/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caíque e Franco desperdiçaram pênaltis",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Moisés Egert; Noroeste foi o 8º da 1ª fase; passou pelo São Bento nas quartas",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Velo Clube empatou sem gols com o Juventus em Rio Claro e também subiu",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última participação na elite em 2011",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", um dos últimos a garantir classificação, e passou pelo São Bento, líder da fase inicial, nas quartas de final.",
+    "certo": " e passou pelo São Bento nas quartas de final.",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": " Os dois classificados se encontraram na disputa do título da A2.",
+    "certo": "",
+    "fonte": "https://trivela.com.br/brasil/noroeste-acesso-paulista-a2/"
+   },
+   {
+    "trecho": ", com estreia marcada contra o Red Bull Bragantino e quatro jogos em casa na primeira fase, no Alfredo de Castilho.",
+    "certo": ", com estreia marcada contra o Red Bull Bragantino.",
+    "fonte": "https://tudosobrepaulista.com.br/materia/noroeste-estreia-contra-o-bragantino-e-recebe-o-corinthians-em-bauru-na-2a-rodada-do-paulistao-2027/"
+   }
+  ],
+  "motivo": "Não confirmados: 'líder da fase inicial', 'um dos últimos a garantir classificação', final da A2 entre os dois e 'quatro jogos em casa' (página do TSP não abriu: permissão negada, tratada como não conferida; só a estreia contra o Bragantino consta no título dela).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Página do TSP citada nas fontes não foi aberta; trecho sobre mandos removido",
+    "Trivela e Diário do Litoral divergem no minuto do gol de empate (31 x 32); texto não cita minutos"
+   ],
+   "motivo": "Duas fontes listadas (Trivela e Diário do Litoral) confirmam o essencial."
+  }
+ },
+ "pri.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Apresentado em 9/10/2026 em Indaiatuba; 54 anos; substitui Rafael Marques (ex-Palmeiras)",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-20 de 2022 a 2025, saída da CBF em outubro de 2025, interino em três amistosos",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sul-Americano Sub-20 de 2023",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/primavera-anuncia-ramon-menezes-ex-selecao-brasileira-como-tecnico-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vasco (efetivado em 2020; jogador campeão brasileiro 1997 e da Libertadores 1998), CRB e Vitória",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Centenário em 2027 e estreia na Série D",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citações de bola parada, 12º jogador e mescla de experientes e jovens",
+    "fonte": "https://www.futebolinterior.com.br/ramon-menezes-centenario-primavera/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Auxiliar Caio Autuori, 52 anos, filho de Paulo Autuori, ex-Vila Nova e demais clubes",
+    "fonte": "https://www.futebolinterior.com.br/primavera-acerta-auxiliar-para-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Vou ter a oportunidade de fazer essa mescla entre jogadores experientes e jovens. — Ramon Menezes, técnico do Primavera",
+    "certo": "Então aqui eu vou ter também a oportunidade dessa mescla de jogadores experientes com esses jogadores jovens, né? — Ramon Menezes, técnico do Primavera",
+    "fonte": "https://www.futebolinterior.com.br/ramon-menezes-centenario-primavera/"
+   },
+   {
+    "trecho": "O Primavera chega a 2027 depois de terminar o Paulistão de 2026 na 12ª colocação, com 8 pontos, e de eliminar-se nas quartas de final da Copa Paulista diante do Noroeste.",
+    "certo": "O Primavera disputa em 2027 o Paulistão e, pela primeira vez, a Série D do Brasileiro.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html"
+   }
+  ],
+  "motivo": "Citação não era literal. Campanha de 2026 (12º, 8 pontos, queda para o Noroeste) não consta nas fontes abertas (só achei o 2 a 2 da ida das quartas).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspas e auxiliar vêm só do Futebol Interior (fora da lista da regra 3); fato central (técnico) sustentado por Lance e Gazeta"
+   ],
+   "motivo": "Fato central confirmado por Lance e Gazeta Esportiva; citação corrigida para a fala literal."
+  }
+ },
+ "pru.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Michael, 20 anos, atacante formado no Guarani, anunciado em 18/12/2026 para a A3",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-atacante-do-guarani/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia em 26/5/2025 na Série C contra o Figueirense; Copa Paulista 2025: 6 jogos e 1 gol",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-atacante-do-guarani/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Dois gols contra o Prudente no Sub-20 em setembro de 2026; 7 gols no torneio",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-atacante-do-guarani/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lista de reforços e técnico Fahel Júnior (anunciado em outubro)",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-atacante-do-guarani/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Avaliações físicas em 1/12/2026",
+    "fonte": "https://www.futebolinterior.com.br/clube/gremio-desportivo-prudente/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Carcará disputa a A3 depois de cair da Série A2 e de ser eliminado na semifinal da Copa Paulista, em outubro, pelo União São João.",
+    "certo": "O Carcará disputa a Série A3 em 2027.",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-atacante-do-guarani/"
+   },
+   {
+    "trecho": "Fahel Júnior, anunciado em outubro, tem defendido um time intenso e sem vaidades, com o objetivo de conquistar o acesso de volta à Série A2.",
+    "certo": "Fahel Júnior, anunciado em outubro, projeta um Grêmio Prudente intenso e vertical.",
+    "fonte": "https://www.futebolinterior.com.br/clube/gremio-desportivo-prudente/"
+   }
+  ],
+  "motivo": "Queda da A2, semifinal da Copa Paulista contra o União São João, 'sem vaidades' e meta de acesso não constam nas fontes (a página só traz derrota na 2ª rodada da Copa Paulista em 3/10 e a manchete 'intenso e vertical'). Fato central só no Futebol Interior.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação de Michael sustentada só pelo Futebol Interior, que não está na lista da regra 3; segunda fonte (site oficial do clube/imprensa regional listada) não localizada",
+    "Fonte listada 2 é a página do clube no mesmo site, não fonte independente"
+   ],
+   "motivo": "Fonte única fora da lista; precisa de confirmação no site/redes oficiais do Grêmio Prudente antes de publicar."
+  }
+ },
+ "san.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação em 18/9/1967",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final da Copa do Brasil 2004: 2 a 2 em SP e 2 a 0 no Maracanã, gols de Sandro Gaúcho e Élvis",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caminho: Novo Horizonte, Atlético-MG, Guarani, Palmeiras (3 a 3 e 4 a 4) e 15 de Novembro",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Libertadores: grupo com Cerro Porteño, Táchira e Palmeiras, 6 a 0 no Táchira, 3º lugar",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sandro Gaúcho, 58 gols, 2º maior artilheiro, 6 gols na Copa do Brasil; Dedimar capitão",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice da Série B 2008 atrás do Corinthians; vice paulista 2010 (perdeu para o Santos); Copa Paulista 2014",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Celso Luiz de Almeida: 'tempos de glória' podem voltar com a SAF",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Do 10º lugar na Série A de 1984 ao título nacional sobre o Flamengo no Maracanã, o Ramalhão acumula uma história de 59 anos",
+    "certo": "Do título nacional sobre o Flamengo no Maracanã à Copa Paulista de 2014, o Ramalhão acumula uma história de 59 anos",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "Os outros troféus de destaque são a Série A2 do Campeonato Paulista de 2008 e a Copa Paulista de 2014.",
+    "certo": "Os outros destaques são o acesso pela Série A2 do Campeonato Paulista de 2008 e a Copa Paulista de 2014.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": " No ano de 2003, a base também deu alegria: o clube venceu a Copa São Paulo de Juniores, invicto, com vitória nos pênaltis sobre o Palmeiras.",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "O título garantiu a vaga inédita na Copa Libertadores.",
+    "certo": "O título garantiu a vaga na Copa Libertadores.",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/"
+   },
+   {
+    "trecho": "o Palmeiras (pelos gols marcados, depois de 3 a 3 e 4 a 4)",
+    "certo": "o Palmeiras (depois de 3 a 3 e 4 a 4)",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/imortais-do-futebol-a-saga-do-ramalhao-valente-forasteiro-e-campeao-do-brasil/"
+   },
+   {
+    "trecho": "Em 1984, o clube estreou na Série A do Brasileiro e terminou em 10º lugar entre 41 times. Em 2008, além do título da A2 paulista, ficou com o vice-campeonato da Série B do Nacional, atrás do Corinthians, e voltou à primeira divisão do país depois de 25 anos.",
+    "certo": "Em 2008, além do acesso na A2 paulista, o clube ficou com o vice-campeonato da Série B do Nacional, atrás do Corinthians.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "Na decisão contra o Santos, cada time venceu uma vez, e o título ficou com o rival pelo melhor desempenho na competição.",
+    "certo": "Na decisão, o título ficou com o Santos.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": ", mas que o primeiro passo é subir para a divisão principal do estadual",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "O clube também venceu a Série A2 paulista de 2008 e a Copa Paulista de 2014.",
+    "certo": "O clube também conquistou o acesso pela Série A2 paulista de 2008 e a Copa Paulista de 2014.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "Série A2 de 2008, vice paulista de 2010",
+    "certo": "acesso da A2 em 2008, vice paulista de 2010",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   },
+   {
+    "trecho": "Copa do Brasil 2004, A2 2008 e mais",
+    "certo": "Copa do Brasil 2004, vices e mais",
+    "fonte": "https://www.dgabc.com.br/Noticia/4347431/esporte-clube-santo-andre-celebra-59-anos-sem-esquecer-de-suas-glorias"
+   }
+  ],
+  "motivo": "Removido o que as fontes não confirmam: 10º lugar de 1984 entre 41 times, volta à elite após 25 anos, Copa SP 2003, título (não só acesso) da A2 2008, 'vaga inédita', regra de gols fora contra o Palmeiras, critério do vice de 2010 e a fala sobre o 'primeiro passo'. Série A2 em 2027 apoiada só por manchetes de busca (FI, DGABC).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Divisão em 2027 (Série A2) vista só em manchetes de busca; frase mantida por ser coerente com as fontes"
+   ],
+   "motivo": "DGABC e Trivela sustentam o essencial; trechos não confirmados removidos."
+  }
+ },
+ "voc.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Oficializado em 9/3/2026 após saída de Luciano Baiano; estreia contra o Tanabi no Tonicão na 10ª rodada",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a4-rivalo-vocem-oficializa-o-tecnico-paulinho-mclaren/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Derrota por 1 a 0 para o Grêmio São-Carlense; 13º com 6 pontos, a 2 do Araçatuba; 6 jogos restantes",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a4-rivalo-vocem-oficializa-o-tecnico-paulinho-mclaren/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Manfio: troca motivada principalmente pelos resultados (via assiscity.com)",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a4-rivalo-vocem-oficializa-o-tecnico-paulinho-mclaren/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Carreira como técnico e como jogador; 2025 no Vocem com 10º lugar",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a4-rivalo-vocem-oficializa-o-tecnico-paulinho-mclaren/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Confirmado para 2027 em 29/10/2026",
+    "fonte": "https://www.futebolinterior.com.br/vocem-confirma-paulinho-mclaren/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Prioridade Copinha, reforços em dezembro, Grupo 1 da A4, regionalização e custos (Manfio)",
+    "fonte": "https://www.futebolinterior.com.br/vocem-se-prepara-para-2027-presidente/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Ele também destacou que o elenco é formado em grande parte por jovens e que o perfil do treinador combina com esse grupo.",
+    "certo": " Ele também afirmou que o elenco foi montado com poucos recursos, mas se manteve competitivo por boa parte da competição.",
+    "fonte": "https://www.futebolinterior.com.br/paulistao-a4-rivalo-vocem-oficializa-o-tecnico-paulinho-mclaren/"
+   },
+   {
+    "trecho": "Só depois o Vocem monta o time profissional, e a busca por reforços deve começar em dezembro.",
+    "certo": "A diretoria pretende começar a buscar reforços em dezembro.",
+    "fonte": "https://www.futebolinterior.com.br/vocem-se-prepara-para-2027-presidente/"
+   }
+  ],
+  "motivo": "Fala sobre jovens/perfil do treinador e 'só depois monta o time profissional' não constam. A permanência de McLaren só tem apoio no Futebol Interior (a página de planejamento diz 'em negociação', a de 29/10 diz confirmado).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Todas as fontes são do Futebol Interior (fora da lista da regra 3); o fato central (McLaren mantido para 2027) não tem segunda fonte",
+    "Páginas do próprio FI divergem sobre a permanência (negociação x confirmado em 29/10)",
+    "Declarações de Manfio vêm de segunda mão (assiscity.com)"
+   ],
+   "motivo": "Confirmar no site/redes oficiais do Vocem ou veículo regional da lista antes de publicar."
+  }
+ }
+}
