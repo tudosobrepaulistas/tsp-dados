@@ -940,3 +940,7 @@ if __name__ == "__main__":
      "ocorrencia": cmd_ocorrencia, "prejogo": cmd_prejogo, "escalacao": cmd_escalacao, "elenco": cmd_elenco, "elencos-faltando": cmd_elencos_faltando, "competicao-nova": cmd_competicao_nova, "temporada": cmd_temporada, "jogo-passado": cmd_jogo_passado, "rodada-passada": cmd_rodada_passada, "rodadas-faltando": cmd_rodadas_faltando, "jogos-sem-escalacao": cmd_jogos_sem_escalacao, "calcular": cmd_calcular, "validar": cmd_validar}.get(c, lambda a: print(__doc__))(resto)
     if c == "calcular":  # 17/12/2026: painel das competições (12 indicadores e tabelas do Paulistão) para o tema
         sys.path.insert(0, str(Path(__file__).parent)); import painel_comp; painel_comp.gerar()
+        try:  # 19/12/2026: guia da Copinha (api/copinha.json) para o tema
+            import copinha; copinha.gerar(); print("OK: api/copinha.json (guia da Copinha)")
+        except Exception as e:
+            print("AVISO: guia da Copinha não gerado:", e)
