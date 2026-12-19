@@ -174,8 +174,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     20 matérias por turno: 8 dos 4 grandes (2 de cada) e 12 das demais equipes, de A1 até os clubes sem divisão, sempre o clube há mais
     tempo sem notícia primeiro. Pós-jogo internacional é EXTRA do turno seguinte (jogo terminou às 17h → sai no turno das 18h; às 19h →
     no das 22h). Pré-temporada: sem jogo dos paulistas; só a final do Paulistão Feminino é monitorada.
-    **Redatores:** no máximo 15 matérias por dia, no máximo 8 em qualquer janela de 7 horas (nada de fazer a carga toda de uma vez) e
-    até 10 agendadas, que contam para o dia seguinte. Tarefas agendadas escrevem com o modelo mais leve (Sonnet); revisão forte só nos 4 grandes.
+    **Redatores (19/12/2026, substitui a regra de 16/12; TSP Relatório 1.13.0):** 4 ciclos (Manhã 08h–12h59, Tarde 13h–20h59, Noite 21h–01h59,
+    Madrugada 02h–07h59); no máximo 8 matérias num mesmo ciclo (passou, o site agenda para o próximo ciclo com vaga), no máximo 8 agendadas
+    e 16 por dia (feitas + agendadas), próprias e da Máquina. Pós-jogo livre. Relatório: Relatório → ⏱️ Ritmo da redação. Tarefas agendadas escrevem com o modelo mais leve (Sonnet); revisão forte só nos 4 grandes.
 33. **Onde assistir internacional com estatística (16/12/2026, regra do Thiago):** o foco internacional é o ONDE ASSISTIR 4 dias antes,
     com os números dos dois times calculados pela Central das ligas (recorte, regra 16): vitórias/empates/derrotas, ambos marcam,
     mais de 0,5 gol no 1º tempo, mais de 1,5 / 2,5 / 3,5 gols, média de gols marcados e sofridos, jogos sem sofrer gol, escanteios e cartões.
