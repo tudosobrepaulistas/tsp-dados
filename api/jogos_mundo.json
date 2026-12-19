@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.",
- "gerado": "2026-12-17T22:54-03:00",
+ "gerado": "2026-12-18T22:58-03:00",
  "dias": {
   "2026-12-01": [
    {
@@ -1445,7 +1445,8 @@
     ],
     "slug_casa": "alaves",
     "slug_fora": "espanyol",
-    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/alaves.png"
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/alaves.png",
+    "wiki_fora": "RCD Espanyol"
    },
    {
     "hora": "17:00",
@@ -6098,16 +6099,97 @@
   "2026-12-19": [
    {
     "liga": "campeonato-ingles",
+    "hora": "09:30",
+    "casa": "Brentford",
+    "fora": "Newcastle",
+    "tv": "Disney+",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "brentford",
+    "slug_fora": "newcastle",
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/brentford.png",
+    "wiki_fora": "Newcastle United F.C."
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "10:00",
+    "casa": "Sevilla",
+    "fora": "Racing Santander",
+    "tv": "CazéTV",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "sevilla",
+    "slug_fora": "racing-santander",
+    "wiki_casa": "Sevilla FC",
+    "wiki_fora": "Racing de Santander"
+   },
+   {
+    "liga": "campeonato-ingles",
     "hora": "12:00",
     "casa": "Manchester City",
     "fora": "Hull City",
     "tv": "Disney+",
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true,
     "paulistas": [
      "allan-elias"
     ],
     "slug_casa": "manchester-city",
-    "slug_fora": "hull-city"
+    "slug_fora": "hull-city",
+    "wiki_casa": "Manchester City F.C.",
+    "wiki_fora": "Hull City A.F.C."
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "12:00",
+    "casa": "Nottingham Forest",
+    "fora": "Everton",
+    "tv": "Disney+",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "nottingham-forest",
+    "slug_fora": "everton",
+    "wiki_casa": "Nottingham Forest F.C.",
+    "wiki_fora": "Everton F.C."
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "12:00",
+    "casa": "Bournemouth",
+    "fora": "Coventry City",
+    "tv": "Disney+",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "bournemouth",
+    "slug_fora": "coventry-city",
+    "wiki_casa": "AFC Bournemouth",
+    "wiki_fora": "Coventry City F.C."
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "12:15",
+    "casa": "Valencia",
+    "fora": "Espanyol",
+    "tv": "CazéTV",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "destaque": true,
+    "home": true,
+    "paulistas": [
+     "gabriel-moscardo"
+    ],
+    "slug_casa": "valencia",
+    "slug_fora": "espanyol",
+    "wiki_casa": "Valencia CF",
+    "wiki_fora": "RCD Espanyol"
    },
    {
     "liga": "campeonato-ingles",
@@ -6116,10 +6198,28 @@
     "fora": "Tottenham",
     "tv": "Disney+",
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true,
     "paulistas": [],
     "slug_casa": "liverpool",
     "slug_fora": "tottenham",
-    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/liverpool.png"
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/liverpool.png",
+    "wiki_fora": "Tottenham Hotspur F.C."
+   },
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "14:30",
+    "casa": "Osasuna",
+    "fora": "Villarreal",
+    "tv": "CazéTV",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "destaque": true,
+    "home": true,
+    "paulistas": [],
+    "slug_casa": "osasuna",
+    "slug_fora": "villarreal",
+    "wiki_casa": "CA Osasuna",
+    "escudo_fora": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/villarreal.png"
    },
    {
     "liga": "campeonato-espanhol",
@@ -6128,13 +6228,38 @@
     "fora": "Real Sociedad",
     "tv": "CazéTV",
     "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "destaque": true,
+    "home": true,
     "paulistas": [],
     "slug_casa": "barcelona",
     "slug_fora": "real-sociedad",
-    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/barcelona.png"
+    "escudo_casa": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos-mundo/barcelona.png",
+    "wiki_fora": "Real Sociedad"
    }
   ],
   "2026-12-20": [
+   {
+    "liga": "campeonato-espanhol",
+    "hora": "10:00",
+    "casa": "Rayo Vallecano",
+    "fora": "Málaga",
+    "tv": "CazéTV",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "paulistas": [],
+    "slug_casa": "rayo-vallecano",
+    "slug_fora": "malaga"
+   },
+   {
+    "liga": "campeonato-ingles",
+    "hora": "11:00",
+    "casa": "Brighton",
+    "fora": "Ipswich Town",
+    "tv": "Disney+",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "paulistas": [],
+    "slug_casa": "brighton",
+    "slug_fora": "ipswich-town"
+   },
    {
     "liga": "campeonato-espanhol",
     "hora": "12:15",
