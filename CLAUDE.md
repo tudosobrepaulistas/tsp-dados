@@ -245,3 +245,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     fonte; senão "Em atualização"), confronto direto, perguntas, notícias e outros jogos da liga. Dados: api/jogos_prob.json, gerado por
     `probabilidades.py exportar` no fim de `ligas.py gerar` (4h41). A página da liga lista os links ("Tudo sobre os próximos jogos") e
     cada cartão tem o botão para a página. Jogos paulistas continuam na página /confronto/ do plugin TSP Jogos.
+44. **Medição de desempenho (19/12/2026, regra do Thiago; tema 1.50):** wp-admin → "Desempenho" (só administrador) mede sessões, visualizações,
+    leituras (75% do texto), origem (orgânico, Discover, Google Notícias, IA, WhatsApp, Telegram, redes, pago, e-mail, campanha, outros sites,
+    direto), todos os cliques que saem do site (Shopee, ML, Amazon, WhatsApp...) e os blocos internos, com lugar do clique, por campeonato, time,
+    matéria, página e aparelho, comparando com o período anterior. Receita: Shopee automática de hora em hora (conversionReport da API de
+    afiliados, ligada ao clique pelo horário); ML, Amazon, AdSense e outros lançados à mão no painel. Começou em 19/12/2026 (antes só há receita).
+    Link de matéria mandado em grupo de WhatsApp leva `?utm_source=whatsapp` (sem isso conta como Direto). Equipe logada e robôs não contam; nada de dado pessoal.
