@@ -1,0 +1,964 @@
+{
+ "g01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Contrato Mondelez/São Paulo de 3 anos, jan/2024, R$ 75 mi (R$ 25 mi/ano), vai até dez/2026",
+    "fonte": "https://www.meioemensagem.com.br/marketing/morumbis-como-fica-o-contrato-da-mondelez-com-o-sao-paulo",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Valor de R$ 75 mi vem de veículos esportivos, não das partes",
+    "fonte": "https://www.meioemensagem.com.br/marketing/morumbis-como-fica-o-contrato-da-mondelez-com-o-sao-paulo",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Tentativa de ir a 2030 e conversas encerradas em outubro; renovação descartada",
+    "fonte": "https://www.abcdoabc.com.br/sao-paulo-bate-o-martelo-sobre-naming-rights-d/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Meta de cerca de R$ 60 mi por temporada",
+    "fonte": "https://www.abcdoabc.com.br/sao-paulo-bate-o-martelo-sobre-naming-rights-d/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Placa MorumBis aprovada por unanimidade pela CPPU, 36 meses, R$ 2,3 mi, termo de cooperação, fachada volta ao original",
+    "fonte": "https://prefeitura.sp.gov.br/w/prefeitura-libera-placa-na-fachada-do-morumbi-e-exige-r-2-3-milh%C3%B5es-em-melhorias-no-entorno-%C2%A0",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem renovação, clube pode explorar direitos do estádio a partir de fev/2027 (DGABC 18/12)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375234/morumbis-tera-novo-nome-em-2027-veja-empresas-cotadas",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Marcelo Portugal Gouvêa assume em 1º de janeiro",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-sao-paulo-projeta-apresentacao-com-reforcos/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o clube não confirmou negociação avançada com nenhuma delas e houve desmentidos de companhias citadas.",
+    "certo": "o clube não confirmou negociação avançada com nenhuma delas.",
+    "fonte": "https://www.meioemensagem.com.br/marketing/morumbis-como-fica-o-contrato-da-mondelez-com-o-sao-paulo"
+   },
+   {
+    "trecho": "A expectativa, segundo as reportagens de outubro, é que a decisão fique para a nova diretoria, presidida por Marcelo Portugal Gouvêa, que assume em 1º de janeiro.",
+    "certo": "Segundo as reportagens de outubro, o novo contrato só deve ser assinado depois da posse da nova gestão; o presidente Marcelo Portugal Gouvêa assume em 1º de janeiro.",
+    "fonte": "https://www.abcdoabc.com.br/sao-paulo-bate-o-martelo-sobre-naming-rights-d/"
+   },
+   {
+    "trecho": "Enquanto isso, a fachada do estádio exibe o nome oficial, Estádio Cícero Pompeu de Toledo, que homenageia o ex-presidente do clube que idealizou a construção do Morumbi.",
+    "certo": "O nome oficial do estádio é Estádio Cícero Pompeu de Toledo.",
+    "fonte": "https://www.meioemensagem.com.br/marketing/morumbis-como-fica-o-contrato-da-mondelez-com-o-sao-paulo"
+   },
+   {
+    "trecho": "A decisão deve ficar com a nova diretoria, que assume em 1º de janeiro.",
+    "certo": "O novo contrato só deve ser assinado depois da posse da nova gestão, em 1º de janeiro.",
+    "fonte": "https://www.abcdoabc.com.br/sao-paulo-bate-o-martelo-sobre-naming-rights-d/"
+   }
+  ],
+  "motivo": "Fatos centrais confirmados. Saem: 'desmentidos' (a fonte traz só recusa a comentar), decisão 'com a nova diretoria' (fonte diz só que o contrato novo vem depois da posse) e a história de Cícero Pompeu de Toledo (sem fonte).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto Commons CC BY-SA com crédito. Texto próprio."
+  }
+ },
+ "g02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Jogos do São Paulo nas 8 rodadas (10/01 Mirassol em casa; 13/01 Portuguesa fora; 17/01 Corinthians; 20/01 Santos fora; 24/01 São Bernardo fora; 31/01 Botafogo; 06/02 Palmeiras; 14/02 Novorizontino fora)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/paulistao-2027-veja-a-tabela-completa-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas base, horários a definir, mudanças a pedido de TV/segurança",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/sao-paulo-no-paulistao-2027-veja-datas-e-ordem-dos-jogos-pela-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1ª fase de 10/01 a 14/02 (Itatiaia traz '14/1' por erro; ACidade ON e calendário confirmam 14/02, domingo)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/paulistao-2027-veja-a-tabela-completa-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 2/01, técnico Rafael Guanaes, Marcelo Portugal Gouvêa assume 1º/01 e quer reforços na apresentação",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-sao-paulo-projeta-apresentacao-com-reforcos/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com duas fontes. Contas de dias da semana e 'oito dias' conferidas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem foto ainda (foto_pendente); sem 'hoje/amanhã'."
+  }
+ },
+ "g03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 18 em Araras: Santos, Olímpica de Itabaiana-SE, Porto Vitória-ES, União São João",
+    "fonte": "https://www.lance.com.br/santos/copinha-2027-fpf-divulga-tabela-detalhada-da-primeira-fase-veja-jogos-do-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "3/01 19h Olímpica (CazéTV); 6/01 17h30 Porto Vitória (Record); 9/01 19h União São João (CazéTV)",
+    "fonte": "https://www.lance.com.br/santos/copinha-2027-fpf-divulga-tabela-detalhada-da-primeira-fase-veja-jogos-do-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Abertura 2/01 em São José do Rio Preto (Benedito Teixeira); final 25/01 no Pacaembu",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/fpf-divulga-tabela-detalhada-da-copinha-2027-veja-datas-horarios-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A transmissão da estreia é da CazéTV, no YouTube.",
+    "certo": "A transmissão da estreia é da CazéTV.",
+    "fonte": "https://www.lance.com.br/santos/copinha-2027-fpf-divulga-tabela-detalhada-da-primeira-fase-veja-jogos-do-santos.html"
+   }
+  ],
+  "motivo": "Só ajuste menor: 'no YouTube' não consta nas fontes. Resto confirmado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar foto oficial ou card TSP provisório"
+   ],
+   "motivo": "Base: Copinha. Sem foto ainda."
+  }
+ },
+ "g04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Obra começou em 7/12, 60 dias, liberação em meados de fev/2027",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "R$ 13,5 mi incluindo dois campos do CT, R$ 4,5 mi por campo; 95% bermuda/5% fibras; World Sports; drenagem instalada em 1996",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semelhante à Neo Química Arena; última partida 4x0 Botafogo com vaga na Libertadores",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-troca-gramado-vila-belmiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiros jogos do Paulistão como mandante fora da Vila, locais não definidos",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Desde segunda-feira, 7 de dezembro, o clube executa",
+    "certo": "Desde 7 de dezembro, o clube executa",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html"
+   },
+   {
+    "trecho": "A drenagem, que vem da construção original, de 1996, também será modernizada.",
+    "certo": "A drenagem, instalada originalmente em 1996, também será modernizada.",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html"
+   },
+   {
+    "trecho": " A renovação das estruturas do elenco profissional no centro de treinamento faz parte do mesmo pacote.",
+    "certo": "",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-inicia-troca-do-gramado-da-vila-belmiro-e-preve-retorno-em-fevereiro,be020f42a0968813132d72e8030cb5e49nqb92bk.html"
+   }
+  ],
+  "motivo": "Números confirmados. Corrige: a Vila não é de 1996 (só a drenagem), 'desde segunda-feira' fica datado numa matéria de sábado, e a renovação das estruturas do elenco não consta nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "g05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Palmeiras acertou Lucas Barbosa (25), do Bragantino, R$ 45 mi por 80% dos direitos; Erick Belé (19) vai ao Bragantino com recompra do Palmeiras",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo acerto confirmado por segunda fonte; ge deu primeiro",
+    "fonte": "https://www.otempo.com.br/sports/futebol-nacional/palmeiras/2026/12/19/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carreira: Inter de Bebedouro, Novorizontino, Santos (65j/7g/4a), Coritiba (5j), Juventude (56j/14g/5a), Bragantino (90j/16g/12a)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sem anúncio oficial dos clubes (as fontes não citam)",
+    "fonte": "https://www.otempo.com.br/sports/futebol-nacional/palmeiras/2026/12/19/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 28/12 (parte) e 6/01 (restante); estreia 10/01 contra o Capivariano fora",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Atacante de 25 anos é o primeiro reforço para 2027; Palmeiras paga",
+    "certo": "Atacante de 25 anos; Palmeiras paga",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "do Red Bull Bragantino, e fez dele o primeiro reforço para a temporada de 2027.",
+    "certo": "do Red Bull Bragantino.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "É o primeiro reforço do Palmeiras para 2027.",
+    "certo": "Segundo as reportagens, não há anúncio oficial dos clubes até a manhã de 19/12.",
+    "fonte": "https://www.otempo.com.br/sports/futebol-nacional/palmeiras/2026/12/19/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino"
+   },
+   {
+    "trecho": "Quem é o primeiro reforço do Palmeiras para 2027?",
+    "certo": "Quem o Palmeiras acertou do Red Bull Bragantino?",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "O Palmeiras, porém, manterá o direito de recompra do jovem, que fazia parte do grupo de crias da Academia de Futebol.",
+    "certo": "O Palmeiras, porém, manterá o direito de recompra do jovem.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "Em janeiro de 2024, foi para o Juventude, pelo qual fez",
+    "certo": "Depois, foi para o Juventude, pelo qual fez",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "Em seguida, o Bragantino o contratou, e em duas temporadas no clube de Bragança Paulista ele somou",
+    "certo": "No Red Bull Bragantino, de Bragança Paulista, somou",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-acerta-contratacao-de-atacante-do-red-bull-bragantino.html"
+   },
+   {
+    "trecho": "Belé estava entre os jovens que o Palmeiras pretendia usar no início do Paulistão, segundo a Gazeta Esportiva.",
+    "certo": "Segundo a Gazeta Esportiva, Belé era um dos cinco jovens que devem integrar o elenco profissional ao longo do Paulistão, embora ficasse fora dos primeiros compromissos.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/"
+   }
+  ],
+  "motivo": "Negócio, valores e idades confirmados por Lance! e O Tempo. Saem: 'primeiro reforço' (não consta), 'crias da Academia', 'janeiro de 2024', 'duas temporadas' (sem fonte) e a frase sobre Belé, que contradiz a Gazeta (ele ficaria fora dos primeiros jogos do Paulistão).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negócio acertado sem anúncio oficial; texto já atribui a ge/Lance!/O Tempo",
+    "Foto pendente: a do Lance! (Ari Ferreira) não pode ser baixada; usar a oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "g06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia terça 5/1/2027, 21h, Pinheiro-MA, Arena Crefisa Barueri",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 25 com sede em Barueri; Cascavel-PR 8/1 e Santa Cruz 11/1",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Allan Barcellos; tricampeonato; campeão em 2022 e 2023",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Preparação começou quarta (16/12) na Academia de Futebol, sob forte chuva",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lista final de 30 inscritos até 2/1",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kauan Lima, goleiro, convocado; técnico Paulo Victor Gomes; apresentação 4/1 na Granja Comary (Teresópolis-RJ)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Brasil x Venezuela 23/1 18h; Bolívia 25/1; Uruguai 29/1; Argentina 31/1; vale vaga no Mundial Sub-20",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Coutinho, meia, 20 anos, capitão, quarta Copinha, estreou no profissional em novembro; citação 'É nossa Copa do Mundo...' idêntica",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cinco jogadores com idade (Benedetti, Erick Belé, Luis Pacheco, Fabiano, Heittor) só se reapresentam em 28/12",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'sempre na Arena Crefisa' nos 3 jogos: só a estreia tem estádio citado; sede do grupo é Barueri",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o time enfrenta o Cascavel-PR em 8 de janeiro e o Santa Cruz em 11 de janeiro, sempre na Arena Crefisa.",
+    "certo": "o time enfrenta o Cascavel-PR em 8 de janeiro e o Santa Cruz em 11 de janeiro, também em Barueri.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/em-busca-do-tricampeonato-palmeiras-inicia-preparacao-para-a-copinha/"
+   }
+  ],
+  "motivo": "Confere com Gazeta Esportiva e site oficial do Palmeiras (citação de Coutinho e chuva estão na matéria oficial; recomendo incluí-la nas fontes). Só o estádio dos jogos 2 e 3 não foi confirmado: troca para 'em Barueri'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente: usar só foto oficial do clube/FPF"
+   ],
+   "motivo": ""
+  }
+ },
+ "g07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação em 26/12 e início da pré-temporada",
+    "fonte": "https://www.lance.com.br/corinthians/acabou-elenco-do-corinthians-ainda-passara-por-exames-antes-das-ferias.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Último jogo do Brasileirão contra o Remo em 2/12; exames em 3 e 4/12 no CT Dr. Joaquim Grava",
+    "fonte": "https://www.lance.com.br/corinthians/acabou-elenco-do-corinthians-ainda-passara-por-exames-antes-das-ferias.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vínculo até 31/12: Carrillo, Angileri, Lingard, Ramalho, Vitinho, Kaio César, Allan, Matheus Pereira, Hugo Faria",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-corre-contra-o-tempo-para-definir-futuro-do-elenco.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kaio César, Allan e Matheus Pereira emprestados",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-corre-contra-o-tempo-para-definir-futuro-do-elenco.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caramico, 17 anos, renovou até 25/10/2029; 22 gols em 33 jogos pelo Sub-17 em 2026; deve integrar o elenco na reapresentação (tendência)",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-acerta-renovacao-e-seedorf-deve-ter-reforco-da-base-em-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Seedorf como técnico",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-acerta-renovacao-e-seedorf-deve-ter-reforco-da-base-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Janikian assume em 4 de janeiro (Lance de 16/12 diz só 'janeiro'; o dia 4 consta na CNN Brasil)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ex-jogador-ricardinho-e-o-novo-executivo-de-futebol-do-corinthians/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'A ideia da comissão foi adiantar etapas da preparação' não consta na fonte conferida",
+    "fonte": "https://www.lance.com.br/corinthians/acabou-elenco-do-corinthians-ainda-passara-por-exames-antes-das-ferias.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A ideia da comissão técnica foi adiantar etapas da preparação e, em seguida, liberar o grupo para as férias.",
+    "certo": "Depois dos exames, o grupo foi liberado para as férias.",
+    "fonte": "https://www.lance.com.br/corinthians/acabou-elenco-do-corinthians-ainda-passara-por-exames-antes-das-ferias.html"
+   },
+   {
+    "trecho": "Segundo o Lance!, André Carrillo, Hugo, Vitinho, Jesse Lingard e Fabrizio Angileri têm vínculo até o fim de dezembro. O jornal também cita André Ramalho entre os nomes que o clube precisa resolver.",
+    "certo": "Segundo o Lance!, André Carrillo, Hugo Faria, Vitinho, Jesse Lingard, Fabrizio Angileri e André Ramalho têm vínculo até o fim de dezembro, e o clube corre contra o tempo para definir o futuro deles.",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-corre-contra-o-tempo-para-definir-futuro-do-elenco.html"
+   }
+  ],
+  "motivo": "Ramalho tem contrato até 31/12 como os demais (não é caso à parte); 'ideia da comissão' não confirmada. Resto confere. O dia 4 de janeiro vem da CNN Brasil (acrescentar às fontes). Grafia: CNN e Terra escrevem 'Sérgio Janikian'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente: usar só foto oficial do clube",
+    "Grafia 'Sérgio' com acento nas fontes (Terra/CNN)"
+   ],
+   "motivo": ""
+  }
+ },
+ "g08.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Ricardinho, diretor-técnico executivo de futebol; confirmado por Janikian em 8/12",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Globo divulgou e Itatiaia confirmou; Ricardinho deixa a Globo",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ex-jogador-ricardinho-e-o-novo-executivo-de-futebol-do-corinthians/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atribuições: formação técnica, integração com a base, organização do futebol",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Janikian assume em 4/1/2027",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ex-jogador-ricardinho-e-o-novo-executivo-de-futebol-do-corinthians/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seedorf segue técnico; Julio Cesar segue gerente; segundo executivo sem nome",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Saída de Marcelo Paz em outubro",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Passagens 1998-2002 e 2006; Mundial de Clubes 2000 e Copa do Brasil 2002",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato não divulgado",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-confirma-ricardinho-como-novo-executivo-de-futebol-para-2027,0cb5af358379a4f286b6b0e4dde1b3a9swtvcoqh.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos conferem com Terra e CNN Brasil. Nit: as fontes escrevem 'Sérgio Janikian' com acento.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de Ricardinho: só Commons/oficial; a da CNN (Globo) não pode"
+   ],
+   "motivo": ""
+  }
+ },
+ "d01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Calendário do Sertãozinho 2027 (Taubaté 17/1 fora, Osasco 24/1, Velo 27/1, Ituano 31/1 em casa, Marília 20/3 em casa): tabela oficial FPF gravada na base",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Última rodada 20/3 às 15h; 8 vão às quartas; 2 últimos caem para a A3 de 2028; finalistas sobem",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sertãozinho 5º com 25 pontos ao fim da 1ª fase e avançou à segunda fase",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Luketa contratado pelo Ituano; 9 gols pela A2 de 2026 (Futebol Interior; página não reaberta nesta conferência)",
+    "fonte": "https://www.futebolinterior.com.br/lateral-ex-briosa-no-ituano-para-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sertãozinho 2x1 Ferroviária (gols de Luketa e Matheus Prado, Araraquara); 6º com 22 pts antes da última rodada; fora das semifinais: NÃO confirmados (Metrópoles, ABC do ABC e Gazeta bloqueados)",
+    "fonte": "",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Touro chegou à última rodada da primeira fase em 6º lugar, com 22 pontos, e avançou para o quadrangular da segunda fase. Nele, venceu a Ferroviária por 2 a 1 em Araraquara, com gols de Luketa e Matheus Prado, mas não ficou entre os semifinalistas da divisão.",
+    "certo": "O Touro terminou a primeira fase em 5º lugar, com 25 pontos, e avançou à segunda fase da divisão.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097"
+   },
+   {
+    "trecho": "o time que revelou o artilheiro da A2 de 2026 e o clube que apostou nele para 2027.",
+    "certo": "o time pelo qual o artilheiro marcou 9 gols na A2 de 2026 e o clube que apostou nele para 2027.",
+    "fonte": "https://www.futebolinterior.com.br/lateral-ex-briosa-no-ituano-para-2027/"
+   },
+   {
+    "trecho": "Em 2026, o Sertãozinho chegou à segunda fase da A2 e venceu a Ferroviária por 2 a 1 no quadrangular.",
+    "certo": "Em 2026, o Sertãozinho terminou a primeira fase da A2 em 5º lugar, com 25 pontos, e avançou à segunda fase.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097"
+   }
+  ],
+  "motivo": "Calendário de 2027 confere. Saem o 2x1 na Ferroviária com gols, o '6º com 22 pontos' e a eliminação (não confirmados). Contratação de Luketa e 9 gols vêm de fonte única regional (Futebol Interior), que não reabri; Thiago deve olhar. 'Revelou' trocado (ele estava no Boavista-RJ antes).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação de Luketa e 9 gols em fonte única regional (Futebol Interior)",
+    "Foto Commons CC BY 3.0 (Renato Patinhas), já no banco de imagens"
+   ],
+   "motivo": ""
+  }
+ },
+ "d02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia dom. 17/1/2027 contra o São José, em casa; tabela divulgada em 1º/12 pela FPF",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última rodada 20/3, todos os jogos às 15h; quartas em 7 e 14/4; 2 últimos caem para a A3 de 2028; finalistas sobem",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Água Santa fora 24/1; Osasco fora 27/1; Taubaté em casa 31/1; XV de Piracicaba em casa 14/3; Ponte Preta fora 20/3 (tabela oficial FPF gravada na base)",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Monte Azul terminou a 1ª fase com 12 pontos e escapou do rebaixamento",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico José Oliveira, que assumiu na reta final da temporada, mantido para 2027",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-monte-azul-contrata-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atacante Wallace Moraes foi para o Marília",
+    "fonte": "https://www.futebolinterior.com.br/marilia-anuncia-atacante-ex-monte-azul-como-reforco-para-a-serie-a2-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Preparador físico Cristiano Fonseca, ex-Azuriz: não consta na fonte conferida",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-monte-azul-contrata-tecnico/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "14º com 11 pontos antes da última rodada (ABC do ABC bloqueado; Gazeta mostra 12 pontos no fim)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Antes da última rodada da primeira fase, era o 14º colocado, com 11 pontos, ainda ameaçado pela zona de queda, mas escapou e segue na divisão.",
+    "certo": "Terminou a primeira fase com 12 pontos e escapou da zona de queda, seguindo na divisão.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097"
+   },
+   {
+    "trecho": "Para 2027, o Azulão manteve o técnico José Oliveira, que assumiu na reta final da temporada, e reforçou a comissão técnica com o preparador físico Cristiano Fonseca, ex-Azuriz. O atacante Wallace Moraes deixou o clube e foi para o Marília.",
+    "certo": "Para 2027, o Azulão manteve o técnico José Oliveira, que assumiu na reta final da temporada. O atacante Wallace Moraes deixou o clube e foi para o Marília.",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-monte-azul-contrata-tecnico/"
+   },
+   {
+    "trecho": "Em 2026, o clube escapou do rebaixamento depois de ser o 14º antes da última rodada.",
+    "certo": "Em 2026, o clube terminou a primeira fase com 12 pontos e escapou do rebaixamento.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097"
+   },
+   {
+    "trecho": "José Oliveira segue como técnico e Cristiano Fonseca chegou como preparador físico.",
+    "certo": "José Oliveira segue como técnico para 2027.",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-monte-azul-contrata-tecnico/"
+   }
+  ],
+  "motivo": "Datas de 2027 conferem (Band e tabela FPF). Saem o preparador físico Cristiano Fonseca e o '14º com 11 pontos' (não confirmados).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de estádio do banco de imagens não foi aberta (Wikimedia 429): redator confere antes de usar"
+   ],
+   "motivo": ""
+  }
+ },
+ "d03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Água Santa 2x1 Osasco na última rodada da 1ª fase da A2 2026, em Diadema; XV de Piracicaba ficou com a 8ª vaga",
+    "fonte": "https://www.gazetaesportiva.com/?p=3767097",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ponte Preta x Osasco Sporting em 31/01/2027 (4ª rodada, Campinas)",
+    "fonte": "https://www.band.com.br/esportes/ponte-preta-estreia-fora-de-casa-contra-o-marilia-na-serie-a2-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027: 16 clubes, turno único, 15 rodadas, 8 às quartas, 2 caem, 2 finalistas sobem; última rodada em 20/03",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título e lide dependem de Kinho Forgiarini como técnico anunciado pelo clube: só achei Soccerway (referência, não vale) e o Instagram oficial não abriu para mim. Osasco 7º com 22 pontos antes da rodada não confirmado (abcdoabc e dgabc não abriram; a Gazeta não traz os pontos do Osasco). Jogos de 17/01 (XV), 24/01 (Sertãozinho), 27/01 (Monte Azul), Linense, Taubaté, Velo (14/03) e São José (20/03, como visitante) não têm fonte listada nem confirmei. Sem lide verificável: barrar. Pode ser refeita se o redator confirmar o técnico no Instagram oficial e a tabela na FPF.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Técnico não confirmado",
+    "Calendário sem fonte listada",
+    "7º com 22 pontos não confirmado"
+   ],
+   "motivo": "Fatos centrais sem fonte aceita."
+  }
+ },
+ "d04.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Velo abre a A2 2027 fora, contra a Portuguesa Santista, em 17/01",
+    "fonte": "https://costanorte.com.br/esportes/fpf-divulga-tabela-de-jogos-da-portuguesa-santista-no-paulistao-a2-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Velo rebaixado da A1 2026 (15/02) e Ponte Preta rebaixada (07/02)",
+    "fonte": "https://www.band.com.br/esportes/santos-rebaixa-velo-clube-se-garante-nas-quartas-do-paulistao-e-vai-enfrentar-o-novorizontino-202602152257",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série D: 3º do grupo com 13 pontos; elimina Água Santa nos pênaltis por 4 a 1 (0x0 e 1x1); cai para o São Luiz-RS (2x1, 1x2, agregado 3x3, pênaltis); vaga na Série D 2027",
+    "fonte": "https://www.dgabc.com.br/Noticia/4331833/agua-santa-perde-nos-penaltis-do-velo-clube-e-se-despede-da-serie-d | https://www.gazetaesportiva.com/?p=3820634 | https://www.futebolinterior.com.br/velo-clube-novo-ciclo-futuro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Brasil 2026: Velo passa pelo Vasco-AC nos pênaltis",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-do-brasil/velo-clube-bate-vasco-ac-nos-penaltis-e-avanca-a-segunda-fase-da-copa-do-brasil/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter de Limeira subiu à Série B 2027",
+    "fonte": "https://ncnews.com.br/2026/10/11/ferroviaria-e-inter-de-limeira-garantem-acesso-a-serie-b-de-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Planos 2027 e metas (acesso em 2027, elite em 2028), publicados em setembro",
+    "fonte": "https://www.futebolinterior.com.br/velo-clube-novo-ciclo-futuro/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título e lide são o 1º jogo em casa contra a Inter de Limeira em 24/01 (2ª rodada): nenhuma fonte aberta traz esse jogo, e as rodadas 3 e 4 também estão sem fonte. Pênaltis 5x3 contra o São Luiz e a citação de Reginaldo Breda ao Jornal Cidade só aparecem em agregador (noticias-do-brasil), que não abriu. Também sem fonte: Inter 'não passou da 1ª fase da A2 2026', 'primeira vez na Série D', campanha 3V/4E/3D com 10 gols e quem avançou do grupo. Sem lide verificável: barrar. Pode ser refeita só com o que está CONFIRMADO acima mais a tabela oficial da FPF.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspas de Breda só em agregador",
+    "Jogo em casa de 24/01 sem fonte",
+    "Foto do Futebol Interior sem autorização"
+   ],
+   "motivo": "Citação e lide sem fonte aceita."
+  }
+ },
+ "d05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Volta da semifinal da Copa Paulista: União São João 2x1 Grêmio Prudente, Hermínio Ometto, Araras, 03/10/2026; ida 0x0; Bruninho 44' 1T, Léo Souza 23' 2T, Kaio Cristian 31' 2T; USJ pega o São José na final",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A3 2027: 15 rodadas, 16 clubes, início em 24/01 (domingo), Prudente na A3",
+    "fonte": "https://www.futebolinterior.com.br/fpf-divulga-detalhes-serie-a3-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela da A3 divulgada em 09/12/2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373429/fpf-divulga-tabela-da-a3-do-paulista-ec-sao-bernardo-estreia-fora-de-casa",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Prudente nas rodadas 1 a 5, 14 e 15 (Bebedouro 24/01, USJ 31/01, Catanduva 03/02, São Bento 06/02, Jaú 14/02, Bandeirante 21/03, Rio Branco 27/03)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Carcará estreia fora de casa",
+    "certo": "O Grêmio Prudente estreia fora de casa",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "recebe no Prudentão o União São João",
+    "certo": "recebe o União São João",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "e o Arara avançou para a final",
+    "certo": "e o União São João avançou para a final",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "o Carcará visita o Catanduva",
+    "certo": "o Prudente visita o Catanduva",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "tem o Carcará em casa contra o Rio Branco",
+    "certo": "tem o Prudente em casa contra o Rio Branco",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "Carcará abre a competição",
+    "certo": "O Prudente abre a competição",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "recebe o Arara na 2ª rodada",
+    "certo": "recebe o União São João na 2ª rodada",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "estreia e reencontro com o Arara",
+    "certo": "estreia e reencontro com o União São João",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   },
+   {
+    "trecho": "O Carcará encerra a primeira fase",
+    "certo": "O Prudente encerra a primeira fase",
+    "fonte": "https://www.gazetaesportiva.com/?p=3866361"
+   }
+  ],
+  "motivo": "Copa Paulista confere inteira. A página da FPF não abriu para mim: os jogos da A3 ficam ATRIBUIDO à FPF, mas batem sem conflito com d06 e d07 e com a dgabc (rodada 1 e última rodada do São Bernardo); dias da semana corretos. Apelidos 'Carcará' e 'Arara' e o estádio 'Prudentão' não estão nas fontes (a tabela traz estádio a definir): saem. Foto ainda pendente.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tabela da FPF não aberta pelo Chefe",
+    "Foto pendente"
+   ],
+   "motivo": "Calendário atribuído à FPF sem abertura da página."
+  }
+ },
+ "d06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Pré-temporada iniciada, técnico Paulo Schardong, 38 dias até a estreia, mais de 30 jogadores, goleiros Pedro Nagel e Gabriel Ribeiro, zagueiro Henrique Capela",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'Gurizada nova, gurizada jovem, gurizada que eu costumo dizer com apetite para jogar'",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Schardong: 206 jogos, 90 vitórias, 66,7% recente por Boa Esporte, Operário e Bom Jesus",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A3 2026: 11º, 18 pontos, 4V 6E 5D; Copa Paulista: eliminado no play-in pelo União São João",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia em 24/01 (domingo) contra o Paulista, no Pedrão, em Birigui",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rodada 2 no EC São Bernardo (31/01), rodada 3 Rio Branco em casa (03/02), rodada 15 no XV de Jaú (27/03)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "já fez dois treinos em Birigui",
+    "certo": "já treinou em dois períodos em Birigui",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/"
+   },
+   {
+    "trecho": "Leão da Noroeste tem 38 dias",
+    "certo": "Bandeirante tem 38 dias",
+    "fonte": "https://www.futebolinterior.com.br/bandeirante-preparacao-inicio-shardong/"
+   }
+  ],
+  "motivo": "A fonte diz 'dois períodos' de trabalho, não 'dois treinos'. 'Leão da Noroeste' (subtítulo) não está nas fontes: sai. Citação confere palavra por palavra. Tabela da FPF não abriu para mim (ATRIBUIDO), sem conflito com as outras matérias do lote. Foto: usar só Divulgação do clube ou o escudo do banco.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tabela da FPF não aberta pelo Chefe",
+    "Foto pendente"
+   ],
+   "motivo": "Calendário atribuído à FPF sem abertura da página."
+  }
+ },
+ "d07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "A3 2027 começa em 24/01, 15 rodadas, 16 clubes (Catanduva e XV de Jaú inclusos), última rodada em 27/03",
+    "fonte": "https://www.futebolinterior.com.br/fpf-divulga-detalhes-serie-a3-2027/ | https://www.dgabc.com.br/Noticia/4373429/fpf-divulga-tabela-da-a3-do-paulista-ec-sao-bernardo-estreia-fora-de-casa",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela divulgada pela FPF em 09/12/2026; horários e estádios a definir",
+    "fonte": "https://www.dgabc.com.br/Noticia/4373429/fpf-divulga-tabela-da-a3-do-paulista-ec-sao-bernardo-estreia-fora-de-casa",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Os 15 jogos do Catanduva (datas, adversários e mandos), 7 em casa e 8 fora",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "traz o clássico regional contra o Rio Preto, fora de casa. É o único jogo desse trecho da tabela com horário já definido: 15h.",
+    "certo": "traz o jogo contra o Rio Preto, fora de casa. Horário e estádio ainda serão definidos pela FPF.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692"
+   }
+  ],
+  "motivo": "Não consegui abrir a página da FPF (única fonte): a lista dos 15 jogos fica ATRIBUIDO. Conferi que ela não contradiz as outras matérias do lote (Prudente rodada 3 em Catanduva 03/02, Bandeirante em Catanduva 07/03, Paulista 28/02, EC São Bernardo na rodada 14 e Francana/São Bernardo na última rodada), que as contas fecham (7 casa + 8 fora; 15 rodadas) e que os dias da semana batem (03/02 e 17/02 são quartas). Saem 'clássico regional' (não está na fonte) e 'único jogo com horário definido, 15h' (sem confirmação; a última rodada costuma ter horário único e a tabela diz horário a definir). Revisão humana pede um olhar na tabela original.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tabela da FPF não aberta pelo Chefe",
+    "Foto pendente"
+   ],
+   "motivo": "Única fonte (FPF) não conferida diretamente."
+  }
+ },
+ "d11.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Comercial x QFC-RN 03/01 18h45; x Capivariano 06/01 16h45; x Botafogo-RJ 09/01 10h; Palma Travassos, Ribeirão Preto",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Informação divulgada em 16/12/2026",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "03/01/2027 cai num domingo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O torneio de base também coincide com a preparação do time profissional para a Série A4 de 2027.",
+    "certo": "O torneio de base é disputado em janeiro de 2027.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   },
+   {
+    "trecho": "A informação de transmissão ainda não foi confirmada pela organização para os jogos do Comercial.",
+    "certo": "A fonte consultada não traz informação de transmissão dos jogos do Comercial.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   },
+   {
+    "trecho": "e o preço de ingressos, que ainda não foram informados pela organização.",
+    "certo": "e o preço de ingressos, que a fonte consultada não informa.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   }
+  ],
+  "motivo": "Jogos, horários, adversários e estádio conferem na fonte (publicada 16/12/2026). Saem: menção à Série A4 de 2027 (a fonte não fala de A4) e as frases que afirmam que transmissão e ingressos 'não foram confirmados pela organização' (a fonte só não os menciona; Copinha costuma ter transmissão). Verifique o resto: 'QFC' como clube do RN só pela sigla '-RN' da fonte. Foto: card do TSP provisório.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (card do TSP provisório)"
+   ],
+   "motivo": ""
+  }
+ }
+}
