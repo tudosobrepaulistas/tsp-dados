@@ -230,7 +230,17 @@ def gerar():
                 "Os portões abrem de 1h30 a 2h antes de cada jogo.",
                 "Pelo regulamento, a cobrança de ingressos nas sedes só acontece com autorização da FPF, e a venda é feita pela empresa contratada pela federação.",
                 "Os preços de 2027 ainda não foram divulgados. O TSP atualiza esta aba assim que a FPF anunciar valores e datas de venda."],
-            "status": "Preços e início da venda de 2027: em atualização."},
+            "status": "Preços e início da venda de 2027: em atualização.",
+            "faq": [
+                ["Onde comprar ingresso da Copinha 2027?", "Só na plataforma oficial da Federação Paulista, fpf.soudaliga.com.br. Desconfie de perfis e sites que vendem ingresso por fora: o canal oficial é a plataforma da federação."],
+                ["Quanto custa o ingresso da Copinha 2027?", "A FPF ainda não divulgou os preços de 2027. Em edições recentes, parte dos jogos da 1ª fase teve entrada gratuita com retirada antecipada pela internet. O TSP atualiza esta resposta assim que a federação anunciar."],
+                ["Como fazer o cadastro para retirar o ingresso?", "Acesse fpf.soudaliga.com.br, crie a conta com seus dados pessoais e escolha o jogo. O ingresso fica vinculado ao seu cadastro."],
+                ["Posso tirar ingresso para amigos e família?", "Sim, até 5 pessoas por cadastro. Os acompanhantes também precisam estar cadastrados na plataforma."],
+                ["Tem meia-entrada na Copinha?", "Quando houver cobrança, a meia-entrada vale para quem a lei garante: estudantes, idosos a partir de 60 anos, pessoas com deficiência (e um acompanhante) e jovens de baixa renda com ID Jovem. Leve o documento que comprova o direito."],
+                ["Preciso levar documento?", "Sim. O ingresso é nominal ao cadastro: leve um documento oficial com foto e o ingresso impresso ou no celular (QR Code)."],
+                ["Que horas abrem os portões?", "De 1h30 a 2h antes de cada jogo. Chegue cedo: em rodadas com dois jogos no mesmo estádio, a fila se forma antes."],
+                ["Dá para comprar na bilheteria do estádio?", "A venda oficial é feita pela empresa contratada pela FPF. Se houver bilheteria em alguma sede, a federação e o clube da cidade avisam antes do jogo; o TSP repete o aviso no pré-jogo."],
+                ["Como saber se o ingresso acabou?", "A disponibilidade aparece na própria plataforma da FPF. Jogos dos grandes e clássicos regionais costumam esgotar primeiro."]]},
         "fontes": [FONTE_SERVICO, FONTE_TABELA, FONTE_REG],
     }
     (RAIZ / "api").mkdir(exist_ok=True)
