@@ -3,6 +3,32 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-19 (dados de ontem, 18/12; hoje até 8h55)
+Ainda só 2 dias de medição: sem semana anterior para comparar. Variação = 18/12 contra 17/12.
+
+| KPI | Anteontem (17/12) | Ontem (18/12) | Hoje até 8h55 |
+|---|---|---|---|
+| Cliques nos grupos de clube | 10 | 22 (+120%) | 1 (Corinthians) |
+| Cliques no TSP STATS | 1 | 2 | 0 |
+| Compartilhamentos das estatísticas | 3 | 2 | 1 |
+| Botão fixo "Grupos dos times" (hub) | 1 | 5 | 0 |
+| Cliques em outros links (cta) | 16 | 7 | 2 |
+| Entradas / saídas / saldo / membros | sem dado | sem dado | – |
+| Conversão (entradas ÷ cliques) | sem dado | sem dado | – |
+| Links quebrados | 0 | 0 (33 de 33 ok, checados às 4h21) | – |
+
+Cliques por grupo (18/12): São Paulo 4, Água Santa 2, Corinthians 2, Palmeiras 2, e 1 cada: Botafogo-SP, Bragantino, Capivariano, Ferroviária, Guarani, Inter de Limeira, Ituano, Marília, Mirassol, Santo André, Santos, Sertãozinho.
+Cliques por lugar do link (18/12): hub 17 (77%), fórum 3, barra 1, topo 1. Em 17/12 a barra liderava (3 de 10): o botão fixo mudou o jogo e a barra caiu de 3 para 1.
+**Sem nenhum clique em 2 dias (10 grupos):** Juventus, Linense, Monte Azul, Osasco Sporting, Portuguesa Santista, Primavera, São Bernardo, São José, Taubaté, Velo Clube.
+Entradas: `api/whatsapp_grupos.json` continua vazio (a medição das 23h37 ainda não gravou nada).
+
+Top matérias (14 dias): Gui Negão/Corinthians, trio da base do Corinthians, Vinícius/Novorizontino, União São João na A3, Rio Claro na A3 (2 cada); "Home Blocos" também 2 (clique veio da home, não de matéria).
+
+### 3 melhorias para hoje
+1. **O botão fixo (hub) trouxe 17 de 22 cliques (77%) e a barra só 1**: manter o botão fixo em todas as páginas e testar A/B o texto dele ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp"); medir amanhã os cliques do lugar "hub".
+2. **10 grupos com 0 cliques em 2 dias (Juventus, Linense, Monte Azul, Osasco, Portuguesa Santista, Primavera, São Bernardo, São José, Taubaté, Velo Clube)**: colocar 1 matéria de cada um desses clubes no turno das 10h/14h com a chamada do grupo logo depois do 3º parágrafo.
+3. **Entradas sem medição (0 dado) e conversão impossível de calcular**: pedir ao Rodrigo para conferir a tarefa das 23h37 (`whatsapp_grupos.py registrar`) no WhatsApp Web; sem isso não sabemos se os 23 cliques viram membros.
+
 ## 2026-12-18 (dados de ontem, 17/12; a medição dos cliques começou em 17/12)
 Sem semana anterior para comparar ainda.
 
