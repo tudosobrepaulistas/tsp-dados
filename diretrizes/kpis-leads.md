@@ -3,6 +3,34 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-20 (dados de ontem, 19/12; hoje até 8h55)
+Ainda só 4 dias de medição (desde 17/12): sem semana anterior. Variação = 19/12 contra 18/12.
+
+| KPI | 18/12 | Ontem (19/12) | Hoje até 8h55 |
+|---|---|---|---|
+| Cliques nos grupos de clube | 22 | 8 (-64%) | 2 (Santos, Juventus) |
+| Cliques no TSP STATS | 2 | 1 | 0 |
+| Compartilhamentos das estatísticas | 2 | 4 (+100%) | 0 |
+| Botão fixo "Grupos dos times" (hub) | 5 | 5 | 2 |
+| Cliques em outros links (cta) | 7 | 5 | 0 |
+| Entradas / saídas / saldo / membros | sem dado | sem dado | – |
+| Conversão (entradas ÷ cliques) | sem dado | sem dado | – |
+| Links quebrados | 0 | 0 confirmado; 16 de 33 "sem resposta" | – |
+
+Cliques por grupo (19/12): Santos 2, São Paulo 2, Bragantino, Corinthians, Novorizontino, Santo André 1 cada.
+Cliques por lugar do link nos grupos (19/12): fórum 3, hub 2, barra 1, pílula 1, faixa 1. Em 18/12 o hub fez 17 de 22; ontem caiu para 2 de 8 (o pico de 18/12 parece ter sido novidade do botão).
+Compartilhamentos (19/12): card do Paulistão A3 3, simulador A1 1.
+**Sem nenhum clique em 4 dias (9 grupos):** Linense, Monte Azul, Osasco Sporting, Portuguesa Santista, Primavera, São Bernardo, São José, Taubaté, Velo Clube.
+Entradas: `api/whatsapp_grupos.json` continua vazio (a tarefa das 23h37 nunca gravou nada).
+**Atenção links:** a checagem de 04h21 deu "sem resposta" (não "quebrado") em 16 convites: Inter de Limeira, Ituano, Linense, Marília, Monte Azul, Osasco, Ponte Preta, Portuguesa Santista, Santo André, São José, Sertãozinho, Taubaté, Velo Clube, Votuporanguense, XV de Piracicaba e TSP STATS. Todos em sequência, entre 04:21:51 e 04:21:54, o que sugere limite do WhatsApp na checagem, e não convite caído. Em 18/12 estavam 33 de 33 ok. Não dá para afirmar que quebrou.
+
+Top matérias (14 dias): Santos retoma obras na Vila Belmiro (3); Felipe Cruz/Primavera, Gui Negão/Corinthians, União São João na A3, trio da base do Corinthians, Vinícius/Novorizontino, Rio Claro na A3 (2 cada).
+
+### 3 melhorias para hoje
+1. **Cliques nos grupos caíram de 22 para 8 (-64%) e o hub foi de 17 para 2**: o efeito novidade do botão fixo passou. Testar A/B o texto do botão ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp") e medir os cliques do lugar "hub" amanhã.
+2. **9 grupos com 0 cliques em 4 dias (Linense, Monte Azul, Osasco, Portuguesa Santista, Primavera, São Bernardo, São José, Taubaté, Velo Clube)**: 1 matéria de cada um nos turnos das 10h e 14h, com a chamada do grupo logo depois do 3º parágrafo. Primavera tem matéria forte (Felipe Cruz, 2 ações) e ainda 0 cliques: conferir se a chamada do grupo aparece nela.
+3. **16 convites sem resposta na checagem e entradas sem medição**: pedir ao Rodrigo para abrir 3 desses links (Ponte Preta, XV, Ituano) e confirmar se entram; e conferir a tarefa das 23h37 no WhatsApp Web, sem ela não há conversão.
+
 ## 2026-12-19 (dados de ontem, 18/12; hoje até 8h55)
 Ainda só 2 dias de medição: sem semana anterior para comparar. Variação = 18/12 contra 17/12.
 
