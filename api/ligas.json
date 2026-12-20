@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/ligas.py. Não edite.",
- "gerado": "2026-12-17T23:46-03:00",
+ "gerado": "2026-12-20T04:53-03:00",
  "ligas": {
   "campeonato-ingles": {
    "times": {
@@ -20210,7 +20210,19 @@
       "casa": "Bayern de Munique",
       "fora": "Werder Bremen",
       "fontes": [
-       "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14"
+       "https://fcbayern.com/en/news/matchreports/2026/12/match-report-bundesliga-fc-bayern-v-werder-bremen-181226",
+       "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+      ],
+      "placar": [
+       2,
+       0
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "fontes_stats": [
+       "https://fcbayern.com/en/news/matchreports/2026/12/match-report-bundesliga-fc-bayern-v-werder-bremen-181226"
       ]
      },
      {
@@ -21716,6 +21728,25 @@
      "pos": 1
     },
     {
+     "time": "Bayern de Munique",
+     "j": 14,
+     "v": 8,
+     "e": 5,
+     "d": 1,
+     "gp": 34,
+     "gc": 13,
+     "ult": [
+      "E",
+      "E",
+      "V",
+      "D",
+      "V"
+     ],
+     "pts": 29,
+     "sg": 21,
+     "pos": 2
+    },
+    {
      "time": "Bayer Leverkusen",
      "j": 13,
      "v": 9,
@@ -21732,7 +21763,7 @@
      ],
      "pts": 28,
      "sg": 13,
-     "pos": 2
+     "pos": 3
     },
     {
      "time": "Freiburg",
@@ -21751,25 +21782,6 @@
      ],
      "pts": 27,
      "sg": 14,
-     "pos": 3
-    },
-    {
-     "time": "Bayern de Munique",
-     "j": 13,
-     "v": 7,
-     "e": 5,
-     "d": 1,
-     "gp": 32,
-     "gc": 13,
-     "ult": [
-      "V",
-      "E",
-      "E",
-      "V",
-      "D"
-     ],
-     "pts": 26,
-     "sg": 19,
      "pos": 4
     },
     {
@@ -21812,21 +21824,21 @@
     },
     {
      "time": "Werder Bremen",
-     "j": 13,
+     "j": 14,
      "v": 5,
      "e": 4,
-     "d": 4,
+     "d": 5,
      "gp": 25,
-     "gc": 23,
+     "gc": 25,
      "ult": [
-      "D",
       "V",
       "E",
+      "D",
       "D",
       "D"
      ],
      "pts": 19,
-     "sg": 2,
+     "sg": 0,
      "pos": 7
     },
     {
@@ -22054,24 +22066,24 @@
     12,
     13
    ],
-   "ultima_rodada": 13,
-   "completa": true,
+   "ultima_rodada": 14,
+   "completa": false,
    "numeros": {
     "times": {
      "Bayern de Munique": {
-      "jogos": 13,
+      "jogos": 14,
       "ft": {
-       "0.5": 85,
-       "1.5": 77,
-       "2.5": 69
+       "0.5": 86,
+       "1.5": 79,
+       "2.5": 64
       },
-      "ambas_sim": 69,
+      "ambas_sim": 64,
       "ht": {
        "0.5": 100,
-       "1.5": 50,
+       "1.5": 33,
        "2.5": 0
       },
-      "ht_jogos": 2,
+      "ht_jogos": 3,
       "esc": {
        "7.5": 50,
        "8.5": 50,
@@ -22094,8 +22106,8 @@
       "car_jogos": 1,
       "car_media": 3.0,
       "casa": {
-       "j": 6,
-       "v": 4,
+       "j": 7,
+       "v": 5,
        "e": 2,
        "d": 0
       },
@@ -22683,19 +22695,19 @@
       }
      },
      "Werder Bremen": {
-      "jogos": 13,
+      "jogos": 14,
       "ft": {
        "0.5": 100,
-       "1.5": 92,
-       "2.5": 77
+       "1.5": 93,
+       "2.5": 71
       },
-      "ambas_sim": 69,
+      "ambas_sim": 64,
       "ht": {
        "0.5": 100,
-       "1.5": 50,
+       "1.5": 33,
        "2.5": 0
       },
-      "ht_jogos": 2,
+      "ht_jogos": 3,
       "esc": {
        "7.5": 100,
        "8.5": 100,
@@ -22724,10 +22736,10 @@
        "d": 1
       },
       "fora": {
-       "j": 6,
+       "j": 7,
        "v": 1,
        "e": 2,
-       "d": 3
+       "d": 4
       }
      },
      "Schalke 04": {
@@ -22924,67 +22936,6 @@
      }
     },
     "proximos": [
-     {
-      "data": "2026-12-18",
-      "hora": "16:30",
-      "casa": "Bayern de Munique",
-      "fora": "Werder Bremen",
-      "resultado": {
-       "casa": 58,
-       "empate": 33,
-       "fora": 9,
-       "amostra": [
-        6,
-        6
-       ]
-      },
-      "ft": {
-       "0.5": 92,
-       "1.5": 84,
-       "2.5": 73
-      },
-      "ambas_sim": 69,
-      "ht": {
-       "0.5": 100,
-       "1.5": 50,
-       "2.5": 0
-      },
-      "esc": {
-       "7.5": 75,
-       "8.5": 75,
-       "9.5": 75,
-       "10.5": 75,
-       "11.5": 50,
-       "12.5": 50,
-       "13.5": 50,
-       "14.5": 0
-      },
-      "car": {
-       "1.5": 100,
-       "2.5": 100,
-       "3.5": 50,
-       "4.5": 0,
-       "5.5": 0
-      },
-      "amostra": {
-       "jogos": [
-        13,
-        13
-       ],
-       "ht": [
-        2,
-        2
-       ],
-       "esc": [
-        2,
-        1
-       ],
-       "car": [
-        1,
-        1
-       ]
-      }
-     },
      {
       "data": "2026-12-19",
       "hora": "11:30",
@@ -23854,14 +23805,14 @@
        ]
       },
       "ft": {
-       "0.5": 88,
-       "1.5": 81,
-       "2.5": 77
+       "0.5": 89,
+       "1.5": 82,
+       "2.5": 74
       },
-      "ambas_sim": 69,
+      "ambas_sim": 66,
       "ht": {
        "0.5": 100,
-       "1.5": 50,
+       "1.5": 42,
        "2.5": 0
       },
       "esc": {
@@ -23884,11 +23835,11 @@
       "amostra": {
        "jogos": [
         13,
-        13
+        14
        ],
        "ht": [
         2,
-        2
+        3
        ],
        "esc": [
         2,
@@ -23916,13 +23867,13 @@
       },
       "ft": {
        "0.5": 96,
-       "1.5": 88,
-       "2.5": 70
+       "1.5": 89,
+       "2.5": 66
       },
-      "ambas_sim": 66,
+      "ambas_sim": 63,
       "ht": {
        "0.5": 100,
-       "1.5": 50,
+       "1.5": 42,
        "2.5": 0
       },
       "esc": {
@@ -23944,11 +23895,11 @@
       },
       "amostra": {
        "jogos": [
-        13,
+        14,
         13
        ],
        "ht": [
-        2,
+        3,
         2
        ],
        "esc": [
@@ -24023,10 +23974,10 @@
       }
      }
     ],
-    "jogos": 117,
+    "jogos": 118,
     "de": "2026-08-28",
-    "ate": "2026-12-13",
-    "com_intervalo": 18,
+    "ate": "2026-12-18",
+    "com_intervalo": 19,
     "com_escanteios": 16,
     "com_cartoes": 16
    }
