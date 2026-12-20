@@ -10,7 +10,11 @@ Todo vídeo de coletiva ou entrevista do canal oficial de um clube rende PELO ME
 Agenda dos 4 desdobramentos (a partir do dia seguinte ao vídeo):
   - "2+2": 2 no dia seguinte e 2 no outro dia, 10h entre as do mesmo dia (08h e 18h);
   - "1x4": 1 por dia nos 4 dias seguintes, sempre 18h ou mais entre uma e outra (todas às 10h).
-  Padrão (`auto`): "2+2" se o clube joga nos próximos 4 dias (a fala esfria rápido), senão "1x4".
+  - "2d" (20/12/2026, Thiago: "mais profundidade nas coletivas e matérias agendadas para os próximos dias, de 2 em 2 dias"):
+    5 desdobramentos, 1 a cada 2 dias (10h), começando 2 dias depois da coletiva.
+  Padrão (`auto`): "2+2" se o clube joga nos próximos 4 dias (a fala esfria rápido), senão "2d".
+  GERAL com profundidade: quem é (idade, carreira, números com fonte), o que disse em cada tema (H2 em forma de pergunta),
+  contexto do clube (grupo, datas, próximos jogos da base), aspas só da transcrição, links internos.
 
 Fotos: prints do próprio vídeo (YouTube gera quadros do vídeo em 1280x720): geral = maxresdefault,
 desdobramentos = maxres1, maxres2, maxres3 (o 4º repete um quadro: a miniatura e o sddefault costumam ser ARTE do clube, que não vale como foto). Crédito: "Foto: Divulgação/<Clube> (reprodução do vídeo oficial)".
@@ -20,7 +24,7 @@ maquina/transcricoes/<ID>.txt (`coletivas.py transcricao ID < arquivo`). É lege
 maiúsculas; palavra duvidosa = paráfrase fora das aspas. O Chefe de Redação confere as aspas contra esse arquivo.
 
 Uso:
-  python3 ferramentas/coletivas.py plano VIDEO_ID --clube SLUG [--plano auto|2+2|1x4] [--desde AAAA-MM-DD]
+  python3 ferramentas/coletivas.py plano VIDEO_ID --clube SLUG [--plano auto|2+2|1x4|2d] [--desde AAAA-MM-DD]
   python3 ferramentas/coletivas.py transcricao VIDEO_ID  (lê o texto da transcrição pela entrada padrão)
 """
 import datetime
@@ -58,6 +62,8 @@ def horarios(slug, plano, desde=None):
     dia = lambda n, h: datetime.datetime(d0.year, d0.month, d0.day, h, m, tzinfo=BR) + datetime.timedelta(days=n)  # noqa: E731
     if plano == "2+2":
         hs = [dia(0, 8), dia(0, 18), dia(1, 8), dia(1, 18)]          # 10h entre as do mesmo dia
+    elif plano == "2d":
+        hs = [dia(1 + 2 * k, 10) for k in range(5)]                  # 1 a cada 2 dias
     else:
         hs = [dia(0, 10), dia(1, 10), dia(2, 10), dia(3, 10)]        # 24h entre uma e outra (mínimo 18h)
     for a, b in zip(hs, hs[1:]):
@@ -80,12 +86,12 @@ def cmd_plano(a):
         raise SystemExit("ERRO: --clube SLUG")
     plano = opc(a, "--plano", "auto")
     if plano == "auto":
-        plano = "2+2" if joga_em_breve(slug) else "1x4"
+        plano = "2+2" if joga_em_breve(slug) else "2d"
     desde = datetime.date.fromisoformat(opc(a, "--desde")) if opc(a, "--desde") else None
     hs = horarios(slug, plano, desde)
     fotos = [f for f in FOTOS if foto_ok(vid, f)]
     tem_trans = (TRANS / f"{vid}.txt").exists()
-    print(f"Vídeo {vid} · clube {slug} · plano {plano} ({'clube joga nos próximos 4 dias' if plano == '2+2' else '1 por dia'})")
+    print(f"Vídeo {vid} · clube {slug} · plano {plano} ({'clube joga nos próximos 4 dias' if plano == '2+2' else '1 a cada 2 dias' if plano == '2d' else '1 por dia'})")
     print(f"Transcrição: {'OK em maquina/transcricoes/' + vid + '.txt' if tem_trans else 'FALTA: leia o painel Transcrição do YouTube no navegador e grave com `coletivas.py transcricao ' + vid + '`'}")
     print("1. GERAL (publica direto): tipo video, título terminado em 'assista', foto " + (f"https://i.ytimg.com/vi/{vid}/{fotos[0]}.jpg" if fotos else "?"))
     quadros = [f for f in fotos if f.startswith("maxres") and f != "maxresdefault"] or fotos

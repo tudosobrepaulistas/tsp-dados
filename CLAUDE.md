@@ -168,7 +168,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     (Thiago ou Vinicius decidem o que ninguém pegou).
     **Coletivas e entrevistas em vídeo (13/12/2026):** cada vídeo rende 5 matérias: 1 GERAL (publica direto) + 4 DESDOBRAMENTOS
     (rascunho com revisão humana, agendados: 2+2 com 10h no mesmo dia, ou 1 por dia com 18h ou mais). Aspas só da transcrição do
-    YouTube lida no navegador (`maquina/transcricoes/`). Como fazer: `ferramentas/coletivas.py` e `diretrizes/cotas.md`.
+    YouTube lida no navegador (`maquina/transcricoes/`). **20/12/2026 (Thiago):** mais profundidade (perfil com números e fonte, cada tema da
+    fala em H2 de pergunta, contexto do clube) e desdobramentos de 2 em 2 dias quando o clube não joga logo (`--plano 2d`, 5 matérias). Como fazer: `ferramentas/coletivas.py` e `diretrizes/cotas.md`.
 
 32. **Turnos, redatores e economia (16/12/2026, regra do Thiago):** a Máquina escreve em 4 turnos por dia (10h, 14h, 18h, 22h),
     20 matérias por turno: 8 dos 4 grandes (2 de cada) e 12 das demais equipes, de A1 até os clubes sem divisão, sempre o clube há mais
