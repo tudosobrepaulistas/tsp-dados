@@ -1,0 +1,38 @@
+{
+"01.json": {
+ "veredito": "corrigir",
+ "conferidos": [
+  {"fato": "Jogo de volta da final do Paulistão Feminino, Ferroviária x Palmeiras, domingo (20), 15h30, Arena Fonte Luminosa, Araraquara", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/", "status": "CONFIRMADO"},
+  {"fato": "Ida na quarta (16), Arena Crefisa Barueri, 1 x 1, com gol de Melanie Chirinos (a fonte não diz por qual time)", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/", "status": "CONFIRMADO"},
+  {"fato": "Fonte oficial do clube lista a final como segundo e decisivo confronto; Palmeiras busca o pentacampeonato (não 'tri seguido')", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/", "status": "CONFIRMADO"},
+  {"fato": "Transmissão: a fonte não informa; texto diz corretamente que não há confirmação", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/", "status": "CONFIRMADO"}
+ ],
+ "correcoes": [
+  {"trecho": "O Palmeiras, que já foi campeão nas últimas edições, busca o tricampeonato seguido, enquanto a Ferroviária quer o título dentro de casa, diante da torcida.", "certo": "O Palmeiras busca o pentacampeonato, segundo o site oficial do clube, enquanto a Ferroviária quer o título dentro de casa, diante da torcida. Se o placar agregado terminar empatado, o título será decidido nos pênaltis.", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"},
+  {"trecho": "o clube paulista de Araraquara tenta o título diante da principal rival da decisão.", "certo": "a Ferroviária tenta o título diante do Palmeiras.", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"},
+  {"trecho": "O TSP já publicou a entrevista de Léo Mendes após o empate da ida e os melhores momentos do primeiro jogo, que ajudam a entender o que cada lado espera da decisão.", "certo": "(remover o parágrafo: não está nas fontes; só manter se o redator confirmar os links das matérias no site)", "fonte": ""},
+  {"trecho": "coloca em jogo o título e a busca do Palmeiras pelo tri seguido", "certo": "coloca em jogo o título e a busca do Palmeiras pelo pentacampeonato", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"},
+  {"trecho": "O Palmeiras busca o tricampeonato seguido.", "certo": "O Palmeiras busca o pentacampeonato.", "fonte": "https://palmeiras.com.br/noticias/palmeiras-encara-ferroviaria-em-jogo-de-volta-da-final-do-paulistao-f/"}
+ ],
+ "motivo": "Datas, hora, local e ida conferem na fonte oficial (valem sozinha, regra de fonte única). 'Tri seguido' e 'campeão nas últimas edições' não constam; a fonte fala em pentacampeonato. Parágrafo sobre matérias do TSP sem fonte. Publicar só hoje, antes das 15h30.",
+ "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Texto diz 'hoje/neste domingo (20)': só vale se publicado em 20/12 antes das 15h30", "Foto provisória (Fonte Luminosa, Commons): redator confere crédito"], "motivo": ""}
+},
+"02.json": {
+ "veredito": "corrigir",
+ "conferidos": [
+  {"fato": "Projeto de ampliação apresentado pela SAF em 10/07/2026: arquibancadas laterais, camarotes, rooftop; 11 mil em jogos e até 25 mil em eventos; primeira fase concluída", "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027", "status": "CONFIRMADO"},
+  {"fato": "Investimento na arena faz parte dos R$ 480 milhões previstos pelos investidores da SAF", "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027", "status": "CONFIRMADO"},
+  {"fato": "Estádio Conde Rodolfo Crespi, Rua Javari (Band); Mooca e volta à elite após 19 anos (Band, vídeo de 02/05/2026)", "fonte": "https://www.band.com.br/nacional/brasil/video/mooca-celebra-juventus-de-volta-a-elite-do-paulistao-apos-19-anos", "status": "CONFIRMADO"},
+  {"fato": "83% de aprovação da SAF em junho de 2025 (só Trivela, fonte fora da regra 3)", "fonte": "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/", "status": "ATRIBUIDO"},
+  {"fato": "Conclusão total em dezembro dependendo de alvarás: a Band diz que o INÍCIO da 2ª fase (previsto para fim de agosto) dependia dos alvarás; dezembro não consta", "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027", "status": "ATRIBUIDO"},
+  {"fato": "Nome homenageia o conde Rodolfo Crespi / torcida chama de Rua Javari: nenhuma fonte diz", "fonte": "", "status": "ATRIBUIDO"}
+ ],
+ "correcoes": [
+  {"trecho": "O endereço virou o nome pelo qual a torcida grená chama o estádio, cujo nome oficial homenageia o conde Rodolfo Crespi.", "certo": "O estádio, de nome oficial Conde Rodolfo Crespi, é conhecido pelo endereço, Rua Javari.", "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027"},
+  {"trecho": "De acordo com o plano divulgado na época, a primeira fase já estava concluída e a conclusão total era esperada para dezembro, dependendo da emissão de alvarás.", "certo": "De acordo com o plano divulgado na época, a primeira fase já estava concluída, e o início da segunda, previsto para o fim de agosto, dependia da emissão de alvarás.", "fonte": "https://www.band.com.br/esportes/time-do-paulistao-divulga-como-ficara-nova-arena-para-2027"},
+  {"trecho": "A SAF foi aprovada por 83% dos votos dos associados em junho de 2025, segundo o Trivela, e o investimento no estádio e na sede está entre as metas do projeto. Com o acesso, a Rua Javari volta a receber o clube na primeira divisão estadual, e o andamento das obras segue sendo acompanhado pelo TSP.", "certo": "Com o acesso, a Rua Javari volta a receber o clube na primeira divisão estadual, e o andamento das obras segue sendo acompanhado pelo TSP.", "fonte": "https://www.band.com.br/nacional/brasil/video/mooca-celebra-juventus-de-volta-a-elite-do-paulistao-apos-19-anos"}
+ ],
+ "motivo": "Base (Band) confere: capacidade, projeto, R$ 480 mi, 19 anos. Saíram: 83%/metas (só Trivela, fora da lista), homenagem a Crespi e 'torcida grená chama' (sem fonte) e prazo de dezembro (fonte diz outra coisa). Sobra texto suficiente. Trivela fica fora das fontes (também diverge: 18/19 anos e 15 mil de capacidade); remover da lista de fontes.",
+ "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Evergreen: conferir se a obra foi concluída antes de publicar", "Retirar Trivela de fontes", "Foto pendente: redator escolhe foto autorizada"], "motivo": ""}
+}
+}

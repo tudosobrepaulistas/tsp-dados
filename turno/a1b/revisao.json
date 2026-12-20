@@ -1,0 +1,30 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {"fato": "Felipe Albuquerque oficializado em 20/12/2026 como executivo de futebol para 2027, responsável pelo planejamento do departamento de futebol", "fonte": "https://saobernardofc.com.br/2026/12/20/sao-bernardo-oficializa-executivo-ex-paysandu-e-sport-para-a-temporada/", "status": "CONFIRMADO"},
+   {"fato": "Vila Nova-GO: diretor de esportes em 2010; executivo de futebol de 2016 a 2018", "fonte": "https://saobernardofc.com.br/2026/12/20/sao-bernardo-oficializa-executivo-ex-paysandu-e-sport-para-a-temporada/", "status": "CONFIRMADO"},
+   {"fato": "Paysandu até janeiro de 2021 (Paraense 2020), retorno em setembro de 2024, Copa Verde e Supercopa Grão-Pará 2025; Sport em 2021; Barra-SC; Botafogo-PB de julho a dezembro de 2025", "fonte": "https://saobernardofc.com.br/2026/12/20/sao-bernardo-oficializa-executivo-ex-paysandu-e-sport-para-a-temporada/", "status": "CONFIRMADO"},
+   {"fato": "Nota não traz declarações nem prazo de contrato", "fonte": "https://saobernardofc.com.br/2026/12/20/sao-bernardo-oficializa-executivo-ex-paysandu-e-sport-para-a-temporada/", "status": "CONFIRMADO"},
+   {"fato": "Saída de Marco Gama para o Criciúma (Diário do Grande ABC); técnico Cauan de Almeida, 5 dispensas, Diogo Batista; Paulistão 5ª rodada contra o São Paulo; Copa do Brasil e Série B em 2027", "fonte": "nenhuma na lista de fontes da matéria", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [
+   {"trecho": "A chegada acontece em meio à reformulação do elenco. O TSP já mostrou que o clube anunciou o técnico Cauan de Almeida, renovou com jogadores, dispensou cinco atletas e contratou o lateral-direito Diogo Batista. Na semana passada, o Diário do Grande ABC noticiou a saída do executivo Marco Gama para o Criciúma.", "certo": "A nota do clube informa que Felipe Albuquerque cuidará do planejamento do departamento de futebol na temporada de 2027.", "fonte": "https://saobernardofc.com.br/2026/12/20/sao-bernardo-oficializa-executivo-ex-paysandu-e-sport-para-a-temporada/"},
+   {"trecho": "Quais competições o São Bernardo disputa em 2027?", "certo": "", "fonte": "sem fonte na lista; remover a seção"},
+   {"trecho": "O Tigre terá Paulistão, Copa do Brasil e Série B do Campeonato Brasileiro em 2027. No Paulistão, o clube joga a 5ª rodada contra o São Paulo, conforme o calendário divulgado pela Federação Paulista.", "certo": "", "fonte": "sem fonte na lista (incluir link da FPF/ge se quiser manter)"}
+  ],
+  "motivo": "Currículo, cargo e data batem com a nota oficial (fonte única confiável, aprovada). Saem os trechos sem fonte listada: saída de Marco Gama, contexto do elenco e calendário/competições 2027. Se quiser manter, adicione a fonte em `fontes` e reenvie. Foto: a pendente está correta (sem foto de agência).",
+  "compliance": {"status": "APROVADO", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": true, "data_correta": true, "riscos": ["Foto provisória pendente: usar só foto oficial/Divulgação do clube"], "motivo": "Texto próprio baseado em nota oficial; sem aspas; domingo 20/12 confere."}
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {"fato": "Noroeste 5x1 União Barbarense, jogo-treino, sábado 19/12/2026, Alfredo de Castilho, Bauru; gols Marlyson (2), Lucas Fernandes, Peixoto, Renan; Douglas Valle pelo Barbarense", "fonte": "https://www.futebolinterior.com.br/noroeste-vence-barbarense-amistoso-5x1/", "status": "CONFIRMADO"},
+   {"fato": "Estreia contra o Bragantino e 2ª rodada recebendo o Corinthians em Bauru; Eduardo Souza técnico", "fonte": "https://www.futebolinterior.com.br/noroeste-vence-barbarense-amistoso-5x1/", "status": "CONFIRMADO"},
+   {"fato": "Treinos com a bola oficial desde 14/12, elenco de cerca de 28 jogadores, quatro jogos em casa na 1ª fase, Lucas Fernandes oficializado em 13/12", "fonte": "não aparecem na página citada", "status": "ATRIBUIDO"}
+  ],
+  "correcoes": [],
+  "motivo": "Única fonte é o Futebol Interior, portal especializado que não está na lista da regra 3 (nem é site oficial do clube ou jornal regional de grande porte); amistoso/jogo-treino não é competição oficial e o placar não tem segunda fonte. Além disso, bola oficial em 14/12, 28 jogadores, 4 jogos em casa e 13/12 não constam na página. Reenviar só com comunicado/site oficial do Noroeste ou veículo da lista confirmando o placar.",
+  "compliance": {"status": "REVISAO_HUMANA", "originalidade": true, "atribuicoes": true, "aspas_conferidas": true, "foto_direitos": false, "data_correta": true, "riscos": ["Fonte única fora da lista da regra 3", "Fatos sem fonte na matéria", "Foto da fonte é de outro clube/portal: não usar"], "motivo": "Fonte não aceita e dados sem respaldo."}
+ }
+}
