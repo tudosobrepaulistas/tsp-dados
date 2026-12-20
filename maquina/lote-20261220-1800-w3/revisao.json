@@ -1,0 +1,149 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "CBF divulgou na quarta (16) o calendário; A1 com 20 clubes de 14/02 a 3/10; A2 13/03-18/09; A3 20/03-04/09 — Gazeta Esportiva 16/12",
+   "Copa do Mundo Feminina no Brasil 24/06-25/07, sem competição nacional no período — Gazeta Esportiva",
+   "Supercopa em ida e volta (30/01 e 06/02); Copa do Brasil de 66 para 68 clubes, 07/04 a 14/11 — Gazeta Esportiva",
+   "Sub-17, Sub-20, Liga Sub-16/14 e período protegido dos estaduais (04/08-22/12) — Gazeta Esportiva"
+  ],
+  "correcoes": [
+   {
+    "trecho": "Com o Paulistão Feminino de 2026 decidido em dezembro, entre Ferroviária e Palmeiras,",
+    "certo": "Com a final do Paulistão Feminino de 2026, entre Ferroviária e Palmeiras, em dezembro,",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/"
+   }
+  ],
+  "motivo": "Fatos conferem; evitado dar a final como decidida. Remover o campo extra obs_redator (manual) antes do adicionar. Ligação com clube paulista é só a final do estadual.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Campo obs_redator deve sair",
+    "Foto pendente: usar card TSP ou foto oficial"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "18 anos fora da elite, R$ 480 milhões em dez anos, acesso em 28/04/2026 (2x1 e 0x0 contra o Votuporanguense), média de público +36%, citação de Cláudio Fiorito, 7º lugar com 23 pontos em 15 jogos — Gazeta de São Paulo 29/04",
+   "Casa: 6 vitórias, 4 empates, 1 derrota (66,7%); R$ 20 milhões para a sede; capacidade de 5 mil para 15 mil (plano); FPF exige iluminação e mais de 10 mil; gramado sintético; Pacaembu como alternativa — Trivela 06/05",
+   "Estreia em 10/01 contra o São Bernardo e Santos na 3ª rodada — tabela da FPF na base do TSP (Gazeta Esportiva, 25/11)",
+   "Público de 3,9 mil: NÃO consta na fonte"
+  ],
+  "correcoes": [
+   {
+    "trecho": "O público chegou a 3,9 mil pessoas nos jogos decisivos, e a média de torcedores cresceu 36% em 2026, segundo a Gazeta de São Paulo.",
+    "certo": "A média de torcedores cresceu 36% em 2026, segundo a Gazeta de São Paulo.",
+    "fonte": "https://www.gazetasp.com.br/esportes/juventus-sp-na-elite-como-a-saf-acordou-o-gigante-adormecido/"
+   }
+  ],
+  "motivo": "Removido o público de 3,9 mil. Fontes divergem sobre o controlador da SAF e ele já está omitido. Remover o campo obs_redator.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Campo obs_redator deve sair",
+    "Reforma da Rua Javari é plano, não obra pronta",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "1x1 em Bauru em 27/09, gols de Neto Oliveira (28') e Bruno Lopes (pênalti, 41'), árbitro João Vitor Gobi, 2º tempo sem gols — NC News",
+   "São José 1x0 Noroeste em 3/10 no Martins Pereira; final contra o União São João; vaga em competição nacional de 2027 — Band",
+   "São José campeão da Copa Paulista nos pênaltis (4x3 no União São João) — Band",
+   "Regra de gol fora/pênaltis, 'campeão escolheria' e '4 jogos em casa' do Noroeste: NÃO confirmados"
+  ],
+  "correcoes": [
+   {
+    "trecho": "o árbitro João Vitor Gobi manteve a decisão após pedido de revisão no vídeo pelo São José.",
+    "certo": "o árbitro João Vitor Gobi manteve a decisão após o São José pedir o desafio de vídeo.",
+    "fonte": "https://ncnews.com.br/?p=53500"
+   },
+   {
+    "trecho": "Não havia vantagem por gol fora: o empate levaria a decisão aos pênaltis, mas o gol do São José resolveu a série em dois jogos. O adversário na decisão foi o União São João, de Araras.",
+    "certo": "O adversário na decisão foi o União São João, de Araras.",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-vence-noroeste-e-avanca-a-final-da-copa-paulista"
+   },
+   {
+    "trecho": "Os dois finalistas garantiam vaga em competição nacional de 2027. O campeão escolheria entre a Copa do Brasil e a Série D, e o vice ficaria com a outra. Com a eliminação do Noroeste, a vaga ficou com o São José e o União São João.",
+    "certo": "A classificação para a final garantiu ao São José vaga em competição nacional de 2027, Copa do Brasil ou Série D, segundo a Band.",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-vence-noroeste-e-avanca-a-final-da-copa-paulista"
+   },
+   {
+    "trecho": "O São José terminou campeão da Copa Paulista, nos pênaltis, segundo a Band.",
+    "certo": "O São José foi campeão da Copa Paulista, nos pênaltis (4 a 3 sobre o União São João), segundo a Band.",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   },
+   {
+    "trecho": "se prepara para o Paulistão 2027, na Série A1, com a pré-temporada em andamento e quatro jogos em casa na primeira fase, segundo a cobertura do TSP.",
+    "certo": "se prepara para o Paulistão 2027, na Série A1, que começa em 10 de janeiro.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3893752"
+   }
+  ],
+  "motivo": "Placares e gols conferem. Retirados trechos sem fonte (regra de pênaltis, escolha de vaga, 4 jogos em casa). Adicionar a Band do título (nos-penaltis...) em fontes. Remover obs_redator.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Campo obs_redator deve sair",
+    "Foto pendente sem foto de jogo"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Canindé inaugurado em 9/01/1972 contra o Benfica; terreno de associação alemã vendido ao São Paulo; Portuguesa dona em 1956; obra começou em 1968; área de 100 mil m², 45% da Portuguesa, concessão até 2092 — Gazeta de São Paulo (jan/2022)",
+   "Projeto de agosto/2025: Jayme Mestieri, 46.500 lugares, 84.500 em shows, 4.685 camarotes, garagem 4.600 vagas, hotel, boulevard, obras em jan/2026 por até 40 meses, CEO Alex Bourgeois — IstoÉ 20/08/2025",
+   "Água Santa cede a Arena Inamar à Portuguesa em 2027; Canindé em obras — DGABC 12/11/2026",
+   "Despedida do Canindé no empate com o Novorizontino foi em janeiro de 2025 (2x2), não em 2026 — Lance!"
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Canindé segue como símbolo do clube e foi o palco da despedida da Lusa em 2026, no empate com o Novorizontino.",
+    "certo": "O Canindé segue como símbolo do clube e passará por obras para a construção de uma nova arena multiuso, segundo o DGABC.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4368329/agua-santa-cede-arena-inamar-para-a-portuguesa-em-2027"
+   },
+   {
+    "trecho": "Na época, o clube previa começar as obras em janeiro de 2026, com duração de até 40 meses.",
+    "certo": "Na época, o clube previa começar as obras em janeiro de 2026, com duração de até 40 meses; o TSP não confirmou o andamento atual.",
+    "fonte": "https://istoe.com.br/portuguesa-apresenta-projeto-de-novo-caninde-com-capacidade-para-465-mil-torcedores"
+   }
+  ],
+  "motivo": "Corrigida a data errada da despedida (era 2025) e a ressalva sobre obras. Remover obs_redator; a fonte Lance pode ficar ou sair da lista.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Campo obs_redator deve sair",
+    "Área do terreno é dado de 2022",
+    "Foto pendente: não usar a do banco (Ulrico Mursa)"
+   ],
+   "motivo": ""
+  }
+ }
+}

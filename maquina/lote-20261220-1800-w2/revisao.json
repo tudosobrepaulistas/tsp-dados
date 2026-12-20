@@ -1,0 +1,156 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Domingos Duarte: LCA do joelho direito em setembro, volta em meados de 2027 — Lance! 06/12",
+   "Sabino: cirurgia de cartilagem em novembro, sem prazo público — Lance! 06/12",
+   "Tolói: contrato até 31/12/2026, sem a meta de jogos da renovação — Lance! 06/12",
+   "Arboleda: contrato até dez/2027, rescisão amigável, um dos maiores salários — Tribuna de Jundiaí 15/12 e Lance!",
+   "Osorio titular nos 90 min dos 4 últimos jogos; Isac sem estreia, contrato até fim do ano — Tribuna de Jundiaí 15/12",
+   "Proposta por Patrick (27 anos, campeão da Série B), aval de Guanaes; Cícero Souza e posse de Gouvêa em 1/1 — Lance! 18/12",
+   "Alan Franco no Tigres até junho/2027 com opção de compra — Lance! 06/12"
+  ],
+  "correcoes": [
+   {
+    "trecho": "não tem prazo público e a tendência é que não esteja disponível no início da temporada.",
+    "certo": "não tem prazo público de retorno.",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   },
+   {
+    "trecho": "Newton, volante contratado do Botafogo, já foi usado como zagueiro por Dorival Júnior, mas a posição de origem dele é outra e o papel em 2027 está indefinido.",
+    "certo": "O volante Newton já foi usado como zagueiro por Dorival Júnior, mas a posição de origem dele é outra e o papel em 2027 está indefinido.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-pode-iniciar-2027-com-apenas-dois-zagueiros/"
+   },
+   {
+    "trecho": "deve buscar zagueiros experientes, avaliando perfil, finanças e retornos de empréstimo.",
+    "certo": "assume com o desafio de reforçar a zaga.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-faz-proposta-por-zagueiro-do-novorizontino.html"
+   },
+   {
+    "trecho": "a nova diretoria já fez proposta por Patrick, do Novorizontino",
+    "certo": "o clube já fez proposta por Patrick, do Novorizontino",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-faz-proposta-por-zagueiro-do-novorizontino.html"
+   }
+  ],
+  "motivo": "Tiradas afirmações sem fonte (tendência de Sabino, Newton ex-Botafogo, perfil buscado) e a proposta atribuída à nova diretoria, que só assume em 1/1.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rumor de mercado atribuído a Lance!/Tribuna; foto provisória pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   "Guilherme Dias, head scout, entrou como estagiário em abril/2014, 17 títulos (3 Libertadores, 3 Brasileiros, 3 Copas do Brasil), saída em comum acordo — Tribuna de Jundiaí 16/12",
+   "Citação 'Saio com orgulho do que construímos...' — Tribuna de Jundiaí 16/12",
+   "Cotado no São Paulo ao lado de Cícero Souza, nada confirmado — Tribuna de Jundiaí 16/12; Lance! 18/12 cita o interesse",
+   "Cícero Souza executivo (ex-CBF); Guanaes com 2 anos assinados em 16/12, oficialização na posse de Gouvêa em 1/1 — Lance! 18/12"
+  ],
+  "correcoes": [],
+  "motivo": "",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rumor atribuído e marcado como não confirmado; foto provisória (Commons) a conferir"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Santos quer estrear contra o Guarani em 10/01 no 1º de Maio, vistoria na quarta (16), depende da FPF, Vila fechada até meados de fevereiro — Agência Estado/A Crítica 17/12",
+   "Obras do gramado começaram em 7/12, cerca de 60 dias, grama híbrida e drenagem — Gazeta Esportiva 07/12",
+   "Clubes consultados, estádios avaliados, 1º de Maio com ~12 mil, Pacaembu sintético, 3 jogos em casa em janeiro (Guarani, Juventus, São Paulo), Brasileirão em 27/01 — Gazeta Esportiva 26/11",
+   "Valor de R$ 13,5 milhões e clássico em 20/01 na 4ª rodada: NÃO confirmados nas fontes listadas"
+  ],
+  "correcoes": [
+   {
+    "trecho": "As obras de troca do gramado, de cerca de R$ 13,5 milhões, começaram em 7 de dezembro",
+    "certo": "As obras de troca do gramado começaram em 7 de dezembro",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-troca-gramado-vila-belmiro/"
+   },
+   {
+    "trecho": "O clássico com o São Paulo, na 4ª rodada, está previsto para 20 de janeiro, e o Tribuna de Jundiaí informou em 7 de dezembro que o Santos preferia mandá-lo na capital. O Brasileirão começa em 27 de janeiro.",
+    "certo": "O Brasileirão começa em 27 de janeiro.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3894248"
+   },
+   {
+    "trecho": "Quanto custa a troca do gramado da Vila?",
+    "certo": "O que muda no gramado da Vila Belmiro?",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-troca-gramado-vila-belmiro/"
+   },
+   {
+    "trecho": "Cerca de R$ 13,5 milhões, com grama híbrida.",
+    "certo": "A troca instala grama híbrida, com fibras sintéticas, e nova drenagem, em cerca de 60 dias.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-troca-gramado-vila-belmiro/"
+   }
+  ],
+  "motivo": "Removidos valor da obra e data do clássico, que as fontes citadas não trazem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória do estádio a escolher (Commons livre)"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "26 gols, 12 assistências, 53 jogos, artilheiro à frente de Neymar (12); empréstimo até 31/12; contrato com o Cruzeiro até dez/2028; 4x0 no Botafogo e Libertadores; repost 'Obrigado por tudo, foi uma honra' — Gazeta Esportiva 03/12",
+   "Cruzeiro pagou metade dos salários, tendência de não repetir — Gazeta Esportiva 03/12",
+   "Podpah: 'tenho que estar no Cruzeiro dia 2 à tarde', feliz no Santos, sem acordo — Tribuna de Jundiaí 06/12",
+   "Reapresentação do elenco santista em 2/1/2027 e 'otimismo' do dono do Cruzeiro: NÃO confirmados (Gazeta Esportiva 20/12 traz Pedro Lourenço sem otimismo e sem conversa com o Santos)"
+  ],
+  "correcoes": [
+   {
+    "trecho": "Confirmou que as diretorias conversam, disse estar feliz no Santos e que ainda não há acordo para ficar.",
+    "certo": "Disse que as diretorias conversam, que está feliz no Santos e que ainda não há acordo para ficar. Pedro Lourenço, dono da SAF do Cruzeiro, afirmou à Gazeta Esportiva que o Cruzeiro não teve nenhuma conversa com o Santos sobre 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/futuro-gabigol-santos-cruzeiro-pedro-lourenco/"
+   },
+   {
+    "trecho": "O dono da SAF cruzeirense, Pedro Lourenço, demonstrou otimismo e disse que não pretende dificultar a negociação. O elenco santista se reapresenta em 2 de janeiro de 2027.",
+    "certo": "Segundo a Gazeta Esportiva, Pedro Lourenço disse que a decisão sobre ficar ou voltar só será tratada depois do fim do empréstimo.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/futuro-gabigol-santos-cruzeiro-pedro-lourenco/"
+   },
+   {
+    "trecho": "Ainda não está definido. Os clubes negociam e o jogador diz que não há acordo para ficar.",
+    "certo": "Ainda não está definido. O jogador diz que não há acordo para ficar, e o Cruzeiro afirma que não conversou com o Santos sobre 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/futuro-gabigol-santos-cruzeiro-pedro-lourenco/"
+   }
+  ],
+  "motivo": "Fontes divergiam sobre negociação e otimismo; ajustado ao que a Gazeta Esportiva confirma. ATENÇÃO: acrescentar a matéria da Gazeta (futuro-gabigol-santos-cruzeiro-pedro-lourenco) em fontes e conferir se o quadro do YouTube mostra Gabigol (campo extra 'mostra' deve sair).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é miniatura de vídeo oficial SantosTV: conferir que mostra o fato",
+    "Sem foto de agência"
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Gaia 25 anos, empréstimo do Metropolitano-SC até fim da A2 2027, clubes, 151 jogos/14 gols/2 assistências, títulos, técnico Douglas Leite — Diário do Grande ABC (03/11/2026)",
+   "Notícia de 3/11 sem data no texto: data incluída; estreia contra Votuporanguense e Brunão não constam na fonte, retirados"
+  ],
+  "correcoes": [
+   {
+    "trecho": "tem vínculo até o fim da Série A2 do Campeonato Paulista de 2027, segundo o Diário do Grande ABC.",
+    "certo": "tem vínculo até o fim da Série A2 do Campeonato Paulista de 2027, segundo o Diário do Grande ABC, em reportagem de 3 de novembro.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4366638/santo-andre-aposta-em-rodrigo-gaia-para-dar-mais-opcoes-ao-meio-campo"
+   },
+   {
+    "trecho": "O Santo André estreia na Série A2 de 2027 contra o Votuporanguense e tem o Brunão como casa na competição.",
+    "certo": "O Santo André disputa a Série A2 do Paulista em 2027.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4366638/santo-andre-aposta-em-rodrigo-gaia-para-dar-mais-opcoes-ao-meio-campo"
+   }
+  ],
+  "motivo": "Notícia de novembro sem data; fatos de estreia sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   "Fala de Oscar Constantino (CEO da SAF) sobre patrocínio/bilheteria abaixo de 30%, meta A1 e Série C, 'ou a gente sobe ou a gente afunda juntos' — Band Vale (13/08/2026); atribuição correta ao CEO, reportada pela Band Vale",
+   "CT Ninho da Águia em construção, campos a gramar, futuro miniestádio — Band Vale (13/08/2026, segunda matéria)",
+   "Concessão de 25 anos, Urbam e Gros Participações (Grupo Oscar), outubro de 2023 — comunicado da Prefeitura de São José dos Campos (fonte oficial, tratada como fato de 2023, sem 'hoje')"
+  ],
+  "correcoes": [],
+  "motivo": "",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Keven 23 anos, base do Corinthians, Almería, convocações de base, acesso à A1 com o Juventus, pré-contrato até fim da Série D, nono reforço — Correio da Manhã (04/11/2026; anúncio em 3/11)",
+   "Notícia de novembro tratada como nova: data incluída e 'nono' passa para o passado; Osasco, Santo André e Copinha Grupo 19 não constam na fonte, retirados"
+  ],
+  "correcoes": [
+   {
+    "trecho": "e é o nono contratado do clube para a Série A2",
+    "certo": "e era, na ocasião, o nono contratado do clube para a Série A2",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/11/331985-xv-anuncia-keven-e-chega-a-nove-reforcos-i.html"
+   },
+   {
+    "trecho": "Segundo o Correio da Manhã, de Campinas,",
+    "certo": "Segundo o Correio da Manhã, de Campinas, em reportagem de 4 de novembro,",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/11/331985-xv-anuncia-keven-e-chega-a-nove-reforcos-i.html"
+   },
+   {
+    "trecho": "O XV disputa a Série A2 do Paulista, estreia em Osasco e recebe o Santo André no primeiro jogo em casa. Antes disso, o time faz jogos-treino e a Copinha, em que está no Grupo 19.",
+    "certo": "O XV disputa a Série A2 do Paulista e a Série D do Brasileiro em 2027.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/11/331985-xv-anuncia-keven-e-chega-a-nove-reforcos-i.html"
+   },
+   {
+    "trecho": "é o nono reforço do XV",
+    "certo": "foi o nono reforço do XV",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/11/331985-xv-anuncia-keven-e-chega-a-nove-reforcos-i.html"
+   }
+  ],
+  "motivo": "Notícia velha tratada como nova e detalhes de calendário sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   "Título de 1988; Guarani 1981, Juventus 1983, União São João 1996, Portuguesa 2011, Santos 2024 — Trivela (23/11/2025)",
+   "SAF aprovada, Ronaldo e Roberto Carlos no grupo, clube com 112 anos, 1º do interior campeão paulista (1986), Série B 1988 — Band (14/09/2026)",
+   "Acesso à Série B 2027 junto com a Ferroviária (11/10/2026, Série C) — NC News e Gazeta Esportiva; Inter está na Série B 2027 (não A2)",
+   "Retirados sem fonte: Novorizontino campeão 2026 (não consta na Trivela), técnico Matheus Costa, estreia em 20/03/2027"
+  ],
+  "correcoes": [
+   {
+    "trecho": "Portuguesa (2011) e Santos (2024), e do Novorizontino, campeão em 2026.",
+    "certo": "Portuguesa (2011) e Santos (2024).",
+    "fonte": "https://trivela.com.br/brasil/serie-b/serie-b-brasileiro-mais-ganhou-titulos/"
+   },
+   {
+    "trecho": ", e conta com novo técnico, Matheus Costa. A volta à Série B está prevista para 20 de março de 2027, data indicada no calendário da CBF.",
+    "certo": ".",
+    "fonte": "https://www.band.com.br/esportes/inter-limeira-mudanca-saf"
+   }
+  ],
+  "motivo": "Fatos sem fonte retirados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
