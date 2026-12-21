@@ -5058,7 +5058,15 @@
     "tv": "Disney+",
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "destaque": true,
-    "home": true
+    "home": true,
+    "placar": [
+     1,
+     4
+    ],
+    "fontes_resultado": [
+     "https://global.espn.com/football/match/_/gameId/401879203/newcastle-united-brentford",
+     "https://www.brentfordfc.com/en/matches/mens/brentford-v-newcastle-united-premier-league-20261219"
+    ]
    },
    {
     "liga": "campeonato-espanhol",
@@ -5172,7 +5180,15 @@
     "casa": "Arsenal",
     "fora": "Manchester United",
     "tv": "Disney+",
-    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html"
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "placar": [
+     3,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.gazetaesportiva.com/times/manchester-united/manchester-united-perde-para-o-arsenal-e-vai-passar-o-natal-na-lanterna-do-campeonato-ingles/",
+     "https://www.otempo.com.br/sports/futebol-internacional/2026/12/20/arsenal-vence-manchester-united-em-classico-e-afunda-rival-na-lanterna-da-premier-league"
+    ]
    },
    {
     "liga": "campeonato-espanhol",
@@ -5185,12 +5201,60 @@
   ],
   "2026-12-21": [
    {
+    "liga": "campeonato-saudita",
+    "liga_nome": "Campeonato Saudita",
+    "hora": "11:45",
+    "casa": "Al-Riyadh",
+    "fora": "Al-Hilal",
+    "tv": "BandSports e Canal GOAT (YouTube)",
+    "wiki_fora": "Al-Hilal Saudi Football Club",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html",
+    "destaque": true,
+    "home": true
+   },
+   {
+    "liga": "campeonato-saudita",
+    "liga_nome": "Campeonato Saudita",
+    "hora": "14:00",
+    "casa": "Al-Ittihad",
+    "fora": "Al-Shabab",
+    "tv": "XSports e sportv2",
+    "wiki_fora": "Al-Shabab Football Club",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html",
+    "destaque": true,
+    "home": true
+   },
+   {
+    "liga": "campeonato-turco",
+    "hora": "14:00",
+    "casa": "Trabzonspor",
+    "fora": "Kocaelispor",
+    "tv": "ESPN 3",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html",
+    "destaque": false,
+    "home": false
+   },
+   {
+    "liga": "campeonato-portugues",
+    "liga_nome": "Campeonato Português",
+    "hora": "15:45",
+    "casa": "Rio Ave",
+    "fora": "Benfica",
+    "tv": "ESPN 4 e Disney+",
+    "wiki_fora": "Sport Lisboa e Benfica",
+    "fonte": "https://www.terra.com.br/esportes/futebol/internacional/equipes/benfica/rio-ave-x-benfica-onde-assistir-escalacoes-e-arbitragem,edfdb2a68e0d8175d1a0ffbb4f88ac6c67ym0923.html",
+    "destaque": true,
+    "home": true
+   },
+   {
     "liga": "campeonato-ingles",
     "hora": "17:00",
     "casa": "Chelsea",
     "fora": "Aston Villa",
     "tv": "Disney+",
-    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html"
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "destaque": true,
+    "home": true
    },
    {
     "liga": "campeonato-espanhol",
@@ -5198,7 +5262,21 @@
     "casa": "Athletic Bilbao",
     "fora": "Betis",
     "tv": "CazéTV",
-    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+    "destaque": true,
+    "home": true
+   },
+   {
+    "liga": "campeonato-portugues",
+    "liga_nome": "Campeonato Português",
+    "hora": "17:45",
+    "casa": "Famalicão",
+    "fora": "Porto",
+    "tv": "ESPN 4",
+    "wiki_fora": "Futebol Clube do Porto",
+    "fonte": "https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-segunda-feira-21-12-2026.html",
+    "destaque": true,
+    "home": true
    }
   ]
  }
