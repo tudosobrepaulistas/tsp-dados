@@ -1,0 +1,103 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Entrevistado Alan Leite no MAC em Campo, vídeo de 18/12 (sexta-feira) no canal MAC TV",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Programa apresentado por Roberto Marcondes (descrição do canal, segundo o pedido)",
+    "fonte": "https://www.youtube.com/watch?v=6tuaPDcvBl8",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Marília disputa a Série A2 em 2027 e abre contra a Ponte Preta (1ª rodada, 17/01/2027, Marília mandante, horário a definir)",
+    "fonte": "dados/jogos/paulistao_a2.json (jogo 91000656)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Cargo 'jogador' não consta no título/descrição do vídeo; 'notícias do dia a dia' vai além da descrição. WebFetch do YouTube bloqueado (permissão não respondida); título/descrição conferidos só pelo que o pedido informou, não pela página. Estreia contra a Ponte Preta confere na base (tabela oficial FPF).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Foto: miniatura maxres2 do YouTube não verificada; o alt/mostra descreve cena (camisas, painel) que não foi confirmada. Thiago deve olhar a imagem e confirmar que não é arte com texto (como nos vídeos 02 e 03).",
+    "Página do YouTube não aberta pelo Chefe."
+   ],
+   "motivo": "Foto não confirmada."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Título: aprovação da SAF e entrevista com Miguel Totti; vídeo de 21/12 (segunda-feira) no MAC TV",
+    "fonte": "https://www.youtube.com/watch?v=TOdzUZGvPSw",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Apresentador Roberto Marcondes, seg a sex 17h30 (descrição do canal, segundo o pedido)",
+    "fonte": "https://www.youtube.com/watch?v=TOdzUZGvPSw",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Texto fica no que o título/descrição dizem; nenhum cargo para Miguel Totti e nenhuma fala reproduzida. WebFetch do YouTube bloqueado (permissão não respondida); título/descrição conferidos só pelo que o pedido informou, não pela página.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): vai com foto provisória autorizada do clube.",
+    "'desta segunda-feira' fica errado se publicar depois de 21/12.",
+    "Aprovação da SAF só atribuída ao título do vídeo; sem outra fonte."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Entrevistado Alyson Motta no MAC em Campo, vídeo de 21/12 (segunda-feira) no MAC TV",
+    "fonte": "https://www.youtube.com/watch?v=LrUZsK441t4",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Apresentador Roberto Marcondes, seg a sex 17h30 (descrição do canal, segundo o pedido)",
+    "fonte": "https://www.youtube.com/watch?v=LrUZsK441t4",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Marília disputa a Série A2 em 2027",
+    "fonte": "dados/jogos/paulistao_a2.json (jogo 91000656)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Cargo 'jogador' não consta no título/descrição; 'notícias do dia a dia' vai além da descrição. WebFetch do YouTube bloqueado (permissão não respondida); título/descrição conferidos só pelo que o pedido informou, não pela página.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): vai com foto provisória autorizada do clube.",
+    "'desta segunda-feira' fica errado se publicar depois de 21/12."
+   ],
+   "motivo": ""
+  }
+ }
+}
