@@ -1,0 +1,142 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Aprovação por 309 a 19 em 19/11 e 90%/10%",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "R$ 400 mi, até R$ 350 mi, até R$ 300 mi estádio, até R$ 25 mi CT, R$ 3 mi",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Conselho 4+1, lock-up de 3 anos/51%, multa de 3%, citação 'novo capítulo na história do Bugre'",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "R$ 15 mi ao clube social; nome, cores e escudo com a associação; depende do Judiciário e órgãos fiscalizadores",
+    "fonte": "https://www.terra.com.br/esportes/guarani/guarani-aprova-venda-de-90-da-saf-por-cerca-de-r-1-bilhao,3b34ef02b1c33ef7f82eb4f72b721443i36b4e2p.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Negócio ainda não formalizado (trâmites jurídicos); Graziano fala em 4 a 6 meses",
+    "fonte": "https://www.band.com.br/esportes/graziano-preve-ate-6-meses-para-formalizar-saf-e-promete-buscar-parceiros",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Um mês depois, o tema segue no centro do planejamento do clube de Campinas, e o TSP reúne o que está previsto no acordo.",
+    "certo": "O TSP reúne o que está previsto no acordo, conforme a CNN Brasil e o Terra.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/"
+   },
+   {
+    "trecho": " Parte das obrigações poderá ser cumprida conforme as receitas crescerem em relação à base de 2026, e o valor não será necessariamente pago de uma só vez.",
+    "certo": "",
+    "fonte": "https://www.terra.com.br/esportes/guarani/guarani-aprova-venda-de-90-da-saf-por-cerca-de-r-1-bilhao,3b34ef02b1c33ef7f82eb4f72b721443i36b4e2p.html"
+   },
+   {
+    "trecho": " A diretoria executiva seria formada por profissionais indicados por Graziano, e o Conselho Fiscal permanente teria um integrante do Guarani.",
+    "certo": "",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/"
+   },
+   {
+    "trecho": "O acordo prevê um prazo de três anos em que o investidor não pode reduzir a participação a menos de 51%. A saída total só seria possível com a entrega de estádio, CT e clube social. Se o negócio",
+    "certo": "Segundo a CNN Brasil, o acordo prevê um prazo de três anos em que o investidor não pode reduzir a participação a menos de 51%. Se o negócio",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/"
+   },
+   {
+    "trecho": "O Conselho de Administração teria cinco integrantes",
+    "certo": "Segundo a CNN Brasil, o Conselho de Administração teria cinco integrantes",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/guarani-aprova-saf-de-mais-de-r-1-bilhao-veja-detalhes/"
+   },
+   {
+    "trecho": "Há ainda R$ 3 milhões de integralização formal da participação, segundo a CNN Brasil.",
+    "certo": "Há ainda R$ 3 milhões de integralização formal da participação."
+   },
+   {
+    "trecho": "Segundo a CNN Brasil, o Conselho de Administração teria",
+    "certo": "O Conselho de Administração teria"
+   },
+   {
+    "trecho": "Segundo a CNN Brasil, o acordo prevê um prazo",
+    "certo": "O acordo prevê um prazo"
+   },
+   {
+    "trecho": "Segundo o clube, citado pela CNN Brasil, o Guarani e o investidor",
+    "certo": "O Guarani e o investidor"
+   },
+   {
+    "trecho": "O negócio ainda aguarda trâmites jurídicos e administrativos, segundo o clube.",
+    "certo": "O negócio ainda aguarda trâmites jurídicos e administrativos."
+   },
+   {
+    "trecho": "Não nas fontes consultadas.",
+    "certo": "Não."
+   },
+   {
+    "trecho": "e o Terra informa que o acordo depende",
+    "certo": "e o acordo depende"
+   }
+  ],
+  "motivo": "Valores, votos, participações, conselho, multa e trâmites confirmados na CNN/Terra/Band; negócio segue sem conclusão. Saem 'tema segue no centro do planejamento', correção por receitas 2026, diretoria executiva/Conselho Fiscal e 'saída total só com entrega de estádio, CT e clube social' (nenhuma fonte listada confirma). Não achei comunicado de conclusão; a Band tem manchetes sobre 'retirada de proposta' e 'nova proposta' que não consegui abrir (provavelmente de antes da votação): Thiago deve checar o status atual antes de publicar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tema de SAF/negócio de R$ 1 bi: conferir status atual (a Band tem manchetes de 'Graziano retira proposta' e 'nova proposta' sem data verificada)",
+    "Foto provisória do Brinco de Ouro: usar só Divulgação ou Commons livre",
+    "Texto não afirma conclusão do negócio"
+   ],
+   "motivo": "Negócio financeiro sensível; atribuído às fontes e sem cópia, mas status atual a confirmar pelo Thiago."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Apresentado domingo (20), chegou em 19/12, Vila Nova, Sport, Barra-SC, Paysandu, Botafogo-PB até dez/2025",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375550/felipe-albuquerque-e-apresentado-como-novo-executivo-do-sao-bernardo-e-mira-novas-contratacoes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paraense 2020 e Copa Verde 2025 pelo Paysandu; 'Vou para minha sexta Série B'; citação 'Estamos trabalhando com muito afinco'; Diogo Batista sexta (18)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375550/felipe-albuquerque-e-apresentado-como-novo-executivo-do-sao-bernardo-e-mira-novas-contratacoes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mais de 15 anos, quatro divisões, CBF Academy, sexta Série B",
+    "fonte": "https://abcdoabc.com.br/felipe-albuquerque-executivo-sao-bernardo-fc-27/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O São Bernardo tem Paulistão, Copa do Brasil e Série B no calendário da próxima temporada",
+    "certo": "O São Bernardo tem Paulistão e Série B no calendário da próxima temporada",
+    "fonte": "https://abcdoabc.com.br/felipe-albuquerque-executivo-sao-bernardo-fc-27/"
+   }
+  ],
+  "motivo": "Cargo, datas, passagens, títulos, citação e Diogo Batista confirmados. Sai só 'Copa do Brasil' (nenhuma fonte cita).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: usar print do vídeo oficial da coletiva (crédito Divulgação/São Bernardo FC)"
+   ],
+   "motivo": "Notícia de contratação sem tema sensível; sem aspas inventadas."
+  }
+ }
+}

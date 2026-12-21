@@ -1,0 +1,110 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "São Paulo avança; clubes se entenderam sobre parcelamento; não fechado; não liberado para assinar",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Patrick, 27 anos, contrato até dez/2029, 46 jogos, 1 gol, 2 assistências",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Novorizontino final do Paulista e título da Série B em 2026",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Presidente Marcelo Portugal Gouvêa; Cícero Souza; Rafael Guanaes; reduzir folha",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Apuração de Rafael Oliva (Itatiaia)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", que recebeu bem a proposta",
+    "certo": "",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": " A tendência é de acerto, mas os envolvidos tratam o caso com cautela.",
+    "certo": " Segundo a CNN Brasil, os envolvidos tratam o caso com cautela.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": " e conquistou o título da Série B, o que garantiu o acesso à primeira divisão.",
+    "certo": " e conquistou a Série B.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": "O interesse em Patrick já havia sido noticiado pelo TSP na semana passada, quando o São Paulo consultou a situação do zagueiro. A nova etapa, com o entendimento sobre o pagamento, aproxima o acerto, mas ele só estará fechado com a confirmação dos clubes.",
+    "certo": "O entendimento sobre o pagamento aproxima o acerto, mas ele só estará fechado com a confirmação dos clubes.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": "O novo presidente, Marcelo Portugal Gouvêa, eleito para o próximo triênio, promete",
+    "certo": "Segundo a CNN Brasil, o novo presidente, Marcelo Portugal Gouvêa, eleito para o próximo triênio, promete",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": "O departamento de futebol é comandado pelo executivo Cícero Souza e pelo técnico Rafael Guanaes, que planejam",
+    "certo": "O departamento de futebol é comandado pelo executivo Cícero Souza e pelo técnico Rafael Guanaes, que, segundo a reportagem, planejam",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
+   },
+   {
+    "trecho": "Segundo a CNN Brasil, com apuração de Rafael Oliva, da Itatiaia, o São Paulo",
+    "certo": "Com apuração de Rafael Oliva, da Itatiaia, o São Paulo"
+   },
+   {
+    "trecho": " Segundo a CNN Brasil, os envolvidos tratam",
+    "certo": " Os envolvidos tratam"
+   },
+   {
+    "trecho": "assistências, de acordo com a CNN Brasil.",
+    "certo": "assistências."
+   },
+   {
+    "trecho": "Segundo a CNN Brasil, o novo presidente",
+    "certo": "O novo presidente"
+   },
+   {
+    "trecho": "que, segundo a reportagem, planejam",
+    "certo": "que planejam"
+   },
+   {
+    "trecho": " Segundo a CNN Brasil, os clubes avançaram",
+    "certo": " Os clubes avançaram"
+   },
+   {
+    "trecho": "2029, de acordo com a CNN Brasil.",
+    "certo": "2029."
+   },
+   {
+    "trecho": "Novorizontino, segundo a CNN Brasil.",
+    "certo": "Novorizontino."
+   }
+  ],
+  "motivo": "Fatos centrais confirmados (CNN Brasil/Itatiaia de 21/12). Saem: 'recebeu bem a proposta', 'tendência de acerto', 'acesso à primeira divisão' e a referência a matéria anterior do TSP, que não consta na fonte. Bastidores atribuídos. Fonte única confiável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação não concluída; texto diz que não está fechada",
+    "Foto provisória (Morumbis, CC BY-SA): trocar por foto autorizada de Patrick"
+   ],
+   "motivo": "Sem cópia, sem aspas, tema não sensível."
+  }
+ }
+}
