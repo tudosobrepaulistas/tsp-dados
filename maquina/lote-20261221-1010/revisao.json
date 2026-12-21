@@ -1,0 +1,521 @@
+{
+ "cor-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Despedida no domingo (20); contrato até 4 de janeiro de 2027, depois livre",
+    "fonte": "https://www.lance.com.br/corinthians/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-torcida-jamais.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citações: 'Saio de cabeça erguida, com o coração em paz e a certeza de que deixei tudo de mim dentro de campo' e 'Obrigado por tudo, Fiel!'; ideia de sair pelas portas dos fundos rebatida",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/yuri-alberto-abre-o-coracao-em-despedida-do-corinthians-apos-acordo-saio-de-cabeca-erguida/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "246 partidas, 87 gols e 25 assistências no Corinthians",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/yuri-alberto-abre-o-coracao-em-despedida-do-corinthians-apos-acordo-saio-de-cabeca-erguida/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos: Paulista 2025, Copa do Brasil 2025, Supercopa do Brasil 2026",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/yuri-alberto-abre-o-coracao-em-despedida-do-corinthians-apos-acordo-saio-de-cabeca-erguida/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Prejuízo evitado de R$ 164 milhões: mais de R$ 19 milhões (salários e direitos de imagem atrasados) + R$ 145 milhões (restante do contrato)",
+    "fonte": "https://www.lance.com.br/corinthians/yuri-alberto-chega-a-acordo-com-corinthians-abre-mao-de-r-164-milhoes-e-prepara-saida-do-clube.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Zenit (Rússia) detém 50% dos direitos econômicos; acordo afasta cobrança judicial do Zenit; Corinthians fica com 50% se houver venda até 4/1/2027",
+    "fonte": "https://www.lance.com.br/corinthians/yuri-alberto-chega-a-acordo-com-corinthians-abre-mao-de-r-164-milhoes-e-prepara-saida-do-clube.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Depois dessa data, o atacante sai sem custo para o próximo clube.",
+    "certo": "Depois dessa data, o atacante fica livre para assinar com outro clube.",
+    "fonte": "https://www.lance.com.br/corinthians/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-torcida-jamais.html"
+   },
+   {
+    "trecho": "Até agora, nenhum destino foi confirmado. O assunto deve seguir no centro do mercado da bola corintiano nas próximas semanas, em meio à reformulação do ataque para 2027.",
+    "certo": "Nas fontes consultadas até a publicação desta matéria, nenhum destino do jogador havia sido divulgado.",
+    "fonte": "https://www.lance.com.br/corinthians/yuri-alberto-chega-a-acordo-com-corinthians-abre-mao-de-r-164-milhoes-e-prepara-saida-do-clube.html"
+   }
+  ],
+  "motivo": "Fatos centrais, números e aspas conferem com Lance! e CNN Brasil. Sai a previsão e a 'reformulação do ataque para 2027', que nenhuma fonte traz, e 'sem custo' vira o que a fonte diz (fica livre). Tema envolve salários e direitos de imagem atrasados e acordo na Justiça do Trabalho: segue para o Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Salários e direitos de imagem atrasados e acordo trabalhista: tema sensível (crise de salário/Justiça)",
+    "Foto provisória do estádio (Commons CC0); trocar por foto oficial do clube"
+   ],
+   "motivo": "Tema de salário atrasado/Justiça do Trabalho vai para análise humana; fatos conferidos."
+  }
+ },
+ "spf-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Oferta do São Paulo ao Novorizontino por Patrick, 27 anos, zagueiro canhoto; reunião do Novorizontino na segunda (21); origem UOL",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375614/sao-paulo-oferece-rs-6-milhoes-por-destaque-de-clube-do-interior",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Valor divergente: pouco mais de R$ 6 mi (cerca de 1 mi de euros, parcelado) no DGABC x 1,2 mi de euros (cerca de R$ 7,2 mi) em duas parcelas no ABCD Jornal; texto não crava valor",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/21/sao-paulo-alinha-ultimos-detalhes-com-novorizontino-por-zagueiro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato de três temporadas se aprovado; exames nos próximos dias; apresentação do elenco; contrato atual até o fim de 2027; papel no acesso do Novorizontino à Série A",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/21/sao-paulo-alinha-ultimos-detalhes-com-novorizontino-por-zagueiro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "46 partidas na última temporada; aprovado pelo técnico Rafael Guanaes (São Paulo em 2027)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375614/sao-paulo-oferece-rs-6-milhoes-por-destaque-de-clube-do-interior",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tolói sem renovação; Arboleda pode sair; Sabino e Domingos Duarte lesionados (joelho, volta na segunda metade do 1º semestre)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375614/sao-paulo-oferece-rs-6-milhoes-por-destaque-de-clube-do-interior",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A negociação foi publicada por veículos do ABC na manhã desta segunda e tem como origem uma informação do UOL.",
+    "certo": "A negociação foi publicada na manhã desta segunda por veículos do ABC; o Diário do Grande ABC atribui a informação ao UOL.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375614/sao-paulo-oferece-rs-6-milhoes-por-destaque-de-clube-do-interior"
+   },
+   {
+    "trecho": "Uma delas fala em pouco mais de R$ 6 milhões, equivalentes a cerca de 1 milhão de euros, em parcelas. Outra cita 1,2 milhão de euros (aproximadamente R$ 7,2 milhões), em duas parcelas. Por isso, o TSP trata o valor como não confirmado.",
+    "certo": "O Diário do Grande ABC fala em pouco mais de R$ 6 milhões, equivalentes a pouco mais de 1 milhão de euros, em parcelas. O ABCD Jornal cita 1,2 milhão de euros (aproximadamente R$ 7,2 milhões), em duas parcelas. Por isso, o TSP trata o valor como não confirmado.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/21/sao-paulo-alinha-ultimos-detalhes-com-novorizontino-por-zagueiro/"
+   },
+   {
+    "trecho": "Rafael Tolói não terá o contrato renovado, Arboleda pode deixar o clube, e Sabino",
+    "certo": "Rafael Tolói não terá o contrato renovado, Arboleda pode deixar o clube (o ABCD Jornal diz que ele pediu rescisão), e Sabino",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/21/sao-paulo-alinha-ultimos-detalhes-com-novorizontino-por-zagueiro/"
+   },
+   {
+    "trecho": "O interesse já havia sido noticiado pelo TSP na semana passada, quando o São Paulo apenas consultou a situação do jogador. Agora, a conversa passa a envolver proposta e condições de pagamento.",
+    "certo": "Agora, a conversa passa a envolver proposta e condições de pagamento, segundo as publicações.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375614/sao-paulo-oferece-rs-6-milhoes-por-destaque-de-clube-do-interior"
+   }
+  ],
+  "motivo": "Texto não crava valor e atribui cada versão (ok). Ajustes: UOL só aparece no DGABC (não no ABCD Jornal); atribuir cada valor ao veículo; Arboleda difere entre as fontes; a frase sobre aviso anterior do TSP não está em nenhuma fonte listada (sai). O ABCD Jornal chama o técnico de 'Hernán', mas o DGABC e o texto dizem Rafael Guanaes: mantido Rafael (nome do técnico confirmado por fonte principal; conferir grafia na redação). Regra 30: o personagem é Patrick, jogador do Novorizontino, e o assunto é a oferta do São Paulo; marcar novorizontino ALÉM de saopaulo (os dois clubes são partes da negociação; Guanaes e a defesa são do São Paulo). Não marcar só saopaulo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação em andamento, não fechada: texto deve manter 'oferta' e valor não confirmado",
+    "Fontes divergem no valor e em Arboleda",
+    "Foto provisória: não usar a das fontes (Ozzair Jr./Juan Rodrigues) sem autorização do Novorizontino"
+   ],
+   "motivo": "Oferta em negociação com 2 fontes regionais; valores divergentes tratados como não confirmados. Marcar novorizontino além de saopaulo (regra 30)."
+  }
+ },
+ "a4-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Biro = Rafael Severino Gonçalves Masson, zagueiro/lateral-esquerdo, base em Monte Azul, Mirassol e Barretos, no América desde 2023, 14 jogos da Segunda Divisão e 3 da Copinha em 2026",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pedro Weid (Pedro Henrique Weide), 21 anos, Cianorte, Iguaçu, Monte Azul, América em 2026, 10 jogos titular e 1 gol",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Édipo Muniz renovou por uma temporada e foi artilheiro do acesso com 5 gols",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kayque Maranhão, goleiro de 23 anos, 18 jogos e 14 gols sofridos; Votuporanguense 2024 (título e acesso à A3), Tanabi 2025 (Segunda Divisão), Vila Nova-GO, Inter de Bebedouro",
+    "fonte": "https://boainformacao.com.br/2026/12/america-garante-dupla-de-zaga-para-disputa-do-paulistao-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Lúcio Borges, natural de Americana, Bandeirante de Birigui (quartas da Copa Paulista), Independente de Limeira 2025 (lanterna à semifinal)",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 com Barretos, Comercial, São-Carlense, Lemense, Tanabi, Taquaritinga e Vocem; início em fevereiro",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Matéria de 18/12/2026",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com cinco gols, divulgada em 18 de dezembro",
+    "certo": "com cinco gols, segundo o Futebol Interior de 18 de dezembro",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/"
+   },
+   {
+    "trecho": "foi campeão da Série A3 de 2024 pelo Votuporanguense",
+    "certo": "foi campeão da Série A4 de 2024, com acesso à A3, pelo Votuporanguense",
+    "fonte": "https://boainformacao.com.br/2026/12/america-garante-dupla-de-zaga-para-disputa-do-paulistao-a4/"
+   },
+   {
+    "trecho": "na campanha que valeu o vice-campeonato e a vaga na A4",
+    "certo": "na campanha que valeu a vaga na A4",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/"
+   },
+   {
+    "trecho": ", anunciado no início de dezembro",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/"
+   }
+  ],
+  "motivo": "Fatos batem com Futebol Interior e Boa Informação. Corrigidos: título de 2024 do goleiro (A3 não, a fonte diz título e acesso à A3 = A4), 'vice-campeonato' e 'início de dezembro' sem fonte, frase confusa da data.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar divulgação do clube ou estádio do banco"
+   ],
+   "motivo": ""
+  }
+ },
+ "a4-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Presidente José de Araújo Cândido; Wagner de Souza (Wagnão) mantido; matéria de 18/12/2026",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'não iremos mudar, vai continuar Wagnão' (dita como 'Sim, o treinador...')",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação 'Eu não vejo aí muito favoritismo. Nessa divisão tem muita surpresa'",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação 'A nossa meta, desde que a gente nasceu, é acesso'",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reforços/lista B juntam-se a partir de 5 de janeiro; lista B no Hotel Fazenda APM, Serra da Cantareira",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2, início em 14 de fevereiro, 4 primeiros às quartas, último cai, finalistas sobem à A3 2028",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Ele citou como adversários fortes Desportivo Brasil",
+    "certo": "Ele citou como adversários tradicionais Desportivo Brasil",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/"
+   },
+   {
+    "trecho": "\"O treinador não iremos mudar, vai continuar Wagnão\"",
+    "certo": "\"o treinador não iremos mudar, vai continuar Wagnão\"",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/"
+   }
+  ],
+  "motivo": "A fonte diz 'adversários tradicionais', não 'fortes' (e ele também cita equipes do outro grupo). Aspas conferidas. Demais fatos batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de divulgação: confirmar autorização com o clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "a4-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Perea: zagueiro equatoriano nascido em Hamburgo, 27 anos, 1,95 m, passou por LDU Cuenca, Daquilema, América de Ambato, Técnico Universitario",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "13 jogos e 2 gols pelo Jabaquara na A4 2026; 2º gol de antes do meio-campo",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vai para o Água Santa (A2 2027); publicação de 14/12/2026 (a data exata do anúncio não consta)",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jabaquara 12º, 16 pontos em 15 jogos; Samuel Maninho diretor de futebol; Grupo 2; início 14/02",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Água Santa anunciou em 14 de dezembro o zagueiro",
+    "certo": "O Água Santa anunciou o zagueiro",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html"
+   },
+   {
+    "trecho": "Destaque do Jabaquara na Série A4 de 2026, o equatoriano",
+    "certo": "O equatoriano",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html"
+   },
+   {
+    "trecho": ", fora da zona de rebaixamento",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": "O clube perde um zagueiro de destaque, mas já trabalha",
+    "certo": "O Jabaquara já trabalha",
+    "fonte": "https://www.futebolinterior.com.br/jabaquara-festeja-112-anos-planejamento/"
+   },
+   {
+    "trecho": "reforça o Netuno no Paulistão A2",
+    "certo": "reforça o Água Santa no Paulistão A2",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/johann-perea-agua-santa-reforco-jabaquara-paulistao-a2-2027.html"
+   }
+  ],
+  "motivo": "Números e trajetória batem. Saíram 'destaque', 'fora do rebaixamento' (A4 rebaixa o último de cada grupo, sem fonte) e 'Netuno', sem fonte. Data 14/12 é da publicação, não do anúncio. Regra 30: o personagem agora é do Água Santa; o editor deve considerar marcar agua-santa (e não só jabaquara), pois o assunto é a contratação do Água Santa. Fonte única de nicho (O Curioso do Futebol, lista A4 'média'); sem segunda fonte para a contratação, o redator deve checar o site/rede do Água Santa antes de publicar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria: personagem é reforço do Água Santa (regra 30)",
+    "Transferência com fonte única de nicho: conferir comunicado do Água Santa"
+   ],
+   "motivo": "Contratação só em O Curioso do Futebol; não achei confirmação em fonte da regra 3."
+  }
+ },
+ "a4-04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Eli Júnior, meia-atacante, 22 anos; Athletico-PR (2018), Chapecoense sub-20 (2019-21), Operário-PR (3 Copinhas, 4 gols, 2 assistências; 2025: 2 gols e 2 assistências, 2ª fase; estadual sub-20)",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a4-eli-junior-tanabi-saf/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia profissional no Atlético-GO em 2024 contra o São Paulo no Morumbi; Concórdia 2025 eliminou a Ponte Preta; Galo Maringá campeão invicto da Segunda Divisão paranaense; Iraty 2026 artilheiro com 3 gols; Rio Branco-PR",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a4-eli-junior-tanabi-saf/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 4 de janeiro; matéria de 03/12/2026",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a4-eli-junior-tanabi-saf/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Petterson Martins técnico do Tanabi SAF (29/10/2026)",
+    "fonte": "https://diariodevotuporanga.com.br/tanabi-saf-anuncia-petterson-martins-como-tecnico-para-a-serie-a4-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 da A4 com América de RP, Barretos, Comercial, São-Carlense, Lemense, Taquaritinga e Vocem",
+    "fonte": "https://www.futebolinterior.com.br/america-dupla-de-zaga-do-acesso/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "foi campeão inédito da Segundona paranaense",
+    "certo": "foi campeão invicto da Segundona paranaense",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a4-eli-junior-tanabi-saf/"
+   },
+   {
+    "trecho": "parte do Galo Maringá, campeão inédito da Segunda Divisão do Paranaense",
+    "certo": "parte do Galo Maringá, campeão invicto da Segunda Divisão do Paranaense",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a4-eli-junior-tanabi-saf/"
+   },
+   {
+    "trecho": "O clube terminou 2026 em 11º lugar, com 18 pontos em 15 jogos, na primeira participação na A4. O técnico é Petterson Martins",
+    "certo": "O técnico é Petterson Martins",
+    "fonte": "https://diariodevotuporanga.com.br/tanabi-saf-anuncia-petterson-martins-como-tecnico-para-a-serie-a4-de-2027/"
+   }
+  ],
+  "motivo": "Trajetória do jogador bate. A fonte diz campeão 'invicto', não 'inédito'. Colocação do Tanabi em 2026 (11º, 18 pts) e 'primeira participação' não aparecem em nenhuma fonte listada: removidos.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de divulgação: confirmar autorização"
+   ],
+   "motivo": ""
+  }
+ },
+ "a3-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tabela divulgada pela FPF em 9/12/2026; rodadas 1 a 5 (EC São Bernardo, União, Bandeirante, Penapolense, Catanduva); 1ª rodada 23-24/01; dérbi 30/01, mando do União, sujeito à confirmação da FPF",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Em 2026 o União venceu o Rio Branco por 2 a 1 na 10ª rodada",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada em 7/12 no Décio Vitta; David Lazari, 37 anos, campeão da A4 2024, único anunciado; cerca de 24 atletas, 10 da Lista B",
+    "fonte": "https://tododia.com.br/esportes/com-novo-treinador-e-campeao-de-2024-rio-branco-inicia-preparacao-para-a-serie-a3-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico ex-auxiliar de Leandro Mehlich no Rio Branco e ex-Blumenau; grafia na fonte: Carlos Correia",
+    "fonte": "https://tododia.com.br/esportes/com-novo-treinador-e-campeao-de-2024-rio-branco-inicia-preparacao-para-a-serie-a3-de-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "coloca o time de Americana em casa na abertura e em Santa Bárbara d'Oeste na segunda rodada",
+    "certo": "abre o time de Americana contra o EC São Bernardo e o leva a Santa Bárbara d'Oeste na segunda rodada",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "contra o EC São Bernardo, em casa.",
+    "certo": "contra o EC São Bernardo.",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "Em 2026, o confronto foi na 10ª rodada, no Décio Vitta, e o União venceu por 2 a 1.",
+    "certo": "Em 2026, o confronto foi na 10ª rodada e o União venceu por 2 a 1.",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "O técnico é Carlos Corrêa, que já foi",
+    "certo": "O técnico é Carlos Correia, que já foi",
+    "fonte": "https://tododia.com.br/esportes/com-novo-treinador-e-campeao-de-2024-rio-branco-inicia-preparacao-para-a-serie-a3-de-2027/"
+   },
+   {
+    "trecho": "O técnico é Carlos Corrêa e o time",
+    "certo": "O técnico é Carlos Correia e o time",
+    "fonte": "https://tododia.com.br/esportes/com-novo-treinador-e-campeao-de-2024-rio-branco-inicia-preparacao-para-a-serie-a3-de-2027/"
+   },
+   {
+    "trecho": "Carlos Corrêa, confirmado oficialmente pelo clube.",
+    "certo": "Carlos Correia, ex-auxiliar de Leandro Mehlich no clube.",
+    "fonte": "https://tododia.com.br/esportes/com-novo-treinador-e-campeao-de-2024-rio-branco-inicia-preparacao-para-a-serie-a3-de-2027/"
+   }
+  ],
+  "motivo": "Datas só as que o TODODIA traz (23-24/01 e 30/01, esta sujeita à FPF): ok. Corrigidos: grafia Correia (fonte), 'em casa' que a fonte não afirma (é dedução da ordem), estádio do jogo de 2026 não confirmado, 'confirmado oficialmente' sem fonte. Dica: 'Corrêa' na matéria de pré-temporada também deve ser conferida no site do clube.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: Christian Guedes/RBEC não foi aberta; confirmar com o clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "a3-04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 em Ribeirão Preto (Palma Travassos) com Comercial, QFC-RN, Botafogo-RJ e Capivariano",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comercial x QFC-RN 3/1 18h45; x Capivariano 6/1 16h45; x Botafogo-RJ 9/1 10h",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha de 2 a 25 de janeiro; matéria de 16/12/2026",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco profissional 4/1; Série A4 na segunda semana de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Clube/tema correto: Comercial (Ribeirão Preto), Copinha 2027 (base)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Leão recebe o Capivariano",
+    "certo": "o Leão enfrenta o Capivariano",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   },
+   {
+    "trecho": "O elenco profissional do Comercial se apresenta em 3 de janeiro, mesmo dia da estreia da base, e a pré-temporada começa em 4 de janeiro.",
+    "certo": "O elenco profissional do Comercial inicia a pré-temporada em 4 de janeiro, um dia depois da estreia da base.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "a casa do Comercial, o que dá ao time da casa a vantagem de jogar diante da própria torcida nas três rodadas.",
+    "certo": "a casa do Comercial.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   }
+  ],
+  "motivo": "Datas, horários, grupo e adversários batem. Corrigidos: apresentação em 3/1 (fonte diz 4/1), 'recebe' (sede única de grupo, sem mando definido) e especulação sobre vantagem de torcida.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: Bárbara Pires/Comercial FC não foi aberta; usar só com autorização ou card provisório"
+   ],
+   "motivo": ""
+  }
+ }
+}
