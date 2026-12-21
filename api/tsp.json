@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T20:24:00-03:00",
+ "gerado": "2026-12-21T03:33:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -60074,6 +60074,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-b/novorizontino-e-crb-vencem-e-entram-no-g-6-da-serie-b",
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/cuiaba-x-operario/833110"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001360,
+    "timestamp": 1787182200,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Arena Pantanal",
+     "city": "Cuiabá"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 23"
+   },
+   "teams": {
+    "home": {
+     "id": 900033,
+     "name": "Cuiabá"
+    },
+    "away": {
+     "id": 900029,
+     "name": "Operário-PR"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/criciuma-cede-empate-ao-botafogo-sp-e-ve-juventude-se-aproximar-da-ponta-na-serie-b/",
     "https://botafogofutebolsa.com.br/com-gol-nos-acrescimos-botafogo-empata-com-o-lider-em-casa"
    ],
@@ -60400,6 +60446,98 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/sport/sport-faz-tres-no-america-mg-e-dorme-no-g6-da-serie-b/",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-as-chances-de-acesso-de-cada-time-apos-a-24-rodada/"
+   ],
+   "sem_hora": true,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001362,
+    "timestamp": 1787583600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 24"
+   },
+   "teams": {
+    "home": {
+     "id": 900034,
+     "name": "Athletic"
+    },
+    "away": {
+     "id": 900021,
+     "name": "Novorizontino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 4
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/sport/sport-faz-tres-no-america-mg-e-dorme-no-g6-da-serie-b/",
+    "https://www.tnh1.com.br/noticia/nid/serie-b-veja-as-chances-de-acesso-de-cada-time-apos-a-24-rodada/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001361,
+    "timestamp": 1787610600,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Ilha do Retiro",
+     "city": "Recife"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 24"
+   },
+   "teams": {
+    "home": {
+     "id": 900027,
+     "name": "Sport"
+    },
+    "away": {
+     "id": 900039,
+     "name": "América-MG"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "serie_b",
@@ -76729,17 +76867,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 26,
+    "casa": 25,
     "empate": 27,
-    "fora": 47,
+    "fora": 48,
     "placar": "0x1",
     "gols_esperados": [
      0.95,
-     1.38
+     1.43
     ],
     "base": [
      42,
-     34
+     35
     ]
    },
    "events": []
@@ -78434,16 +78572,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 59,
-    "empate": 24,
+    "casa": 60,
+    "empate": 23,
     "fora": 17,
     "placar": "1x0",
     "gols_esperados": [
-     1.68,
+     1.74,
      0.79
     ],
     "base": [
-     34,
+     35,
      42
     ]
    },
@@ -79482,17 +79620,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 29,
+    "casa": 28,
     "empate": 26,
-    "fora": 45,
+    "fora": 46,
     "placar": "1x1",
     "gols_esperados": [
-     1.1,
-     1.44
+     1.11,
+     1.49
     ],
     "base": [
      34,
-     34
+     35
     ]
    },
    "events": []
@@ -79538,17 +79676,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 28,
-    "empate": 29,
-    "fora": 43,
+    "casa": 27,
+    "empate": 28,
+    "fora": 44,
     "placar": "0x1",
     "gols_esperados": [
-     0.94,
-     1.24
+     0.95,
+     1.29
     ],
     "base": [
      33,
-     34
+     35
     ]
    },
    "events": []
@@ -80915,16 +81053,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 64,
-    "empate": 22,
-    "fora": 14,
+    "casa": 66,
+    "empate": 21,
+    "fora": 13,
     "placar": "1x0",
     "gols_esperados": [
-     1.8,
+     1.87,
      0.68
     ],
     "base": [
-     34,
+     35,
      41
     ]
    },
@@ -80976,7 +81114,7 @@
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.59,
+     1.58,
      0.69
     ],
     "base": [
@@ -100327,16 +100465,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 52,
-    "empate": 25,
-    "fora": 23,
+    "casa": 54,
+    "empate": 24,
+    "fora": 21,
     "placar": "1x0",
     "gols_esperados": [
-     1.6,
-     0.97
+     1.66,
+     0.94
     ],
     "base": [
-     31,
+     32,
      34
     ]
    },
@@ -101286,17 +101424,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 29,
-    "empate": 26,
-    "fora": 45,
+    "casa": 28,
+    "empate": 25,
+    "fora": 46,
     "placar": "1x1",
     "gols_esperados": [
      1.16,
-     1.5
+     1.56
     ],
     "base": [
      44,
-     34
+     35
     ]
    },
    "events": []
@@ -101428,16 +101566,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
+    "casa": 41,
     "empate": 28,
-    "fora": 30,
+    "fora": 31,
     "placar": "1x1",
     "gols_esperados": [
-     1.28,
-     1.02
+     1.27,
+     1.07
     ],
     "base": [
-     41,
+     42,
      48
     ]
    },
