@@ -1,0 +1,150 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Oferta de 12 milhões de euros, 20% do Santos, 25 anos, 50 jogos/9 gols/10 assist. batem nas duas páginas",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-quanto-o-palmeiras-oferece-por-lucas-barbosa-santos-tem-direito-a-percentual/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Texto do ABC do ABC é o mesmo (mesmo autor, metadado Agência Somos FC): não é segunda fonte independente",
+    "fonte": "https://abcdoabc.com.br/saiba-quanto-o-palmeiras-oferece-ao-bragantin/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "'conversas avançadas', 'otimismo nos bastidores' e 'jogador teria interesse' não aparecem nas fontes",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-quanto-o-palmeiras-oferece-por-lucas-barbosa-santos-tem-direito-a-percentual/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Rumor de mercado (oferta não confirmada por clube) sustentado só por Tribuna de Jundiaí e ABC do ABC, que repetem o mesmo texto de agência (Somos FC), sem veículo da regra 3 nem fonte oficial. Subtítulo e corpo ainda trazem fatos sem fonte (conversas avançadas, otimismo, interesse do jogador). Regra 13 do Mercado só aceita negócio fechado. Barrar até um veículo da lista (ge, Lance!, UOL etc.) ou o clube confirmar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Rumor de transferência sem fonte confiável",
+    "Fonte original é agência (Somos FC), não identificada no texto",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Fonte fraca e não independente; sem confirmação."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Saída de Vinicius Manfredi de Azevedo (superintendente de marketing), Sandor Romanelli (superintendente comercial) e Ricardo Okabe (responsável pela Neo Química Arena), anunciada em 18/12 em comunicado oficial",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Posse de Janikian em 4 de janeiro",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Celso Campello na reestruturação administrativo-financeira; Luiz Alberto Bussab no jurídico; Marcelo Borsio no combate à corrupção",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Perfil de Campello (empresário, professor, 40 anos de associado, Chapa 38) só na Tribuna de Jundiaí de 02/12, veículo fora da lista e matéria antiga",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-janikian-define-seu-diretor-financeiro/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Empresário e professor universitário, ele é associado há mais de 40 anos e integra a Chapa 38, eleita para o Conselho Deliberativo.",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-janikian-define-seu-diretor-financeiro/"
+   },
+   {
+    "trecho": "Celso Campello, escolhido por Janikian como diretor financeiro, conduzirá a reestruturação administrativo-financeira do clube.",
+    "certo": "Celso Campello (grafado Campelo em uma das fontes) ficará encarregado da reestruturação administrativo-financeira do clube, segundo o Times Brasil.",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/"
+   }
+  ],
+  "motivo": "Fatos centrais batem com o Times Brasil, que relata o comunicado oficial, mas o veículo não está na lista da regra 3 e o site do clube não pôde ser aberto. Removido o perfil de Campello (só em fonte fora da lista e de 02/12). Grafia Campello x Campelo diverge entre fontes: Thiago deve conferir. Obs.: Máquina do Esporte noticiou demissão de Manfredi e Romanelli em abril de 2025, o que contrasta com o cargo atual: checar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Fonte principal (Times Brasil) fora da lista; comunicado oficial não confirmado no site do clube",
+    "Grafia Campello x Campelo",
+    "Demissão de Manfredi/Romanelli já noticiada em abril de 2025: confirmar cargos",
+    "Demissões/crise de gestão: tema sensível, tom neutro",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Confirmar no site oficial do Corinthians antes de publicar."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ricardinho diretor executivo técnico, deixa a bancada da Globo, integrar elenco e base",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Júlio César segue gerente de futebol; Seedorf mantido com comissão técnica; André Jorge chefiará o departamento médico no CT Joaquim Grava",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Fernando Alba cotado e diretor orçamentário não divulgado: só na Tribuna de Jundiaí (fora da lista, 02 e 07/12)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-como-sera-o-novo-organograma-do-futebol-do-corinthians/",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "A fonte não diz que Seedorf e André Jorge constam do comunicado do clube; é reportagem do Times Brasil",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Seedorf e sua equipe foram mantidos, conforme o comunicado do clube de 18 de dezembro.",
+    "certo": "Seedorf e sua equipe foram mantidos, segundo reportagem do Times Brasil de 18 de dezembro.",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/"
+   },
+   {
+    "trecho": "O nome do diretor de futebol estatutário ainda não foi confirmado: Fernando Alba aparece como cotado. O diretor executivo orçamentário também não foi divulgado. A transição segue até a posse.",
+    "certo": "A transição segue até a posse, em 4 de janeiro, e novos nomes ainda podem ser anunciados.",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/"
+   },
+   {
+    "trecho": "de acordo com as mudanças anunciadas.",
+    "certo": "segundo o Times Brasil.",
+    "fonte": "https://timesbrasil.com.br/esportes/corinthians-confirma-saida-de-tres-diretores-e-promove-mudancas-que-chegam-a-neo-quimica-arena/"
+   }
+  ],
+  "motivo": "Fatos centrais confirmados só pelo Times Brasil (fora da lista; relata mudanças do clube). Removidos Fernando Alba e diretor orçamentário (só em fonte regional fora da lista) e a atribuição ao 'comunicado' do que a fonte não diz ser comunicado. FAQ ainda precisa ajustar (ver riscos). Tribuna de Jundiaí de 07/12 não cita André Jorge.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única fora da lista (Times Brasil); confirmar no site oficial do Corinthians",
+    "FAQ: trocar 'segundo o comunicado de 18/12' por 'segundo o Times Brasil' e tirar 'Fernando Alba é citado' (resposta do diretor estatutário)",
+    "Seedorf descrito como técnico só no Times; Tribuna diz 'suporte ao departamento'",
+    "Sem foto autorizada"
+   ],
+   "motivo": "Fonte única fora da lista e conflito parcial entre fontes."
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Arthur Vellasque, goleiro, 22 anos, anunciado pelo Noroeste em 19/12/2026 (publicação do Jornal Opinião em 19/12, que foi sábado)",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Revelado pelo Cruzeiro-RS; passagens por Três Passos, Caravaggio, Ypiranga-RS, Barra-SC e Apafut-RS",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco campeão catarinense 2026 pelo Barra-SC; 19 jogos pela Apafut-RS na divisão de acesso gaúcha",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Diretor de futebol Harley prevê elenco de 28 jogadores",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia contra o Bragantino (fora) no fim de semana de 10/01/2027 e Corinthians em casa em 13/01/2027",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lucas Fernandes, 29 anos, natural de São Bernardo do Campo, revelado pelo São Paulo, Portimonense, AFS, Botafogo-RJ, Cuiabá, Juventude, São Bernardo em 2026 (Copa Sul-Sudeste e Série B); anúncio em 15/12",
+    "fonte": "https://96fmbauru.com.br/noroeste-fortalece-meio-campo-com-lucas-fernandes-ex-sao-paulo",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Weverton, 27 anos, ex-Londrina (Série B, Copa do Brasil, Copa Paraná em 2026); passou por CRB, Ferroviária, Goiás, Ponte Preta, Internacional, Vasco e Red Bull Bragantino; sem prazo/valores; anúncio em 15/12",
+    "fonte": "https://96fmbauru.com.br/weverton-e-o-novo-reforco-do-noroeste-para-o-paulistao-sil-2027",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "anunciou na sexta-feira (19) o goleiro",
+    "certo": "anunciou no sábado (19) o goleiro",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao"
+   },
+   {
+    "trecho": "Vellasque se soma a outros dois nomes confirmados nesta semana.",
+    "certo": "Vellasque se soma a outros dois nomes confirmados em 15 de dezembro.",
+    "fonte": "https://96fmbauru.com.br/weverton-e-o-novo-reforco-do-noroeste-para-o-paulistao-sil-2027"
+   },
+   {
+    "trecho": ", quando o clube também renovou com o meia Igor e contratou a comissão técnica",
+    "certo": "",
+    "fonte": "sem fonte nas listadas; fato sai"
+   },
+   {
+    "trecho": "O Noroeste estreia contra o Red Bull Bragantino e recebe o Corinthians em Bauru na segunda rodada, conforme a tabela divulgada pela Federação Paulista de Futebol em novembro. A competição começa em 10 de janeiro.",
+    "certo": "Segundo o Jornal Opinião, o Noroeste estreia contra o Red Bull Bragantino, fora de casa, no fim de semana de 10 de janeiro de 2027, e recebe o Corinthians em 13 de janeiro.",
+    "fonte": "https://jornalopiniao.net/noroeste-anuncia-o-goleiro-arthur-vellasque-para-o-paulistao"
+   }
+  ],
+  "motivo": "Fatos dos três reforços batem com as fontes regionais. Ajustes: dia da semana errado (19/12 foi sábado), 'nesta semana' para anúncios de 15/12, referência a matéria do TSP e 'tabela da FPF em novembro' sem fonte listada. Fontes regionais locais (Jornal Opinião, 96FM Bauru) são aceitas para clube de A1/A2 e A3/A4 como atribuição; estreia e elenco de 28 ficam atribuídos ao Jornal Opinião.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: a da fonte é de terceiro, não usar; só divulgação oficial do Noroeste",
+    "Fontes regionais: apenas o Jornal Opinião traz estreia e elenco de 28"
+   ],
+   "motivo": "Texto próprio, sem aspas, sem tema sensível; datas corrigidas."
+  }
+ }
+}

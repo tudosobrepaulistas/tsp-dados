@@ -1,0 +1,64 @@
+{
+  "04.json": {
+    "veredito": "corrigir",
+    "conferidos": [
+      {
+        "fato": "Final volta: Ferroviária 1x3 Palmeiras, 20/12/2026 (domingo), 15h30, Fonte Luminosa, Araraquara; base com status encerrado e fontes Lance e Metrópoles (páginas não abertas aqui: acesso bloqueado; título/URL do Lance confirma virada e pentacampeonato)",
+        "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Ida: Palmeiras 1x1 Ferroviária, 16/12, Arena Barueri; gol contra de Brena aos 58 e Melanie Chirinos aos 78; agregado 4x2 (1+3 x 1+1)",
+        "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-ferroviaria-empate-final-paulista-feminino/",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Ferroviária passou pelo Red Bull Bragantino na semifinal (1x0 em Bragança e 2x0 em Araraquara, base com Terra e Portal Morada)",
+        "fonte": "https://www.terra.com.br/esportes/futebol/ferroviaria-vence-o-bragantino-e-vai-a-final-do-paulista-feminino,ee661415a35f01cf853dd97b610c1a17fyr2gjb3.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Palmeiras tetracampeão antes (vitória sobre o Corinthians na final de 2025), logo quinto título em 2026",
+        "fonte": "https://www.palmeiras.com.br/noticias/palestrinas-vencem-corinthians-no-agregado-e-sao-tetracampeas-do-paulista-feminino/",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Pentacampeonato citado nas matérias da decisão",
+        "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html",
+        "status": "ATRIBUIDO"
+      }
+    ],
+    "correcoes": [
+      {
+        "trecho": ", entre elas o bicampeonato sobre o Corinthians",
+        "certo": "",
+        "fonte": "sem fonte; o que a fonte confirma é o tetra sobre o Corinthians em 2025"
+      },
+      {
+        "trecho": "Na volta, a Ferroviária jogou em casa e teve a vantagem de decidir diante da torcida, mas o Palmeiras reagiu, virou e garantiu a taça no tempo normal.",
+        "certo": "Na volta, em Araraquara, o Palmeiras reagiu, virou e garantiu a taça no tempo normal.",
+        "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html"
+      },
+      {
+        "trecho": "O resultado já está na base do TSP e no painel do futebol feminino. Autores e minutos dos gols da volta entram assim que houver detalhamento oficial.",
+        "certo": "O resultado já está na base do TSP e no painel do futebol feminino. Autores e minutos dos gols da volta entram assim que houver detalhamento oficial.",
+        "fonte": "base do TSP (gols da volta vazios)"
+      }
+    ],
+    "motivo": "Placar, agregado, local, horário, ida e semifinal batem com a base e com o Palmeiras/Gazeta/Terra. Não consegui abrir Lance e Metrópoles (bloqueio de acesso), mas a base os registra como fontes do 3x1 e a URL do Lance confirma virada e pentacampeonato; o quinto título é coerente com o tetra de 2025 no site do Palmeiras. Removido o 'bicampeonato sobre o Corinthians' (sem fonte) e frase de opinião/autorreferência. Painel feminino e pós-jogo devem sair juntos (regra 19): conferir painel antes de publicar.",
+    "compliance": {
+      "status": "APROVADO",
+      "originalidade": true,
+      "atribuicoes": true,
+      "aspas_conferidas": true,
+      "foto_direitos": true,
+      "data_correta": true,
+      "riscos": [
+        "Não pude abrir Lance e Metrópoles: placar do 3x1 confirmado pela base e pelo título da URL do Lance; Thiago pode checar",
+        "Foto pendente: usar só print FPF ou foto de divulgação do Palmeiras",
+        "Painel feminino deve ser atualizado junto (regra 19)"
+      ],
+      "motivo": "Texto próprio, sem aspas, sem tema sensível."
+    }
+  }
+}

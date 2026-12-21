@@ -1,0 +1,211 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final em 30/06/2004, quarta-feira; Santo André 2x0 Flamengo no Maracanã",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols de Elvis e Sandro Gaúcho",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 2x2 no Parque Antarctica",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mais de 70 mil torcedores no Maracanã",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Péricles Chamusca; Libertadores 2005",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas de Chamusca: 'não era uma zebra' e 'uma das maiores conquistas da minha carreira'; vitória 2x0 em 30/06/2004 e empate na ida",
+    "fonte": "https://www.lance.com.br/fora-de-campo/treinador-relembra-titulo-copa-brasil-santo-andre-contra-fla-nao-fomos-zebras.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A2 2027 do Santo André começa contra o Votuporanguense",
+    "fonte": "Tabela oficial FPF (dados/jogos/paulistao_a2.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Santo André carrega na história um título que nenhum outro clube do ABC conquistou: a Copa do Brasil de 2004.",
+    "certo": "o Santo André guarda na história a Copa do Brasil de 2004.",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/"
+   },
+   {
+    "trecho": "O jogo de ida foi disputado no extinto Parque Antarctica, em São Paulo, porque o estádio do Santo André não tinha a capacidade exigida pela CBF. O empate por 2 a 2 deixou a decisão aberta para o Rio de Janeiro.",
+    "certo": "O jogo de ida terminou em 2 a 2, no Parque Antarctica, em São Paulo, e deixou a decisão aberta para o Rio de Janeiro.",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/"
+   },
+   {
+    "trecho": "rejeitou o rótulo de zebra: \"Como eu falei na época, não era uma zebra\".",
+    "certo": "rejeitou o rótulo de zebra: \"não era uma zebra\".",
+    "fonte": "https://www.lance.com.br/fora-de-campo/treinador-relembra-titulo-copa-brasil-santo-andre-contra-fla-nao-fomos-zebras.html"
+   },
+   {
+    "trecho": "A conquista deu ao clube a vaga na Libertadores de 2005 e continua sendo o maior feito da história do Ramalhão. Em 2027, o time de Douglas Leite volta o foco para a Série A2 do Paulistão, que começa contra o Votuporanguense, e busca o acesso.",
+    "certo": "O clube disputou a Libertadores de 2005. Em 2027, o Santo André volta o foco para a Série A2 do Paulistão, que começa contra o Votuporanguense.",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/"
+   },
+   {
+    "trecho": "No Parque Antarctica, em São Paulo, porque o estádio do Santo André não tinha a capacidade exigida pela CBF.",
+    "certo": "No Parque Antarctica, em São Paulo.",
+    "fonte": "https://jovempan.com.br/esportes/zebra-no-maracana-santo-andre-comemora-19-anos-do-dia-em-que-calou-70-mil-flamenguistas/"
+   }
+  ],
+  "motivo": "Placares, datas, autores dos gols, técnico e aspas conferidos. Cortados: motivo do local da ida (sem fonte), 'único do ABC' e 'maior feito' (sem fonte), vaga na Libertadores como consequência direta (fonte só diz que disputou), Douglas Leite (fora das fontes da matéria) e trecho extra da aspa.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "História de clube; texto original; foto pendente a trocar."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 17/10/2026 (sábado), 18h, Martins Pereira; ida 1x1, volta 0x0, pênaltis 4x3 São José",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/sao-jose-vence-uniao-sao-joao-nos-penaltis-e-conquista-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Natan Masiero, Gabriel, Thomaz Carvalho e Micael converteram",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/sao-jose-vence-uniao-sao-joao-nos-penaltis-e-conquista-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Micael marcou o gol do título",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São José finalizou mais no 1º tempo sem acertar o gol; domínio após a parada técnica; João Souto fez duas defesas",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/sao-jose-vence-uniao-sao-joao-nos-penaltis-e-conquista-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "União São João com um a menos no fim (2º amarelo aos 50' do 2º tempo)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/sao-jose-vence-uniao-sao-joao-nos-penaltis-e-conquista-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São José escolheu a Série D; vaga da Copa do Brasil ficou com o vice",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A2 2027 do São José começa contra o Monte Azul",
+    "fonte": "Tabela oficial FPF (dados/jogos/paulistao_a2.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O São José optou pela Série D, citando o calendário mais longo e a chance de buscar a Série C em 2028.",
+    "certo": "O São José optou pela Série D.",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   },
+   {
+    "trecho": "Em 2027, a Águia do Vale divide o calendário entre a Série A2 do Paulistão, que começa com o Monte Azul, e a Série D. O Martins Pereira, palco do título, será a casa do time em oito jogos da 1ª fase da A2.",
+    "certo": "Em 2027, a Águia do Vale disputa a Série A2 do Paulistão, que começa contra o Monte Azul, e a Série D.",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   }
+  ],
+  "motivo": "Final conferida em duas fontes. Cortados: justificativa da escolha (calendário/Série C 2028) e 'oito jogos em casa', sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "História recente; texto original; foto pendente a trocar."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final da Série A2 2011, XV 2x2 Guarani (prorrogação sem gols), 4x2 nos pênaltis, Barão da Serra Negra",
+    "fonte": "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo placar, pênaltis, local e ano 2011 em segunda fonte (DOL, data 8/05/2011, publicação do dia seguinte); Wikipedia lista o título de 2011 contra o Guarani",
+    "fonte": "https://dol.com.br/esporte/esporte-brasil/noticia-147016-xv-de-piracicaba-bate-guarani-nos-penaltis.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Rodrigo Paulista 9' 1ºT, Adilson 34' 1ºT, Marcos Denner 42' 1ºT, Adilson 32' 2ºT",
+    "fonte": "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnicos Moisés Egert (XV) e Vilson Tadei (Guarani); jogadores Vanderson, Vinicius Bovio, Éverton, Glauber, Ceará, Diego Araújo, Adilson",
+    "fonte": "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Conflito de datas: Lance traz 28/10/2015 como data da página (publicação) e 07/05/2011 na ficha; DOL carimbo 08/05/2011. Dia exato divergente entre fontes; ano e mês (maio de 2011) coincidem",
+    "fonte": "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A2 2027 do XV começa contra o Osasco Sporting",
+    "fonte": "Tabela oficial FPF (dados/jogos/paulistao_a2.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", segundo a ficha técnica do jogo",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/todos-esportes/penaltis-campeao-serie-paulista.html"
+   },
+   {
+    "trecho": "Pela ficha técnica publicada pelo Lance!, a decisão foi em 7 de maio de 2011: 2 a 2 no tempo normal e na prorrogação e 4 a 2 para o XV nos pênaltis.",
+    "certo": "A decisão foi em maio de 2011: 2 a 2 no tempo normal e na prorrogação e 4 a 2 para o XV nos pênaltis.",
+    "fonte": "https://dol.com.br/esporte/esporte-brasil/noticia-147016-xv-de-piracicaba-bate-guarani-nos-penaltis.html"
+   },
+   {
+    "trecho": "Pela ficha técnica, a final foi em 7/05/2011, no Barão da Serra Negra.",
+    "certo": "A final foi em maio de 2011, no Barão da Serra Negra.",
+    "fonte": "https://dol.com.br/esporte/esporte-brasil/noticia-147016-xv-de-piracicaba-bate-guarani-nos-penaltis.html"
+   },
+   {
+    "trecho": "Hoje, o Nhô Quim está na Série A2 do Paulistão de 2027 e prepara o elenco com apresentações de reforços. O Barão da Serra Negra segue como a casa do clube.",
+    "certo": "Em 2027, o Nhô Quim disputa a Série A2 do Paulistão, que começa contra o Osasco Sporting.",
+    "fonte": "Tabela oficial FPF (dados/jogos/paulistao_a2.json)"
+   }
+  ],
+  "motivo": "Placar, pênaltis, local e ano confirmados por Lance e DOL; o dia exato diverge (7 ou 8/05), então a matéria passa a dizer só 'maio de 2011'. Cortados: 'prepara o elenco com reforços' e 'casa do clube', sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "História antiga, deixa claro que é de 2011; dia exato omitido por divergência de fontes; foto pendente a trocar."
+  }
+ }
+}
