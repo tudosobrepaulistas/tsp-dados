@@ -1,0 +1,56 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Falas de Coutinho (três meses felizes, próximos dias, Libertadores), 11 jogos, 2 gols, 1 assistência, chegada em setembro",
+    "fonte": "https://mixvale.com.br/2026/12/21/philippe-coutinho-comenta-renovacao-no-santos-e-cita-libertadores",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Santos na pré-Libertadores 2027 (confirmado pelo O Povo, 17/12)",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todas as fontes listadas (Mix Vale e Oeste Esporte) estão fora da regra 3; as falas de Coutinho e a fonte primária (SporTV) não foram confirmadas por veículo aceito. Refazer com ge, UOL, Lance ou Gazeta Esportiva, ou com a entrevista do SporTV. Detalhe: 'Cebolinha até 2029' tem confirmação no Lance/Tribuna de Jundiaí, mas o Mix Vale não diz isso.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspas de Coutinho só em fonte fora da regra 3"
+   ],
+   "motivo": "Fonte única fora da lista."
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Neymar diz que não renovou, contrato até fim do ano, decisão com Teixeira e CEO",
+    "fonte": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/neymar-articula-vingadores-do-santos-e-o-proprio-contrato-vira-detalhe.ghtm",
+    "status": "NAO_CONFERIDO (acesso ao UOL bloqueado; busca não localizou matéria de 21/12)"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "A única fonte efetivamente usada é a Oeste Esporte (agregador); o UOL não pôde ser aberto e a busca não achou a matéria. Fato central (aspas/atribuições de Neymar) sem fonte aceita verificada. Refazer abrindo a matéria do UOL ou outra fonte da regra 3 (ge, Lance, SporTV). Além disso, 'Willian Arão prorrogação registrada' não tem fonte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspas de Neymar não conferidas",
+    "Fonte agregador"
+   ],
+   "motivo": "Sem fonte aceita verificada."
+  }
+ }
+}

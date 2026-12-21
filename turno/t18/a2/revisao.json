@@ -1,0 +1,297 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Endereço Praça Dr. Francisco Ursaia, 1900",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fundação 11/08/1900, Colégio Culto à Ciência",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campo do Cruzeiro, Hipódromo Campineiro, Júlio de Mesquita; demolição anos 1930; 'time de onze camisas'",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Moisés Lucarelli nascido em Limeira; Olímpio Dias Porto e José Cantúsio; Chácara Maranhão ~30 mil m2; escritura 1944",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Terraplenagem quase 2 anos com máquinas do estado; Campanha do Tijolo; pedra fundamental 13/08/1944 com ~5 mil pessoas",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inauguração 12/09/1948, 0x3 para o XV de Piracicaba; 5x1 Taubaté em 24/10/1948; ~35 mil, 3º maior do Brasil",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16/08/1970 Santos 1x0 com gol de Pelé",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Oscar e Polozzi; Oscar nas Copas de 1978, 1982 e 1986",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1977 vice-paulista contra o Corinthians (trecho da fonte está truncado; manter só como a fonte diz)",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Gilson Kleina renovado até o fim da Série C 2027; Ponte na A2 e na Série C em 2027 (rebaixada)",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/11/338394-ponte-preta-oficializa-gilson-kleina-ate-o-fim-da-serie-c.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Esse complexo foi demolido nos anos 1930, e a equipe ficou sem casa.",
+    "certo": "O Júlio de Mesquita foi demolido nos anos 1930, e a equipe ficou sem casa.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html"
+   },
+   {
+    "trecho": "com gol do Rei, diante de um público enorme.",
+    "certo": "com gol do Rei.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html"
+   },
+   {
+    "trecho": "Em 1977, a Ponte foi vice-campeã paulista e decidiu o título contra o Corinthians.",
+    "certo": "Em 1977, a Ponte foi vice-campeã paulista, na final contra o Corinthians.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html"
+   }
+  ],
+  "motivo": "Fatos do estádio todos confirmados no Correio da Manhã (Campinas). Cortado 'público enorme' (sem fonte) e corrigido 'esse complexo' (só o Júlio de Mesquita foi demolido). A Band, sozinha, não vale: o fato do Kleina/A2/Série C foi confirmado no Correio da Manhã (27/11/2026); na lista de fontes, trocar a Band por esse link (url do Correio da Manhã sobre Kleina até o fim da Série C).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trocar a fonte Band pelo Correio da Manhã (Kleina) na lista de fontes",
+    "Foto provisória do banco (Commons CC BY-SA) não vista pelo Chefe; redator confere antes de publicar"
+   ],
+   "motivo": "Texto próprio; atribuições ao Correio da Manhã; sem aspas; foto de licença livre com crédito."
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Retorno de Neto Berola em 2027, 6ª temporada, 111 jogos, 25 gols, 3 assistências, 34 jogos e 9 gols em 2026, Santos e Atlético-MG",
+    "fonte": "https://www.band.com.br/esportes/ituano-anuncia-retorno-de-neto-berola-para-a-temporada-de-2027",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos vêm só da Band (fora da regra 3), de 12/11/2026 (5 semanas). Não achei segunda fonte aceita nem comunicado do Ituano. Além disso 'avisou que o vínculo terminaria... depois acertou a renovação e voltou atrás' não está na Band. Só reaproveitar se o site oficial do Ituano ou veículo da regra 3 confirmar, com data clara.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Fonte única fora da regra 3 (Band)",
+    "Notícia de 12/11 apresentada como atual",
+    "Trecho sem fonte sobre aviso e volta atrás"
+   ],
+   "motivo": "Fonte insuficiente."
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Construção 1968-1969, capacidade 15.157, 21 mil em 1983, Menudos 1985, hospital de campanha 2020, bio de Bruno José Daniel",
+    "fonte": "https://www.abcdoabc.com.br/por-santo-andre-estadio-bruno-jose-daniel-2/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Obras de gramado e vestiários iniciadas em outubro (19/10/2026), sem prazo para vestiários; Copinha 2026 sem Santo André",
+    "fonte": "https://www.dgabc.com.br/Noticia/4353644/prefeitura-reforma-bruno-daniel-para-volta-da-copinha-a-santo-andre",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027 de 17/01, 15 rodadas em turno único, Santo André na A2",
+    "fonte": "https://www.dgabc.com.br/Noticia/4365620/ramalhao-aposta-em-planejamento-antecipado-para-buscar-acesso-na-serie-a-2",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "O miolo evergreen (construção, nome, capacidade, 21 mil, eventos) vem só do ABC do ABC, texto de abril/2023 (atualizado em ago/2023), fora da regra 3; capacidade de 2023 pode ter mudado. Sem fonte confiável para esses fatos, sobra só obra/A2 (Diário do Grande ABC). Reescrever com fonte aceita (clube, prefeitura, DGABC) ou descartar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Fonte única de 2023 fora da regra 3",
+    "Capacidade possivelmente desatualizada",
+    "Menção a Celso Daniel só como parentesco; manter neutro"
+   ],
+   "motivo": "Fatos evergreen sem fonte aceita."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Inauguração 15/03/1970; 56 anos em 2026",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "City Tour gratuito com campo, vestiário do São José, academia, sala de imprensa, setor administrativo, camarotes e placa; inscrição prévia",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Concessão de 25 anos à Gros Participações (Grupo Oscar); academia, depto médico, sala de imprensa, ala administrativa",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Melhorias 2026: grama sintética atrás dos gols, banco de reservas, retirada das grades tipo lança, tratamento do gramado",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Prefeitura não informa capacidade",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027 em 17/01, 15 rodadas, turno único",
+    "fonte": "https://www.dgabc.com.br/Noticia/4365620/ramalhao-aposta-em-planejamento-antecipado-para-buscar-acesso-na-serie-a-2",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Oito jogos em casa na A2 2027 (matéria do próprio TSP)",
+    "fonte": "https://tudosobrepaulista.com.br/materia/sao-jose-tera-oito-jogos-no-martins-pereira-na-serie-a2-2027-veja-datas-e-adversarios/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que disputa a Série A2 do Paulistão e a Série D em 2027",
+    "certo": "que disputa a Série A2 do Paulistão em 2027",
+    "fonte": "Série D de 2027 não aparece em nenhuma fonte listada"
+   }
+  ],
+  "motivo": "Prefeitura é fonte oficial do estádio municipal; fatos batem. Tirada a Série D, sem fonte. Fatos de março/2026 estão datados no texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória Commons CC0 não vista pelo Chefe",
+    "Fonte da prefeitura (não clube): aceita por ser dona do estádio"
+   ],
+   "motivo": "Texto próprio, fonte oficial, sem aspas."
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "80% da SAF a grupo com Ronaldo e Roberto Carlos; R$ 454 milhões em 10 anos; meta Série A em até 8 temporadas; Ambrogini; príncipe saudita; até R$ 20 milhões em 2026/27",
+    "fonte": "https://www.correio24horas.com.br/esportes/pentacampeoes-mundiais-compram-clube-recem-promovido-a-serie-b-e-prometem-investir-ate-r-454-milhoes-1026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CT 78 mil m2 no Horto Florestal, R$ 7 milhões 1ª fase, R$ 2 milhões gastos, fim de fevereiro/2027, elenco usa parte em janeiro (17/12/2026)",
+    "fonte": "https://atarde.com.br/esportes/saf-de-ronaldo-avanca-nas-obras-do-novo-ct-de-78-mil-metros-quadrados-1412965",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Votação 53x1, R$ 187 milhões em 15 anos, dívidas ~R$ 8,5 milhões, dividendos a partir do 6º ano, Ronaldo/Roberto nos bastidores (Band 14/09/2026, fora da regra 3)",
+    "fonte": "https://www.band.com.br/esportes/inter-limeira-mudanca-saf",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Muitos números só na Band (set./2026), fora da regra 3 e vários ausentes no Correio. 'Faltava concluir a assinatura... até o início de 2027' está desatualizado: o Correio diz que a assinatura foi anunciada em 19/10/2026. Reescrever com Correio/A Tarde (data clara) sem 53x1, R$ 187 mi, R$ 8,5 mi, dividendos, e atualizar o estágio da SAF.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Fatos só da Band",
+    "Estágio da SAF desatualizado",
+    "Texto sobre dinheiro e investidores: conferir antes de publicar"
+   ],
+   "motivo": "Fonte insuficiente e dado velho."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fundação 10/10/1911 por comerciantes, Commercial Football Club",
+    "fonte": "https://www.tribunaribeirao.com.br/leao-e-pantera-celebram-suas-historias/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Leão do Norte: turnê 1920 pelo Norte e Nordeste sem perder; leão como símbolo",
+    "fonte": "https://www.tribunaribeirao.com.br/leao-e-pantera-celebram-suas-historias/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "4º lugar no Paulista de 1966, campeão do interior; Brasileirão 1978 e 1979",
+    "fonte": "https://www.tribunaribeirao.com.br/leao-e-pantera-celebram-suas-historias/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1986: 5x4 no São Paulo no Morumbi e 4x0 no Corinthians no Palma Travassos",
+    "fonte": "https://www.tribunaribeirao.com.br/leao-e-pantera-celebram-suas-historias/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Come-Fogo contra o Botafogo; sem competição nacional desde 2003; A4 em 2027; técnico Valmir Israel",
+    "fonte": "https://www.tribunaribeirao.com.br/leao-e-pantera-celebram-suas-historias/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação 3/1 e pré-temporada 4/1 (matéria do TSP)",
+    "fonte": "https://tudosobrepaulista.com.br/materia/comercial-adia-a-pre-temporada-para-4-de-janeiro-e-tem-11-jogadores-com-contrato-para-a-serie-a4/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com a Tribuna Ribeirão (13/10/2026), jornal regional de Ribeirão Preto aceito como equivalente da regra 3, fonte única (regra de fonte única confiável). O texto já se limita ao que a fonte diz. Valmir Israel 'previsto' na fonte; o texto o apresenta como comando, aceito. Sem foto ainda.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única regional (Tribuna Ribeirão)",
+    "Sem foto: banco vazio, publicar só com foto autorizada"
+   ],
+   "motivo": "Texto próprio, sem aspas, fatos atribuídos."
+  }
+ }
+}

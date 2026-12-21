@@ -1,0 +1,82 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Empréstimo ao Novorizontino por uma temporada, 19 anos",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "R$ 1 milhão ao Corinthians",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sem opção de compra",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Novorizontino paga todo o salário",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "15% de taxa de vitrine",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Proposta da Polônia, sinalização da Turquia, Internacional sem avanço",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Data 21/12/2026",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Corinthians aprovou, nesta segunda-feira (21), o empréstimo do atacante Gui Negão",
+    "certo": "O Corinthians acertou, nesta segunda-feira (21), o empréstimo do atacante Gui Negão",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/"
+   },
+   {
+    "trecho": "O Corinthians aprovou o empréstimo do atacante Gui Negão, de 19 anos, ao Novorizontino nesta segunda-feira (21).",
+    "certo": "O Corinthians acertou o empréstimo do atacante Gui Negão, de 19 anos, ao Novorizontino nesta segunda-feira (21).",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/"
+   },
+   {
+    "trecho": " O TSP já havia noticiado o interesse do clube gaúcho no atacante na semana passada.",
+    "certo": "",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/"
+   },
+   {
+    "trecho": "Sim, segundo a Itatiaia, o Corinthians aprovou o empréstimo por uma temporada.",
+    "certo": "Sim, segundo a Itatiaia, o Corinthians acertou o empréstimo por uma temporada.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/"
+   },
+   {
+    "trecho": "Corinthians aprova empréstimo de Gui Negão ao Novorizontino por uma temporada",
+    "certo": "Corinthians acerta empréstimo de Gui Negão ao Novorizontino por uma temporada",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-aprova-emprestimo-de-gui-negao-ao-novorizontino/"
+   }
+  ],
+  "motivo": "Fonte única confiável (CNN Brasil, texto gerado por IA a partir da Itatiaia e revisado pela CNN; confirma todos os números). Corrigido 'aprovou' para 'acertou' (como na fonte) e removida a frase sobre cobertura anterior do TSP, que não pude verificar. Texto sem parágrafo copiado. Foto provisória do banco (CC0) ok; crédito sugerido 'Divulgação/Corinthians' não condiz com foto de estádio: use crédito do Commons.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato atribuído à Itatiaia via CNN; sem comunicado oficial"
+   ],
+   "motivo": "Mercado fechado atribuído; crédito da foto deve ser o do Commons CC0."
+  }
+ }
+}
