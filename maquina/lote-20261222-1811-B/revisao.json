@@ -1,0 +1,79 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Jogo Solidário do Instituto Philippe Coutinho, 20/12, Camorim (primeira edição, futsal, 13h, Estrada dos Bandeirantes)",
+    "fonte": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/340116-philippe-coutinho-fara-jogo-solidario-no-rio-em-20-de-dezembro.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Neymar, Gabigol, Rodinei e Arthur participaram",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Time de influenciadores como adversário",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gabigol fez 5 gols; vitória dos profissionais (11 x 3)",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Gol perdido por Rodinei e brincadeira de Neymar e Gabigol",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Renda para o projeto social, cerca de 350 crianças",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Vegetti, Tchê Tchê e Allan (ex-Vasco) e Piton (Vasco)",
+    "fonte": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/340116-philippe-coutinho-fara-jogo-solidario-no-rio-em-20-de-dezembro.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rodinei diz que o Santos tem vaga na pré-Libertadores e expectativa alta para 2027",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "além de Lucas Piton, que está no clube.",
+    "certo": "além de Lucas Piton, do Vasco. O Lance! cita ainda Thiago Silva, do Fluminense, entre os participantes.",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html"
+   },
+   {
+    "trecho": "O vídeo da cobrança entre amigos circulou nas redes.",
+    "certo": "O vídeo do lance está na reportagem do Lance!.",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html"
+   },
+   {
+    "trecho": "O evento aconteceu durante a pausa de fim de ano dos jogadores, com o Santos já de olho na Pré-Libertadores de 2027.",
+    "certo": "Em entrevista ao Lance!, Rodinei disse que o Santos conquistou vaga na pré-Libertadores e que a expectativa para 2027 é alta.",
+    "fonte": "https://www.lance.com.br/fora-de-campo/rodinei-perde-gol-em-jogo-beneficente-e-neymar-e-gabigol-nao-perdoam-veja-video.html"
+   }
+  ],
+  "motivo": "Placar e gols vêm só do Lance! (atribuídos no texto, o que basta para evento beneficente sem resultado oficial). Corrigidos: Piton é do Vasco, vídeo e 'pausa de fim de ano' sem fonte, e a frase sobre a pré-Libertadores agora atribuída a Rodinei.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto no JSON (foto_pendente): entrar como provisória do clube e em fotos_a_trocar.",
+    "Gabigol tem contrato com o Cruzeiro e futuro incerto no Santos, segundo o Lance!; o texto o chama de atacante do Santos (elenco atual): redator pode conferir.",
+    "Placar do jogo beneficente só no Lance!, atribuído no texto."
+   ],
+   "motivo": ""
+  }
+ }
+}

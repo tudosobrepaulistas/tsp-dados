@@ -1,0 +1,83 @@
+{
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reforma do gramado do Palma Travassos para competições do início de 2027",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Descompactação do solo com corte vertical e aeração; bancos de reservas em reforma",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha de 2 a 25 de janeiro; estádio recebe o Grupo 13 e pode receber jogos da segunda fase",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A4 prevista para a segunda semana de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco profissional se apresenta em 4 de janeiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "campo deve ficar pronto antes de 2 de janeiro",
+    "certo": "clube quer o campo pronto para a Copinha e a Série A4",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "Qual é o prazo para o campo ficar pronto?",
+    "certo": "Há prazo para o campo ficar pronto?",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "O gramado deve estar liberado para a Copinha, disputada de 2 a 25 de janeiro, e para a Série A4, que começa na segunda semana de fevereiro.",
+    "certo": "A reportagem não informa data de entrega das obras. A Copinha será disputada de 2 a 25 de janeiro, e a Série A4 está prevista para começar na segunda semana de fevereiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A pré-temporada do elenco profissional começa em 4 de janeiro, conforme o mesmo jornal. O clube também tem noticiado, em matérias anteriores do TSP, a chegada da comissão técnica de Valmir Israel e a apresentação do elenco marcada para 3 de janeiro.",
+    "certo": "O elenco profissional do Comercial se apresenta em 4 de janeiro, conforme o mesmo jornal.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "O campo deve ficar pronto para a Copinha (de 2 a 25 de janeiro) e para a Série A4, que começa na segunda semana de fevereiro.",
+    "certo": "O clube quer usar o campo na Copinha (de 2 a 25 de janeiro) e na Série A4, prevista para a segunda semana de fevereiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A previsão é de que esteja pronto para a Copinha, de 2 a 25 de janeiro, e para a Série A4, a partir da segunda semana de fevereiro.",
+    "certo": "A reportagem não informa data de entrega. O clube quer usar o campo na Copinha, de 2 a 25 de janeiro, e na Série A4, prevista para a segunda semana de fevereiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": " Veja o prazo das obras.",
+    "certo": "",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "A fonte não traz prazo de conclusão nem 'antes de 2 de janeiro'; Valmir Israel e a apresentação de 3 de janeiro não estão na fonte (nem verificados). Removidos. A Cidade ON é jornal regional de Ribeirão Preto (equivalente regional da regra 3) e, com uma fonte confiável, basta (regra de 30/11).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única: A Cidade ON (jornal regional), matéria de 14/12.",
+    "Sem foto no JSON (foto_pendente); a sugestão do Commons não foi vista: usar provisória do clube e fotos_a_trocar."
+   ],
+   "motivo": ""
+  }
+ }
+}
