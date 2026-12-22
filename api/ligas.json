@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/ligas.py. Não edite.",
- "gerado": "2026-12-21T04:51-03:00",
+ "gerado": "2026-12-22T05:07-03:00",
  "ligas": {
   "campeonato-ingles": {
    "times": {
@@ -3794,7 +3794,22 @@
       "fora": "Aston Villa",
       "fonte_calendario": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/",
       "tv": "Disney+",
-      "fonte_tv": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html"
+      "fonte_tv": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+      "placar": [
+       0,
+       2
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://www.espn.com/soccer/report/_/gameId/401879202",
+       "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+      ],
+      "fontes_stats": [
+       "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+      ]
      }
     ],
     "17": [
@@ -4229,6 +4244,25 @@
      "pos": 6
     },
     {
+     "time": "Aston Villa",
+     "j": 16,
+     "v": 6,
+     "e": 7,
+     "d": 3,
+     "gp": 29,
+     "gc": 23,
+     "ult": [
+      "E",
+      "V",
+      "E",
+      "V",
+      "V"
+     ],
+     "pts": 25,
+     "sg": 6,
+     "pos": 7
+    },
+    {
      "time": "Newcastle",
      "j": 16,
      "v": 7,
@@ -4245,7 +4279,7 @@
      ],
      "pts": 25,
      "sg": 4,
-     "pos": 7
+     "pos": 8
     },
     {
      "time": "Hull City",
@@ -4264,26 +4298,26 @@
      ],
      "pts": 24,
      "sg": 6,
-     "pos": 8
+     "pos": 9
     },
     {
      "time": "Chelsea",
-     "j": 15,
+     "j": 16,
      "v": 7,
      "e": 2,
-     "d": 6,
+     "d": 7,
      "gp": 30,
-     "gc": 27,
+     "gc": 29,
      "ult": [
       "D",
-      "D",
       "V",
       "V",
-      "E"
+      "E",
+      "D"
      ],
      "pts": 23,
-     "sg": 3,
-     "pos": 9
+     "sg": 1,
+     "pos": 10
     },
     {
      "time": "Bournemouth",
@@ -4302,25 +4336,6 @@
      ],
      "pts": 23,
      "sg": 0,
-     "pos": 10
-    },
-    {
-     "time": "Aston Villa",
-     "j": 15,
-     "v": 5,
-     "e": 7,
-     "d": 3,
-     "gp": 27,
-     "gc": 23,
-     "ult": [
-      "E",
-      "E",
-      "V",
-      "E",
-      "V"
-     ],
-     "pts": 22,
-     "sg": 4,
      "pos": 11
     },
     {
@@ -4510,10 +4525,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16
    ],
    "ultima_rodada": 16,
-   "completa": false,
+   "completa": true,
    "numeros": {
     "times": {
      "Nottingham Forest": {
@@ -4565,19 +4581,19 @@
       }
      },
      "Chelsea": {
-      "jogos": 15,
+      "jogos": 16,
       "ft": {
        "0.5": 100,
-       "1.5": 93,
-       "2.5": 73
+       "1.5": 94,
+       "2.5": 69
       },
-      "ambas_sim": 60,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 64,
-       "1.5": 43,
-       "2.5": 21
+       "0.5": 67,
+       "1.5": 47,
+       "2.5": 20
       },
-      "ht_jogos": 14,
+      "ht_jogos": 15,
       "esc": {
        "7.5": 100,
        "8.5": 100,
@@ -4600,10 +4616,10 @@
       "car_jogos": 1,
       "car_media": 8.0,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 5,
        "e": 1,
-       "d": 2
+       "d": 3
       },
       "fora": {
        "j": 7,
@@ -4853,19 +4869,19 @@
       }
      },
      "Aston Villa": {
-      "jogos": 15,
+      "jogos": 16,
       "ft": {
-       "0.5": 87,
-       "1.5": 73,
-       "2.5": 67
+       "0.5": 88,
+       "1.5": 75,
+       "2.5": 62
       },
-      "ambas_sim": 60,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 71,
-       "1.5": 43,
-       "2.5": 29
+       "0.5": 73,
+       "1.5": 47,
+       "2.5": 27
       },
-      "ht_jogos": 14,
+      "ht_jogos": 15,
       "esc": {
        "7.5": null,
        "8.5": null,
@@ -4894,8 +4910,8 @@
        "d": 2
       },
       "fora": {
-       "j": 7,
-       "v": 3,
+       "j": 8,
+       "v": 4,
        "e": 3,
        "d": 1
       }
@@ -5479,67 +5495,6 @@
     },
     "proximos": [
      {
-      "data": "2026-12-21",
-      "hora": "17:00",
-      "casa": "Chelsea",
-      "fora": "Aston Villa",
-      "resultado": {
-       "casa": 38,
-       "empate": 28,
-       "fora": 34,
-       "amostra": [
-        8,
-        7
-       ]
-      },
-      "ft": {
-       "0.5": 94,
-       "1.5": 83,
-       "2.5": 70
-      },
-      "ambas_sim": 60,
-      "ht": {
-       "0.5": 68,
-       "1.5": 43,
-       "2.5": 25
-      },
-      "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
-      },
-      "car": {
-       "1.5": 100,
-       "2.5": 100,
-       "3.5": 100,
-       "4.5": 100,
-       "5.5": 100
-      },
-      "amostra": {
-       "jogos": [
-        15,
-        15
-       ],
-       "ht": [
-        14,
-        14
-       ],
-       "esc": [
-        2,
-        0
-       ],
-       "car": [
-        1,
-        1
-       ]
-      }
-     },
-     {
       "data": "2026-12-26",
       "hora": "09:30",
       "casa": "Aston Villa",
@@ -5555,14 +5510,14 @@
       },
       "ft": {
        "0.5": 84,
-       "1.5": 71,
-       "2.5": 52
+       "1.5": 72,
+       "2.5": 50
       },
-      "ambas_sim": 52,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 64,
-       "1.5": 32,
-       "2.5": 18
+       "0.5": 65,
+       "1.5": 34,
+       "2.5": 17
       },
       "esc": {
        "7.5": null,
@@ -5583,11 +5538,11 @@
       },
       "amostra": {
        "jogos": [
-        15,
+        16,
         16
        ],
        "ht": [
-        14,
+        15,
         14
        ],
        "esc": [
@@ -5983,13 +5938,13 @@
       "ft": {
        "0.5": 100,
        "1.5": 84,
-       "2.5": 68
+       "2.5": 66
       },
-      "ambas_sim": 52,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 68,
-       "1.5": 42,
-       "2.5": 17
+       "0.5": 70,
+       "1.5": 44,
+       "2.5": 16
       },
       "esc": {
        "7.5": 100,
@@ -6011,11 +5966,11 @@
       "amostra": {
        "jogos": [
         16,
-        15
+        16
        ],
        "ht": [
         15,
-        14
+        15
        ],
        "esc": [
         1,
@@ -6653,13 +6608,13 @@
       },
       "ft": {
        "0.5": 88,
-       "1.5": 74,
-       "2.5": 62
+       "1.5": 75,
+       "2.5": 59
       },
-      "ambas_sim": 52,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 71,
-       "1.5": 40,
+       "0.5": 72,
+       "1.5": 42,
        "2.5": 14
       },
       "esc": {
@@ -6681,11 +6636,11 @@
       },
       "amostra": {
        "jogos": [
-        15,
+        16,
         16
        ],
        "ht": [
-        14,
+        15,
         14
        ],
        "esc": [
@@ -6715,13 +6670,13 @@
       "ft": {
        "0.5": 100,
        "1.5": 94,
-       "2.5": 71
+       "2.5": 69
       },
-      "ambas_sim": 61,
+      "ambas_sim": 59,
       "ht": {
-       "0.5": 78,
-       "1.5": 46,
-       "2.5": 21
+       "0.5": 80,
+       "1.5": 48,
+       "2.5": 20
       },
       "esc": {
        "7.5": 75,
@@ -6743,11 +6698,11 @@
       "amostra": {
        "jogos": [
         16,
-        15
+        16
        ],
        "ht": [
         14,
-        14
+        15
        ],
        "esc": [
         2,
@@ -7192,24 +7147,24 @@
       "casa": "Bournemouth",
       "fora": "Aston Villa",
       "resultado": {
-       "casa": 24,
-       "empate": 44,
-       "fora": 32,
+       "casa": 23,
+       "empate": 41,
+       "fora": 36,
        "amostra": [
         9,
-        7
+        8
        ]
       },
       "ft": {
-       "0.5": 90,
-       "1.5": 80,
-       "2.5": 58
+       "0.5": 91,
+       "1.5": 82,
+       "2.5": 56
       },
-      "ambas_sim": 58,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 78,
-       "1.5": 43,
-       "2.5": 18
+       "0.5": 80,
+       "1.5": 45,
+       "2.5": 17
       },
       "esc": {
        "7.5": null,
@@ -7231,11 +7186,11 @@
       "amostra": {
        "jogos": [
         16,
-        15
+        16
        ],
        "ht": [
         14,
-        14
+        15
        ],
        "esc": [
         2,
@@ -7253,23 +7208,23 @@
       "casa": "Chelsea",
       "fora": "Newcastle",
       "resultado": {
-       "casa": 44,
+       "casa": 40,
        "empate": 12,
-       "fora": 44,
+       "fora": 48,
        "amostra": [
-        8,
+        9,
         8
        ]
       },
       "ft": {
        "0.5": 100,
        "1.5": 84,
-       "2.5": 64
+       "2.5": 62
       },
-      "ambas_sim": 58,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 66,
-       "1.5": 33,
+       "0.5": 68,
+       "1.5": 35,
        "2.5": 18
       },
       "esc": {
@@ -7291,11 +7246,11 @@
       },
       "amostra": {
        "jogos": [
-        15,
+        16,
         16
        ],
        "ht": [
-        14,
+        15,
         13
        ],
        "esc": [
@@ -7307,12 +7262,73 @@
         1
        ]
       }
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "13:30",
+      "casa": "Manchester City",
+      "fora": "Tottenham",
+      "resultado": {
+       "casa": 58,
+       "empate": 24,
+       "fora": 18,
+       "amostra": [
+        9,
+        8
+       ]
+      },
+      "ft": {
+       "0.5": 94,
+       "1.5": 81,
+       "2.5": 44
+      },
+      "ambas_sim": 54,
+      "ht": {
+       "0.5": 70,
+       "1.5": 18,
+       "2.5": 7
+      },
+      "esc": {
+       "7.5": 50,
+       "8.5": 25,
+       "9.5": 25,
+       "10.5": 25,
+       "11.5": 0,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "car": {
+       "1.5": 100,
+       "2.5": 75,
+       "3.5": 0,
+       "4.5": 0,
+       "5.5": 0
+      },
+      "amostra": {
+       "jogos": [
+        16,
+        16
+       ],
+       "ht": [
+        14,
+        13
+       ],
+       "esc": [
+        2,
+        2
+       ],
+       "car": [
+        2,
+        1
+       ]
+      }
      }
     ],
-    "jogos": 159,
+    "jogos": 160,
     "de": "2026-08-21",
-    "ate": "2026-12-20",
-    "com_intervalo": 138,
+    "ate": "2026-12-21",
+    "com_intervalo": 139,
     "com_escanteios": 26,
     "com_cartoes": 21
    }
@@ -9124,7 +9140,23 @@
       "estadio": "Mestalla",
       "fonte_calendario": "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-rcd-espanyol-de-barcelona-17",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       0,
+       2
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://es.ara.cat/deportes/rcd-espanyol/roberto-regala-navidad-feliz-espanyol_1_5948873.html",
+       "https://www.tudn.com/futbol/la-liga/valencia-cf-vs-espanyol-la-liga-2026-12-19"
+      ],
+      "fontes_stats": [
+       "https://es.ara.cat/deportes/rcd-espanyol/roberto-regala-navidad-feliz-espanyol_1_5948873.html",
+       "https://www.tudn.com/futbol/la-liga/valencia-cf-vs-espanyol-la-liga-2026-12-19"
+      ]
      },
      {
       "data": "2026-12-19",
@@ -9133,7 +9165,30 @@
       "fora": "Villarreal",
       "fonte_calendario": "https://www.laliga.com/en-GB/clubs/c-a-osasuna/next-matches",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       1,
+       3
+      ],
+      "intervalo": [
+       1,
+       3
+      ],
+      "cartoes": [
+       5,
+       4
+      ],
+      "escanteios": [
+       3,
+       5
+      ],
+      "fontes": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17",
+       "https://www.elgoldigital.com/futbol/villarreal-cf/osasuna-villarreal-resultado-cronica-mikautadze-jornada-17/"
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/en-NL/match/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17"
+      ]
      },
      {
       "data": "2026-12-19",
@@ -9160,7 +9215,30 @@
       "estadio": "Estadio de Vallecas",
       "fonte_calendario": "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       3,
+       2
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "cartoes": [
+       3,
+       2
+      ],
+      "escanteios": [
+       12,
+       7
+      ],
+      "fontes": [
+       "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
+       "https://www.elgoldigital.com/futbol/malaga-cf/rayo-vallecano-malaga-resultado-cronica-herrero-paco-lopez-jornada-17/"
+      ],
+      "fontes_stats": [
+       "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17"
+      ]
      },
      {
       "data": "2026-12-20",
@@ -9170,7 +9248,14 @@
       "estadio": "Balaídos",
       "fonte_calendario": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo/",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://www.opovo.com.br/noticias/mundo/2026/12/20/atletico-de-madrid-reage-e-vence-celta-de-vigo-no-espanhol.html"
+      ]
      },
      {
       "data": "2026-12-20",
@@ -9214,7 +9299,15 @@
       "fora": "Real Madrid",
       "fonte_calendario": "https://www.laliga.com/en-GB/clubs/rc-deportivo/next-matches",
       "tv": "CazéTV",
-      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/"
+      "fonte_tv": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/quando-comecam-e-onde-assistir-os-principais-campeonatos-europeus-em-2026/",
+      "placar": [
+       0,
+       3
+      ],
+      "fontes": [
+       "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
+       "https://www.tudn.com/futbol/la-liga/real-madrid-cierra-2026-venciendo-a-deportivo-la-coruna-con-doblete-de-mbappe"
+      ]
      },
      {
       "data": "2026-12-21",
@@ -12250,40 +12343,40 @@
     },
     {
      "time": "Real Madrid",
-     "j": 17,
-     "v": 13,
+     "j": 18,
+     "v": 14,
      "e": 1,
      "d": 3,
-     "gp": 44,
+     "gp": 47,
      "gc": 14,
      "ult": [
-      "V",
       "D",
       "E",
       "V",
+      "V",
       "V"
      ],
-     "pts": 40,
-     "sg": 30,
+     "pts": 43,
+     "sg": 33,
      "pos": 2
     },
     {
      "time": "Atlético de Madrid",
-     "j": 17,
-     "v": 11,
+     "j": 18,
+     "v": 12,
      "e": 2,
      "d": 4,
-     "gp": 37,
+     "gp": 39,
      "gc": 22,
      "ult": [
       "V",
-      "V",
       "D",
       "E",
+      "V",
       "D"
      ],
-     "pts": 35,
-     "sg": 15,
+     "pts": 38,
+     "sg": 17,
      "pos": 3
     },
     {
@@ -12325,6 +12418,25 @@
      "pos": 5
     },
     {
+     "time": "Villarreal",
+     "j": 17,
+     "v": 8,
+     "e": 3,
+     "d": 6,
+     "gp": 29,
+     "gc": 21,
+     "ult": [
+      "D",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "pts": 27,
+     "sg": 8,
+     "pos": 6
+    },
+    {
      "time": "Real Sociedad",
      "j": 18,
      "v": 8,
@@ -12341,7 +12453,7 @@
      ],
      "pts": 25,
      "sg": -9,
-     "pos": 6
+     "pos": 7
     },
     {
      "time": "Athletic Bilbao",
@@ -12360,25 +12472,6 @@
      ],
      "pts": 24,
      "sg": 9,
-     "pos": 7
-    },
-    {
-     "time": "Villarreal",
-     "j": 16,
-     "v": 7,
-     "e": 3,
-     "d": 6,
-     "gp": 26,
-     "gc": 20,
-     "ult": [
-      "V",
-      "D",
-      "V",
-      "V",
-      "V"
-     ],
-     "pts": 24,
-     "sg": 6,
      "pos": 8
     },
     {
@@ -12401,6 +12494,44 @@
      "pos": 9
     },
     {
+     "time": "Espanyol",
+     "j": 17,
+     "v": 5,
+     "e": 6,
+     "d": 6,
+     "gp": 19,
+     "gc": 17,
+     "ult": [
+      "V",
+      "E",
+      "E",
+      "E",
+      "V"
+     ],
+     "pts": 21,
+     "sg": 2,
+     "pos": 10
+    },
+    {
+     "time": "Rayo Vallecano",
+     "j": 17,
+     "v": 6,
+     "e": 3,
+     "d": 8,
+     "gp": 21,
+     "gc": 32,
+     "ult": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "V"
+     ],
+     "pts": 21,
+     "sg": -11,
+     "pos": 11
+    },
+    {
      "time": "Racing Santander",
      "j": 17,
      "v": 6,
@@ -12417,101 +12548,63 @@
      ],
      "pts": 21,
      "sg": -15,
-     "pos": 10
-    },
-    {
-     "time": "Deportivo La Coruña",
-     "j": 16,
-     "v": 4,
-     "e": 7,
-     "d": 5,
-     "gp": 20,
-     "gc": 24,
-     "ult": [
-      "E",
-      "D",
-      "D",
-      "V",
-      "E"
-     ],
-     "pts": 19,
-     "sg": -4,
-     "pos": 11
-    },
-    {
-     "time": "Osasuna",
-     "j": 16,
-     "v": 5,
-     "e": 4,
-     "d": 7,
-     "gp": 16,
-     "gc": 29,
-     "ult": [
-      "E",
-      "V",
-      "E",
-      "V",
-      "D"
-     ],
-     "pts": 19,
-     "sg": -13,
      "pos": 12
     },
     {
-     "time": "Espanyol",
-     "j": 16,
+     "time": "Deportivo La Coruña",
+     "j": 17,
      "v": 4,
-     "e": 6,
+     "e": 7,
      "d": 6,
-     "gp": 17,
-     "gc": 17,
+     "gp": 20,
+     "gc": 27,
      "ult": [
-      "E",
+      "D",
+      "D",
       "V",
       "E",
-      "E",
-      "E"
+      "D"
      ],
-     "pts": 18,
-     "sg": 0,
+     "pts": 19,
+     "sg": -7,
      "pos": 13
     },
     {
-     "time": "Rayo Vallecano",
-     "j": 16,
+     "time": "Osasuna",
+     "j": 17,
      "v": 5,
-     "e": 3,
+     "e": 4,
      "d": 8,
-     "gp": 18,
-     "gc": 30,
+     "gp": 17,
+     "gc": 32,
      "ult": [
-      "D",
-      "D",
       "V",
+      "E",
       "V",
+      "D",
       "D"
      ],
-     "pts": 18,
-     "sg": -12,
+     "pts": 19,
+     "sg": -15,
      "pos": 14
     },
     {
      "time": "Valencia",
-     "j": 16,
+     "j": 17,
      "v": 4,
      "e": 5,
-     "d": 7,
+     "d": 8,
      "gp": 15,
-     "gc": 23,
+     "gc": 25,
      "ult": [
-      "D",
       "V",
       "E",
       "V",
-      "E"
+      "E",
+      "D"
      ],
      "pts": 17,
-     "sg": -8,
+     "sg": -10,
      "pos": 15
     },
     {
@@ -12535,21 +12628,21 @@
     },
     {
      "time": "Celta",
-     "j": 16,
+     "j": 17,
      "v": 2,
      "e": 8,
-     "d": 6,
+     "d": 7,
      "gp": 14,
-     "gc": 19,
+     "gc": 21,
      "ult": [
+      "D",
+      "D",
+      "D",
       "E",
-      "D",
-      "D",
-      "D",
-      "E"
+      "D"
      ],
      "pts": 14,
-     "sg": -5,
+     "sg": -7,
      "pos": 17
     },
     {
@@ -12592,12 +12685,12 @@
     },
     {
      "time": "Málaga",
-     "j": 16,
+     "j": 17,
      "v": 0,
      "e": 5,
-     "d": 11,
-     "gp": 13,
-     "gc": 40,
+     "d": 12,
+     "gp": 15,
+     "gc": 43,
      "ult": [
       "D",
       "D",
@@ -12606,7 +12699,7 @@
       "D"
      ],
      "pts": 5,
-     "sg": -27,
+     "sg": -28,
      "pos": 20
     }
    ],
@@ -12777,43 +12870,43 @@
       }
      },
      "Rayo Vallecano": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 100,
-       "1.5": 81,
-       "2.5": 56
+       "1.5": 82,
+       "2.5": 59
       },
-      "ambas_sim": 56,
+      "ambas_sim": 59,
       "ht": {
-       "0.5": 81,
-       "1.5": 38,
-       "2.5": 19
+       "0.5": 82,
+       "1.5": 41,
+       "2.5": 18
       },
-      "ht_jogos": 16,
+      "ht_jogos": 17,
       "esc": {
-       "7.5": 80,
-       "8.5": 67,
-       "9.5": 67,
-       "10.5": 60,
-       "11.5": 60,
-       "12.5": 60,
-       "13.5": 47,
-       "14.5": 33
+       "7.5": 81,
+       "8.5": 69,
+       "9.5": 69,
+       "10.5": 62,
+       "11.5": 62,
+       "12.5": 62,
+       "13.5": 50,
+       "14.5": 38
       },
-      "esc_jogos": 15,
-      "esc_media": 11.7,
+      "esc_jogos": 16,
+      "esc_media": 12.1,
       "car": {
-       "1.5": 85,
-       "2.5": 77,
-       "3.5": 46,
-       "4.5": 38,
-       "5.5": 31
+       "1.5": 86,
+       "2.5": 79,
+       "3.5": 50,
+       "4.5": 43,
+       "5.5": 29
       },
-      "car_jogos": 13,
+      "car_jogos": 14,
       "car_media": 4.1,
       "casa": {
-       "j": 8,
-       "v": 4,
+       "j": 9,
+       "v": 5,
        "e": 1,
        "d": 3
       },
@@ -12825,39 +12918,39 @@
       }
      },
      "Málaga": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 94,
-       "1.5": 81,
-       "2.5": 50
+       "1.5": 82,
+       "2.5": 53
       },
-      "ambas_sim": 62,
+      "ambas_sim": 65,
       "ht": {
-       "0.5": 81,
-       "1.5": 50,
-       "2.5": 31
+       "0.5": 82,
+       "1.5": 53,
+       "2.5": 29
       },
-      "ht_jogos": 16,
+      "ht_jogos": 17,
       "esc": {
-       "7.5": 71,
-       "8.5": 71,
-       "9.5": 50,
-       "10.5": 36,
-       "11.5": 36,
-       "12.5": 29,
-       "13.5": 21,
-       "14.5": 7
+       "7.5": 73,
+       "8.5": 73,
+       "9.5": 53,
+       "10.5": 40,
+       "11.5": 40,
+       "12.5": 33,
+       "13.5": 27,
+       "14.5": 13
       },
-      "esc_jogos": 14,
-      "esc_media": 10.0,
+      "esc_jogos": 15,
+      "esc_media": 10.6,
       "car": {
        "1.5": 100,
-       "2.5": 79,
-       "3.5": 71,
-       "4.5": 50,
-       "5.5": 29
+       "2.5": 80,
+       "3.5": 73,
+       "4.5": 53,
+       "5.5": 27
       },
-      "car_jogos": 14,
+      "car_jogos": 15,
       "car_media": 4.5,
       "casa": {
        "j": 8,
@@ -12866,10 +12959,10 @@
        "d": 5
       },
       "fora": {
-       "j": 8,
+       "j": 9,
        "v": 0,
        "e": 2,
-       "d": 6
+       "d": 7
       }
      },
      "Athletic Bilbao": {
@@ -12969,13 +13062,13 @@
       }
      },
      "Atlético de Madrid": {
-      "jogos": 17,
+      "jogos": 18,
       "ft": {
        "0.5": 100,
-       "1.5": 88,
-       "2.5": 76
+       "1.5": 89,
+       "2.5": 72
       },
-      "ambas_sim": 53,
+      "ambas_sim": 50,
       "ht": {
        "0.5": 56,
        "1.5": 38,
@@ -13010,20 +13103,20 @@
        "d": 2
       },
       "fora": {
-       "j": 9,
-       "v": 7,
+       "j": 10,
+       "v": 8,
        "e": 0,
        "d": 2
       }
      },
      "Real Madrid": {
-      "jogos": 17,
+      "jogos": 18,
       "ft": {
        "0.5": 100,
-       "1.5": 88,
-       "2.5": 82
+       "1.5": 89,
+       "2.5": 83
       },
-      "ambas_sim": 59,
+      "ambas_sim": 56,
       "ht": {
        "0.5": 75,
        "1.5": 50,
@@ -13058,8 +13151,8 @@
        "d": 1
       },
       "fora": {
-       "j": 9,
-       "v": 6,
+       "j": 10,
+       "v": 7,
        "e": 1,
        "d": 2
       }
@@ -13113,19 +13206,19 @@
       }
      },
      "Valencia": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 88,
-       "1.5": 56,
-       "2.5": 50
+       "1.5": 59,
+       "2.5": 47
       },
-      "ambas_sim": 38,
+      "ambas_sim": 35,
       "ht": {
-       "0.5": 47,
-       "1.5": 27,
-       "2.5": 7
+       "0.5": 50,
+       "1.5": 31,
+       "2.5": 6
       },
-      "ht_jogos": 15,
+      "ht_jogos": 16,
       "esc": {
        "7.5": 67,
        "8.5": 53,
@@ -13148,10 +13241,10 @@
       "car_jogos": 11,
       "car_media": 4.8,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 0,
        "e": 3,
-       "d": 5
+       "d": 6
       },
       "fora": {
        "j": 8,
@@ -13161,45 +13254,45 @@
       }
      },
      "Osasuna": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 94,
-       "1.5": 81,
-       "2.5": 38
+       "1.5": 82,
+       "2.5": 41
       },
-      "ambas_sim": 44,
+      "ambas_sim": 47,
       "ht": {
-       "0.5": 81,
-       "1.5": 19,
-       "2.5": 0
+       "0.5": 82,
+       "1.5": 24,
+       "2.5": 6
       },
-      "ht_jogos": 16,
+      "ht_jogos": 17,
       "esc": {
-       "7.5": 80,
-       "8.5": 60,
-       "9.5": 60,
-       "10.5": 40,
-       "11.5": 20,
-       "12.5": 7,
+       "7.5": 81,
+       "8.5": 56,
+       "9.5": 56,
+       "10.5": 38,
+       "11.5": 19,
+       "12.5": 6,
        "13.5": 0,
        "14.5": 0
       },
-      "esc_jogos": 15,
-      "esc_media": 9.3,
+      "esc_jogos": 16,
+      "esc_media": 9.2,
       "car": {
        "1.5": 100,
-       "2.5": 92,
-       "3.5": 62,
-       "4.5": 46,
-       "5.5": 15
+       "2.5": 93,
+       "3.5": 64,
+       "4.5": 50,
+       "5.5": 21
       },
-      "car_jogos": 13,
-      "car_media": 4.5,
+      "car_jogos": 14,
+      "car_media": 4.8,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 4,
        "e": 3,
-       "d": 1
+       "d": 2
       },
       "fora": {
        "j": 8,
@@ -13209,13 +13302,13 @@
       }
      },
      "Deportivo La Coruña": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 94,
-       "1.5": 81,
-       "2.5": 44
+       "1.5": 82,
+       "2.5": 47
       },
-      "ambas_sim": 81,
+      "ambas_sim": 76,
       "ht": {
        "0.5": 67,
        "1.5": 47,
@@ -13244,10 +13337,10 @@
       "car_jogos": 14,
       "car_media": 4.8,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 2,
        "e": 4,
-       "d": 2
+       "d": 3
       },
       "fora": {
        "j": 8,
@@ -13305,13 +13398,13 @@
       }
      },
      "Celta": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
-       "0.5": 69,
-       "1.5": 69,
-       "2.5": 44
+       "0.5": 71,
+       "1.5": 71,
+       "2.5": 41
       },
-      "ambas_sim": 50,
+      "ambas_sim": 47,
       "ht": {
        "0.5": 62,
        "1.5": 19,
@@ -13340,10 +13433,10 @@
       "car_jogos": 13,
       "car_media": 4.1,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 2,
        "e": 3,
-       "d": 3
+       "d": 4
       },
       "fora": {
        "j": 8,
@@ -13353,40 +13446,40 @@
       }
      },
      "Villarreal": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 94,
-       "1.5": 75,
-       "2.5": 62
+       "1.5": 76,
+       "2.5": 65
       },
-      "ambas_sim": 62,
+      "ambas_sim": 65,
       "ht": {
-       "0.5": 62,
-       "1.5": 44,
-       "2.5": 19
+       "0.5": 65,
+       "1.5": 47,
+       "2.5": 24
       },
-      "ht_jogos": 16,
+      "ht_jogos": 17,
       "esc": {
        "7.5": 94,
-       "8.5": 75,
-       "9.5": 75,
-       "10.5": 62,
-       "11.5": 56,
-       "12.5": 44,
-       "13.5": 38,
-       "14.5": 19
+       "8.5": 71,
+       "9.5": 71,
+       "10.5": 59,
+       "11.5": 53,
+       "12.5": 41,
+       "13.5": 35,
+       "14.5": 18
       },
-      "esc_jogos": 16,
-      "esc_media": 11.6,
+      "esc_jogos": 17,
+      "esc_media": 11.4,
       "car": {
        "1.5": 92,
-       "2.5": 75,
-       "3.5": 75,
-       "4.5": 58,
-       "5.5": 58
+       "2.5": 77,
+       "3.5": 77,
+       "4.5": 62,
+       "5.5": 62
       },
-      "car_jogos": 12,
-      "car_media": 5.0,
+      "car_jogos": 13,
+      "car_media": 5.3,
       "casa": {
        "j": 8,
        "v": 4,
@@ -13394,8 +13487,8 @@
        "d": 3
       },
       "fora": {
-       "j": 8,
-       "v": 3,
+       "j": 9,
+       "v": 4,
        "e": 2,
        "d": 3
       }
@@ -13497,19 +13590,19 @@
       }
      },
      "Espanyol": {
-      "jogos": 16,
+      "jogos": 17,
       "ft": {
        "0.5": 88,
-       "1.5": 69,
-       "2.5": 44
+       "1.5": 71,
+       "2.5": 41
       },
-      "ambas_sim": 56,
+      "ambas_sim": 53,
       "ht": {
-       "0.5": 56,
-       "1.5": 44,
+       "0.5": 59,
+       "1.5": 47,
        "2.5": 0
       },
-      "ht_jogos": 16,
+      "ht_jogos": 17,
       "esc": {
        "7.5": 79,
        "8.5": 64,
@@ -13538,8 +13631,8 @@
        "d": 3
       },
       "fora": {
-       "j": 8,
-       "v": 3,
+       "j": 9,
+       "v": 4,
        "e": 2,
        "d": 3
       }
@@ -13594,311 +13687,6 @@
      }
     },
     "proximos": [
-     {
-      "data": "2026-12-19",
-      "hora": "12:15",
-      "casa": "Valencia",
-      "fora": "Espanyol",
-      "resultado": {
-       "casa": 19,
-       "empate": 31,
-       "fora": 50,
-       "amostra": [
-        8,
-        8
-       ]
-      },
-      "ft": {
-       "0.5": 88,
-       "1.5": 62,
-       "2.5": 47
-      },
-      "ambas_sim": 47,
-      "ht": {
-       "0.5": 52,
-       "1.5": 36,
-       "2.5": 4
-      },
-      "esc": {
-       "7.5": 73,
-       "8.5": 58,
-       "9.5": 58,
-       "10.5": 38,
-       "11.5": 28,
-       "12.5": 24,
-       "13.5": 18,
-       "14.5": 14
-      },
-      "car": {
-       "1.5": 100,
-       "2.5": 100,
-       "3.5": 82,
-       "4.5": 74,
-       "5.5": 48
-      },
-      "amostra": {
-       "jogos": [
-        16,
-        16
-       ],
-       "ht": [
-        15,
-        16
-       ],
-       "esc": [
-        15,
-        14
-       ],
-       "car": [
-        11,
-        13
-       ]
-      }
-     },
-     {
-      "data": "2026-12-19",
-      "hora": "14:30",
-      "casa": "Osasuna",
-      "fora": "Villarreal",
-      "resultado": {
-       "casa": 44,
-       "empate": 31,
-       "fora": 25,
-       "amostra": [
-        8,
-        8
-       ]
-      },
-      "ft": {
-       "0.5": 94,
-       "1.5": 78,
-       "2.5": 50
-      },
-      "ambas_sim": 53,
-      "ht": {
-       "0.5": 72,
-       "1.5": 32,
-       "2.5": 10
-      },
-      "esc": {
-       "7.5": 87,
-       "8.5": 68,
-       "9.5": 68,
-       "10.5": 51,
-       "11.5": 38,
-       "12.5": 26,
-       "13.5": 19,
-       "14.5": 10
-      },
-      "car": {
-       "1.5": 96,
-       "2.5": 84,
-       "3.5": 68,
-       "4.5": 52,
-       "5.5": 36
-      },
-      "amostra": {
-       "jogos": [
-        16,
-        16
-       ],
-       "ht": [
-        16,
-        16
-       ],
-       "esc": [
-        15,
-        16
-       ],
-       "car": [
-        13,
-        12
-       ]
-      }
-     },
-     {
-      "data": "2026-12-20",
-      "hora": "10:00",
-      "casa": "Rayo Vallecano",
-      "fora": "Málaga",
-      "resultado": {
-       "casa": 62,
-       "empate": 19,
-       "fora": 19,
-       "amostra": [
-        8,
-        8
-       ]
-      },
-      "ft": {
-       "0.5": 97,
-       "1.5": 81,
-       "2.5": 53
-      },
-      "ambas_sim": 59,
-      "ht": {
-       "0.5": 81,
-       "1.5": 44,
-       "2.5": 25
-      },
-      "esc": {
-       "7.5": 76,
-       "8.5": 69,
-       "9.5": 58,
-       "10.5": 48,
-       "11.5": 48,
-       "12.5": 44,
-       "13.5": 34,
-       "14.5": 20
-      },
-      "car": {
-       "1.5": 92,
-       "2.5": 78,
-       "3.5": 58,
-       "4.5": 44,
-       "5.5": 30
-      },
-      "amostra": {
-       "jogos": [
-        16,
-        16
-       ],
-       "ht": [
-        16,
-        16
-       ],
-       "esc": [
-        15,
-        14
-       ],
-       "car": [
-        13,
-        14
-       ]
-      }
-     },
-     {
-      "data": "2026-12-20",
-      "hora": "12:15",
-      "casa": "Celta",
-      "fora": "Atlético de Madrid",
-      "resultado": {
-       "casa": 24,
-       "empate": 19,
-       "fora": 57,
-       "amostra": [
-        8,
-        9
-       ]
-      },
-      "ft": {
-       "0.5": 84,
-       "1.5": 78,
-       "2.5": 60
-      },
-      "ambas_sim": 52,
-      "ht": {
-       "0.5": 59,
-       "1.5": 28,
-       "2.5": 10
-      },
-      "esc": {
-       "7.5": 52,
-       "8.5": 36,
-       "9.5": 32,
-       "10.5": 29,
-       "11.5": 16,
-       "12.5": 10,
-       "13.5": 10,
-       "14.5": 6
-      },
-      "car": {
-       "1.5": 94,
-       "2.5": 82,
-       "3.5": 56,
-       "4.5": 42,
-       "5.5": 25
-      },
-      "amostra": {
-       "jogos": [
-        16,
-        17
-       ],
-       "ht": [
-        16,
-        16
-       ],
-       "esc": [
-        16,
-        15
-       ],
-       "car": [
-        13,
-        15
-       ]
-      }
-     },
-     {
-      "data": "2026-12-20",
-      "hora": "17:00",
-      "casa": "Deportivo La Coruña",
-      "fora": "Real Madrid",
-      "resultado": {
-       "casa": 24,
-       "empate": 31,
-       "fora": 45,
-       "amostra": [
-        8,
-        9
-       ]
-      },
-      "ft": {
-       "0.5": 97,
-       "1.5": 84,
-       "2.5": 63
-      },
-      "ambas_sim": 70,
-      "ht": {
-       "0.5": 71,
-       "1.5": 48,
-       "2.5": 16
-      },
-      "esc": {
-       "7.5": 84,
-       "8.5": 69,
-       "9.5": 69,
-       "10.5": 46,
-       "11.5": 38,
-       "12.5": 31,
-       "13.5": 31,
-       "14.5": 23
-      },
-      "car": {
-       "1.5": 96,
-       "2.5": 82,
-       "3.5": 70,
-       "4.5": 48,
-       "5.5": 38
-      },
-      "amostra": {
-       "jogos": [
-        16,
-        17
-       ],
-       "ht": [
-        15,
-        16
-       ],
-       "esc": [
-        13,
-        13
-       ],
-       "car": [
-        14,
-        13
-       ]
-      }
-     },
      {
       "data": "2026-12-21",
       "hora": "17:00",
@@ -13961,12 +13749,12 @@
       }
      }
     ],
-    "jogos": 166,
+    "jogos": 171,
     "de": "2026-08-15",
     "ate": "2026-12-20",
-    "com_intervalo": 158,
-    "com_escanteios": 145,
-    "com_cartoes": 132
+    "com_intervalo": 161,
+    "com_escanteios": 147,
+    "com_cartoes": 134
    }
   },
   "campeonato-italiano": {
@@ -16620,8 +16408,20 @@
       "casa": "Frosinone",
       "fora": "Lazio",
       "fontes": [
-       "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/",
-       "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+       "https://www.tuttosport.com/news/calcio/serie-a/2026/12/19-153398263/pagelle_frosinone-lazio_kvernadze_mai_pericoloso_rovella_da_urlo/",
+       "https://www.livescore.com/en/news/football/serie-a/serie-a-frosinone-2-6-lazio-gattuso-bulldozes-alvini-in-friday-night-thriller-football-italia/"
+      ],
+      "placar": [
+       2,
+       6
+      ],
+      "intervalo": [
+       0,
+       2
+      ],
+      "fontes_stats": [
+       "https://tuttomercatoweb.com/altre-notizie/frosinone-lazio-2-6-tabellino-gara-2305138",
+       "https://www.livescore.com/en/news/football/serie-a/serie-a-frosinone-2-6-lazio-gattuso-bulldozes-alvini-in-friday-night-thriller-football-italia/"
       ]
      },
      {
@@ -16912,21 +16712,21 @@
    "tabela": [
     {
      "time": "Lazio",
-     "j": 15,
-     "v": 12,
+     "j": 16,
+     "v": 13,
      "e": 3,
      "d": 0,
-     "gp": 34,
-     "gc": 13,
+     "gp": 40,
+     "gc": 15,
      "ult": [
-      "E",
       "V",
       "V",
       "E",
+      "V",
       "V"
      ],
-     "pts": 39,
-     "sg": 21,
+     "pts": 42,
+     "sg": 25,
      "pos": 1
     },
     {
@@ -17026,21 +16826,21 @@
     },
     {
      "time": "Frosinone",
-     "j": 15,
+     "j": 16,
      "v": 8,
      "e": 3,
-     "d": 4,
-     "gp": 35,
-     "gc": 26,
+     "d": 5,
+     "gp": 37,
+     "gc": 32,
      "ult": [
-      "D",
       "D",
       "V",
       "E",
-      "V"
+      "V",
+      "D"
      ],
      "pts": 27,
-     "sg": 9,
+     "sg": 5,
      "pos": 7
     },
     {
@@ -17306,10 +17106,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16
    ],
    "ultima_rodada": 16,
-   "completa": false,
+   "completa": true,
    "numeros": {
     "times": {
      "Venezia": {
@@ -17409,19 +17210,19 @@
       }
      },
      "Frosinone": {
-      "jogos": 15,
+      "jogos": 16,
       "ft": {
        "0.5": 100,
-       "1.5": 87,
-       "2.5": 67
+       "1.5": 88,
+       "2.5": 69
       },
-      "ambas_sim": 53,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 80,
-       "1.5": 80,
-       "2.5": 40
+       "0.5": 83,
+       "1.5": 83,
+       "2.5": 33
       },
-      "ht_jogos": 5,
+      "ht_jogos": 6,
       "esc": {
        "7.5": null,
        "8.5": null,
@@ -17444,10 +17245,10 @@
       "car_jogos": 3,
       "car_media": 5.7,
       "casa": {
-       "j": 8,
+       "j": 9,
        "v": 6,
        "e": 1,
-       "d": 1
+       "d": 2
       },
       "fora": {
        "j": 7,
@@ -17553,19 +17354,19 @@
       }
      },
      "Lazio": {
-      "jogos": 15,
+      "jogos": 16,
       "ft": {
        "0.5": 100,
-       "1.5": 87,
-       "2.5": 73
+       "1.5": 88,
+       "2.5": 75
       },
-      "ambas_sim": 67,
+      "ambas_sim": 69,
       "ht": {
-       "0.5": 67,
-       "1.5": 67,
-       "2.5": 33
+       "0.5": 75,
+       "1.5": 75,
+       "2.5": 25
       },
-      "ht_jogos": 3,
+      "ht_jogos": 4,
       "esc": {
        "7.5": null,
        "8.5": null,
@@ -17594,8 +17395,8 @@
        "d": 0
       },
       "fora": {
-       "j": 7,
-       "v": 6,
+       "j": 8,
+       "v": 7,
        "e": 1,
        "d": 0
       }
@@ -18275,67 +18076,6 @@
     },
     "proximos": [
      {
-      "data": "2026-12-18",
-      "hora": "14:30",
-      "casa": "Frosinone",
-      "fora": "Lazio",
-      "resultado": {
-       "casa": 38,
-       "empate": 13,
-       "fora": 49,
-       "amostra": [
-        8,
-        7
-       ]
-      },
-      "ft": {
-       "0.5": 100,
-       "1.5": 87,
-       "2.5": 70
-      },
-      "ambas_sim": 60,
-      "ht": {
-       "0.5": 74,
-       "1.5": 74,
-       "2.5": 36
-      },
-      "esc": {
-       "7.5": null,
-       "8.5": null,
-       "9.5": null,
-       "10.5": null,
-       "11.5": null,
-       "12.5": null,
-       "13.5": null,
-       "14.5": null
-      },
-      "car": {
-       "1.5": 75,
-       "2.5": 75,
-       "3.5": 75,
-       "4.5": 58,
-       "5.5": 58
-      },
-      "amostra": {
-       "jogos": [
-        15,
-        15
-       ],
-       "ht": [
-        5,
-        3
-       ],
-       "esc": [
-        0,
-        0
-       ],
-       "car": [
-        3,
-        2
-       ]
-      }
-     },
-     {
       "data": "2027-01-02",
       "hora": "08:30",
       "casa": "Cagliari",
@@ -18403,23 +18143,23 @@
       "fora": "Lazio",
       "resultado": {
        "casa": 6,
-       "empate": 26,
-       "fora": 68,
+       "empate": 25,
+       "fora": 69,
        "amostra": [
         8,
-        7
+        8
        ]
       },
       "ft": {
        "0.5": 100,
        "1.5": 88,
-       "2.5": 77
+       "2.5": 78
       },
-      "ambas_sim": 68,
+      "ambas_sim": 69,
       "ht": {
-       "0.5": 75,
-       "1.5": 50,
-       "2.5": 33
+       "0.5": 79,
+       "1.5": 54,
+       "2.5": 29
       },
       "esc": {
        "7.5": null,
@@ -18441,11 +18181,11 @@
       "amostra": {
        "jogos": [
         16,
-        15
+        16
        ],
        "ht": [
         6,
-        3
+        4
        ],
        "esc": [
         0,
@@ -18535,13 +18275,13 @@
       "ft": {
        "0.5": 97,
        "1.5": 88,
-       "2.5": 71
+       "2.5": 72
       },
-      "ambas_sim": 48,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 90,
-       "1.5": 70,
-       "2.5": 40
+       "0.5": 92,
+       "1.5": 72,
+       "2.5": 36
       },
       "esc": {
        "7.5": null,
@@ -18563,11 +18303,11 @@
       "amostra": {
        "jogos": [
         16,
-        15
+        16
        ],
        "ht": [
         5,
-        5
+        6
        ],
        "esc": [
         0,
@@ -18946,10 +18686,10 @@
       }
      }
     ],
-    "jogos": 159,
+    "jogos": 160,
     "de": "2026-08-22",
     "ate": "2026-12-20",
-    "com_intervalo": 49,
+    "com_intervalo": 50,
     "com_escanteios": 0,
     "com_cartoes": 25
    }
@@ -28263,6 +28003,26 @@
     "8": [
      {
       "data": "2026-10-09",
+      "casa": "Braga",
+      "fora": "Sporting",
+      "placar": [
+       1,
+       3
+      ],
+      "intervalo": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://observador.pt/?p=8359084",
+       "https://executivedigest.sapo.pt/?p=823851"
+      ],
+      "fontes_stats": [
+       "https://observador.pt/?p=8359084"
+      ]
+     },
+     {
+      "data": "2026-10-09",
       "hora": "14:45",
       "casa": "Moreirense",
       "fora": "Gil Vicente",
@@ -28291,6 +28051,66 @@
       ]
      },
      {
+      "data": "2026-10-10",
+      "casa": "Marítimo",
+      "fora": "Porto",
+      "placar": [
+       1,
+       2
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.dnoticias.pt/2026/10/10/508513-maritimo-cai-nos-minutos-finais-frente-ao-fc-porto/",
+       "https://executivedigest.sapo.pt/?p=823851"
+      ],
+      "fontes_stats": [
+       "https://www.dnoticias.pt/2026/10/10/508513-maritimo-cai-nos-minutos-finais-frente-ao-fc-porto/"
+      ]
+     },
+     {
+      "data": "2026-10-10",
+      "casa": "Casa Pia",
+      "fora": "Santa Clara",
+      "placar": [
+       0,
+       1
+      ],
+      "intervalo": [
+       0,
+       0
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/joao-vas-consola-acorianos-que-continuam-imparaveis-cronica-2026101022135126955",
+       "https://executivedigest.sapo.pt/?p=823851"
+      ],
+      "fontes_stats": [
+       "https://www.abola.pt/noticias/joao-vas-consola-acorianos-que-continuam-imparaveis-cronica-2026101022135126955"
+      ]
+     },
+     {
+      "data": "2026-10-11",
+      "casa": "Rio Ave",
+      "fora": "Nacional",
+      "placar": [
+       3,
+       2
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.dnoticias.pt/2026/10/11/508614-derrota-em-vila-do-conde-agrava-crise-do-nacional/",
+       "https://executivedigest.sapo.pt/?p=823851"
+      ],
+      "fontes_stats": [
+       "https://www.dnoticias.pt/2026/10/11/508614-derrota-em-vila-do-conde-agrava-crise-do-nacional/"
+      ]
+     },
+     {
       "data": "2026-10-11",
       "hora": "14:00",
       "casa": "Benfica",
@@ -28315,6 +28135,145 @@
       "fontes": [
        "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/8/2"
       ]
+     },
+     {
+      "data": "2026-10-12",
+      "casa": "Famalicão",
+      "fora": "Alverca",
+      "placar": [
+       1,
+       4
+      ],
+      "intervalo": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://www.abola.pt/noticias/chiquinho-figueiredo-e-vidigal-disseram-vivaldo-cronica-2026101222594412501",
+       "https://executivedigest.sapo.pt/?p=823851"
+      ],
+      "fontes_stats": [
+       "https://www.abola.pt/noticias/chiquinho-figueiredo-e-vidigal-disseram-vivaldo-cronica-2026101222594412501"
+      ]
+     }
+    ],
+    "7": [
+     {
+      "data": "2026-09-19",
+      "casa": "Nacional",
+      "fora": "Famalicão",
+      "placar": [
+       0,
+       4
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-19",
+      "casa": "Gil Vicente",
+      "fora": "Marítimo",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-19",
+      "casa": "Alverca",
+      "fora": "Rio Ave",
+      "placar": [
+       1,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-19",
+      "casa": "Sporting",
+      "fora": "Arouca",
+      "placar": [
+       2,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-20",
+      "casa": "Estrela da Amadora",
+      "fora": "Académico de Viseu",
+      "placar": [
+       0,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-20",
+      "casa": "Vitória de Guimarães",
+      "fora": "Moreirense",
+      "placar": [
+       1,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-20",
+      "casa": "Santa Clara",
+      "fora": "Braga",
+      "placar": [
+       0,
+       0
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-20",
+      "casa": "Estoril",
+      "fora": "Casa Pia",
+      "placar": [
+       1,
+       2
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
+     },
+     {
+      "data": "2026-09-20",
+      "casa": "Porto",
+      "fora": "Benfica",
+      "placar": [
+       3,
+       1
+      ],
+      "fontes": [
+       "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/7/portugal/primeira-liga",
+       "https://executivedigest.sapo.pt/?p=815475"
+      ]
      }
     ]
    },
@@ -28332,13 +28291,32 @@
    },
    "tabela": [
     {
-     "time": "Benfica",
-     "j": 7,
+     "time": "Porto",
+     "j": 8,
      "v": 7,
-     "e": 0,
+     "e": 1,
      "d": 0,
      "gp": 19,
-     "gc": 5,
+     "gc": 7,
+     "ult": [
+      "V",
+      "V",
+      "V",
+      "E",
+      "V"
+     ],
+     "pts": 22,
+     "sg": 12,
+     "pos": 1
+    },
+    {
+     "time": "Benfica",
+     "j": 8,
+     "v": 7,
+     "e": 0,
+     "d": 1,
+     "gp": 20,
+     "gc": 8,
      "ult": [
       "V",
       "V",
@@ -28347,283 +28325,245 @@
       "V"
      ],
      "pts": 21,
-     "sg": 14,
-     "pos": 1
-    },
-    {
-     "time": "Porto",
-     "j": 6,
-     "v": 5,
-     "e": 1,
-     "d": 0,
-     "gp": 14,
-     "gc": 5,
-     "ult": [
-      "V",
-      "V",
-      "V",
-      "E",
-      "V"
-     ],
-     "pts": 16,
-     "sg": 9,
+     "sg": 12,
      "pos": 2
     },
     {
+     "time": "Sporting",
+     "j": 8,
+     "v": 5,
+     "e": 1,
+     "d": 2,
+     "gp": 16,
+     "gc": 9,
+     "ult": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ],
+     "pts": 16,
+     "sg": 7,
+     "pos": 3
+    },
+    {
      "time": "Gil Vicente",
+     "j": 9,
+     "v": 4,
+     "e": 2,
+     "d": 3,
+     "gp": 9,
+     "gc": 9,
+     "ult": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "V"
+     ],
+     "pts": 14,
+     "sg": 0,
+     "pos": 4
+    },
+    {
+     "time": "Alverca",
+     "j": 9,
+     "v": 4,
+     "e": 1,
+     "d": 4,
+     "gp": 13,
+     "gc": 10,
+     "ult": [
+      "E",
+      "V",
+      "V",
+      "D",
+      "D"
+     ],
+     "pts": 13,
+     "sg": 3,
+     "pos": 5
+    },
+    {
+     "time": "Famalicão",
      "j": 8,
      "v": 4,
      "e": 1,
      "d": 3,
-     "gp": 8,
-     "gc": 8,
+     "gp": 15,
+     "gc": 14,
      "ult": [
-      "V",
-      "V",
       "D",
-      "D",
-      "V"
-     ],
-     "pts": 13,
-     "sg": 0,
-     "pos": 3
-    },
-    {
-     "time": "Nacional",
-     "j": 7,
-     "v": 4,
-     "e": 1,
-     "d": 2,
-     "gp": 6,
-     "gc": 7,
-     "ult": [
-      "V",
       "V",
       "D",
       "V",
       "E"
      ],
      "pts": 13,
-     "sg": -1,
-     "pos": 4
-    },
-    {
-     "time": "Sporting",
-     "j": 6,
-     "v": 4,
-     "e": 0,
-     "d": 2,
-     "gp": 11,
-     "gc": 6,
-     "ult": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
-     ],
-     "pts": 12,
-     "sg": 5,
-     "pos": 5
-    },
-    {
-     "time": "Arouca",
-     "j": 8,
-     "v": 3,
-     "e": 3,
-     "d": 2,
-     "gp": 7,
-     "gc": 6,
-     "ult": [
-      "D",
-      "E",
-      "D",
-      "E",
-      "E"
-     ],
-     "pts": 12,
      "sg": 1,
      "pos": 6
     },
     {
-     "time": "Braga",
-     "j": 6,
-     "v": 3,
+     "time": "Académico de Viseu",
+     "j": 8,
+     "v": 4,
      "e": 1,
-     "d": 2,
-     "gp": 10,
-     "gc": 7,
+     "d": 3,
+     "gp": 11,
+     "gc": 10,
      "ult": [
       "V",
-      "V",
-      "E",
-      "V",
-      "D"
+      "D",
+      "D",
+      "D",
+      "E"
      ],
-     "pts": 10,
-     "sg": 3,
+     "pts": 13,
+     "sg": 1,
      "pos": 7
     },
     {
-     "time": "Vitória de Guimarães",
-     "j": 8,
-     "v": 2,
+     "time": "Arouca",
+     "j": 9,
+     "v": 3,
      "e": 4,
      "d": 2,
-     "gp": 10,
-     "gc": 7,
+     "gp": 9,
+     "gc": 8,
      "ult": [
       "D",
       "E",
+      "D",
       "E",
-      "V",
       "E"
      ],
-     "pts": 10,
-     "sg": 3,
+     "pts": 13,
+     "sg": 1,
      "pos": 8
     },
     {
-     "time": "Famalicão",
-     "j": 6,
-     "v": 3,
-     "e": 1,
-     "d": 2,
-     "gp": 10,
-     "gc": 10,
-     "ult": [
-      "D",
-      "V",
-      "D",
-      "V",
-      "E"
-     ],
-     "pts": 10,
-     "sg": 0,
-     "pos": 9
-    },
-    {
-     "time": "Académico de Viseu",
-     "j": 7,
-     "v": 3,
-     "e": 1,
-     "d": 3,
-     "gp": 9,
-     "gc": 10,
-     "ult": [
-      "V",
-      "D",
-      "D",
-      "D",
-      "E"
-     ],
-     "pts": 10,
-     "sg": -1,
-     "pos": 10
-    },
-    {
-     "time": "Santa Clara",
-     "j": 7,
-     "v": 2,
-     "e": 2,
-     "d": 3,
-     "gp": 9,
-     "gc": 9,
-     "ult": [
-      "D",
-      "V",
-      "E",
-      "D",
-      "E"
-     ],
-     "pts": 8,
-     "sg": 0,
-     "pos": 11
-    },
-    {
-     "time": "Moreirense",
-     "j": 8,
-     "v": 2,
-     "e": 2,
-     "d": 4,
-     "gp": 10,
-     "gc": 13,
-     "ult": [
-      "D",
-      "D",
-      "D",
-      "E",
-      "E"
-     ],
-     "pts": 8,
-     "sg": -3,
-     "pos": 12
-    },
-    {
-     "time": "Alverca",
-     "j": 7,
-     "v": 2,
+     "time": "Nacional",
+     "j": 9,
+     "v": 4,
      "e": 1,
      "d": 4,
      "gp": 8,
-     "gc": 9,
+     "gc": 14,
      "ult": [
-      "E",
       "V",
       "V",
       "D",
+      "V",
+      "E"
+     ],
+     "pts": 13,
+     "sg": -6,
+     "pos": 9
+    },
+    {
+     "time": "Santa Clara",
+     "j": 9,
+     "v": 3,
+     "e": 3,
+     "d": 3,
+     "gp": 10,
+     "gc": 9,
+     "ult": [
+      "D",
+      "V",
+      "E",
+      "D",
+      "E"
+     ],
+     "pts": 12,
+     "sg": 1,
+     "pos": 10
+    },
+    {
+     "time": "Vitória de Guimarães",
+     "j": 9,
+     "v": 2,
+     "e": 5,
+     "d": 2,
+     "gp": 11,
+     "gc": 8,
+     "ult": [
+      "D",
+      "E",
+      "E",
+      "V",
+      "E"
+     ],
+     "pts": 11,
+     "sg": 3,
+     "pos": 11
+    },
+    {
+     "time": "Braga",
+     "j": 8,
+     "v": 3,
+     "e": 2,
+     "d": 3,
+     "gp": 11,
+     "gc": 10,
+     "ult": [
+      "V",
+      "V",
+      "E",
+      "V",
       "D"
      ],
-     "pts": 7,
+     "pts": 11,
+     "sg": 1,
+     "pos": 12
+    },
+    {
+     "time": "Casa Pia",
+     "j": 9,
+     "v": 2,
+     "e": 4,
+     "d": 3,
+     "gp": 9,
+     "gc": 10,
+     "ult": [
+      "E",
+      "E",
+      "E",
+      "D",
+      "E"
+     ],
+     "pts": 10,
      "sg": -1,
      "pos": 13
     },
     {
-     "time": "Casa Pia",
-     "j": 7,
-     "v": 1,
-     "e": 4,
-     "d": 2,
-     "gp": 7,
-     "gc": 8,
+     "time": "Moreirense",
+     "j": 9,
+     "v": 2,
+     "e": 3,
+     "d": 4,
+     "gp": 11,
+     "gc": 14,
      "ult": [
-      "E",
-      "E",
-      "E",
       "D",
+      "D",
+      "D",
+      "E",
       "E"
      ],
-     "pts": 7,
-     "sg": -1,
+     "pts": 9,
+     "sg": -3,
      "pos": 14
     },
     {
-     "time": "Estrela da Amadora",
+     "time": "Rio Ave",
      "j": 8,
-     "v": 1,
+     "v": 2,
      "e": 2,
-     "d": 5,
+     "d": 4,
      "gp": 8,
      "gc": 13,
-     "ult": [
-      "D",
-      "E",
-      "V",
-      "D",
-      "E"
-     ],
-     "pts": 5,
-     "sg": -5,
-     "pos": 15
-    },
-    {
-     "time": "Rio Ave",
-     "j": 6,
-     "v": 1,
-     "e": 2,
-     "d": 3,
-     "gp": 5,
-     "gc": 10,
      "ult": [
       "D",
       "D",
@@ -28631,18 +28571,37 @@
       "E",
       "V"
      ],
-     "pts": 5,
+     "pts": 8,
      "sg": -5,
+     "pos": 15
+    },
+    {
+     "time": "Estrela da Amadora",
+     "j": 9,
+     "v": 1,
+     "e": 2,
+     "d": 6,
+     "gp": 8,
+     "gc": 15,
+     "ult": [
+      "D",
+      "E",
+      "V",
+      "D",
+      "E"
+     ],
+     "pts": 5,
+     "sg": -7,
      "pos": 16
     },
     {
      "time": "Estoril",
-     "j": 6,
+     "j": 7,
      "v": 1,
      "e": 1,
-     "d": 4,
-     "gp": 5,
-     "gc": 13,
+     "d": 5,
+     "gp": 6,
+     "gc": 15,
      "ult": [
       "D",
       "D",
@@ -28651,17 +28610,17 @@
       "V"
      ],
      "pts": 4,
-     "sg": -8,
+     "sg": -9,
      "pos": 17
     },
     {
      "time": "Marítimo",
-     "j": 6,
+     "j": 8,
      "v": 0,
-     "e": 1,
-     "d": 5,
-     "gp": 5,
-     "gc": 15,
+     "e": 2,
+     "d": 6,
+     "gp": 7,
+     "gc": 18,
      "ult": [
       "D",
       "D",
@@ -28669,12 +28628,14 @@
       "D",
       "E"
      ],
-     "pts": 1,
-     "sg": -10,
+     "pts": 2,
+     "sg": -11,
      "pos": 18
     }
    ],
    "rodadas_completas": [
+    7,
+    8,
     9,
     10,
     12,
@@ -28686,13 +28647,13 @@
    "numeros": {
     "times": {
      "Académico de Viseu": {
-      "jogos": 7,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
-       "1.5": 86,
-       "2.5": 71
+       "1.5": 88,
+       "2.5": 62
       },
-      "ambas_sim": 86,
+      "ambas_sim": 75,
       "ht": {
        "0.5": 100,
        "1.5": 0,
@@ -28727,20 +28688,20 @@
        "d": 1
       },
       "fora": {
-       "j": 3,
-       "v": 1,
+       "j": 4,
+       "v": 2,
        "e": 0,
        "d": 2
       }
      },
      "Arouca": {
-      "jogos": 8,
+      "jogos": 9,
       "ft": {
-       "0.5": 88,
-       "1.5": 38,
-       "2.5": 12
+       "0.5": 89,
+       "1.5": 44,
+       "2.5": 22
       },
-      "ambas_sim": 38,
+      "ambas_sim": 44,
       "ht": {
        "0.5": 100,
        "1.5": 50,
@@ -28775,66 +28736,18 @@
        "d": 0
       },
       "fora": {
-       "j": 4,
+       "j": 5,
        "v": 1,
-       "e": 1,
+       "e": 2,
        "d": 2
       }
      },
      "Estoril": {
-      "jogos": 6,
-      "ft": {
-       "0.5": 83,
-       "1.5": 83,
-       "2.5": 67
-      },
-      "ambas_sim": 50,
-      "ht": {
-       "0.5": 100,
-       "1.5": 0,
-       "2.5": 0
-      },
-      "ht_jogos": 1,
-      "esc": {
-       "7.5": 100,
-       "8.5": 100,
-       "9.5": 100,
-       "10.5": 100,
-       "11.5": 100,
-       "12.5": 100,
-       "13.5": 100,
-       "14.5": 100
-      },
-      "esc_jogos": 1,
-      "esc_media": 17.0,
-      "car": {
-       "1.5": null,
-       "2.5": null,
-       "3.5": null,
-       "4.5": null,
-       "5.5": null
-      },
-      "car_jogos": 0,
-      "car_media": null,
-      "casa": {
-       "j": 3,
-       "v": 1,
-       "e": 1,
-       "d": 1
-      },
-      "fora": {
-       "j": 3,
-       "v": 0,
-       "e": 0,
-       "d": 3
-      }
-     },
-     "Santa Clara": {
       "jogos": 7,
       "ft": {
-       "0.5": 100,
-       "1.5": 100,
-       "2.5": 43
+       "0.5": 86,
+       "1.5": 86,
+       "2.5": 71
       },
       "ambas_sim": 57,
       "ht": {
@@ -28866,28 +28779,124 @@
       "car_media": null,
       "casa": {
        "j": 4,
-       "v": 0,
-       "e": 2,
+       "v": 1,
+       "e": 1,
        "d": 2
       },
       "fora": {
        "j": 3,
-       "v": 2,
+       "v": 0,
+       "e": 0,
+       "d": 3
+      }
+     },
+     "Santa Clara": {
+      "jogos": 9,
+      "ft": {
+       "0.5": 89,
+       "1.5": 78,
+       "2.5": 33
+      },
+      "ambas_sim": 44,
+      "ht": {
+       "0.5": 50,
+       "1.5": 0,
+       "2.5": 0
+      },
+      "ht_jogos": 2,
+      "esc": {
+       "7.5": 100,
+       "8.5": 100,
+       "9.5": 100,
+       "10.5": 100,
+       "11.5": 100,
+       "12.5": 100,
+       "13.5": 100,
+       "14.5": 100
+      },
+      "esc_jogos": 1,
+      "esc_media": 17.0,
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "car_jogos": 0,
+      "car_media": null,
+      "casa": {
+       "j": 5,
+       "v": 0,
+       "e": 3,
+       "d": 2
+      },
+      "fora": {
+       "j": 4,
+       "v": 3,
        "e": 0,
        "d": 1
       }
      },
      "Marítimo": {
-      "jogos": 6,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
        "1.5": 100,
-       "2.5": 67
+       "2.5": 62
       },
-      "ambas_sim": 67,
+      "ambas_sim": 75,
       "ht": {
        "0.5": 100,
-       "1.5": 0,
+       "1.5": 33,
+       "2.5": 0
+      },
+      "ht_jogos": 3,
+      "esc": {
+       "7.5": 100,
+       "8.5": 100,
+       "9.5": 100,
+       "10.5": 100,
+       "11.5": 100,
+       "12.5": 0,
+       "13.5": 0,
+       "14.5": 0
+      },
+      "esc_jogos": 1,
+      "esc_media": 12.0,
+      "car": {
+       "1.5": null,
+       "2.5": null,
+       "3.5": null,
+       "4.5": null,
+       "5.5": null
+      },
+      "car_jogos": 0,
+      "car_media": null,
+      "casa": {
+       "j": 4,
+       "v": 0,
+       "e": 0,
+       "d": 4
+      },
+      "fora": {
+       "j": 4,
+       "v": 0,
+       "e": 2,
+       "d": 2
+      }
+     },
+     "Rio Ave": {
+      "jogos": 8,
+      "ft": {
+       "0.5": 88,
+       "1.5": 62,
+       "2.5": 62
+      },
+      "ambas_sim": 50,
+      "ht": {
+       "0.5": 100,
+       "1.5": 50,
        "2.5": 0
       },
       "ht_jogos": 2,
@@ -28913,74 +28922,26 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 3,
-       "v": 0,
-       "e": 0,
-       "d": 3
-      },
-      "fora": {
-       "j": 3,
-       "v": 0,
-       "e": 1,
-       "d": 2
-      }
-     },
-     "Rio Ave": {
-      "jogos": 6,
-      "ft": {
-       "0.5": 83,
-       "1.5": 67,
-       "2.5": 67
-      },
-      "ambas_sim": 50,
-      "ht": {
-       "0.5": 100,
-       "1.5": 0,
-       "2.5": 0
-      },
-      "ht_jogos": 1,
-      "esc": {
-       "7.5": 100,
-       "8.5": 100,
-       "9.5": 100,
-       "10.5": 100,
-       "11.5": 100,
-       "12.5": 0,
-       "13.5": 0,
-       "14.5": 0
-      },
-      "esc_jogos": 1,
-      "esc_media": 12.0,
-      "car": {
-       "1.5": null,
-       "2.5": null,
-       "3.5": null,
-       "4.5": null,
-       "5.5": null
-      },
-      "car_jogos": 0,
-      "car_media": null,
-      "casa": {
-       "j": 3,
-       "v": 0,
-       "e": 1,
-       "d": 2
-      },
-      "fora": {
-       "j": 3,
+       "j": 4,
        "v": 1,
        "e": 1,
-       "d": 1
+       "d": 2
+      },
+      "fora": {
+       "j": 4,
+       "v": 1,
+       "e": 1,
+       "d": 2
       }
      },
      "Gil Vicente": {
-      "jogos": 8,
+      "jogos": 9,
       "ft": {
-       "0.5": 88,
-       "1.5": 38,
-       "2.5": 38
+       "0.5": 89,
+       "1.5": 44,
+       "2.5": 33
       },
-      "ambas_sim": 25,
+      "ambas_sim": 33,
       "ht": {
        "0.5": 0,
        "1.5": 0,
@@ -29009,9 +28970,9 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 4,
+       "j": 5,
        "v": 1,
-       "e": 1,
+       "e": 2,
        "d": 2
       },
       "fora": {
@@ -29022,19 +28983,19 @@
       }
      },
      "Sporting": {
-      "jogos": 6,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
-       "1.5": 83,
-       "2.5": 50
+       "1.5": 88,
+       "2.5": 62
       },
-      "ambas_sim": 33,
+      "ambas_sim": 50,
       "ht": {
-       "0.5": 0,
+       "0.5": 50,
        "1.5": 0,
        "2.5": 0
       },
-      "ht_jogos": 1,
+      "ht_jogos": 2,
       "esc": {
        "7.5": 0,
        "8.5": 0,
@@ -29057,32 +29018,32 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 3,
+       "j": 4,
        "v": 2,
-       "e": 0,
+       "e": 1,
        "d": 1
       },
       "fora": {
-       "j": 3,
-       "v": 2,
+       "j": 4,
+       "v": 3,
        "e": 0,
        "d": 1
       }
      },
      "Casa Pia": {
-      "jogos": 7,
+      "jogos": 9,
       "ft": {
        "0.5": 100,
-       "1.5": 86,
-       "2.5": 14
+       "1.5": 78,
+       "2.5": 22
       },
-      "ambas_sim": 57,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 100,
-       "1.5": 50,
+       "0.5": 67,
+       "1.5": 33,
        "2.5": 0
       },
-      "ht_jogos": 2,
+      "ht_jogos": 3,
       "esc": {
        "7.5": 100,
        "8.5": 100,
@@ -29105,32 +29066,32 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 3,
+       "j": 4,
        "v": 0,
        "e": 1,
-       "d": 2
+       "d": 3
       },
       "fora": {
-       "j": 4,
-       "v": 1,
+       "j": 5,
+       "v": 2,
        "e": 3,
        "d": 0
       }
      },
      "Nacional": {
-      "jogos": 7,
+      "jogos": 9,
       "ft": {
        "0.5": 100,
-       "1.5": 43,
-       "2.5": 29
+       "1.5": 56,
+       "2.5": 44
       },
-      "ambas_sim": 29,
+      "ambas_sim": 33,
       "ht": {
        "0.5": 100,
-       "1.5": 0,
+       "1.5": 33,
        "2.5": 0
       },
-      "ht_jogos": 2,
+      "ht_jogos": 3,
       "esc": {
        "7.5": 100,
        "8.5": 50,
@@ -29153,26 +29114,26 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 4,
+       "j": 5,
        "v": 2,
        "e": 1,
-       "d": 1
+       "d": 2
       },
       "fora": {
-       "j": 3,
+       "j": 4,
        "v": 2,
        "e": 0,
-       "d": 1
+       "d": 2
       }
      },
      "Moreirense": {
-      "jogos": 8,
+      "jogos": 9,
       "ft": {
        "0.5": 100,
-       "1.5": 75,
-       "2.5": 50
+       "1.5": 78,
+       "2.5": 44
       },
-      "ambas_sim": 62,
+      "ambas_sim": 67,
       "ht": {
        "0.5": 100,
        "1.5": 50,
@@ -29207,26 +29168,26 @@
        "d": 2
       },
       "fora": {
-       "j": 4,
+       "j": 5,
        "v": 1,
-       "e": 1,
+       "e": 2,
        "d": 2
       }
      },
      "Famalicão": {
-      "jogos": 6,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
-       "1.5": 83,
-       "2.5": 83
+       "1.5": 88,
+       "2.5": 88
       },
-      "ambas_sim": 33,
+      "ambas_sim": 38,
       "ht": {
        "0.5": 100,
        "1.5": 100,
-       "2.5": 100
+       "2.5": 50
       },
-      "ht_jogos": 1,
+      "ht_jogos": 2,
       "esc": {
        "7.5": 100,
        "8.5": 100,
@@ -29249,26 +29210,26 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 2,
+       "j": 3,
        "v": 2,
        "e": 0,
-       "d": 0
+       "d": 1
       },
       "fora": {
-       "j": 4,
-       "v": 1,
+       "j": 5,
+       "v": 2,
        "e": 1,
        "d": 2
       }
      },
      "Vitória de Guimarães": {
-      "jogos": 8,
+      "jogos": 9,
       "ft": {
-       "0.5": 75,
-       "1.5": 75,
-       "2.5": 38
+       "0.5": 78,
+       "1.5": 78,
+       "2.5": 33
       },
-      "ambas_sim": 50,
+      "ambas_sim": 56,
       "ht": {
        "0.5": null,
        "1.5": null,
@@ -29297,9 +29258,9 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 4,
+       "j": 5,
        "v": 2,
-       "e": 1,
+       "e": 2,
        "d": 1
       },
       "fora": {
@@ -29310,19 +29271,19 @@
       }
      },
      "Alverca": {
-      "jogos": 7,
+      "jogos": 9,
       "ft": {
        "0.5": 100,
-       "1.5": 57,
-       "2.5": 43
+       "1.5": 56,
+       "2.5": 44
       },
-      "ambas_sim": 57,
+      "ambas_sim": 56,
       "ht": {
-       "0.5": 0,
-       "1.5": 0,
+       "0.5": 50,
+       "1.5": 50,
        "2.5": 0
       },
-      "ht_jogos": 1,
+      "ht_jogos": 2,
       "esc": {
        "7.5": 100,
        "8.5": 100,
@@ -29345,32 +29306,32 @@
       "car_jogos": 1,
       "car_media": 4.0,
       "casa": {
-       "j": 4,
-       "v": 1,
+       "j": 5,
+       "v": 2,
        "e": 1,
        "d": 2
       },
       "fora": {
-       "j": 3,
-       "v": 1,
+       "j": 4,
+       "v": 2,
        "e": 0,
        "d": 2
       }
      },
      "Porto": {
-      "jogos": 6,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
-       "1.5": 83,
-       "2.5": 67
+       "1.5": 88,
+       "2.5": 75
       },
-      "ambas_sim": 50,
+      "ambas_sim": 62,
       "ht": {
-       "0.5": null,
-       "1.5": null,
-       "2.5": null
+       "0.5": 100,
+       "1.5": 100,
+       "2.5": 0
       },
-      "ht_jogos": 0,
+      "ht_jogos": 1,
       "esc": {
        "7.5": null,
        "8.5": null,
@@ -29393,26 +29354,26 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 3,
-       "v": 3,
+       "j": 4,
+       "v": 4,
        "e": 0,
        "d": 0
       },
       "fora": {
-       "j": 3,
-       "v": 2,
+       "j": 4,
+       "v": 3,
        "e": 1,
        "d": 0
       }
      },
      "Estrela da Amadora": {
-      "jogos": 8,
+      "jogos": 9,
       "ft": {
        "0.5": 100,
-       "1.5": 75,
-       "2.5": 38
+       "1.5": 78,
+       "2.5": 33
       },
-      "ambas_sim": 62,
+      "ambas_sim": 56,
       "ht": {
        "0.5": 100,
        "1.5": 0,
@@ -29441,10 +29402,10 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 4,
+       "j": 5,
        "v": 1,
        "e": 1,
-       "d": 2
+       "d": 3
       },
       "fora": {
        "j": 4,
@@ -29454,13 +29415,13 @@
       }
      },
      "Benfica": {
-      "jogos": 7,
+      "jogos": 8,
       "ft": {
        "0.5": 100,
-       "1.5": 86,
-       "2.5": 71
+       "1.5": 88,
+       "2.5": 75
       },
-      "ambas_sim": 43,
+      "ambas_sim": 50,
       "ht": {
        "0.5": 100,
        "1.5": 0,
@@ -29495,17 +29456,17 @@
        "d": 0
       },
       "fora": {
-       "j": 3,
+       "j": 4,
        "v": 3,
        "e": 0,
-       "d": 0
+       "d": 1
       }
      },
      "Braga": {
-      "jogos": 6,
+      "jogos": 8,
       "ft": {
-       "0.5": 100,
-       "1.5": 67,
+       "0.5": 88,
+       "1.5": 62,
        "2.5": 50
       },
       "ambas_sim": 50,
@@ -29514,7 +29475,7 @@
        "1.5": 0,
        "2.5": 0
       },
-      "ht_jogos": 1,
+      "ht_jogos": 2,
       "esc": {
        "7.5": null,
        "8.5": null,
@@ -29537,15 +29498,15 @@
       "car_jogos": 0,
       "car_media": null,
       "casa": {
-       "j": 2,
+       "j": 3,
        "v": 2,
        "e": 0,
-       "d": 0
+       "d": 1
       },
       "fora": {
-       "j": 4,
+       "j": 5,
        "v": 1,
-       "e": 1,
+       "e": 2,
        "d": 2
       }
      }
@@ -29557,23 +29518,23 @@
       "casa": "Estoril",
       "fora": "Marítimo",
       "resultado": {
-       "casa": 50,
-       "empate": 33,
-       "fora": 17,
+       "casa": 38,
+       "empate": 38,
+       "fora": 24,
        "amostra": [
-        3,
-        3
+        4,
+        4
        ]
       },
       "ft": {
-       "0.5": 92,
-       "1.5": 92,
-       "2.5": 67
+       "0.5": 93,
+       "1.5": 93,
+       "2.5": 66
       },
-      "ambas_sim": 58,
+      "ambas_sim": 66,
       "ht": {
        "0.5": 100,
-       "1.5": 0,
+       "1.5": 16,
        "2.5": 0
       },
       "esc": {
@@ -29595,12 +29556,12 @@
       },
       "amostra": {
        "jogos": [
-        6,
-        6
+        7,
+        8
        ],
        "ht": [
         1,
-        2
+        3
        ],
        "esc": [
         1,
@@ -29613,10 +29574,10 @@
       }
      }
     ],
-    "jogos": 62,
-    "de": "2026-10-09",
+    "jogos": 76,
+    "de": "2026-09-19",
     "ate": "2026-12-20",
-    "com_intervalo": 11,
+    "com_intervalo": 16,
     "com_escanteios": 9,
     "com_cartoes": 1
    }
