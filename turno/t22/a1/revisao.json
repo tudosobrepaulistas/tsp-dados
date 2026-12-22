@@ -1,0 +1,331 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Alef Manga, 32 anos, atacante, contratado para 2027",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Remo em 2026: 40 jogos, 6 gols, 4 assistências",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/brasileirao-serie-b/artilheiro-do-ultimo-acesso-do-goias-e-o-novo-reforco-do-sao-bernardo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta Redonda 2021: 12 gols em 15 jogos",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Goiás 2021: 10 gols, 4 assistências, 34 jogos (33 titular); vice da Série B e acesso à Série A 2022",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/brasileirao-serie-b/artilheiro-do-ultimo-acesso-do-goias-e-o-novo-reforco-do-sao-bernardo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Remo rebaixado em 2026",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/brasileirao-serie-b/artilheiro-do-ultimo-acesso-do-goias-e-o-novo-reforco-do-sao-bernardo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Cauan de Almeida; lateral Diogo Batista; Paulistão e Série B em 2027",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato e valores não divulgados",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Aos 32 anos, o jogador chega ao Tigre do ABC como 13º clube da carreira; ele foi vice-líder",
+    "certo": "Aos 32 anos, o jogador chega ao Tigre do ABC; ele foi vice-líder",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/"
+   },
+   {
+    "trecho": "Alef Manga chega ao 13º clube da carreira. As informações",
+    "certo": "As informações",
+    "fonte": "https://www.futebolinterior.com.br/sao-bernardo-contratacao-de-alef-manga/"
+   }
+  ],
+  "motivo": "A contagem '13º clube' não está nas fontes (é soma nossa dos clubes citados); saiu. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar foto oficial do São Bernardo"
+   ],
+   "motivo": "Texto próprio, fatos atribuídos."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "João Paulo, meia, 36 anos, natural de Guarabira (PB)",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-oficializa-a-contratacao-do-meia-joao-paulo-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Clubes: Santa Cruz, Paraná, Ponte Preta, Fortaleza, Atlético-GO, Cruzeiro, CRB, Avaí, São Bernardo, Guarani",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-contrata-meia-paulistao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani 2026: 16 jogos, 4 gols, 3 assistências",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-contrata-meia-paulistao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco com 20 atletas confirmados",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-contrata-meia-paulistao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas 'O que me motivou...' e 'Eles podem contar conosco'",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-contrata-meia-paulistao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Élio/Elio Sizenando técnico dele no Guarani",
+    "fonte": "https://www.jornalosemanario.com.br/capivariano-oficializa-a-contratacao-do-meia-joao-paulo-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão começa em 10/01/2027",
+    "fonte": "base TSP (dados/jogos/paulistao_a1.json)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube também anunciou o retorno de Felipe Azevedo e de Diogo Mateus.",
+    "certo": "Entre os atletas já confirmados para 2027 está o atacante Felipe Azevedo.",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-contrata-meia-paulistao/"
+   }
+  ],
+  "motivo": "Diogo Mateus não aparece nas fontes e 'retorno' de Felipe Azevedo não está confirmado; fato trocado pelo que a fonte traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar foto oficial do Capivariano"
+   ],
+   "motivo": "Aspas conferidas nas duas fontes."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Vinicius Balieiro, volante, 27 anos, 4º reforço, contrato até o fim da Série C 2027",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Revelado pelo Santos; passou por Ituano e Chapecoense; 19 jogos nas últimas duas temporadas; sem jogar desde julho",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão da Série B 2024 e vice da Libertadores 2020 pelo Santos",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas 'Seja bem-vindo ao Maior do Interior!'",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reforços anteriores Kevyn, Emerson Vagalume, Thiaguinho; estreia contra o Santos no Paulistão",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anúncio em 21/12/2026 (segunda-feira)",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Bugre disputa a Série C, que começa em 4 de abril, e estreia",
+    "certo": "O Bugre disputa a Série C e estreia",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/"
+   }
+  ],
+  "motivo": "Data de início da Série C (4 de abril) não consta na fonte; saiu.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar foto oficial do Guarani"
+   ],
+   "motivo": "Fonte única confiável (Gazeta Esportiva)."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fantasma Pass 2027, a partir de R$ 48/mês, anuidade em até 12x sem juros",
+    "fonte": "https://jovempannewscampinas.com.br/noticias/esporte/primavera-saf-anuncia-o-lancamento-do-fantasma-pass-2027-o-novo-passaporte-do-clube-para-a-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acesso a todos os jogos em casa, Paulistão A1 e Série D",
+    "fonte": "https://jovempannewscampinas.com.br/noticias/esporte/primavera-saf-anuncia-o-lancamento-do-fantasma-pass-2027-o-novo-passaporte-do-clube-para-a-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Compra em primavera.eusoutorcedor.com.br e na loja, Rua Carlos Gomes, 357",
+    "fonte": "https://jovempannewscampinas.com.br/noticias/esporte/primavera-saf-anuncia-o-lancamento-do-fantasma-pass-2027-o-novo-passaporte-do-clube-para-a-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Centenário do clube",
+    "fonte": "https://jovempannewscampinas.com.br/noticias/esporte/primavera-saf-anuncia-o-lancamento-do-fantasma-pass-2027-o-novo-passaporte-do-clube-para-a-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primavera tem 4 jogos em casa e 4 fora na 1ª fase; recebe o Capivariano em 31/01 (6ª rodada); início 10/01",
+    "fonte": "base TSP (dados/jogos/paulistao_a1.json)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere; texto evita a data inconsistente 'sábado 21/11' da fonte. Fonte única regional (Jovem Pan News Campinas), aceita como veículo jornalístico.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única regional; data do lançamento (2/12) tem inconsistência na fonte",
+    "Foto pendente: usar foto oficial do Primavera"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "174ª posição, 255 pontos, ranking 2026 divulgado em 7/12",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-volta-ao-ranking-da-cbf-8-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última aparição em 2018: 214º, 25 pontos; ausente de 2019 a 2026",
+    "fonte": "https://boainformacao.com.br/2026/12/noroeste-retorna-ao-ranking-da-cbf-apos-oito-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pontos vêm da Série D de 2026",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-volta-ao-ranking-da-cbf-8-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Eduardo Souza em 2027",
+    "fonte": "https://boainformacao.com.br/2026/12/noroeste-retorna-ao-ranking-da-cbf-apos-oito-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste tem 4 jogos em casa na 1ª fase; início em 10/01",
+    "fonte": "base TSP (dados/jogos/paulistao_a1.json)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em um ano, portanto, a pontuação passou de 25 para 255.",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-volta-ao-ranking-da-cbf-8-anos/"
+   },
+   {
+    "trecho": "O ranking reúne os resultados dos clubes nas competições nacionais da temporada.",
+    "certo": "O ranking considera os resultados dos clubes nas competições nacionais dos últimos cinco anos.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-volta-ao-ranking-da-cbf-8-anos/"
+   },
+   {
+    "trecho": "com quatro jogos em casa na primeira fase, e lançou o passaporte para as partidas em Bauru. O técnico",
+    "certo": "com quatro jogos em casa na primeira fase. O técnico",
+    "fonte": "https://boainformacao.com.br/2026/12/noroeste-retorna-ao-ranking-da-cbf-apos-oito-anos/"
+   }
+  ],
+  "motivo": "'Em um ano' era erro (2018 a 2026); janela do ranking é de cinco anos; passaporte do Noroeste não consta nas fontes.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Foto sugerida (Douglas Moreti/Agência Paulistão) com origem não confirmada: usar foto oficial do clube ou do estádio"
+   ],
+   "motivo": "Texto aprovado; só a foto precisa de decisão."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Volta à elite após 18 anos; coleção da marca 1924",
+    "fonte": "https://www.gazetaesportiva.com/times/juventus-mooca/de-volta-a-elite-do-paulista-juventus-lanca-uniformes-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Camisa 1 grená, gola em V branca, bandeira italiana nas mangas; camisa 2 branca com grená",
+    "fonte": "https://www.gazetaesportiva.com/times/juventus-mooca/de-volta-a-elite-do-paulista-juventus-lanca-uniformes-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dois uniformes de goleiro (amarelo; preto e cinza com 'Il Ritorno')",
+    "fonte": "https://www.gazetaesportiva.com/times/juventus-mooca/de-volta-a-elite-do-paulista-juventus-lanca-uniformes-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Venda na loja oficial do Estádio da Rua Javari",
+    "fonte": "https://www.gazetaesportiva.com/times/juventus-mooca/de-volta-a-elite-do-paulista-juventus-lanca-uniformes-para-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Abertura do Paulistão em 10/01 contra o São Bernardo",
+    "fonte": "base TSP (dados/jogos/paulistao_a1.json)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a Gazeta Esportiva e a base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar foto oficial do Juventus"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ }
+}

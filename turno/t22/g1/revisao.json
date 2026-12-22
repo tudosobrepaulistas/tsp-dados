@@ -1,0 +1,306 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Acordo Palmeiras x Bragantino por Lucas Barbosa fechado na sexta (18), atribuído ao ge",
+    "fonte": "https://www.cartacapital.com.br/esporte/palmeiras-fecha-primeira-contratacao-de-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Valor ~R$ 45 mi (CartaCapital/ge, Futebol Interior); ~7 mi de euros, pouco mais de R$ 42 mi (Terra)",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "80% dos direitos econômicos: só o Futebol Interior diz no contexto do valor",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lucas Barbosa 25 anos, ponta/meia-atacante, 50 jogos, 9 gols, 10 assistências em 2026",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Erick Belé, 19 anos, vai ao Bragantino, Palmeiras mantém recompra",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato de cinco temporadas (esperado), salário indefinido, liberado dos treinos, sem anúncio oficial",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Altura: Terra 1,93 m x Futebol Interior 1,94 m (fontes discordam)",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/",
+    "status": "DISCORDAM"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A cifra corresponde a 80% dos direitos econômicos do jogador.",
+    "certo": "O Futebol Interior diz que o valor se refere a 80% dos direitos econômicos do jogador.",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/"
+   },
+   {
+    "trecho": "Os clubes não divulgaram os valores.",
+    "certo": "Os clubes ainda não fizeram o anúncio oficial.",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html"
+   },
+   {
+    "trecho": "mede 1,93 m e, em 2026,",
+    "certo": "e, em 2026,",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/"
+   },
+   {
+    "trecho": "Os veículos que acompanham o caso dizem que o Palmeiras terá direito de recompra, mas o valor dessa cláusula não foi divulgado.",
+    "certo": "Segundo a CartaCapital e o Futebol Interior, o Palmeiras manteve uma cláusula de recompra.",
+    "fonte": "https://www.cartacapital.com.br/esporte/palmeiras-fecha-primeira-contratacao-de-2027/"
+   },
+   {
+    "trecho": "o atleta se reapresentaria ao Palmeiras em 28 de dezembro.",
+    "certo": "o atleta está de férias e se reapresenta ao Palmeiras no dia 28.",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html"
+   },
+   {
+    "trecho": "terá contrato de cinco temporadas",
+    "certo": "deve ter contrato de cinco temporadas",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html"
+   },
+   {
+    "trecho": "O valor citado é de cerca de R$ 45 milhões por 80% dos direitos, e os clubes não confirmaram a cifra.",
+    "certo": "O valor citado é de cerca de R$ 45 milhões, e os clubes ainda não confirmaram a cifra.",
+    "fonte": "https://www.cartacapital.com.br/esporte/palmeiras-fecha-primeira-contratacao-de-2027/"
+   },
+   {
+    "trecho": "Cerca de R$ 45 milhões por 80% dos direitos econômicos, segundo o ge via CartaCapital.",
+    "certo": "Cerca de R$ 45 milhões, segundo o ge via CartaCapital (80% dos direitos econômicos, segundo o Futebol Interior).",
+    "fonte": "https://www.futebolinterior.com.br/palmeiras-fecha-negocio-de-r-45-milhoes-por-destaque-do-bragantino/"
+   },
+   {
+    "trecho": "O Palmeiras terá direito de recompra, com valor não divulgado.",
+    "certo": "O Palmeiras manteve cláusula de recompra.",
+    "fonte": "https://www.cartacapital.com.br/esporte/palmeiras-fecha-primeira-contratacao-de-2027/"
+   }
+  ],
+  "motivo": "Altura discordante removida; 80% atribuído a quem diz; recompra e reapresentação ajustadas ao que as fontes trazem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fonte foto sugerida é oficial; mercado, sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Abel deixou garotos da Copinha de sobreaviso; clube deve usar equipes alternativas (ESPN via Beloud)",
+    "fonte": "https://www.beloud.com/news/153424865",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cinco jovens tirados da Copinha (Benedetti, Erick Belé, Luis Pacheco, Fabiano, Heittor); reapresentação 28/12",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/16/palmeiras-escala-5-jovens-para-o-paulistao-e-os-tira-da-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-20 estreia 5/1 contra Pinheiro-MA na Arena Crefisa Barueri",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/16/palmeiras-escala-5-jovens-para-o-paulistao-e-os-tira-da-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão: Capivariano x Palmeiras em 10/1 (data prevista); Supercopa x Flamengo 24/1 (prevista); Recopa x Boca em 17 e 24/2",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/13/palmeiras-se-prepara-para-maratona-no-inicio-de-2027-confira-detalhes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Allan Barcellos técnico do sub-20; Copinha começa em 2/1; Larson renovou; titulares poupados até a Supercopa: só Portal do Palestra (site de torcida)",
+    "fonte": "https://portaldopalestra.com.br/palmeiras-garotos-copinha-2027-podem-subir-paulistao-capivariano-rodizio-abel-base/",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Supercopa 'com horário e sede a definir pela CBF': nenhuma fonte",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/flamengo-boca-juniors-e-mais-palmeiras-de-leila-pereira-tera-tres-decisoes-no-inicio-de-2027,a847745745d9496940f4a94a31e08cb25xuekld7.html",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A informação é da ESPN e foi repercutida pelo Portal do Palestra.",
+    "certo": "A informação é da ESPN e foi repercutida pelo Beloud.",
+    "fonte": "https://www.beloud.com/news/153424865"
+   },
+   {
+    "trecho": "Quem for bem no sub-20, comandado por Allan Barcellos, na fase de grupos também pode ganhar chance. Um dos cinco, Erick Belé, deve ir ao Bragantino na negociação por Lucas Barbosa, o que abriria uma vaga.",
+    "certo": "Quem for bem no sub-20 na fase de grupos também pode ganhar chance. Um dos cinco, Erick Belé, deve ir ao Bragantino na negociação por Lucas Barbosa.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/16/palmeiras-escala-5-jovens-para-o-paulistao-e-os-tira-da-copinha/"
+   },
+   {
+    "trecho": "A Copinha começa em 2 de janeiro, e o sub-20 do Palmeiras estreia em 5 de janeiro, contra o Pinheiro-MA, na Arena Crefisa, em Barueri. O time profissional faz sua estreia no Paulistão em 10 de janeiro, fora de casa, contra o Capivariano.",
+    "certo": "O sub-20 do Palmeiras estreia na Copinha em 5 de janeiro, contra o Pinheiro-MA, na Arena Crefisa, em Barueri. O time profissional deve estrear no Paulistão em 10 de janeiro, fora de casa, contra o Capivariano, data inicialmente prevista.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/13/palmeiras-se-prepara-para-maratona-no-inicio-de-2027-confira-detalhes/"
+   },
+   {
+    "trecho": "Segundo o Portal do Palestra, os titulares serão poupados no início do Paulistão e voltarão aos poucos, com a meta de estarem inteiros na Supercopa do Brasil, em 24 de janeiro. Em fevereiro, o clube enfrenta o Boca Juniors na Recopa.",
+    "certo": "Segundo a ESPN, via Beloud, o clube deve usar equipes alternativas nas primeiras rodadas do Paulistão. A Supercopa do Brasil contra o Flamengo está prevista para 24 de janeiro, e a Recopa Sul-Americana contra o Boca Juniors, para 17 e 24 de fevereiro.",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/flamengo-boca-juniors-e-mais-palmeiras-de-leila-pereira-tera-tres-decisoes-no-inicio-de-2027,a847745745d9496940f4a94a31e08cb25xuekld7.html"
+   },
+   {
+    "trecho": "O grupo inicial do profissional deve contar ainda com jogadores das últimas rodadas do Brasileirão 2026. Heittor e Larson, que acabaram de renovar, se reapresentam em 28 de dezembro.",
+    "certo": "Heittor, um dos cinco jovens, se reapresenta em 28 de dezembro.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/16/palmeiras-escala-5-jovens-para-o-paulistao-e-os-tira-da-copinha/"
+   },
+   {
+    "trecho": "Titulares serão poupados no início, com foco na Supercopa de 24 de janeiro.",
+    "certo": "O clube deve usar equipes alternativas no início do Paulistão; a Supercopa está prevista para 24 de janeiro.",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/flamengo-boca-juniors-e-mais-palmeiras-de-leila-pereira-tera-tres-decisoes-no-inicio-de-2027,a847745745d9496940f4a94a31e08cb25xuekld7.html"
+   },
+   {
+    "trecho": "Em 24 de janeiro, contra o Flamengo, com horário e sede ainda a definir pela CBF.",
+    "certo": "Está prevista para 24 de janeiro, contra o Flamengo, segundo o calendário-base divulgado.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/13/palmeiras-se-prepara-para-maratona-no-inicio-de-2027-confira-detalhes/"
+   },
+   {
+    "trecho": "Em 10 de janeiro, fora de casa, contra o Capivariano, segundo o Portal do Palestra.",
+    "certo": "Data inicialmente prevista: 10 de janeiro, fora de casa, contra o Capivariano.",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/13/palmeiras-se-prepara-para-maratona-no-inicio-de-2027-confira-detalhes/"
+   },
+   {
+    "trecho": "Cinco jogadores da base já foram tirados da lista da Copa São Paulo; sub-20 estreia em 5 de janeiro, e o profissional abre o Paulistão contra o Capivariano no dia 10",
+    "certo": "Cinco jogadores da base já foram tirados da lista da Copa São Paulo; sub-20 estreia em 5 de janeiro, e o profissional deve abrir o Paulistão contra o Capivariano no dia 10",
+    "fonte": "https://abcdjornal.com.br/esporte/noticia/2026/12/13/palmeiras-se-prepara-para-maratona-no-inicio-de-2027-confira-detalhes/"
+   }
+  ],
+  "motivo": "Portal do Palestra é site de torcida; tirei o que só ele traz (Barcellos, início da Copinha, Larson, titulares poupados). Datas do calendário são previstas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Datas do Paulistão e Supercopa ainda previstas"
+   ],
+   "motivo": "Foto sugerida é oficial do clube."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Aspa 'o pessoal que me representa está conversando agora'; 'nos próximos dias'; 'três meses felizes'; Libertadores 'me atrai muito'",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo beneficente do Instituto no domingo (20) com Neymar e Gabigol",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916644/esportes/coutinho-confirma-conversas-para-renovar-com-o-santos-e-da-pistas-sobre-futuro-21122026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato curto até 15/12; Arthur e Coutinho aguardam Neymar; chegada em setembro; Cuca",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "11 jogos, 7 como titular, 2 gols, 1 assistência (7 titularidades só no 1News)",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916644/esportes/coutinho-confirma-conversas-para-renovar-com-o-santos-e-da-pistas-sobre-futuro-21122026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Everton na 2ª fase preliminar em fevereiro",
+    "fonte": "https://www.espn.com.br/futebol/libertadores/artigo/_/id/17654843/libertadores-define-datas-e-horarios-de-jogos-de-santos-e-athletico-pr-veja-onde-assistir-fases-preliminares",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'zona mista' e idade de 34 anos: nenhuma fonte traz",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na zona mista do jogo beneficente",
+    "certo": "no jogo beneficente",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html"
+   },
+   {
+    "trecho": "Meia de 34 anos afirma",
+    "certo": "Meia afirma",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html"
+   }
+  ],
+  "motivo": "Fatos e aspas batem; retirados zona mista e idade, que as fontes não trazem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto sugerida é oficial do clube."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ida 16/02 (terça) 21h30 em Viña del Mar; volta 23/02 21h30 na Vila Belmiro",
+    "fonte": "https://www.espn.com.br/futebol/libertadores/artigo/_/id/17654843/libertadores-define-datas-e-horarios-de-jogos-de-santos-e-athletico-pr-veja-onde-assistir-fases-preliminares",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vencedor enfrenta Coquimbo Unido x América de Cali",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão não divulgada (Gazeta); ESPN só informa transmissão do Athletico-PR",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'fase de grupos' logo depois e estreia do Santos no Paulistão em 10/1: nenhuma das duas fontes diz",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Depois disso, o classificado chega à fase de grupos da competição.",
+    "certo": "A Gazeta Esportiva diz que essa fase seria disputada em março.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/"
+   },
+   {
+    "trecho": "A transmissão dos jogos do Santos ainda não foi divulgada. A Gazeta Esportiva afirma que a definição está pendente, e a ESPN só marca no plano premium do Disney+ os jogos de outros clubes. O TSP atualiza quando houver confirmação.",
+    "certo": "A transmissão dos jogos do Santos ainda não foi divulgada. A Gazeta Esportiva afirma que a definição está pendente, e a ESPN informa a transmissão apenas dos jogos do Athletico-PR. O TSP atualiza quando houver confirmação.",
+    "fonte": "https://www.espn.com.br/futebol/libertadores/artigo/_/id/17654843/libertadores-define-datas-e-horarios-de-jogos-de-santos-e-athletico-pr-veja-onde-assistir-fases-preliminares"
+   },
+   {
+    "trecho": "O calendário de 2027 do clube começa com o Paulistão, que tem estreia prevista para 10 de janeiro. Datas, horários e mandos de campo dependem da divulgação oficial da Federação Paulista de Futebol.",
+    "certo": "O calendário do Santos em 2027 ainda depende da divulgação oficial da Federação Paulista de Futebol para o Paulistão. Datas, horários e mandos de campo serão atualizados pelo TSP.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/"
+   }
+  ],
+  "motivo": "Datas e horários da Libertadores batem em duas fontes; retirei o que nenhuma traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto sugerida é oficial do clube."
+  }
+ }
+}
