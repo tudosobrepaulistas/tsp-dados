@@ -3,6 +3,34 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-22 (dados de ontem, 21/12; hoje até 9h00)
+Primeira medição de membros (21/12, 23h37). Ainda sem semana anterior completa (dados desde 17/12): variação = 21/12 contra 20/12 e média diária 19–21/12 contra 17–18/12.
+
+| KPI | 20/12 | Ontem (21/12) | Hoje até 9h00 |
+|---|---|---|---|
+| Cliques nos grupos de clube | 6 | 6 (0%) | 1 (São Bernardo) |
+| Cliques no TSP STATS | 0 | 1 | 0 |
+| Compartilhamentos das estatísticas | 0 | 1 (card Paulistão A1) | 0 |
+| Botão fixo "Grupos dos times" (hub) | 7 | 5 (-29%) | 0 |
+| Cliques em outros links (cta) | 4 | 10 (+150%; relacionadas 7, lateral 3) | 2 |
+| Entradas / saídas / saldo | sem dado | 4 / 1 / +3 | – |
+| Membros nos 33 grupos | – | 200 | – |
+| Conversão (entradas ÷ cliques de grupo + STATS) | – | 4 ÷ 7 = 57% (1 dia só, pouco para concluir) | – |
+| Links quebrados | 0 | 0 (33 de 33 ok, checados 04h21 de hoje) | – |
+
+Tendência: média de 6,7 cliques/dia em 19–21/12 contra 16/dia em 17–18/12 (-58%). Total 17–21/12: 52 cliques nos grupos.
+Cliques por grupo (21/12): Santos 2; Corinthians, Mirassol, Palmeiras, Primavera 1 cada. Em 5 dias: Corinthians 7, São Paulo 7, Santos 6, Palmeiras 4.
+Cliques por lugar do link (21/12): fórum 3, hub 1, home 1, barra 1. Em 5 dias: hub 21, fórum 14, barra 6, pílula 4, home 3, topo 2.
+Entradas (21/12): Mirassol +1, Palmeiras +1, Santos +1, TSP STATS +1 (e 1 saída no TSP STATS). Maiores grupos: São Paulo 44, Santos 21, Palmeiras 18, Corinthians 13. Os demais têm 3 a 5 membros.
+**Sem nenhum clique em 6 dias (6 grupos):** Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube.
+Links: nenhum quebrado; os 16 "sem resposta" de 20/12 voltaram a "ok".
+Top matérias (14 dias): Givigi/Inter de Bebedouro (6), Santos e a Vila Belmiro (4), "Home Blocos" (4, vem da home), Felipe Cruz/Primavera, Gui Negão/Corinthians, XV x União São João, estreia do União São João na A3, Simulador A3 (2 cada).
+
+### 3 melhorias para hoje
+1. **A matéria que mais levou gente ao grupo (Inter de Bebedouro, 6 ações) é de um clube sem grupo no site** (os 33 convites não incluem Bebedouro, União São João nem Rio Claro, que também apareceram no top): pedir ao Rodrigo para criar o grupo da Inter de Bebedouro e do União São João, e até lá a chamada dessas matérias levar ao hub "Grupos dos times".
+2. **Os cliques nos grupos caíram de 16/dia (17–18/12) para 6,7/dia (19–21/12) e o hub passou de 18 para 1 por dia**: testar A/B o texto do botão fixo hoje ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp") e comparar os cliques do lugar "hub" amanhã. O fórum é o lugar mais estável (3/dia): repetir a chamada dele nas matérias de mercado.
+3. **6 grupos com 0 cliques em 6 dias (Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube)**: 1 matéria de cada nos turnos das 10h e 14h, com a chamada do grupo depois do 3º parágrafo. Além disso, 29 dos 33 grupos têm só 3 a 5 membros: a primeira entrada vira meta (Santos, Palmeiras e Mirassol já tiveram +1 com cliques de matéria).
+
 ## 2026-12-20 (dados de ontem, 19/12; hoje até 8h55)
 Ainda só 4 dias de medição (desde 17/12): sem semana anterior. Variação = 19/12 contra 18/12.
 
