@@ -1,0 +1,77 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Taubaté 1x0 EC São Bernardo, sábado 19/12, Joaquinzão",
+    "fonte": "https://www.futebolinterior.com.br/taubate-vence-ec-sao-bernardo-em-amistoso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gol de Silvinho; 36 anos, ex-Figueirense",
+    "fonte": "https://www.futebolinterior.com.br/taubate-vence-ec-sao-bernardo-em-amistoso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alberto Félix, quarta passagem",
+    "fonte": "https://boainformacao.com.br/2026/12/taubate-vence-sao-bernardo-por-1-a-0-no-amistoso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rodada dupla do São Bernardo (manhã Taubaté, tarde São José no CT Ninho da Águia)",
+    "fonte": "https://t7news.com.br/noticia/taubate-e-sao-jose-encaram-o-ec-sao-bernardo-em-rodada-dupla-de-jogos-treino-neste-sabado",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia Série A2 17/01 contra Sertãozinho; 24/01 visita a Ponte Preta",
+    "fonte": "https://www.futebolinterior.com.br/taubate-vence-ec-sao-bernardo-em-amistoso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Bernardo na Série A3 e estreia contra o Rio Branco (TODODIA: 23/01)",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alberto Félix testou alternativas e observou jovens do Sub-20",
+    "fonte": "https://boainformacao.com.br/2026/12/taubate-vence-sao-bernardo-por-1-a-0-no-amistoso/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " O jogo em Taubaté teve portões fechados à torcida e à imprensa.",
+    "certo": "",
+    "fonte": "https://boainformacao.com.br/2026/12/taubate-vence-sao-bernardo-por-1-a-0-no-amistoso/"
+   },
+   {
+    "trecho": "observar jovens que disputaram o Paulistão Sub-20 pelo clube.",
+    "certo": "observar jovens da campanha vitoriosa do Sub-20 do clube na temporada anterior.",
+    "fonte": "https://boainformacao.com.br/2026/12/taubate-vence-sao-bernardo-por-1-a-0-no-amistoso/"
+   },
+   {
+    "trecho": "estreia contra o Rio Branco, em Americana, também em 24 de janeiro, e é comandado por Edu Miranda.",
+    "certo": "estreia contra o Rio Branco, no fim de semana de 23 e 24 de janeiro.",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "Com a pré-temporada em andamento desde o fim de novembro, a comissão técnica segue ajustando o elenco que o clube foi anunciando ao longo das últimas semanas. Novos jogos-treino",
+    "certo": "Novos jogos-treino",
+    "fonte": "https://t7news.com.br/noticia/taubate-e-sao-jose-encaram-o-ec-sao-bernardo-em-rodada-dupla-de-jogos-treino-neste-sabado"
+   }
+  ],
+  "motivo": "Placar, gol, idade, técnico e calendário conferem. Fontes discordam sobre portões fechados (T7 diz fechados; Boa Informação diz que havia público): removido. Removidos: Edu Miranda, 'Paulistão Sub-20', pré-temporada desde novembro e Americana/24 de janeiro (sem fonte lida).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (Futebol Interior/Nicollas Rufino, EC Taubaté) não vista: conferir crédito de divulgação do clube antes de usar."
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,62 +1,6 @@
 {
- "gerado": "2026-12-20T14:21-03:00",
+ "gerado": "2026-12-22T10:23-03:00",
  "avisos": [
-  {
-   "clube": "portuguesa",
-   "nome": "Portuguesa",
-   "quando": "2026-12-16T16:55-03:00",
-   "motivo": "Jogo-treino 0x0 com Água Santa (16/12) só em site de torcida; aguardar Gazeta/Lance!/FI",
-   "sugestao": ""
-  },
-  {
-   "clube": "ituano",
-   "nome": "Ituano",
-   "quando": "2026-12-16T16:55-03:00",
-   "motivo": "Pauta Rafael Carrilho (oficial 27/11) sem fonte aberta; páginas não carregaram",
-   "sugestao": ""
-  },
-  {
-   "clube": "pontepreta",
-   "nome": "Ponte Preta",
-   "quando": "2026-12-16T16:55-03:00",
-   "motivo": "Reforços de 09/12 já cobertos; nada oficial novo",
-   "sugestao": ""
-  },
-  {
-   "clube": "mirassol",
-   "nome": "Mirassol",
-   "quando": "2026-12-16T16:55-03:00",
-   "motivo": "Passaporte do Leão 2027 (ge 16/12): ge não abriu para conferência; refazer com a página aberta",
-   "sugestao": ""
-  },
-  {
-   "clube": "primavera",
-   "nome": "Primavera",
-   "quando": "2026-12-16T16:55-03:00",
-   "motivo": "Volta de Felipe Cruz: só Boa Informação conferido; Futebol Interior não abriu (falta 3 fatos conferidos)",
-   "sugestao": ""
-  },
-  {
-   "clube": "ecus",
-   "nome": "ECUS",
-   "quando": "2026-12-16T20:00-03:00",
-   "motivo": "sem notícia de 48h com fonte aceita; páginas de jornais locais/site oficial não abriram (WebFetch recusado) e sem fonte para evergreen novo",
-   "sugestao": "conferir no Instagram/site oficial do clube novidades de elenco 2027 ou tema evergreen ainda não usado"
-  },
-  {
-   "clube": "colorado-caieiras",
-   "nome": "Colorado Caieiras",
-   "quando": "2026-12-16T20:00-03:00",
-   "motivo": "sem notícia de 48h com fonte aceita; páginas de jornais locais/site oficial não abriram (WebFetch recusado) e sem fonte para evergreen novo",
-   "sugestao": "conferir no Instagram/site oficial do clube novidades de elenco 2027 ou tema evergreen ainda não usado"
-  },
-  {
-   "clube": "desportivo-brasil",
-   "nome": "Desportivo Brasil",
-   "quando": "2026-12-16T20:00-03:00",
-   "motivo": "sem notícia de 48h com fonte aceita; páginas de jornais locais/site oficial não abriram (WebFetch recusado) e sem fonte para evergreen novo",
-   "sugestao": "conferir no Instagram/site oficial do clube novidades de elenco 2027 ou tema evergreen ainda não usado"
-  },
   {
    "clube": "jabaquara",
    "nome": "Jabaquara",
@@ -420,6 +364,62 @@
    "quando": "2026-12-20T14:21-03:00",
    "motivo": "sem 2 fontes lidas; Gazeta bloqueada",
    "sugestao": "Orçamento 2027 e Arboleda (Gazeta Esportiva 18/12)"
+  },
+  {
+   "clube": "osasco-sporting",
+   "nome": "Osasco Sporting",
+   "quando": "2026-12-22T10:17-03:00",
+   "motivo": "Sem notícia nova verificável das últimas 48h com 2 fontes; matérias recentes já cobrem tabela, viagens, técnico, estádio e história; buscas só trouxeram agregadores",
+   "sugestao": "Redator: ouvir o clube sobre jogos-treino e reforços da pré-temporada da A2 2027"
+  },
+  {
+   "clube": "sertaozinho",
+   "nome": "Sertãozinho",
+   "quando": "2026-12-22T10:17-03:00",
+   "motivo": "Sem notícia nova verificável das últimas 48h; a parceria com o Rio Branco e a estreia contra o Taubaté já foram cobertas; buscas sem fonte aceita",
+   "sugestao": "Redator: apurar situação da parceria com o Rio Branco, elenco e jogos-treino da pré-temporada"
+  },
+  {
+   "clube": "veloclube",
+   "nome": "Velo Clube",
+   "quando": "2026-12-22T10:17-03:00",
+   "motivo": "Única notícia achada (apresentação do elenco, Futebol Interior de 02/12) já foi coberta pelo TSP; sem fato novo com 2 fontes",
+   "sugestao": "Redator: jogos-treino e novos reforços do Velo para a A2 2027"
+  },
+  {
+   "clube": "tanabi",
+   "nome": "Tanabi",
+   "quando": "2026-12-22T10:19-03:00",
+   "motivo": "WebFetch bloqueado nesta execução (permissão não respondida): não foi possível ler nenhuma página de notícia, e as buscas só devolveram títulos soltos sem fonte legível; sem 2 fontes lidas não se escreve.",
+   "sugestao": "Redator: conferir no site oficial do Tanabi e no Futebol Interior a pré-temporada de 4 de janeiro e novos reforços da Série A4 2027"
+  },
+  {
+   "clube": "comercial",
+   "nome": "Comercial",
+   "quando": "2026-12-22T10:19-03:00",
+   "motivo": "WebFetch bloqueado nesta execução (permissão não respondida): não foi possível ler nenhuma página de notícia, e as buscas só devolveram títulos soltos sem fonte legível; sem 2 fontes lidas não se escreve.",
+   "sugestao": "Redator: A Cidade ON/Tribuna Ribeirão sobre a apresentação do elenco em 3 de janeiro e reforços da Série A4 2027"
+  },
+  {
+   "clube": "taubate-feminino",
+   "nome": "Taubaté Feminino",
+   "quando": "2026-12-22T10:19-03:00",
+   "motivo": "WebFetch bloqueado nesta execução (permissão não respondida): não foi possível ler nenhuma página de notícia, e as buscas só devolveram títulos soltos sem fonte legível; sem 2 fontes lidas não se escreve.",
+   "sugestao": "Redator: ranking da CBF já coberto em 16/12; buscar T7 News/Portal R3 sobre planejamento do Taubaté Feminino para 2027"
+  },
+  {
+   "clube": "mirassol-feminino",
+   "nome": "Mirassol Feminino",
+   "quando": "2026-12-22T10:19-03:00",
+   "motivo": "WebFetch bloqueado nesta execução (permissão não respondida): não foi possível ler nenhuma página de notícia, e as buscas só devolveram títulos soltos sem fonte legível; sem 2 fontes lidas não se escreve.",
+   "sugestao": "Redator: site oficial do Mirassol e Lance sobre balanço do ano de estreia e planos para 2027 do feminino"
+  },
+  {
+   "clube": "taquaritinga",
+   "nome": "Taquaritinga",
+   "quando": "2026-12-22T10:23-03:00",
+   "motivo": "Sem notícia nas últimas 48h achável com 2 fontes; sites locais (O Defensor, Futebol Interior) bloqueados no ambiente; tabela da A4 2027 ainda não divulgada; temas evergreen já usados (Taquarão, cores, títulos, técnico, comissão).",
+   "sugestao": "Redator local: apresentar reforços/jogo-treino do Taquaritinga com fonte do clube, ou matéria sobre a tabela da Série A4 quando a FPF divulgar."
   }
  ]
 }

@@ -1,0 +1,154 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia fora na Penapolense 24/01; 2ª Rio Claro x Catanduva 31/01; 3ª x Francana 03/02; 4ª Rio Preto x Rio Claro 06/02",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos 4 jogos",
+    "fonte": "https://www.jornalcidade.net/rc/rio-claro-fc-conhece-tabela-e-estreia-fora-na-serie-a3-de-2027/297834/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "10ª rodada 07/03 x União Barbarense; 14ª 21/03 Rio Branco x Rio Claro; 15ª 27/03 Rio Claro x Itapirense",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 16 clubes, 15 rodadas, 120 jogos, 8 às quartas, 2 últimos à A4, finalistas à A2 de 2028, final 02/05",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marcos Campagnollo anunciado em 28/10 (Futebol Interior, via busca)",
+    "fonte": "https://www.futebolinterior.com.br/rio-claro-aposta-em-marcos-campagnollo-para-buscar-acesso-a-serie-a2-de-2028/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "faz três jogos seguidos no começo de fevereiro, dois deles em casa.",
+    "certo": "faz mais três jogos até 6 de fevereiro, dois deles em casa.",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/"
+   },
+   {
+    "trecho": "A tabela divulgada ainda depende de confirmação de horários e locais pela FPF, e os dias podem variar entre o sábado e o domingo de cada rodada.",
+    "certo": "As datas ainda podem mudar, segundo a imprensa regional.",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/"
+   },
+   {
+    "trecho": " O critério de desempate em pontos é o número de vitórias, depois o saldo de gols.",
+    "certo": "",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/"
+   },
+   {
+    "trecho": "Quando o Rio Claro joga o clássico regional e o fechamento da primeira fase?",
+    "certo": "Quando o Rio Claro enfrenta a União Barbarense e fecha a primeira fase?",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/"
+   }
+  ],
+  "motivo": "Calendário confere com Piranot e Jornal Cidade. Removidos o critério de desempate (nenhuma fonte lida confirma) e a frase sobre sábado/domingo; 'clássico regional' neutralizado. Piranot e Jornal Cidade devem estar nas fontes (estão).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (Tom Jr./Rio Claro FC) não vista.",
+    "Data de 9/12 vem da matéria do Futebol Interior; página da FPF não pôde ser aberta."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "2ª rodada 31/01 Rio Claro x Catanduva",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "3ª rodada 03/02 Catanduva x Grêmio Prudente",
+    "fonte": "https://ifronteira.com/futebol/3160/gremio-prudente-estreara-fora-de-casa-no-campeonato-paulista-da-serie-a3-em-2027-veja-tabela-de-jogos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "5ª rodada 14/02 Catanduva x Rio Branco; 13ª 17/03 União Barbarense x Catanduva",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "SAF vendida ao Flamengo de Guarulhos em 04/12, depende da FPF; falas de padre Osvaldo e Caio Soler",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/flamengo-guarulhos-compra-saf-catanduva-serie-a3-2027_01016661466.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Central e sem fonte lida: estreia contra o XV de Jaú (título, subtítulo, lide, resumo, FAQ e meta) e 4ª rodada contra Inter de Bebedouro. Corpo ainda se contradiz: lista 'XV de Jaú x Catanduva, em casa' (XV como mandante). Página da FPF não abriu. Reescrever depois de confirmar a 1ª e a 4ª rodadas. SAF e falas conferem com 1 fonte regional, mas tema delicado (dívidas, SAF).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Estreia contra o XV de Jaú sem fonte",
+    "Mando da 1ª rodada contraditório",
+    "Venda de SAF com pendências financeiras e trabalhistas: tema sensível, fonte única"
+   ],
+   "motivo": "Barrada por fato central sem confirmação."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Os 15 jogos da Itapirense (1ª a 6ª, 11ª e 15ª rodadas, datas e mandos)",
+    "fonte": "https://www.gazetaitapirense.com.br/esportiva-tem-caminho-definido-na-serie-a3-de-2027-confira-todos-os-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1ª rodada Itapirense x União Barbarense 23/01; 11ª 10/03 x Rio Branco",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "15ª 27/03 Rio Claro x Itapirense",
+    "fonte": "https://www.piranot.com.br/2026/12/12/noticias/brasil/estado-sao-paulo/interior/rmp/rio-claro/rio-claro-estreia-serie-a3-2027-penapolense/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anderson Márcio anunciado em 02/12",
+    "fonte": "https://www.futebolinterior.com.br/itapirense-novo-treinador-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato, final 02/05, 2 últimos à A4 de 2028",
+    "fonte": "https://tododia.com.br/esportes/fpf-divulga-tabela-da-serie-a3-de-2027-derbi-entre-rio-branco-e-uniao-sera-na-2a-rodada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere (jogos pela Gazeta Itapirense, regional). A lista de fontes da matéria não traz a Gazeta Itapirense nem o Futebol Interior (técnico); incluir antes de adicionar. Link da FPF não abriu.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Incluir Gazeta Itapirense e Futebol Interior nas fontes.",
+    "Foto pendente sem origem definida."
+   ],
+   "motivo": ""
+  }
+ }
+}
