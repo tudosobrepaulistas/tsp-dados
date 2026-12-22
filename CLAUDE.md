@@ -253,3 +253,10 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     matéria, página e aparelho, comparando com o período anterior. Receita: Shopee automática de hora em hora (conversionReport da API de
     afiliados, ligada ao clique pelo horário); ML, Amazon, AdSense e outros lançados à mão no painel. Começou em 19/12/2026 (antes só há receita).
     Link de matéria mandado em grupo de WhatsApp leva `?utm_source=whatsapp` (sem isso conta como Direto). Equipe logada e robôs não contam; nada de dado pessoal.
+
+45. **Escudos sempre certos (22/12/2026, regra do Thiago: "jamais pode sair assim, todos os escudos têm que sair da forma correta"):**
+    card do jogo e qualquer arte só usam escudo CADASTRADO e CONFERIDO: site oficial da liga ou do clube (Premier League:
+    resources.premierleague.com/premierleague25/badges/<id>.png), arquivo próprio em api/escudos-mundo/ ou arquivo do escudo
+    conferido um a um na auditoria (maquina/auditoria/escudos_aprovados_20261222.json). NUNCA a imagem principal de um artigo
+    da Wikipédia (saiu a foto da cidade de Brighton) e nunca a inicial do time num círculo. Sem os dois escudos conferidos, o card
+    não existe (tema 1.62.0 devolve 404) e o pré-jogo espera: cadastre o escudo (`ligas.py time --escudo` e dados/escudos_mundo.json).
