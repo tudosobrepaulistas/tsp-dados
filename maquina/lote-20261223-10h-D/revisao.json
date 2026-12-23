@@ -1,0 +1,210 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 17/01 fora x Linense; 24/01 Monte Azul em casa; 27/01 Taubaté; 31/01 Velo Clube; fevereiro e março com os adversários listados; clássico com Santo André em Diadema em 20/03",
+    "fonte": "https://www.dgabc.com.br/Noticia/4372005/agua-santa-inicia-campanha-fora-de-casa-e-tem-classico-na-ultima-rodada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 16 times, 15 rodadas, 8 às quartas ida e volta, finalistas sobem à A1 2028",
+    "fonte": "https://www.dgabc.com.br/Noticia/4372005/agua-santa-inicia-campanha-fora-de-casa-e-tem-classico-na-ultima-rodada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo-treino 0x0 com a Portuguesa na Arena Inamar (DGABC de 16/12; data do jogo não informada)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374789/agua-santa-fica-na-igualdade-com-a-portuguesa-em-jogo-treino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Jorge Castilho confirmado para a temporada' e 'já anunciou reforços'",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374789/agua-santa-fica-na-igualdade-com-a-portuguesa-em-jogo-treino",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O time de Jorge Castilho, confirmado para a temporada, empatou sem gols com a Portuguesa em jogo-treino na Arena Inamar, em Diadema, em 16 de dezembro, e já anunciou reforços para 2027.",
+    "certo": "O time de Jorge Castilho empatou sem gols com a Portuguesa em jogo-treino na Arena Inamar, em Diadema, noticiado pelo DGABC em 16 de dezembro. O clube já definiu nomes para 2027, como o volante Villian Guilherme, que fica, e o atacante Jajá e o meia Jonathan Carlos, que retornam.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4374789/agua-santa-fica-na-igualdade-com-a-portuguesa-em-jogo-treino"
+   }
+  ],
+  "motivo": "Tabela e formato conferem com o DGABC (jornal regional listado). Só a frase do técnico 'confirmado' e a data do jogo-treino (a fonte dá a data da notícia, não do jogo) precisavam de ajuste.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória do banco (2015); trocar por Divulgação"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Amistosos em quarta 23/12: Comercial 10h no Palma Travassos (Ribeirão Preto) e Sub-20 x Palmeiras 15h no CT do Palmeiras; 23/12/2026 é quarta-feira",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ivo Gonçalves, pai de Estêvão (Chelsea), ajudou a viabilizar; Fransérgio Garcia encontra Leila Pereira em 22/12",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-20 e profissional se enfrentaram 2x no Lanchão, Sub-20 venceu as duas",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha: 02/01 União-TO, 05/01 Ponte Preta, 08/01 Atlético-MG; A3 estreia 24/01 (domingo) 10h x São Bento no Lanchão; 30/12 9h Monte Azul",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco apresentado 1º/12, pré-temporada 2/12, 17 de 21 atletas, Wantuil 6ª passagem, 4 metas",
+    "fonte": "https://www.futebolinterior.com.br/paulista-francana-inicia-pre-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'O time da A3 ainda está em formação, por isso não olho o placar' atribuída ao presidente: NÃO consta; a fonte traz outra fala",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "'Grupo 9'; Estêvão 'nascido em Franca'; 'se reúne ... para trocar experiências de gestão'; 'nos últimos dias'",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "pai do jogador Estêvão, do Chelsea, nascido em Franca.",
+    "certo": "pai do atleta Estêvão, do Chelsea.",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial"
+   },
+   {
+    "trecho": "O presidente Fransérgio Garcia afirmou que se reúne na terça-feira (22) com a presidente do Palmeiras, Leila Pereira, para estreitar relações entre os clubes e trocar experiências de gestão.",
+    "certo": "O presidente Fransérgio Garcia tinha encontro marcado para terça-feira (22) com a presidente do Palmeiras, Leila Pereira, para estreitar relações entre os clubes.",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial"
+   },
+   {
+    "trecho": "Sobre o time profissional, o presidente disse: \"O time da A3 ainda está em formação, por isso não olho o placar\". Nos últimos dias, o Sub-20 venceu duas vezes o profissional em jogos-treino no Lanchão.",
+    "certo": "Sub-20 e profissional se enfrentaram duas vezes em jogos-treino no Lanchão, e o Sub-20 venceu as duas. Segundo o presidente, \"o time Sub-20 já treina há mais tempo e evoluiu muito nesse tempo de preparação\".",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial"
+   },
+   {
+    "trecho": "pega a Ponte Preta em 5 de janeiro e fecha o Grupo 9 contra o Atlético-MG em 8 de janeiro",
+    "certo": "pega a Ponte Preta em 5 de janeiro e encara o Atlético-MG em 8 de janeiro",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial"
+   }
+  ],
+  "motivo": "GCN/Sampi e Futebol Interior (listados) confirmam agenda, horários e dia (quarta 23/12). Mas a aspa atribuída ao presidente não existe na fonte (aspas trocadas), e há detalhes sem fonte (Grupo 9, nascido em Franca, 'trocar experiências de gestão'). Reunião de terça 22 já passou: ajustado o tempo verbal. Publicar antes das 10h, senão 'nesta quarta/hoje' fica velho.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Publicar antes das 10h de 23/12",
+    "Aspa corrigida: conferir literalidade no Sampi"
+   ],
+   "motivo": "Aprovado após trocar a aspa por fala da fonte."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Presidente Fabrício Mena em live: CIC precisa de intervenções para aval da FPF; gramado, bancos de reservas, iluminação; refletores com parceiros; Prefeitura planeja LED; Real Soccer usa o CIC na Copinha",
+    "fonte": "https://www.futebolinterior.com.br/sao-bento-preparacao-e-reformas-do-cic/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada em 16/11, 20 jogadores, Marcelo Cordeiro, meta de 26, exames e BOS Sorocaba, CT Humberto Reale, base sub-9 ao sub-20, rebaixamento da A2 em 2026",
+    "fonte": "https://www.futebolinterior.com.br/sao-bento-preparacao-e-reformas-do-cic/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 24/01 x Francana no Lanchão",
+    "fonte": "https://sampi.net.br/franca/noticias/3026226/esporte/2026/12/francana-disputara-amistosos-contra-palmeiras-e-comercial",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Expectativa de concluir antes do início do Paulistão' vale só para a etapa dos refletores; data da live não informada (reportagem de 1º/12)",
+    "fonte": "https://www.futebolinterior.com.br/sao-bento-preparacao-e-reformas-do-cic/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "afirmou, em live, que o estádio",
+    "certo": "afirmou, em live divulgada pelo Futebol Interior em 1º de dezembro, que o estádio",
+    "fonte": "https://www.futebolinterior.com.br/sao-bento-preparacao-e-reformas-do-cic/"
+   },
+   {
+    "trecho": "Os refletores queimados precisam de reparo, e o São Bento procura parceiros para pagar a recuperação, com expectativa de concluir antes do início do Paulistão.",
+    "certo": "Os refletores queimados precisam de reparo, e o São Bento procura parceiros para custear essa etapa, com expectativa de concluir antes do início do Paulistão.",
+    "fonte": "https://www.futebolinterior.com.br/sao-bento-preparacao-e-reformas-do-cic/"
+   }
+  ],
+  "motivo": "Fatos conferem no Futebol Interior (listado) e no GCN/Sampi. Reportagem base é de 1º/12: o texto precisa deixar claro que a live é anterior (não 'agora'), e o prazo vale só para os refletores. Sem aspas nem tema sensível.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base de 3 semanas atrás: sem fato novo, apenas datado"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Gramado: descompactação do solo, corte vertical e aeração; bancos de reservas em reforma (A Cidade ON, 14/12/2026)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 13 da Copinha: Comercial, Botafogo-RJ, Capivariano, QFC-RN; Copinha de 2 a 25/01; segunda fase e Série A4 no radar",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A4 na 2ª semana de fevereiro; pré-temporada profissional em 4/01",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Matéria não informa valores, prazos ou quem paga; foto de Bruno Bellomi (jornal) não é usada",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "A Cidade ON é jornal local listado; todos os fatos conferem e a data (14/12) está atribuída. Sem 'hoje/ontem'. Foto pendente respeita a regra (não usa a do jornal).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

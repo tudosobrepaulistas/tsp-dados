@@ -1,0 +1,158 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Kewen 12 jogos 1 gol; Hyan Vieira, Nickollas, Póvoa, Fumagalli, Kauã Mineiro no banco; João Marcelo R$ 2,7 mi; Guilherme Batista 19 anos (Band, 17/09/2026)",
+    "fonte": "https://www.band.com.br/esportes/guarani-jogadores-base",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nove negociações, Emerson Barbosa ao CSKA Sofia por 200 mil euros, Hebert ao Londrina (Band, 17/09/2026)",
+    "fonte": "https://www.band.com.br/esportes/guarani-nove-negociacoes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série C 2027 começa em 4 de abril (Band, 20/11/2026)",
+    "fonte": "https://www.band.com.br/esportes/guarani-e-ponte-preta-voltam-a-dividir-a-serie-c-veja-os-adversarios",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Guarani na 1ª rodada, em janeiro (Band, 27/11/2026)",
+    "fonte": "https://www.band.com.br/esportes/santos-consulta-brinco-de-ouro-para-mandar-jogos-no-inicio-do-paulistao",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'A torcida esperava mais jovens, o que não aconteceu'; idade de Kewen (21); Álvaro, Mateus Ludke, Pedro Manoel",
+    "fonte": "(nenhuma fonte listada)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Barrar. (1) Todas as 4 fontes são Band (band.com.br/esportes), veículo que não está na regra 3 nem em fontes-a3-a4 como jornal regional do Guarani (o 'Band Multi' do catálogo é outra operação); sem 2ª fonte aceita, o fato não se sustenta. (2) Notícia velha requentada: base e negociações são de 17/09/2026 (3 meses) e o texto fecha com 'os planos ainda dependiam da SAF', situação desatualizada, sem fato novo desta semana. (3) Frases sem fonte: 'A torcida esperava mais jovens', idade de Kewen (21) e os nomes Álvaro, Mateus Ludke e Pedro Manoel. Se quiser refazer: fonte local (Correio Popular, Metrópole, site oficial do Guarani) e fato novo de 2027.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Fonte única Band, não listada",
+    "Reportagem de setembro apresentada como atual",
+    "Frase sem fonte sobre a torcida"
+   ],
+   "motivo": "Barrado por fonte não listada, notícia velha e afirmação sem fonte."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Contratação de Emerson Urso anunciada em 22/12/2026, 25 anos, revelado pelo São Caetano, passagens por Corinthians, Vasco e Botafogo, Vila Nova",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "76 jogos e 8 gols no Vila Nova; 2026: 31 jogos, 3 gols, 2 assistências; campeão goiano 2025 e acesso à Série A",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reforços: Arthur Vellasque (22, emprestado pelo Caravaggio-SC), Luis Henrique, Weverton, Jonata Machado, Lucas Fernandes (6º reforço); seguem Marlyson, Leocovick, Elicley, Igor",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 10/01 fora contra o Bragantino; 13/01 Corinthians no Alfredo de Castilho, em Bauru",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empréstimo até o fim do Estadual e vínculo até dez/2027: só o Mais Goiás (13/12/2026), portal regional que não é jornal grande listado; o Futebol Interior não diz se é empréstimo",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/vila-nova-acerta-emprestimo-atacante-noroeste-disputa-campeonato-paulista/",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Lucas Fernandes 'revelado pelo São Paulo e ex-São Bernardo'; 'volta ao Paulistão A1'; 'cerca de 28 jogadores'; 'meia Igor'",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Lesão no tendão de Aquiles em 2025 (só Mais Goiás); omissão aceita: foi recuperada em 2025 e não afeta a contratação",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/vila-nova-acerta-emprestimo-atacante-noroeste-disputa-campeonato-paulista/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "chega por empréstimo até o fim do Estadual e é o sexto reforço do Norusca",
+    "certo": "chega do Vila Nova-GO e é o sexto reforço do Norusca",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "O atleta pertence ao Vila Nova-GO e chega a Bauru por empréstimo, que vai até o fim do Estadual.",
+    "certo": "O atleta chega a Bauru vindo do Vila Nova-GO.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "O vínculo do jogador com o Vila Nova vai até dezembro de 2027. A diretoria goiana ainda vai avaliar se o aproveita depois que o empréstimo terminar, já que o Noroeste ficará com o atleta apenas durante o Paulistão.",
+    "certo": "A contratação foi anunciada pelo Noroeste para a disputa do Campeonato Paulista de 2027.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "ao meia Lucas Fernandes, revelado pelo São Paulo e ex-São Bernardo.",
+    "certo": "ao meia Lucas Fernandes.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "o meia Igor e os jogadores Marlyson, Leocovick e Elicley",
+    "certo": "Igor, Marlyson, Leocovick e Elicley",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "A chegada de um ponta reforça o setor ofensivo de um time que volta ao Paulistão A1 e, pela estrutura que montou até aqui, deve ter um elenco enxuto. O clube já havia informado que trabalha com cerca de 28 jogadores para a competição.",
+    "certo": "Emerson Urso é o sexto reforço anunciado pelo Noroeste para a temporada de 2027.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "Até lá, o Norusca segue a pré-temporada e ainda pode anunciar novos nomes. O contrato de Emerson Urso com o Noroeste vale apenas para a disputa do Estadual.",
+    "certo": "Até a estreia, o Noroeste ainda pode anunciar novos reforços.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "O jogador vem do Vila Nova-GO por empréstimo até o fim do Paulistão 2027.",
+    "certo": "O jogador vem do Vila Nova-GO para o Paulistão 2027.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "O Noroeste contratou Emerson Urso em definitivo?",
+    "certo": "Como foi a contratação de Emerson Urso?",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "Não. O negócio é um empréstimo do Vila Nova-GO que vai até o fim do Campeonato Paulista de 2027.",
+    "certo": "O Noroeste anunciou a contratação para a disputa do Campeonato Paulista de 2027; a fonte listada não detalha o tipo de vínculo.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   },
+   {
+    "trecho": "Noroeste anuncia Emerson Urso, ponta de 25 anos ex-Corinthians e Vasco, por empréstimo do Vila Nova até o fim do Paulistão 2027. Veja os números.",
+    "certo": "Noroeste anuncia Emerson Urso, ponta de 25 anos ex-Corinthians e Vasco, que estava no Vila Nova, para o Paulistão 2027. Veja os números.",
+    "fonte": "https://www.futebolinterior.com.br/noroeste-contratacao-emerson-urso/"
+   }
+  ],
+  "motivo": "Empréstimo/vínculo vêm só do Mais Goiás (portal goiano fora da lista); o Futebol Interior não confirma. Também saem Lucas Fernandes 'ex-São Paulo/São Bernardo', 'meia Igor', '28 jogadores' e 'volta ao A1' (sem fonte). Fonte Mais Goiás deve sair da lista de fontes. Omissão da lesão (Aquiles, 2025, recuperada) aceita. Datas 22/12 terça e estreias conferem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tipo de vínculo (empréstimo) só confirmado pelo Mais Goiás; removido"
+   ],
+   "motivo": "Aprovado após as correções."
+  }
+ }
+}

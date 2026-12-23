@@ -1,0 +1,260 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Contrato de Cícero com a CBF até 31/12/2026; acordo encaminhado com Gouvêa para janeiro de 2027",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comunicado da CBF em 11/12: Cícero e Caetano não renovados, reestruturação administrativa e orçamentária; ouvir Ancelotti",
+    "fonte": "https://gazetaesportiva.com/times/brasil/cbf-anuncia-saida-rodrigo-caetano-cicero-souza",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cícero na CBF desde 2024",
+    "fonte": "https://acritica.net/esportes/cbf-oficializa-saidas-rodrigo-caetano-cicero-souza-corte-gastos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Revelado em 7/12 (Papo em 3 Cores, confirmado pela Gazeta); Pedro Martins (ex-CEO Fortaleza) encerrado após aceite de Cícero",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo x Mirassol, 10/01/2027, Morumbis",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mais de nove anos no Palmeiras / Alexandre Mattos: só Bahia Notícias (fora da lista); Gazeta diz apenas ex-diretor do Palmeiras",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/",
+    "status": "SAI"
+   },
+   {
+    "fato": "Reformulação do elenco com saídas e renovações em discussão: sem fonte",
+    "fonte": "",
+    "status": "SAI"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Dirigente, que passou mais de nove anos no Palmeiras, tem contrato",
+    "certo": "Dirigente, ex-diretor do Palmeiras, tem contrato",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   },
+   {
+    "trecho": "Rodrigo Caetano, coordenador-geral das seleções masculinas",
+    "certo": "Rodrigo Caetano, coordenador executivo geral das seleções masculinas",
+    "fonte": "https://acritica.net/esportes/cbf-oficializa-saidas-rodrigo-caetano-cicero-souza-corte-gastos/"
+   },
+   {
+    "trecho": "Cícero trabalha na CBF desde 2024 e antes passou mais de nove anos no Palmeiras, onde ajudou a estruturar o departamento de futebol ao lado de Alexandre Mattos. É esse histórico de organização de bastidores que o São Paulo busca para o novo ciclo.",
+    "certo": "Cícero trabalha na CBF desde 2024 e antes foi diretor do Palmeiras.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   },
+   {
+    "trecho": "A escolha foi relatada pela primeira vez em 7 de dezembro, quando Gouvêa",
+    "certo": "A escolha foi revelada em 7 de dezembro pelo canal Papo em 3 Cores e confirmada pela Gazeta Esportiva, quando Gouvêa",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   },
+   {
+    "trecho": ", e a nova diretoria assume o clube em um momento em que o elenco passa por reformulação, com saídas e renovações ainda em discussão.",
+    "certo": ", poucos dias depois de a nova diretoria assumir o clube.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   },
+   {
+    "trecho": "Passou mais de nove anos no Palmeiras e está na CBF desde 2024.",
+    "certo": "Foi diretor do Palmeiras e está na CBF desde 2024.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   },
+   {
+    "trecho": "e antes trabalhou mais de nove anos no Palmeiras.",
+    "certo": "e antes foi diretor do Palmeiras.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/"
+   }
+  ],
+  "motivo": "Fatos de 9 anos no Palmeiras e Alexandre Mattos só na Bahia Notícias (fora da lista); retirados. Reformulação do elenco sem fonte. Resto confirmado em Gazeta/Agência Estado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação ainda não oficializada pelo clube: texto trata como encaminhada",
+    "Foto provisória do Morumbis; retrato de Cícero pendente"
+   ],
+   "motivo": "Atribuições ok após correção."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Cerimônia de 1/1 no Salão Nobre cancelada; Gouvêa e Alfano assinam termo digital; entrega por Fábio Mariz de Oliveira",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transição iniciada em 14/12 por ofício de Harry Massis Jr.; nomes do grupo; Triarii como escritório de transformação",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Coletiva no início de janeiro; gestão trabalha em definições para 2027 desde antes da eleição; 'momento financeiro delicado' (nota da chapa)",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão estreia em 10/1 contra o Mirassol no Morumbis (não consta nesta página)",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-acerto-cicero-souza-executivo-futebol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Trabalho 'em conjunto' com a gestão que sai: a fonte diz só que representantes da gestão anterior integram a transição",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "AJUSTAR"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Até lá, o grupo trabalha em conjunto com a gestão que sai, de Harry Massis Jr.",
+    "certo": "Representantes da gestão de Harry Massis Jr. também integram o processo de transição.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   },
+   {
+    "trecho": "justifica o gasto em um momento financeiro delicado para o clube.",
+    "certo": "justifica o gasto em meio ao momento financeiro delicado vivido pelo clube, segundo a nota da chapa.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   }
+  ],
+  "motivo": "Fonte única da lista (Gazeta); fatos conferem. Ajustes de atribuição.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tema financeiro/gestão: atribuído à nota da chapa"
+   ],
+   "motivo": "Fonte única da lista (regra 2, 30/11)."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Posse na noite de 22/12 na Vila Belmiro; Bonavides vice; Comitê de Gestão; Akaoui 127x49, 1 abstenção; mesa diretiva",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Teixeira reeleito em 12/12 com 6.061 votos; oitavo mandato",
+    "fonte": "https://www.terra.com.br/esportes/santos/santos-empossa-marcelo-teixeira-e-define-comando-do-conselho-deliberativo,2e6a7d5025fd5491a67bbae219952e29zravswvk.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Luduvice 47 cadeiras; Maruca abaixo de 20% sem cadeiras",
+    "fonte": "https://www.lance.com.br/santos/santos-empossa-marcelo-teixeira-e-define-nova-mesa-do-conselho-deliberativo-nesta-terca.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas de Teixeira (autossustentável; grave situação financeira) e de Akaoui",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Déficit de R$ 185,5 milhões e dívida acima de R$ 1,3 bilhão (relatório do 3º tri, um dia antes): só Gazeta, atribuir",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que apontou déficit de R$ 185,5 milhões e dívida acima de R$ 1,3 bilhão.",
+    "certo": "que, segundo a Gazeta Esportiva, apontou déficit de R$ 185,5 milhões e dívida acima de R$ 1,3 bilhão.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/"
+   }
+  ],
+  "motivo": "Tudo confere; só atribuir os números financeiros à Gazeta.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tema financeiro/posse de presidente: déficit e dívida atribuídos à Gazeta",
+    "Foto de Teixeira/sessão ainda pendente (Santos FC)"
+   ],
+   "motivo": "Tema financeiro vai ao Thiago."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos x Everton (CHI), 2ª fase; ida 16-18/2 fora; volta 23-25/2",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vencedor encara América de Cali x Coquimbo Unido na 3ª fase: 2-4/3 e 9-11/3",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sorteio da fase de grupos 17/3; 1ª rodada 6-8/4",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos na 2ª fase pelo Brasileirão (7º lugar); Athletico-PR fora contra Real Potosí x Melgar",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11731855-libertadores-santos-pega-everton-chi-e-conhece-caminho-por-vaga-na-fase-de-grupos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ja-tem: sem matéria anterior sobre Santos x Everton/Pré-Libertadores no site (não é repetição)",
+    "fonte": "maquina.py ja-tem",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Quatro classificados entram na fase de grupos' e 'elenco comandado por Cuca': sem fonte",
+    "fonte": "",
+    "status": "SAI"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os quatro classificados da Pré-Libertadores entram na fase de grupos. O sorteio",
+    "certo": "Os classificados da Pré-Libertadores entram na fase de grupos. O sorteio",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html"
+   },
+   {
+    "trecho": " e a preparação do elenco comandado por Cuca.",
+    "certo": " e a preparação do elenco para a Libertadores.",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11731855-libertadores-santos-pega-everton-chi-e-conhece-caminho-por-vaga-na-fase-de-grupos.html"
+   }
+  ],
+  "motivo": "Datas e confrontos conferem (O Povo/Agência Brasil e Diario de Pernambuco). Não repete matéria. Retirado 'Cuca' e o número 'quatro' sem fonte. Fato é de 17/12 mas o texto não usa hoje/ontem. Foto do banco: 'mostra' genérico (comemoração na Vila Belmiro) e não cita jogo, mas é miniatura de vídeo do YouTube do clube em notícia de sorteio: dúvida de direito.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Foto é miniatura do YouTube SantosTV (licença 'oficial-clube'), fora do uso previsto de vídeo do clube: Thiago decide",
+    "Notícia de 17/12 publicada seis dias depois, sem 'hoje/ontem'"
+   ],
+   "motivo": "Dúvida de foto."
+  }
+ }
+}
