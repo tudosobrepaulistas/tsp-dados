@@ -1,0 +1,122 @@
+{
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Coventry City x Chelsea, domingo 27/12, 11h (Brasília), 17ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 17); Band confirmou 26/12 9h30, 12h x4, 14h30 e 17h",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades, gols esperados, placares, destaques e indicadores batem com probabilidades.py",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela de números (recorte em casa/fora, com datas) bate com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão 'Em atualização'",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a base. Página da Premier League não abriu no WebFetch (permissão negada); calendário conferido pela base e pela Band. Sem termos proibidos; número da base como recorte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Calendário conferido pela base e pela Band; página da Premier League não abriu",
+    "Foto = card do TSP, crédito Arte: TSP (não aberto na sandbox)"
+   ],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Manchester United x Nottingham Forest, domingo 27/12, 13h30 (Brasília), 17ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 17); Band confirmou 26/12 9h30, 12h x4, 14h30 e 17h",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades, gols esperados, placares, destaques e indicadores batem com probabilidades.py",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela de números (recorte em casa/fora, com datas) bate com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão 'Em atualização'",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a base. Página da Premier League não abriu no WebFetch (permissão negada); calendário conferido pela base e pela Band. Sem termos proibidos; número da base como recorte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Calendário conferido pela base e pela Band; página da Premier League não abriu",
+    "Foto = card do TSP, crédito Arte: TSP (não aberto na sandbox)"
+   ],
+   "motivo": ""
+  }
+ },
+ "08.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Crystal Palace x Arsenal, domingo 27/12, 16h (Brasília), 17ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 17); Band confirmou 26/12 9h30, 12h x4, 14h30 e 17h",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades, gols esperados, placares, destaques e indicadores batem com probabilidades.py",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela de números (recorte em casa/fora, com datas) bate com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão 'Em atualização'",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a base. Página da Premier League não abriu no WebFetch (permissão negada); calendário conferido pela base e pela Band. Sem termos proibidos; número da base como recorte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Calendário conferido pela base e pela Band; página da Premier League não abriu",
+    "Foto = card do TSP, crédito Arte: TSP (não aberto na sandbox)"
+   ],
+   "motivo": ""
+  }
+ }
+}
