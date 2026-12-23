@@ -1,27 +1,6 @@
 {
- "gerado": "2026-12-23T03:47-03:00",
+ "gerado": "2026-12-23T19:59-03:00",
  "avisos": [
-  {
-   "clube": "rio-preto",
-   "nome": "Rio Preto",
-   "quando": "2026-12-18T22:18-03:00",
-   "motivo": "WebSearch não trouxe notícia das últimas 48h com fonte aceita e o WebFetch foi bloqueado, sem como abrir e conferir fontes; Mercado sem movimento; sem evergreen livre na lista",
-   "sugestao": "Diário da Região/Gazeta de Rio Preto: amistosos confirmados e novos reforços do Rio Preto para a A3 2027"
-  },
-  {
-   "clube": "palmeiras",
-   "nome": "Palmeiras",
-   "quando": "2026-12-18T22:18-03:00",
-   "motivo": "Sem acesso para abrir e conferir as fontes (WebFetch bloqueado nesta sessão; WebSearch só devolve títulos); o site já tem 20+ matérias de palmeiras nas últimas 72h cobrindo mercado, calendário e diretoria",
-   "sugestao": "Redator abrir palmeiras.com.br/corinthians.com.br e pegar nota oficial, treino ou base de 18-19/12 ainda não coberta (ver maquina.py historico palmeiras)"
-  },
-  {
-   "clube": "corinthians",
-   "nome": "Corinthians",
-   "quando": "2026-12-18T22:18-03:00",
-   "motivo": "Sem acesso para abrir e conferir as fontes (WebFetch bloqueado nesta sessão; WebSearch só devolve títulos); o site já tem 20+ matérias de corinthians nas últimas 72h cobrindo mercado, calendário e diretoria",
-   "sugestao": "Redator abrir palmeiras.com.br/corinthians.com.br e pegar nota oficial, treino ou base de 18-19/12 ainda não coberta (ver maquina.py historico corinthians)"
-  },
   {
    "clube": "desportivo-brasil",
    "nome": "Desportivo Brasil",
@@ -420,6 +399,27 @@
    "quando": "2026-12-23T03:47-03:00",
    "motivo": "23/12: sem notícia nova com fonte aceita (só Wikipédia/agregadores); pauta histórica pede fonte jornalística ou oficial",
    "sugestao": "Redator: buscar no site/redes oficiais do clube ou no jornal da cidade uma notícia da pré-temporada 2027 ou um fato histórico com fonte"
+  },
+  {
+   "clube": "palmeiras",
+   "nome": "Palmeiras",
+   "quando": "2026-12-23T19:59-03:00",
+   "motivo": "",
+   "sugestao": ""
+  },
+  {
+   "clube": "marilia",
+   "nome": "Marília",
+   "quando": "2026-12-23T19:59-03:00",
+   "motivo": "vídeo MAC em Campo (SAF + Miguel Totti, canal MAC TV, 22/12) sem matéria: revisão não conseguiu ler a descrição do vídeo",
+   "sugestao": "Redator: matéria sobre a aprovação da SAF do Marília com vídeo https://www.youtube.com/watch?v=TOdzUZGvPSw"
+  },
+  {
+   "clube": "palmeiras",
+   "nome": "Palmeiras",
+   "quando": "2026-12-23T19:59-03:00",
+   "motivo": "vídeo TV Palmeiras (23/12) do técnico do Sub-20 de microfone no treino sem matéria: revisão não conseguiu ler a descrição",
+   "sugestao": "Redator: matéria com o vídeo https://www.youtube.com/watch?v=MZ647nEy3wk"
   }
  ]
 }
