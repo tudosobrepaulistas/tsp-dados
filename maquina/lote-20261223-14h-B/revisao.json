@@ -1,0 +1,91 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Robson, 20 anos, emprestado ao Bétis, cerca de dois meses ('Fiquei dois meses na Espanha')",
+    "fonte": "https://palmeiras.com.br/noticias/de-volta-ao-palmeiras-robson-celebra-oportunidade-e-destaca-versatilidade/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final do Paulistão Sub-20 contra o Corinthians em novembro, quatro partidas até o fim do ano",
+    "fonte": "https://palmeiras.com.br/noticias/de-volta-ao-palmeiras-robson-celebra-oportunidade-e-destaca-versatilidade/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Relacionado para Chapecoense e Coritiba no Brasileirão",
+    "fonte": "https://palmeiras.com.br/noticias/de-volta-ao-palmeiras-robson-celebra-oportunidade-e-destaca-versatilidade/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Allan Barcellos usa Robson mais como volante; 40 pré-inscritos; terceira Copinha",
+    "fonte": "https://palmeiras.com.br/noticias/de-volta-ao-palmeiras-robson-celebra-oportunidade-e-destaca-versatilidade/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Três citações entre aspas idênticas à fonte",
+    "fonte": "https://palmeiras.com.br/noticias/de-volta-ao-palmeiras-robson-celebra-oportunidade-e-destaca-versatilidade/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com o site oficial. Crédito da foto principal não vem explícito na página; é imagem do site oficial do clube, crédito Divulgação/Palmeiras aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Crédito da foto principal não informado na página do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Palmeiras negocia Roger, do Grêmio, por empréstimo; sem anúncio oficial",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-negocia-contratacao-de-atacante-do-gremio-para-base.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "1,5 milhão de euros (cerca de R$ 9 milhões) atribuído à ESPN",
+    "fonte": "https://www.nsctotal.com.br/esportes/palmeiras-negocia-atacante-do-gremio-agenciado-pelo-irmao-de-ronaldinho-gaucho",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "22 jogos, 2 gols, 1 assistência; agente Assis Moreira; desde agosto; João Paulo Sampaio; canhoto",
+    "fonte": "https://www.nsctotal.com.br/esportes/palmeiras-negocia-atacante-do-gremio-agenciado-pelo-irmao-de-ronaldinho-gaucho",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "SBT deu primeiro; Lance! confirmou; reforço para a base em 2027",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-negocia-contratacao-de-atacante-do-gremio-para-base.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Roger é um atacante canhoto, tratado como joia da base do Grêmio.",
+    "certo": "Roger é um atacante canhoto.",
+    "fonte": "https://www.nsctotal.com.br/esportes/palmeiras-negocia-atacante-do-gremio-agenciado-pelo-irmao-de-ronaldinho-gaucho"
+   }
+  ],
+  "motivo": "'Joia da base' não confirmado nas fontes abertas; removido. Negociação não fechada, bem atribuída.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rumor de mercado atribuído a Lance!/NSC Total/SBT/ESPN; foto pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}

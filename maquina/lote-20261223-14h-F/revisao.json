@@ -1,0 +1,50 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Gramado com descompactação, corte vertical e aeração; bancos de reservas em reforma",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha 2 a 25/1, Grupo 13 no Palma Travassos; Série A4 na 2ª semana de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Comercial: 3/1 18h45 QFC, 6/1 16h45 Capivariano, 9/1 10h Botafogo-RJ",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras iniciais em novembro nos bancos e arbitragem, exigências FPF, SAF aguarda auditoria",
+    "fonte": "https://www.bnews.com.br/noticias/esporte/saf-de-r-300-milhoes-inicia-reforma-de-estadio-historico-antes-de-assumir-clube-brasileiro.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Quando o time profissional se apresenta?",
+    "certo": "Quando começa a Série A4?",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A pré-temporada do elenco profissional está marcada para 4 de janeiro. A estreia",
+    "certo": "A estreia",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "Pré-temporada em 4/1 não consta nas fontes; removida.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; foto pendente, nenhuma foto proibida usada."
+  }
+ }
+}

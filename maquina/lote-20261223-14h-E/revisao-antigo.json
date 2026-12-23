@@ -1,0 +1,65 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Oeste 2x0 Icasa em 1/12/2012, Estádio dos Amaros, ida 0x0 em Juazeiro do Norte",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols de Wanderson (10' 1ºT) e Dezinho (18' 2ºT, de cabeça, falta de Piauí)",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Confusão no 1º tempo; Icasa em 3-6-1",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Icasa 4º lugar em 2009; Paysandu e Chapecoense também subiram; 1ª vez do Oeste na Série C",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fundado em 1921, mudança de nome em 2025, azul e branco, Amaros só amador, estreia na A2 em jan/2026",
+    "fonte": "https://www.nsctotal.com.br/?p=7779832",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e o Icasa foi a campo com três zagueiros",
+    "certo": "e o Icasa jogou no esquema 3-6-1",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932"
+   },
+   {
+    "trecho": "O Oeste deixou Itápolis rumo a Barueri em 2017. Em 2025,",
+    "certo": "O Oeste deixou Itápolis e se instalou em Barueri. Em 2025,",
+    "fonte": "https://www.nsctotal.com.br/?p=7779832"
+   },
+   {
+    "trecho": " A festa aconteceu em Itápolis, cidade de cerca de 40 mil habitantes.",
+    "certo": "",
+    "fonte": "https://atarde.com.br/esportes/oeste-ganha-e-conquista-titulo-inedito-da-serie-c-481932"
+   },
+   {
+    "trecho": "Em 2027, o Osasco Sporting volta a disputar a Série A2 do Paulistão, agora sob o comando do técnico Kinho Forgiarini, e tem o Estádio José Liberatti, o Rochdalão, como casa.",
+    "certo": "O Osasco Sporting estreou na Série A2 do Paulistão em 2026, com empate sem gols contra a Ferroviária.",
+    "fonte": "https://www.nsctotal.com.br/?p=7779832"
+   }
+  ],
+  "motivo": "Removidos dados não confirmados (ano da ida a Barueri, população, técnico/estádio 2027, três zagueiros).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; foto pendente, nenhuma foto proibida usada."
+  }
+ }
+}

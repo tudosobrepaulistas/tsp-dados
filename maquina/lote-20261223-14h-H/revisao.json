@@ -1,0 +1,95 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Série A4 começa em 14/02 e Taquaritinga no Grupo 1 com América, Barretos, Comercial, Grêmio São-Carlense, Lemense, Tanabi e Vocem",
+    "fonte": "https://tudosobrepaulista.com.br/materia/paulistao-a4-2027-grupos-formato-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo-treino, técnico, preparador, presidente, Sub-20, reapresentação 4/1, 85 anos: fonte O Defensor não abriu e a busca não achou",
+    "fonte": "https://odefensor.com.br/de-olho-em-2027-cat-encerra-primeira-fase-da-pre-temporada-com-jogo-treino-contra-a-inter-de-bebedouro/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fonte única (O Defensor) não pôde ser aberta nem confirmada por busca; a matéria depende só dela. Sem tirar fato sem conferência, não publicar até haver confirmação.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única não conferida",
+    "Jogo é de hoje (23/12): data pode envelhecer"
+   ],
+   "motivo": "Fonte principal inacessível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Técnico Tássio Lopes segue",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Supervisor Varjão; 'o nosso verdadeiro lugar'; resultados de 2026 não atingiram objetivos",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novos nomes após a segunda quinzena de janeiro",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Suzanão: legenda diz que deve ser usado pelos times",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Trabalhos da temporada começam em 4 de janeiro (a fonte não cita o clube nominalmente)",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Grupo 2 da Série A4 e início em 14/02",
+    "fonte": "https://tudosobrepaulista.com.br/materia/paulistao-a4-2027-grupos-formato-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube, rebaixado à Série A4 em 2026, tem como meta",
+    "certo": "O clube, que disputa a Série A4 em 2027, tem como meta",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html"
+   },
+   {
+    "trecho": "A cidade ainda terá o clássico contra o ECUS, com jogo de ida e volta no Grupo 2.",
+    "certo": "O ECUS, também citado na reportagem, está no mesmo Grupo 2.",
+    "fonte": "https://tudosobrepaulista.com.br/materia/paulistao-a4-2027-grupos-formato-datas/"
+   },
+   {
+    "trecho": "Voltar à Série A3, depois do rebaixamento à Série A4 em 2026.",
+    "certo": "Voltar à Série A3.",
+    "fonte": "https://www.diariodesuzano.com.br/esportes/2026/12/16/usac-e-ecus-se-preparam-para-temporada-de-2027.html"
+   }
+  ],
+  "motivo": "Tirado 'rebaixado' e 'clássico ida e volta', que a fonte não traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Ida 16/2 21h30 em Sausalito (Viña del Mar), volta 23/2 21h30 na Vila Belmiro, GE TV",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/santos-x-everton-veja-os-detalhes-dos-dois-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vencedor pega Coquimbo Unido x América de Cali; fases de ida 2-4/3 e volta 9-11/3",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11731855-libertadores-santos-pega-everton-chi-e-conhece-caminho-por-vaga-na-fase-de-grupos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sorteio da Conmebol em 17/12",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11731855-libertadores-santos-pega-everton-chi-e-conhece-caminho-por-vaga-na-fase-de-grupos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sorteio dos grupos 17/3 e grupos a partir de 6/4",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/santos-x-everton-veja-os-detalhes-dos-dois-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 7º no Brasileirão, vaga na fase preliminar",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11731855-libertadores-santos-pega-everton-chi-e-conhece-caminho-por-vaga-na-fase-de-grupos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cuca renovou até 31/12/2027",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Pré-jogo/calendário, miniatura de vídeo oficial da SantosTV."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovação anunciada em 14/12 até 31/12/2027, reunião com Teixeira, Mattos e Neymar Pai",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quarta passagem (2008, 2018, 2020-21); final da Libertadores perdida para o Palmeiras no Maracanã; sem títulos no Santos",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Shandong Luneng 2014-2015, Copa e Supercopa da China; primeira vez desde 2015",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/cuca-renovacao-santos-feito-inedito-11-temporadas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chegada em março de 2026; 7º lugar com 56 pontos; eliminado na Copa do Brasil e Sul-Americana",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/cuca-renovacao-santos-feito-inedito-11-temporadas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 2026 Brasileirão: 7º, 56 pontos, vaga na pré-Libertadores",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Cuca fica no Santos até o fim de 2027 e terá voz na montagem do elenco e na pré-temporada",
+    "certo": "Cuca fica no Santos até o fim de 2027 após renovação de contrato",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "Diferentemente do que ocorreu na chegada, em março de 2026, quando assumiu com a temporada em andamento, Cuca poderá participar da montagem do elenco e comandar a pré-temporada. A permanência era tratada",
+    "certo": "Cuca assumiu o Santos em março de 2026, com a temporada em andamento. A permanência era tratada",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "\"Cuca poderá participar da montagem do elenco e comandar a pré-temporada.\",",
+    "certo": "\"Cuca assumiu o clube em março de 2026.\",",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "O treinador recuperou a equipe no Brasileirão, que terminou em 7º lugar, com 56 pontos, e garantiu vaga",
+    "certo": "O Santos terminou o Brasileirão em 7º lugar, com 56 pontos, e garantiu vaga",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "O Santos começa o ano no Campeonato Paulista, a partir de 10 de janeiro, e estreia",
+    "certo": "O Santos disputa o Campeonato Paulista no início do ano e estreia",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "Cuca renova com o Santos até 2027: o que muda no elenco",
+    "certo": "Cuca renova com o Santos até o fim de 2027",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   },
+   {
+    "trecho": "Cuca renovou com o Santos até 31 de dezembro de 2027 e poderá participar da montagem do elenco e da pré-temporada. Veja",
+    "certo": "Cuca renovou com o Santos até 31 de dezembro de 2027. Veja",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   }
+  ],
+  "motivo": "Retiradas afirmações sem confirmação nas fontes (papel no elenco/pré-temporada, data de início do Paulista).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Foto pendente, nenhuma foto proibida."
+  }
+ }
+}

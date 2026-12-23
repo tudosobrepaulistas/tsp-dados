@@ -1,0 +1,55 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação, empréstimo de três meses ao Jeonnam, treina com Marquinhos Santos",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sondagens de outros clubes incl. Portuguesa; preferiu ficar",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Concorrência: Rildo, Bill, Willie, Júnior Todinho, Felipe Garcia; perdeu espaço em 2026",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato até 30/4/2028, 50% dos direitos, 14 jogos/3 assistências na Coreia, 32 jogos/2 gols no Guarani",
+    "fonte": "https://www.futebolinterior.com.br/mirandinha-volta-ao-guarani-apos-passagem-pela-coreia/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube sul-coreano não exerceu a opção de compra nem prorrogou o empréstimo, que ia até o fim de 2026. Com isso, o atacante retornou a Campinas.",
+    "certo": "O empréstimo ao clube sul-coreano durou cerca de três meses. Com o fim dele, o atacante retornou a Campinas.",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/"
+   },
+   {
+    "trecho": " O Guarani estreia no Paulistão de 2027 contra o Santos e depois disputa a Série C, que começa em 4 de abril.",
+    "certo": "",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/"
+   },
+   {
+    "trecho": "A pré-temporada segue sob o comando de Marquinhos Santos, apresentado em dezembro. Segundo o Portal CB,",
+    "certo": "Segundo o Portal CB,",
+    "fonte": "https://carlosbatista.com.br/novo/guarani-mirandinha-se-reapresenta-apos-emprestimo-e-sera-aproveitado-no-paulistao/"
+   }
+  ],
+  "motivo": "Removidos adversário de estreia, data da Série C, motivo do fim do empréstimo e apresentação em dezembro, não confirmados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; foto pendente, nenhuma foto proibida usada."
+  }
+ }
+}
