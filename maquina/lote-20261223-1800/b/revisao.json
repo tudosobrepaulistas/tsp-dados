@@ -1,0 +1,306 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Maik, lateral-direito, 21 anos; conversas avançadas com o Karpaty Lviv (UOL deu primeiro)",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "São Paulo quer manter 30% dos direitos econômicos",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Saída sem custos para o clube ucraniano (termos não detalhados)",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Emprestado ao Dukla desde setembro; 10 jogos sem gols/assistências",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "19 jogos, 2 gols, 2 assistências pelo profissional; 37 jogos pelo sub-20",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato com o São Paulo até 31/05/2028; revelado na base",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "a transferência deve ocorrer sem custos para o clube ucraniano",
+    "certo": "a transferência deve ocorrer sem custos para o clube ucraniano, nos termos da reportagem, que não detalha o que isso significa",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html"
+   },
+   {
+    "trecho": "informando que o acordo valia até o fim de junho de 2027 e que o contrato do atleta com o clube vai até 31 de maio de 2028.",
+    "certo": "e a Gazeta Esportiva informa que o contrato do atleta com o clube vai até 31 de maio de 2028.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/"
+   },
+   {
+    "trecho": ", em meio à reformulação do elenco para 2027",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-saida-de-maik-para-clube-do-futebol-ucraniano.html"
+   },
+   {
+    "trecho": "clube que detém o empréstimo até o meio do próximo ano",
+    "certo": "clube que detém o empréstimo até o fim da temporada europeia",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/"
+   },
+   {
+    "trecho": "da Eslováquia, até o fim de junho de 2027, e tem contrato",
+    "certo": "da Eslováquia, e tem contrato",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/"
+   },
+   {
+    "trecho": "por empréstimo firmado em setembro, válido até o fim de junho de 2027.",
+    "certo": "por empréstimo firmado em setembro.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/"
+   },
+   {
+    "trecho": "conforme a nota do clube divulgada na época do empréstimo.",
+    "certo": "conforme a Gazeta Esportiva, na época do empréstimo.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-confirma-emprestimo-de-maik-a-time-da-eslovaquia/"
+   }
+  ],
+  "motivo": "Prazo do empréstimo: Gazeta diz '31 de junho de 2027' (data inexistente), Lance diz julho de 2027; fontes discordam, fato sai. 'Reformulação do elenco' sem fonte. 'Sem custos' atribuído ao Lance!, sem afirmar o significado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (provisória autorizada)",
+    "Negociação não oficial: texto atribui ao Lance!/UOL"
+   ],
+   "motivo": "Fatos conferidos; sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 15, sede São Carlos; adversários Quixadá-CE, Capitão Poço-PA, Grêmio São-Carlense",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 15 e sede São Carlos (confere)",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: 4/1 19h CazéTV; 7/1 17h Record; 10/1 11h Record; estádio Prof. Luiz Augusto de Oliveira",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fases 12-13, 14-15, 16-17, 18-19/1; semifinais 21-22/1; final 25/1 (Pacaembu)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha começa 2/1; sorteio em 24/11; final 25/1 no Pacaembu",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Grupo 15 saiu do sorteio feito pela Federação Paulista de Futebol em novembro, que também definiu a sede em São Carlos. Além dos adversários do São Paulo, o Grêmio São-Carlense joga em casa.",
+    "certo": "O Grupo 15 saiu do sorteio realizado em 24 de novembro, que definiu São Carlos como sede do grupo. Duas equipes de cada grupo avançam ao mata-mata.",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989"
+   },
+   {
+    "trecho": "seguem a tabela divulgada em dezembro e podem mudar",
+    "certo": "seguem a tabela divulgada até aqui e podem mudar",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/"
+   }
+  ],
+  "motivo": "'Pela FPF', 'em dezembro' e 'joga em casa' sem fonte. Datas e horários só na Tribuna de Jundiaí (fonte única aceitável).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é da final da Copinha 2026 (print da transmissão FPF), com alt/legenda dizendo isso: confirmar que a legenda aparece no site",
+    "Datas/horários só em uma fonte"
+   ],
+   "motivo": "Fatos conferidos; sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Citação de Teixeira (De Olho no Peixe): 'É uma negociação complexa, mas a nossa relação com o presidente, com a família e com o Cruzeiro é muito boa.'",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato com o Cruzeiro até fim de 2028; empréstimo até 31/12/2026",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "26 gols em 2026 e classificação à Libertadores",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gabigol e estafe querem ficar",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cruzeiro exige compensação; Santos prioriza renovar empréstimo pagando salários; compra improvável; nova reunião; distantes de acordo",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação 4/1, estreia no Paulistão 10/1, Everton (Chile) em fevereiro na fase preliminar",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e foi o artilheiro do time, que garantiu vaga na Libertadores de 2027.",
+    "certo": "e o Santos garantiu vaga na Libertadores de 2027.",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol"
+   },
+   {
+    "trecho": "O Santos considera improvável comprar o jogador neste momento e trabalha para renovar o empréstimo, assumindo integralmente os salários. O Cruzeiro, por sua vez, não pretende liberá-lo sem compensação pelo investimento feito e pelo desempenho do atleta em 2026.",
+    "certo": "Segundo a Itatiaia, o Santos considera improvável comprar o jogador neste momento e trabalha para renovar o empréstimo, assumindo integralmente os salários. Ainda de acordo com a rádio, o Cruzeiro não pretende liberá-lo sem compensação pelo investimento feito e pelo desempenho do atleta em 2026.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/"
+   },
+   {
+    "trecho": "Teixeira disse que o clube mantém diálogo tanto com a diretoria cruzeirense quanto com os representantes do jogador. O ponto de vista do atleta ajuda: de acordo com O Tempo,",
+    "certo": "Segundo a Itatiaia, há conversas tanto com a diretoria cruzeirense quanto com a parte do jogador. De acordo com O Tempo,",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/"
+   },
+   {
+    "trecho": "Não há prazo oficial. Com o fim do empréstimo marcado para 31 de dezembro e a reapresentação do elenco prevista para 4 de janeiro, a expectativa é que o assunto avance nos próximos dias.",
+    "certo": "Não há prazo oficial para uma definição. O empréstimo termina em 31 de dezembro e a reapresentação do elenco está prevista para 4 de janeiro.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "disse esperar um desfecho rápido e favorável ao Santos",
+    "certo": "disse esperar um desfecho favorável ao Santos",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol"
+   },
+   {
+    "trecho": "O Santos prioriza renovar o empréstimo, pagando os salários; o Cruzeiro quer compensação financeira.",
+    "certo": "Segundo a Itatiaia, o Santos prioriza renovar o empréstimo, pagando os salários; o Cruzeiro quer compensação financeira.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/"
+   },
+   {
+    "trecho": "espera uma solução rápida e favorável",
+    "certo": "espera uma solução favorável",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/23/presidente-do-santos-exalta-relacao-com-o-cruzeiro-e-cre-em-permanencia-de-gabigol"
+   }
+  ],
+  "motivo": "'Artilheiro do time' não consta nas fontes; 'rápido', 'a expectativa é que avance' e 'Teixeira disse' (diálogo) sem fonte; compensação/compra/salários só da Itatiaia, agora atribuídos. Citação conferida (O Tempo; Itatiaia confirma o sentido).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (provisória autorizada)",
+    "Negociação em andamento: tudo atribuído a Teixeira/O Tempo/Itatiaia"
+   ],
+   "motivo": "Fatos conferidos; sem tema sensível."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Pré-temporada em Atibaia; reapresentação 4/1; estreia 10/1 16h x Guarani no Martins Pereira (São José dos Campos)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos dados (confere)",
+    "fonte": "https://sportbuzz.com.br/futebol/2026/12/23/santos-muda-planos-para-2027-fara-pre-temporada-em-atibaia-e-estreia-no-paulistao-em-sao-jose/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro de Maio não liberado pela FPF por laudos dos Bombeiros",
+    "fonte": "https://sportbuzz.com.br/futebol/2026/12/23/santos-muda-planos-para-2027-fara-pre-temporada-em-atibaia-e-estreia-no-paulistao-em-sao-jose/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vila Belmiro fechada desde início de dezembro; campo 2 do CT Rei Pelé sem gramado",
+    "fonte": "https://sportbuzz.com.br/futebol/2026/12/23/santos-muda-planos-para-2027-fara-pre-temporada-em-atibaia-e-estreia-no-paulistao-em-sao-jose/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cerca de 90 km entre Atibaia e São José; Cuca técnico, menos de uma semana de trabalho",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vila Belmiro volta na 2ª quinzena de fevereiro; Morumbis e Neo Química como alternativas",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Divulgação inicial pelo ge (segundo a Gazeta)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A informação foi divulgada primeiro pelo ge e confirmada pela Gazeta Esportiva.",
+    "certo": "Segundo a Gazeta Esportiva, a informação foi divulgada inicialmente pelo ge.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "Há divergência sobre o tamanho do estádio: algumas publicações citam 16,5 mil lugares, enquanto o último laudo dos Bombeiros registra 12.234, conforme o Sportbuzz. Até a publicação desta matéria, o Santos não havia divulgado nota oficial sobre a mudança de locais.",
+    "certo": "A capacidade do Martins Pereira aparece com números diferentes nas publicações, por isso o TSP não informa um valor até haver confirmação oficial.",
+    "fonte": "https://sportbuzz.com.br/futebol/2026/12/23/santos-muda-planos-para-2027-fara-pre-temporada-em-atibaia-e-estreia-no-paulistao-em-sao-jose/"
+   },
+   {
+    "trecho": "o técnico Cuca terá cerca de seis dias de trabalho antes do primeiro jogo oficial da temporada",
+    "certo": "o técnico Cuca terá menos de uma semana de trabalho com o grupo antes da estreia",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "o campo 2 teve o gramado removido e não ficará disponível para o elenco profissional no período, o que levou o clube a procurar outra estrutura para treinar.",
+    "certo": "o campo 2 teve o gramado removido, segundo o Sportbuzz, o que motivou a mudança para Atibaia.",
+    "fonte": "https://sportbuzz.com.br/futebol/2026/12/23/santos-muda-planos-para-2027-fara-pre-temporada-em-atibaia-e-estreia-no-paulistao-em-sao-jose/"
+   }
+  ],
+  "motivo": "Capacidade: fontes discordam (16,5 mil x 12.234), fato sai. 'Nota oficial' não verificada. 'ge divulgou primeiro' só vem da Gazeta: atribuído. 'Seis dias' trocado pela redação da fonte. Vila Belmiro 'só Gazeta' para fevereiro (fonte confiável, atribuída).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (provisória autorizada)",
+    "Sportbuzz (portal iG) usado só para detalhes atribuídos"
+   ],
+   "motivo": "Fatos conferidos; sem tema sensível."
+  }
+ }
+}

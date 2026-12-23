@@ -1,0 +1,297 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Campanha do América-SP na Segundona: 16 jogos, 8V 7E 1D, 24 gols pró, 10 contra, 31 de 48 pontos, acesso à A4 2027 (04/08/2026)",
+    "fonte": "https://www.futebolinterior.com.br/forgiarini-quer-o-titulo-da-bezinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'A semente foi plantada' e 'Esse acesso é só o início da reconstrução do clube'",
+    "fonte": "https://www.futebolinterior.com.br/forgiarini-quer-o-titulo-da-bezinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kinho levou o Monte Azul da A3 à A2 'na temporada passada' (2025)",
+    "fonte": "https://www.futebolinterior.com.br/forgiarini-quer-o-titulo-da-bezinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kinho, 43 anos, apresentado no América em 10/03/2026; 'Com certeza teremos uma equipe muito ofensiva'",
+    "fonte": "https://jornaldhoje.com.br/noticia/kinho-forgiarini-assume-o-am%C3%A9rica-e-fala-em-implantar-jogo-ofensivo-na-bezinha",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América x Independente na final da Segundona; semifinal contra o Itaquaquecetuba: 0x0 em casa e 3x0 fora",
+    "fonte": "https://www.futebolinterior.com.br/america-e-independente-final-segundona/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Em 10/11, Osasco, Atlético Monte Azul e Sertãozinho sem treinador; A2 2027 começa em 17/01",
+    "fonte": "https://www.futebolinterior.com.br/tres-clubes-nao-definiram-treinador-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Osasco Sporting x XV de Piracicaba na 1ª rodada, em Osasco, domingo 17/01; horário a definir",
+    "fonte": "https://xvpiracicaba.com.br/noticias/xv-estreara-fora-de-casa-diante-do-osasco-sporting-no-paulistao-a2-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kinho troca o América pelo Osasco (confirmado só pelo título do Diário da Região, página bloqueada a robôs)",
+    "fonte": "https://www.diariodaregiao.com.br/diario-da-regiao.esportes/treinador-kinho-troca-america-pelo-osasco.1795047996115",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com 0 a 0 fora e 3 a 0 em casa",
+    "certo": "com 0 a 0 em casa e 3 a 0 fora",
+    "fonte": "https://www.futebolinterior.com.br/america-e-independente-final-segundona/"
+   },
+   {
+    "trecho": "com atletas da base, jogadores do amador da cidade e alguns reforços",
+    "certo": "com atletas da base, jogadores do amador da cidade e a possibilidade de reforços de times das Séries A2, A3 e A4",
+    "fonte": "https://jornaldhoje.com.br/noticia/kinho-forgiarini-assume-o-am%C3%A9rica-e-fala-em-implantar-jogo-ofensivo-na-bezinha"
+   },
+   {
+    "trecho": "Kinho tratou o acesso como o primeiro passo de um projeto de longo prazo",
+    "certo": "Kinho disse que o acesso era só o início da reconstrução do clube",
+    "fonte": "https://www.futebolinterior.com.br/forgiarini-quer-o-titulo-da-bezinha/"
+   }
+  ],
+  "motivo": "Erro de mando na semifinal (0x0 foi em casa, 3x0 fora), 'reforços' e 'projeto de longo prazo' não estavam nas fontes. A contratação pelo Osasco só foi confirmada pelo título do Diário da Região (robots bloqueia a leitura); fonte confiável única basta. Foto pendente aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Contratação de Kinho pelo Osasco confirmada só pelo título do Diário da Região (página não lida)"
+   ],
+   "motivo": "Texto próprio, aspas conferidas, sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Velo Clube 139º, 380 pontos, estreante, entre 246 clubes",
+    "fonte": "https://www.jornalcidade.net/rc/velo-clube-estreia-no-ranking-nacional-de-clubes-da-cbf-para-2027/298131/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV de Piracicaba 146º com 357 (7 posições e 23 pontos atrás do Velo); subiu 43 posições",
+    "fonte": "https://revistaoeste.com/esporte/ranking-cbf-2027-lista-completa-clubes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter de Limeira 73ª com 1.451; Palmeiras 2º 15.480, Corinthians 3º 14.206, São Paulo 10º 12.442, Santos 14º 10.272",
+    "fonte": "https://www.jornalcidade.net/rc/velo-clube-estreia-no-ranking-nacional-de-clubes-da-cbf-para-2027/298131/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ranking divulgado em 07/12/2026, 246 clubes masculinos; últimos 5 anos, Séries A-D e Copa do Brasil, pesos 5,4,3,2,1",
+    "fonte": "https://www.cbf.com.br/futebol-brasileiro/noticias/noticias/a/cbf-divulga-o-ranking-nacional-de-clubes-e-federacoes-de-2027-confira-a-posicao-do-seu-clube",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Velo empatado com outros seis clubes nos 380 pontos (Revista Oeste, a partir da lista da CBF)",
+    "fonte": "https://revistaoeste.com/esporte/ranking-cbf-2027-lista-completa-clubes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Inter de Limeira está na Série A2 de 2027",
+    "fonte": "https://cbncampinas.com.br/2026/12/federacao-divulga-tabela-detalhada-da-serie-a2-de-2027-veja-os-jogos-de-inter-ponte-preta-e-xv-de-piracicaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ranking serve para vagas (Copa do Nordeste, Série D) e potes de sorteio",
+    "fonte": "https://www.jornalcidade.net/rc/velo-clube-estreia-no-ranking-nacional-de-clubes-da-cbf-para-2027/298131/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Campeonatos estaduais e competições internacionais ficam de fora da conta.",
+    "certo": "",
+    "fonte": "nenhuma fonte confirma (CBF lista só Séries A-D e Copa do Brasil)"
+   },
+   {
+    "trecho": "Como o Velo disputou a Série D em 2026, é a campanha mais recente que alimenta a estreia do clube na lista. Os pontos do ranking servem como critério de classificação e de separação em potes de sorteios de competições nacionais.",
+    "certo": "Os pontos do ranking servem para distribuir vagas em competições, como a Copa do Nordeste e a Série D, e para formar potes de sorteios.",
+    "fonte": "https://www.jornalcidade.net/rc/velo-clube-estreia-no-ranking-nacional-de-clubes-da-cbf-para-2027/298131/"
+   },
+   {
+    "trecho": "O Velo, que disputou a Série D em 2026, aparece agora",
+    "certo": "O Velo aparece agora",
+    "fonte": "Série D 2026 não confirmada por nenhuma fonte"
+   }
+  ],
+  "motivo": "Números do ranking batem (Jornal Cidade, Revista Oeste, CBF para o total e o método). Saem: 'Velo disputou a Série D em 2026' e 'estaduais e internacionais ficam de fora', sem fonte. A lista completa da CBF é PDF não lido; Velo/XV/Inter vêm de Jornal Cidade e Oeste. Foto pendente aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Posições do Velo/XV vêm de Jornal Cidade e Revista Oeste; PDF da CBF não foi aberto"
+   ],
+   "motivo": "Texto próprio, sem aspas, sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02 contra o Lemense fora; 1º jogo em casa 17/02 (quarta) contra o Barretos",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "12 primeiros jogos (datas e mandos) iguais na tabela da FPF",
+    "fonte": "https://wmais.com.br/wsports/federacao-paulista-divulga-tabela-de-jogos-do-comercial-no-paulista-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela completa: rodada 13 contra o Grêmio São-Carlense em casa (04/04) e rodada 14 contra o Taquaritinga fora (10/04, 15h)",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupos 1 e 2, definidos em 06/10 na sede da FPF; formato, quartas cruzadas, último cai à Segunda Divisão, 2 finalistas sobem à A3 2028, início 14/02, final 23/05, máx. 5 acima de 23 anos, YouTube",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-grupo-da-serie-a4-de-2027-que-tera-novo-formato-de-disputa/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinais ida e volta, empate no agregado pela melhor campanha",
+    "fonte": "https://wmais.com.br/wsports/federacao-paulista-divulga-tabela-de-jogos-do-comercial-no-paulista-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comercial com 11 jogadores em 24/11: Lucas Lima, Lee Wilson, Guatapará e Bruno Miranda acima de 23; 7 sub-23",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-ja-tem-tem-11-jogadores-para-o-elenco-de-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Valmir Israel, treinador",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-recepciona-a-nova-comissao-tecnica-e-elenco-se-apresenta-no-dia-3-de-janeiro/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Tabela divulgada pela FPF traz 12 das 14 rodadas da 1ª fase do Grupo 1; primeiro jogo em casa é na quarta, 17, contra o Barretos",
+    "certo": "Tabela divulgada pela FPF traz as 14 rodadas da 1ª fase do Grupo 1; primeiro jogo em casa é na quarta, 17, contra o Barretos",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "A Federação Paulista divulgou a tabela do Grupo 1, publicada em 22 de dezembro, com 12 das 14 rodadas da primeira fase e horário a definir em todos os jogos.",
+    "certo": "A Federação Paulista divulgou a tabela do Grupo 1, publicada em 22 de dezembro, com as 14 rodadas da primeira fase; os horários ainda estão a definir, exceto o da última rodada (10 de abril, 15h).",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "Vocem (fora, 28/03) e América-SP (casa, 31/03).",
+    "certo": "Vocem (fora, 28/03), América-SP (casa, 31/03), Grêmio São-Carlense (casa, 04/04) e Taquaritinga (fora, 10/04).",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "Os dois jogos que faltam na lista são os de volta contra Grêmio São-Carlense e Taquaritinga, que completam as 14 rodadas do turno e returno. O Comercial ainda não tem data confirmada para eles, nem horário ou estádio para as demais partidas.",
+    "certo": "O último jogo da primeira fase, contra o Taquaritinga, em 10 de abril, está marcado para as 15h. Os horários das demais partidas ainda não foram divulgados.",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "A tabela divulgada traz 12 das 14 rodadas da 1ª fase, com horário a definir em todas.",
+    "certo": "A tabela divulgada traz as 14 rodadas da 1ª fase; os horários ainda estão a definir, exceto o da última rodada.",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "14, em turno e returno dentro do grupo de oito clubes; a tabela divulgada traz 12.",
+    "certo": "14, em turno e returno dentro do grupo de oito clubes; a tabela da FPF já traz todas.",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   },
+   {
+    "trecho": "Veja os 12 jogos já divulgados pela FPF",
+    "certo": "Veja os 14 jogos divulgados pela FPF",
+    "fonte": "https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4/"
+   }
+  ],
+  "motivo": "Fontes novas: a matéria da Tribuna Ribeirão 'Comercial estreia fora de casa na Série A4' (22/12) traz as 14 rodadas, então 'faltam 2 jogos' estava errado; ADICIONAR essa URL às fontes. Ajustar também faq/resumo/meta_desc que citam 12 das 14 (ver correcoes de texto abaixo). W Mais e Tribuna Ribeirão são veículos regionais aceitos.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rodada 4: Tribuna Ribeirão traz '28/4' (erro de digitação); W Mais e a lógica do turno confirmam 28/02"
+   ],
+   "motivo": "Texto próprio, sem aspas, sem tema sensível."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Exigência da Conmebol desde 2018 (clubes em competições masculinas com time feminino próprio ou afiliado); projeto anunciado em 2025",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carine Bosetti, 35 anos, de Concórdia (SC), anunciada em 09/02/2026; campeã do Brasileiro Feminino A2 2020; licenças A e B da CBF",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafaela Esteves, executiva, mais de 10 anos em gestão esportiva, Corinthians e Ferroviária",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Time do zero, sem parcerias ou fusões; Leoas Paulistas; CLT, alojamento, alimentação, CT 2; captação em março; Ágatha Basílio (goleira), Emelli (atacante), Duda Batista (volante), Raquel Santiago (lateral-direita); meta Paulistão 2026 sujeita a documentação; base; citação de Carine",
+    "fonte": "https://www.metropoles.com/esportes/do-zero-tecnica-do-mirassol-detalha-projeto-inedito-de-time-feminino",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "anunciada em janeiro de 2026 como executiva",
+    "certo": "anunciada como executiva do futebol feminino antes da chegada da técnica",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html"
+   },
+   {
+    "trecho": "como a primeira técnica da história do time",
+    "certo": "como a nova técnica do time feminino",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html"
+   },
+   {
+    "trecho": "Carine Bosetti foi a primeira técnica, anunciada em 9 de fevereiro de 2026.",
+    "certo": "Carine Bosetti é a técnica, anunciada em 9 de fevereiro de 2026.",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html"
+   },
+   {
+    "trecho": "Quem foi a primeira técnica do Mirassol Feminino?",
+    "certo": "Quem é a técnica do Mirassol Feminino?",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-nova-treinadora-time-feminino.html"
+   }
+  ],
+  "motivo": "'Primeira técnica da história' e 'janeiro de 2026' para a executiva não aparecem nas fontes; o resto confere. Foto pendente aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Citação de Carine na fonte vem sem acento em 'inicio' (grafia normalizada)"
+   ],
+   "motivo": "Texto próprio, aspas conferidas, sem tema sensível."
+  }
+ }
+}

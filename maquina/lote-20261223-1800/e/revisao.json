@@ -1,0 +1,228 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Daniel Davi JB e Nicolas Rios (meias) anunciados; Bizoni centroavante de 20 anos e Azambuja promovidos; 23 jogadores; anúncio em 22/12",
+    "fonte": "https://www.futebolinterior.com.br/tanabi-confirma-varios-reforcos-para-o-estadual/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Petterson Martins anunciado em outubro; Papa auxiliar",
+    "fonte": "https://www.futebolinterior.com.br/tanabi-confirma-varios-reforcos-para-o-estadual/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 11º lugar, 18 pontos em 15 jogos",
+    "fonte": "https://boainformacao.com.br/2026/12/tanabi-anuncia-daniel-davi-e-nicolas-rios-como-novos-reforcos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: Comercial 21/02 em Tanabi, Grêmio 28/02 fora, Comercial 24/03 em Ribeirão, Grêmio em Tanabi 28/03; Grupo 1; quartas 18 e 25/04; prazo 5/01",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/ e https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4-em-leme/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 14/02 contra o América em Tanabi (manchete do Diário da Região; fecha por eliminação com as tabelas de Comercial e Grêmio)",
+    "fonte": "https://www.diariodaregiao.com.br/m/america-estreia-em-tanabi-e-tera-jogos-decisivos-fora-de-casa.1796265041350",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os quatro primeiros do grupo avançam às quartas de final, o último cai para a divisão de baixo e os dois finalistas ganham acesso à Série A3 de 2028.",
+    "certo": "Os quatro primeiros do grupo avançam às quartas de final, os dois finalistas ganham acesso à Série A3 de 2028 e os últimos colocados caem para a Segunda Divisão.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   }
+  ],
+  "motivo": "Fatos conferidos. As fontes discordam se cai só o último ou os dois últimos de cada grupo (DGABC x CBN Vale/Costa Norte), então o número sai. Idade de Bizoni vem só do Futebol Interior (único; aceitável). Diário da Região não está na lista de fontes da matéria: recomendo acrescentá-lo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Incluir o Diário da Região nas fontes (estreia em Tanabi)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02 em casa contra o Grêmio São-Carlense; 14/03 no Comercial; 10/04 em Taquaritinga contra o Comercial (14ª rodada)",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/ e https://www.tribunaribeirao.com.br/comercial-estreia-fora-de-casa-na-serie-a4-em-leme/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1, 14 rodadas, quartas 18 e 25/04, decisão 23/05, dois finalistas sobem à A3 2028, prazo 5/01, horários padrão",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Augusto Ambrogi anunciado em 19/11/2026",
+    "fonte": "https://odefensor.com.br/novo-comandante-cat-tera-augusto-ambrogi-como-treinador-para-a-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nova diretoria (chapa Renovação e Transparência) quer viabilizar iluminação no Taquarão, sem prazo; publicado em 30/10",
+    "fonte": "https://www.tribunaonline.net/cat-acelera-planejamento-para-2027-e-adversarios-comecam-a-se-movimentar-na-serie-a4/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os quatro primeiros avançam às quartas de final, marcadas para 18 e 25 de abril, o último colocado do grupo é rebaixado e os dois finalistas sobem à Série A3 de 2028.",
+    "certo": "Os quatro primeiros avançam às quartas de final, marcadas para 18 e 25 de abril, os dois finalistas sobem à Série A3 de 2028 e os últimos colocados caem para a Segunda Divisão.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   },
+   {
+    "trecho": "O CAT está no Grupo 1: quatro avançam às quartas, o último cai e os dois finalistas sobem à Série A3 de 2028.",
+    "certo": "O CAT está no Grupo 1: quatro avançam às quartas e os dois finalistas sobem à Série A3 de 2028.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   }
+  ],
+  "motivo": "Datas e mandos batem. Só sai o 'último colocado é rebaixado' (fontes discordam entre um e dois por grupo). Foto pendente aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "São Caetano 28/02 fora (4ª rodada) e 28/03 em Suzano",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jacareí 03/03 fora, em Du Cambusano, e 31/03 em Suzano",
+    "fonte": "https://www.cbnvale.com.br/veja-a-sequencia-de-jogos-do-jacarei-fc-na-serie-a4-estreia-sera-em-casa/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jabaquara 14/03 fora (7ª rodada) e 10/04 (sábado, 14ª) em Suzano",
+    "fonte": "https://costanorte.com.br/esportes/jabaquara-conhece-tabela-da-serie-a4-do-paulistao-2027-veja-partidas-e-datas.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2 com 8 clubes; 14 rodadas desde 14/02; quatro avançam; dois finalistas sobem",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tássio Lopes técnico; Sub-20 do União Suzano e XV de Jaú em 2026; meta de voltar à A3",
+    "fonte": "https://www.futebolinterior.com.br/uniao-suzano-define-planejamento-para-serie-a4/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Grupo 2 reúne União Suzano, Colorado Caieiras, Desportivo Brasil, ECUS, Jabaquara, Jacareí, Independente e São Caetano. São 14 rodadas, em turno e returno, a partir de 14 de fevereiro. Os quatro primeiros avançam às quartas de final, o último colocado é rebaixado e os dois finalistas sobem à Série A3 de 2028.",
+    "certo": "O Grupo 2 reúne União Suzano, Colorado Caieiras, Desportivo Brasil, ECUS, Jabaquara, Jacareí, Independente e São Caetano. São 14 rodadas, em turno e returno, a partir de 14 de fevereiro. Os quatro primeiros avançam às quartas de final, os dois finalistas sobem à Série A3 de 2028 e os últimos colocados caem para a Segunda Divisão.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   },
+   {
+    "trecho": "contra o São Caetano, em 28 de fevereiro, no Anacleto Campanella, pela 4ª rodada",
+    "certo": "contra o São Caetano, em 28 de fevereiro, em São Caetano do Sul, pela 4ª rodada",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   },
+   {
+    "trecho": "Em 28 de fevereiro, no Anacleto Campanella, e em 28 de março, em Suzano.",
+    "certo": "Em 28 de fevereiro, em São Caetano do Sul, e em 28 de março, em Suzano.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   },
+   {
+    "trecho": "O clube planeja voltar à Série A3, que disputou em 2026, com Tássio Lopes no comando. O técnico trabalhou no Sub-20 do União Suzano e no XV de Jaú em 2026. A diretoria fala em montar um time competitivo para brigar pelas primeiras posições.",
+    "certo": "O clube planeja voltar à Série A3, com Tássio Lopes no comando. O técnico trabalhou no Sub-20 do União Suzano e no XV de Jaú em 2026. Segundo o Futebol Interior, o planejamento prevê um time competitivo para brigar pelas primeiras posições e pelo acesso.",
+    "fonte": "https://www.futebolinterior.com.br/uniao-suzano-define-planejamento-para-serie-a4/"
+   }
+  ],
+  "motivo": "Seis jogos e mandos batem com as tabelas dos rivais. Saem: estádio Anacleto Campanella no jogo de 28/02 (fonte só cita o estádio na estreia e na última rodada), 'disputou a A3 em 2026' (a fonte não diz) e 'diretoria fala' (quem fala é o planejamento, via Futebol Interior), e o rebaixamento de um só (fontes discordam). O Futebol Interior grafa 'Tássio Ferreira' no subtítulo, mas o corpo e outra matéria do portal dizem Tássio Lopes; mantido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Subtítulo do Futebol Interior grafa Tássio Ferreira; conferir nome na assessoria"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Camilo Souza, 40 anos, natural de Assis, parado desde 2022 (Cariri-CE), começou no Jabaquara em 2005, cerca de 20 clubes, projeto de goleiros",
+    "fonte": "https://www.futebolinterior.com.br/vocem-acerta-retorno-goleiro-ex-ponte/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'honra' atribuída ao Assis Fraternal via Futebol Interior",
+    "fonte": "https://www.futebolinterior.com.br/vocem-acerta-retorno-goleiro-ex-ponte/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Titular definido pela comissão técnica",
+    "fonte": "https://boainformacao.com.br/2026/12/vocem-anuncia-retorno-de-camilo-ex-ponte-preta-e-sport-recife/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação 2/01 em Assis; estreia 14/02 em Barretos (Antônio Gomes Martins); Grupo 1; 13º lugar e 2 a 0 no São Caetano em 2026",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Natural de Assis, o jogador está parado desde 2022 e é o primeiro reforço do time de Paulinho McLaren; elenco se reapresenta em 2 de janeiro e estreia é em Barretos",
+    "certo": "Natural de Assis, o jogador está parado desde 2022 e volta ao time de Paulinho McLaren; elenco se reapresenta em 2 de janeiro e estreia é em Barretos",
+    "fonte": "https://boainformacao.com.br/2026/12/vocem-anuncia-retorno-de-camilo-ex-ponte-preta-e-sport-recife/"
+   },
+   {
+    "trecho": "e volta ao clube da cidade como primeiro reforço da temporada, sob o comando do técnico Paulinho McLaren.",
+    "certo": "e volta ao clube da cidade, sob o comando do técnico Paulinho McLaren.",
+    "fonte": "https://www.futebolinterior.com.br/vocem-acerta-retorno-goleiro-ex-ponte/"
+   },
+   {
+    "trecho": "O time se apresenta em 2 de janeiro, em Assis, informou o técnico Paulinho McLaren ao Jornal da Segunda.",
+    "certo": "O time se apresenta em 2 de janeiro, em Assis, segundo o Jornal da Segunda.",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/"
+   },
+   {
+    "trecho": "Em 2026, o clube terminou na 13ª colocação do grupo, com 15 pontos, e garantiu a permanência ao vencer o São Caetano por 2 a 0, fora de casa, na última rodada.",
+    "certo": "Em 2026, o clube terminou na 13ª colocação e se despediu da campanha com vitória por 2 a 0 sobre o São Caetano, em São Caetano do Sul.",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/"
+   },
+   {
+    "trecho": "Em 2 de janeiro de 2027, em Assis, segundo o técnico Paulinho McLaren.",
+    "certo": "Em 2 de janeiro de 2027, em Assis, segundo o Jornal da Segunda.",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/"
+   }
+  ],
+  "motivo": "Perfil de Camilo e citação conferidos. Saem: 'primeiro reforço' (fontes dizem 'um dos reforços'/único citado), atribuição da data ao técnico, '15 pontos', 'do grupo' e 'garantiu a permanência na última rodada' (não constam). Foto pendente aceitável (a do FI é 'Arquivo Pessoal', não usada).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
