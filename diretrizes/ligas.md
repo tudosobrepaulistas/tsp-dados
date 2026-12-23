@@ -51,3 +51,8 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 - Próximo bloco: jornadas 8 a 4 (depois 3 a 1). Tabela ainda NÃO conferida (só dá com as 14 jornadas).
 - Premier League: rodadas 17 a 19 (26/12 a 03/01) gravadas com hora pela página oficial (premierleague.com); onde assistir
   no Brasil dessas rodadas ainda sem agenda de veículo aceito. Itália 16-17, Alemanha 14-15 e França 15-16 seguem sem "tv".
+
+## Rotina de 23/12/2026
+- Gravados: Liga Portugal jornada 15 completa (Rio Ave 2x5 Benfica, Famalicão 3x4 Porto, Braga 3x2 Viseu, Sporting 3x1 Estoril, com intervalo) e LaLiga r17 completa (Athletic 2x1 Betis, intervalo e cartões pelo laliga.com; escanteios ficaram de fora porque a página não rotula o time).
+- As outras 4 ligas estão em recesso/sem jogo novo (Ligue 1 r15 só em 02/01; PL r17 em 26/12).
+- Liga Portugal: faltam as jornadas 1 a 6. Para a jornada 6 só achei o placar em 1 fonte (Executive Digest, sem data/hora e com um time faltando) e páginas da Sapo; sem data/hora com fonte, NÃO gravada. Próxima rotina: jornada 6 (Famalicão x Sporting 13/09 20:30 hora de Lisboa pelo PDF da ligaportugal.pt; Benfica 3x1 Gil Vicente, Braga 1x0 Estoril, Casa Pia 1x4 Porto, Viseu 2x1 Vitória, Arouca 1x2 Santa Clara, Rio Ave 3x3 Estrela, Moreirense 3x1 Marítimo, Nacional x Alverca 1x3 ainda a confirmar com 2ª fonte e data/hora) e depois 5 a 1.
