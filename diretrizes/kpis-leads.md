@@ -3,6 +3,22 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-23 (dados de ontem, 22/12) — RELATÓRIO PARCIAL
+**Os cliques não puderam ser lidos hoje:** o acesso ao endereço `wg-kpi` do site não foi liberado a esta tarefa (2 tentativas, sem resposta de permissão). Sem número inventado: só membros, entradas e saídas (arquivo `api/whatsapp_grupos.json`, atualizado 23/12 01:28). Links quebrados e top matérias: sem dado hoje.
+
+| KPI | 21/12 | Ontem (22/12) |
+|---|---|---|
+| Entradas / saídas / saldo | 4 / 1 / +3 | 5 / 4 / +1 |
+| Membros nos 33 grupos | 200 | 200 (a conta dos grupos não fecha com o saldo +1; conferir) |
+| Cliques, conversão, lugar do link, compartilhamentos, hub | ver 22/12 | sem dado hoje |
+
+Entradas (22/12): Marília +1, Novorizontino +1, Ponte Preta +1, Portuguesa +1, Santos +1. Saídas: Marília 1, Novorizontino 1, Palmeiras 1, Santos 1. Maiores grupos: São Paulo 44, Santos 20, Palmeiras 17, Corinthians 13; os demais têm 3 a 5 membros.
+
+### 3 melhorias para hoje
+1. **Saídas subiram de 1 para 4 em um dia (entradas 4 para 5)**, e Marília e Novorizontino entraram 1 e perderam 1: fixar nesses grupos uma mensagem de boas-vindas com o que o grupo manda (resultado na hora, 1 aviso por jogo) para segurar quem entra.
+2. **A leitura dos cliques falhou**: liberar para a tarefa das 8h47 o endereço do `wg-kpi` (ou pedir ao Rodrigo para deixar o relatório de cliques também em arquivo no repositório, como já é feito com os membros); sem isso não há conversão.
+3. **Membros parados em 200 apesar de saldo +1**: pedir ao Rodrigo para conferir a tarefa das 23h37 (pode estar contando o mesmo número de ontem); sem contagem certa o saldo e a conversão não valem.
+
 ## 2026-12-22 (dados de ontem, 21/12; hoje até 9h00)
 Primeira medição de membros (21/12, 23h37). Ainda sem semana anterior completa (dados desde 17/12): variação = 21/12 contra 20/12 e média diária 19–21/12 contra 17–18/12.
 
