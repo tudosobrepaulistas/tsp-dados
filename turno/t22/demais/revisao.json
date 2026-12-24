@@ -1,0 +1,160 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Idade 34, pré-contrato, exames, Douglas Leite, A2 e Copa Paulista, carreira, 269 jogos e 4 gols, títulos",
+    "fonte": "https://www.dgabc.com.br/Noticia/4366897/sergio-raphael-chega-ao-santo-andre-para-reforcar-o-sistema-defensivo",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fonte única, jornal regional aceito (regra 2); tudo atribuído ao jornal.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única regional"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "1x1 com Bataguassu-MS, sáb 20/12, 3x30 min, Lucas Honório, Fahel Júnior 62 anos, 10 reforços, estreia 24/01",
+    "fonte": "https://www.futebolinterior.com.br/gremio-prudente-empata-com-bataguassu/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) removido 'mesma etapa' do gol do Bataguassu, não confirmado pela fonte",
+    "certo": "",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Corrigido já no arquivo: etapa do gol adversário não consta na fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de Miguel Suguimoto não usar"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Osman Júnior, Thiago Passos, Arthur Neves: clubes, 2026 (11 jogos/1 gol Ituano, 8 Paulista), base do Avaí, crédito Rio Branco",
+    "fonte": "https://www.futebolinterior.com.br/rio-branco-traz-atacante-goleiroe-meia/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Obras no gramado e bancos, Copinha 2-25/01 com grupo Comercial/Botafogo-RJ/Capivariano/QFC-RN, pré-temporada 4/01",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A4 a partir de 14/02, Comercial no Grupo 1 com os 7 clubes",
+    "fonte": "https://www.futebolinterior.com.br/comercial-mais-500-mil-investimentos/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Confirmado nas duas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Renovação até 31/12/2027, 27 anos, camisa 5, Paraná, 73 jogos e 4 gols, Supercopa 2025 e Brasileiro 2026, aspas 'Me sinto bem aqui' e Libertadores",
+    "fonte": "https://www.saopaulofc.net/karla-alves-assina-renovacao-e-segue-no-tricolor-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Veio do Santos, 42 jogos/3 gols, titular nos 2 jogos da final, vídeo da tatuagem, aspas da tatuagem, seleção do Paulista",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-renova-contrato-com-karla-alves-ate-o-fim-de-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Aspas e números conferidos nas duas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Pisos R$60 A1, R$50 A2, R$40 A3/A4, sem meia-entrada; fim do pré-impresso; identificação e nota fiscal; bilheteiros",
+    "fonte": "https://www.futebolinterior.com.br/fpf-define-precos-estaduais-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) estreia do Ituano em 17/01 contra Inter de Limeira não consta na fonte nem foi confirmada; removida",
+    "certo": "",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Preço vale para a divisão (confirmado). Estreia removida do título, texto, resumo e FAQ já no arquivo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
