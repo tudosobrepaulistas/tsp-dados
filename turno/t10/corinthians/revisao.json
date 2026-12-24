@@ -1,0 +1,129 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação 2/1/2027 no CT Joaquim Grava (antes 26/12)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Decisão na terça 22/12 por Ricardinho (executivo de futebol), Julio César (gerente) e comissão de Clarence Seedorf",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Motivo: desgaste físico e emocional, apuração da Itatiaia",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia no Paulistão 9/1 (sábado) 16h, Neo Química Arena, contra o Novorizontino",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesma estreia confirmada",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha começa 2/1; Grupo 8 em Sorocaba com Real Soccer, Cerrado e Tirol",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: 3/1 11h Cerrado; 6/1 21h Tirol; 9/1 10h Real Soccer",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-corinthians-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A data e o horário constam na tabela detalhada divulgada pela Federação Paulista de Futebol.",
+    "certo": "A data e o horário estão confirmados.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/"
+   },
+   {
+    "trecho": "O motivo apontado nas reportagens foi dar mais descanso aos jogadores depois de uma temporada de desgaste físico e emocional.",
+    "certo": "Segundo a CNN Brasil, que cita apuração da Itatiaia, o motivo foi dar mais descanso aos jogadores depois de uma temporada de desgaste físico e emocional.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/"
+   },
+   {
+    "trecho": "já sob o comando de Seedorf, que assumiu em outubro com contrato até dezembro de 2027.",
+    "certo": "já sob o comando de Clarence Seedorf.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/"
+   },
+   {
+    "trecho": "Segundo as reportagens, para dar descanso aos jogadores após o desgaste da temporada de 2026.",
+    "certo": "Segundo a CNN Brasil, que cita apuração da Itatiaia, para dar descanso aos jogadores após o desgaste físico e emocional da temporada de 2026.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/"
+   }
+  ],
+  "motivo": "Removidos: mês de chegada e prazo do contrato de Seedorf (nenhuma fonte traz) e atribuição à tabela da FPF (não confirmada). Motivo da mudança atribuído à CNN/Itatiaia (Gazeta Esportiva dá versão mais genérica). Mais Goiás chama o grupo de Cerrado e Real Soccer de 'Grupo 9'; CNN-d.Nordeste e Tribuna dizem Grupo 8; horários e adversários batem. Transmissão e estádio só na Tribuna de Jundiaí (regional).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Número do grupo (8 x 9) diverge entre fontes: Mais Goiás diz Grupo 9; Diário do Nordeste e Tribuna dizem Grupo 8",
+    "Estádio Walter Ribeiro e transmissão da Copinha só vêm da Tribuna de Jundiaí"
+   ],
+   "motivo": "Sem tema sensível; foto ainda pendente (nenhuma foto no JSON)."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 8 Sorocaba, Real Soccer, Cerrado, Tirol; 128 equipes, 32 grupos, 57ª edição, final 25/1",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final em 25/1 no Pacaembu; 128 clubes",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cerrado atual campeão goiano sub-20; Corinthians maior campeão; Corinthians x Cerrado 3/1 11h",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-vila-atletico-cerrado-conhecem-tabela-detalhada-copinha-2027-veja-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 3/1 11h Cerrado (Record), 6/1 21h Tirol (CazéTV), 9/1 10h Real Soccer (Record), Walter Ribeiro",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-corinthians-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cerrado Grupo 9 (divergente) mas mesmos horários/sede Sorocaba",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-vila-atletico-cerrado-conhecem-tabela-detalhada-copinha-2027-veja-jogos/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A final está marcada para 25 de janeiro, data do aniversário da cidade de São Paulo.",
+    "certo": "A final está marcada para 25 de janeiro, no Pacaembu.",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/times-cearenses-conhecem-grupos-da-copinha-2027-apos-sorteio-veja-adversarios-1.3807989"
+   }
+  ],
+  "motivo": "Único fato sem fonte: ligação da final com o aniversário de São Paulo. Resto confere. Fonte Mais Goiás numera o grupo como 9, as demais como 8.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Grupo 8 x 9 diverge entre fontes",
+    "Estádio e transmissão só na Tribuna de Jundiaí"
+   ],
+   "motivo": "Sem tema sensível; sem foto no JSON."
+  }
+ }
+}

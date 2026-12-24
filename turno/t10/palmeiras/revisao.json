@@ -1,0 +1,138 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação na noite de 6/1 na Academia de Futebol; exames 7/1",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesma data e exames; pedido de férias maior atendido pela presidente Leila Pereira",
+    "fonte": "https://www.bnewssaopaulo.com.br/noticias/esportes/palmeiras-define-data-de-reapresentacao-do-elenco-para-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Benedetti, Larson, Luis Pacheco, Erick Belé, Heittor e Bruno Bertinato antes do grupo; Abel volta ao Brasil na segunda semana de janeiro",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação 'Podem ter certeza absoluta...' (grafia da fonte: Paulistão)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação 'A nossa preocupação no Paulista...'",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia contra o Capivariano em 10/1",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/palmeiras/saiba-quando-o-palmeiras-voltara-a-treinar-e-jogar-em-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Supercopa em 24/1 contra o Flamengo",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na Academia de Futebol, na zona oeste de São Paulo.",
+    "certo": "na Academia de Futebol.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html"
+   },
+   {
+    "trecho": " Cinco deles foram formados nas categorias de base do clube.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html"
+   },
+   {
+    "trecho": "\"Podem ter certeza absoluta que não vou estar presente nos primeiros jogos do Paulista\", afirmou, conforme o Lance!.",
+    "certo": "\"Podem ter certeza absoluta que não vou estar presente nos primeiros jogos do Paulistão\", afirmou, conforme o Lance!.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html"
+   },
+   {
+    "trecho": "disse Abel, em referência às disputas que vêm na sequência, como a Supercopa Rei, em 24 de janeiro, e a Recopa Sul-Americana, em fevereiro.",
+    "certo": "disse Abel. A Supercopa Rei, contra o Flamengo, está marcada para 24 de janeiro, e a Recopa Sul-Americana, contra o Boca Juniors, para fevereiro.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html"
+   },
+   {
+    "trecho": "no fim de semana de 9 e 10 de janeiro, de acordo com os veículos consultados; a data e o horário oficiais constam na tabela detalhada da Federação Paulista de Futebol.",
+    "certo": "em 10 de janeiro, segundo a Band; o horário ainda não foi confirmado.",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/palmeiras/saiba-quando-o-palmeiras-voltara-a-treinar-e-jogar-em-2027"
+   },
+   {
+    "trecho": "O Palmeiras ainda não divulgou o cronograma completo da pré-temporada.",
+    "certo": "O cronograma completo da pré-temporada ainda não foi detalhado.",
+    "fonte": "https://www.bnewssaopaulo.com.br/noticias/esportes/palmeiras-define-data-de-reapresentacao-do-elenco-para-temporada-2027.html"
+   }
+  ],
+  "motivo": "Corrigidos: citação com 'Paulista' no lugar de 'Paulistão', 'cinco da base' e 'zona oeste' sem fonte, data da estreia (Band diz 10/1, BNews 'por volta de 10/1'), atribuição à tabela da FPF sem fonte e vínculo da fala de Abel com Recopa (Lance não cita a Recopa). Citação 2 mantida: confere no Lance.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Estreia contra o Capivariano em 10/1 sem horário; Band e BNews divergem levemente (10/1 x 'em torno de 10/1')",
+    "Hierarquia: data exata de volta de Abel não confirmada"
+   ],
+   "motivo": "Sem tema sensível; sem foto no JSON."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ida 18/2/2027 21h30 Bombonera; volta 25/2 mesmo horário no Nubank Parque; anúncio da Conmebol em 17/12",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-boca-juniors-conmebol-define-detalhes-da-recopa-sul-americana/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmas datas, horários, anúncio em 17/12",
+    "fonte": "https://acritica.net/esportes/recopa-sul-americana-2027-palmeiras-boca-juniors-datas-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Boca venceu o Atlético-MG na final da Sul-Americana; Palmeiras campeão da Libertadores 2026",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-boca-juniors-conmebol-define-detalhes-da-recopa-sul-americana/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Supercopa 24/1 contra o Flamengo; Brasília (Mané Garrincha)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão não informada",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-boca-juniors-conmebol-define-detalhes-da-recopa-sul-americana/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "no Mané Garrincha, em Brasília, contra o Flamengo.",
+    "certo": "em Brasília, contra o Flamengo.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-trata-paulistao-como-laboratorio-e-base-ganha-protagonismo.html"
+   }
+  ],
+  "motivo": "Datas, horários, estádios e anúncio conferem em duas fontes. Estádio Mané Garrincha só aparece como manchete lateral no Lance; reduzido para Brasília (também na Gazeta). A terceira fonte (Gazeta, p=3895470) é antiga e diz que a Conmebol ainda não definira as datas: sugiro tirá-la da lista de fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Terceira fonte da lista está desatualizada (datas 'ainda serão definidas')"
+   ],
+   "motivo": "Sem tema sensível; sem foto no JSON."
+  }
+ }
+}

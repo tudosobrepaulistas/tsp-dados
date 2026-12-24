@@ -1,0 +1,136 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Cícero Souza contratado como executivo de futebol; formação em Educação Física e pós em Gestão Esportiva; gerente do Palmeiras a partir de 2014; Grêmio, Sport, Criciúma, Bahia, Seleção e CBF",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Gouvêa assume em 1º de janeiro; reapresentação em 2 de janeiro no CT da Barra Funda; citações de Gouvêa (sexta 18/12)",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes assinou e começa em janeiro de 2027; Cícero com a tarefa de reduzir a folha; Patrick (Novorizontino) em negociação; Lucas Moura contrato até 31/12",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bônus contratual por reduzir custos; Arboleda pediu para sair, contrato até fim de 2027",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/arboleda-saida-sao-paulo-conversas-rescisao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cícero conduz as conversas com Arboleda; Artur entre os assuntos da gestão de Cícero",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/arboleda-saida-sao-paulo-conversas-rescisao/",
+    "status": "NAO_CONFIRMADO (sai do texto)"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "dirigente participou da chegada de Guanaes e conduz as conversas de saída e reforços",
+    "certo": "dirigente participou da chegada de Guanaes e tem a missão de cortar custos no futebol",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/arboleda-saida-sao-paulo-conversas-rescisao/"
+   },
+   {
+    "trecho": "e que conduz as conversas com o zagueiro Robert Arboleda",
+    "certo": "e que o São Paulo negocia a saída do zagueiro Robert Arboleda",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/arboleda-saida-sao-paulo-conversas-rescisao/"
+   },
+   {
+    "trecho": "A articulação para a chegada de Rafael Guanaes, então no Mirassol, como novo treinador. Segundo a Tribuna de Jundiaí, Cícero foi o principal nome escolhido por Gouvêa para a função.",
+    "certo": "Segundo a Tribuna de Jundiaí, ele ajudou a articular a chegada de Rafael Guanaes, então no Mirassol, como novo treinador. O jornal diz que Gouvêa o escolheu para o cargo pela experiência no Palmeiras e pelo conhecimento da organização de departamentos de futebol.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/"
+   },
+   {
+    "trecho": "a possível contratação do zagueiro Patrick, do Novorizontino, a definição sobre Lucas Moura, que tem contrato até 31 de dezembro, e a permanência de Artur, emprestado pelo Botafogo.",
+    "certo": "a possível contratação do zagueiro Patrick, do Novorizontino, e a definição sobre Lucas Moura, que tem contrato até 31 de dezembro.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   },
+   {
+    "trecho": "Participou da chegada do técnico Rafael Guanaes e conduz conversas como a de Arboleda.",
+    "certo": "Participou da chegada do técnico Rafael Guanaes, segundo a Tribuna de Jundiaí.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/"
+   }
+  ],
+  "motivo": "Trajetória confirmada só na Tribuna de Jundiaí (jornal regional, atribuída no texto). Removido o que nenhuma fonte diz: Cícero conduzir a conversa de Arboleda e Artur na pauta dele.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trajetória de Cícero só na Tribuna de Jundiaí",
+    "Perfil/contexto, não fato novo",
+    "Foto pendente: redator escolhe foto autorizada"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Opção de compra de cerca de R$ 36 milhões, considerada alta; São Paulo quer parcelar; Botafogo resiste",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tenta-alternativa-para-pagar-artur-em-definitivo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "5 gols e 5 assistências em 2026 (jogos divergem, 32 x 35, e não são usados)",
+    "fonte": "https://abcdoabc.com.br/novo-tecnico-do-sao-paulo-quer-manter-lucas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "R$ 2,7 milhões por meta de 40% das partidas; Guanaes quer manter Artur e Lucas; Artur avalia exterior; rebaixamento do Botafogo como possível assunto",
+    "fonte": "https://abcdoabc.com.br/novo-tecnico-do-sao-paulo-quer-manter-lucas/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Opção de compra de 6 milhões de euros, valor inviável",
+    "fonte": "https://trivela.com.br/brasil/sao-paulo-4-contratacoes-baratas-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação de Gouvêa e reapresentação em 2 de janeiro no CT da Barra Funda",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Decisão cabe à nova gestão (Tribuna diz 'pode', não 'deve')",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tenta-alternativa-para-pagar-artur-em-definitivo/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "a decisão final deve ficar com a gestão que assume em 1º de janeiro",
+    "certo": "a decisão final pode ficar com a gestão que assume em 1º de janeiro",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tenta-alternativa-para-pagar-artur-em-definitivo/"
+   },
+   {
+    "trecho": "disse à Gazeta Esportiva que o clube volta",
+    "certo": "disse, segundo a Gazeta Esportiva, que o clube volta",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   }
+  ],
+  "motivo": "Fatos conferem e estão atribuídos a Tribuna, ABC do ABC e Trivela (fora da lista estrita, mas atribuídos; valor de R$ 36 mi bate com Trivela em euros). Dois ajustes de precisão.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes de portais regionais/Trivela, todas atribuídas",
+    "Valor da cláusula em duas moedas diferentes (R$ 36 mi x 6 mi de euros), texto já atribui",
+    "Contexto, não fato novo"
+   ],
+   "motivo": ""
+  }
+ }
+}

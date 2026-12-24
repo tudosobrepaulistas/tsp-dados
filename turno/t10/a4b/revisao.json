@@ -1,0 +1,220 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tanabi x América em 14/02, 1ª rodada, Tanabi mandante (domingo)",
+    "fonte": "https://odiariointerativo.com.br/noticia/fpf-confirma-estreia-do-bec-em-casa-diante-do-vocem",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tanabi recebe Comercial 21/02 (3ª rodada); visita Comercial 24/03",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tanabi visita Grêmio São-Carlense 28/02; recebe Grêmio 28/03 (domingo)",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 com 8 clubes e 14 rodadas; quartas, semis e finais",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários padrão e prazo até 5/01/2027",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 4/01 e elenco em formação (matérias anteriores do TSP, 10/12)",
+    "fonte": "maquina/historico.json (matéria do TSP)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "os clubes tinham até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa",
+    "certo": "os clubes têm até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/"
+   }
+  ],
+  "motivo": "Jogos conferem nas 3 fontes. Só corrige o tempo verbal do prazo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Passo 'cinco jogos conhecidos' junta 3 fontes: confere",
+    "As 4 matérias a4b repetem o mesmo bloco de horários/prazo/finais; clubes e jogos são diferentes, sem duplicação de assunto"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "VOCEM estreia em Barretos, 14/02, Estádio Fortaleza (Barretos mandante)",
+    "fonte": "https://odiariointerativo.com.br/noticia/fpf-confirma-estreia-do-bec-em-casa-diante-do-vocem",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "VOCEM visita Comercial 28/02 (4ª rodada); recebe Grêmio 03/03 (5ª); recebe Comercial 28/03; visita Grêmio 31/03",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 com 8 clubes, 14 rodadas; quartas 18/04; finais 16 e 23/05",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Paulinho McLaren (renovou para 2027) e estádio Tonicão (matérias anteriores do TSP)",
+    "fonte": "api/mercado.json e maquina/historico.json (TSP)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os clubes tinham até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa",
+    "certo": "Os clubes têm até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/"
+   }
+  ],
+  "motivo": "Jogos e mandos conferem. Corrige o tempo verbal do prazo. Obs.: o texto atribui à FPF a 'calendário básico'; as fontes divulgam a tabela da FPF, ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Mesmo bloco padrão das outras a4b"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "São Caetano x Desportivo Brasil, 14/02, Estádio Anacleto Campanella, São Caetano mandante",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desportivo Brasil x São Caetano em 17/03 (8ª rodada, quarta), Desportivo mandante",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2: Colorado Caieiras, Desportivo Brasil, ECUS, Independente, Jabaquara, Jacareí, São Caetano, União Suzano; 14 rodadas",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Finais 16 e 23/05",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Porto Feliz e Estádio Ernesto Rocco (guia de clubes do TSP)",
+    "fonte": "dados/guia_clubes.json",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rebaixamento da A3 2026: não consta nas fontes listadas",
+    "fonte": "-",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É o jogo de abertura do Dragão no Grupo 2 e a primeira partida do clube depois do rebaixamento da Série A3.",
+    "certo": "É o jogo de abertura do Dragão no Grupo 2.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4375871/sao-caetano-estreia-em-casa-contra-desportivo-brasil-no-paulista-a-4"
+   },
+   {
+    "trecho": "Os clubes tinham até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa, por isso o calendário ainda pode mudar.",
+    "certo": "Os clubes têm até 5 de janeiro de 2027 para pedir datas e horários dos jogos em casa, por isso o calendário ainda pode mudar.",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/"
+   }
+  ],
+  "motivo": "Jogos conferem. Sai o rebaixamento da A3 (não está nas fontes da matéria). O 'prazo' vem do A Cidade ON/Primeira Página (já aceitos como fonte da tabela).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Apelido 'Dragão' consta no guia do TSP como 'Dragão Chinês'; ok",
+    "Já há matéria do site sobre Desportivo Brasil na A4 (grupo, rivais, datas) e outra sobre rebaixamento; esta é a estreia/jogo, assunto próximo, mas diferente"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos do Grêmio São-Carlense com datas, adversários e mandos (14/02 Taquaritinga fora ... 10/04 América casa)",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Os mesmos jogos batem com a tabela do Comercial (07/03, 04/04, 17/02 etc.)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Luisão citado só na 2ª rodada (17/02 x Lemense)",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mata-mata 18/04; finais 16 e 23/05",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gustavo Marciano técnico e Danilo Fidelis, 38 anos, 1º reforço (matérias anteriores do TSP)",
+    "fonte": "maquina/historico.json (TSP)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Apelido 'Lobão' (consta em matérias anteriores do TSP)",
+    "fonte": "maquina/historico.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que tinham até 5 de janeiro de 2027 para se manifestar",
+    "certo": "que têm até 5 de janeiro de 2027 para se manifestar",
+    "fonte": "https://jornalpp.com.br/noticias/esporte/gremio-conhece-seu-caminho-na-serie-a4/"
+   }
+  ],
+  "motivo": "Tabela completa confere com 2 fontes. Só corrige o tempo verbal do prazo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Já existe matéria do site (24/12) 'Taquaritinga estreia em casa na A4 contra o Grêmio São-Carlense': mesmo jogo de estreia, ângulo diferente (todos os 14 jogos)",
+    "Apelido 'Lobão' não está nas fontes desta matéria"
+   ],
+   "motivo": ""
+  }
+ }
+}

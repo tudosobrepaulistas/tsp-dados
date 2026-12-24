@@ -1,0 +1,137 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos prepara proposta de empréstimo, com opção ou obrigação de compra; contrato com Al-Sadd até meados de 2029; Claudinho quer jogar no Santos; ex-Corinthians, Ponte Preta, Oeste",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-de-emprestimo-por-claudinho-que-demonstra-interesse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Al-Sadd resiste; empréstimo com opção de compra e metas baixas",
+    "fonte": "https://www.mixvale.com.br/2026/12/22/al-sadd-dificulta-emprestimo-de-claudinho-ao-santos-que-avalia-danilo-para-reforcar-elenco/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Criado em São Vicente, futsal do Santos, saiu em 2015 sem estrear, melhor do Brasileirão 2020 pelo Bragantino, Zenit, Al-Sadd em 2025; 4 punições da Fifa, mais de R$ 15 mi (matéria de 08/12)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-negocia-contratacao-claudinho-eleicoes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TSP noticiou em 20/12 que o Santos tenta quitar punições",
+    "fonte": "",
+    "status": "NAO_CONFIRMADO (sai do texto)"
+   },
+   {
+    "fato": "Everton (Chile) e fevereiro: Gazeta não diz; confirmado em O Povo (17/12), fora das fontes",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/17/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores.html",
+    "status": "CONFIRMADO (texto reescrito sem o detalhe)"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Santos prepara empréstimo por Claudinho, mas Al-Sadd resiste a liberar o meia",
+    "certo": "Santos prepara empréstimo por Claudinho, que tem contrato com o Al-Sadd até 2029",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-de-emprestimo-por-claudinho-que-demonstra-interesse/"
+   },
+   {
+    "trecho": "Santos prepara empréstimo por Claudinho; Al-Sadd resiste",
+    "certo": "Santos prepara empréstimo por Claudinho, do Al-Sadd",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-de-emprestimo-por-claudinho-que-demonstra-interesse/"
+   },
+   {
+    "trecho": "O TSP acompanha o assunto e noticiou, em 20 de dezembro, que o Santos tenta quitar as punições até o fim do ano para poder registrar contratações em 2027. Até agora, o clube não confirmou oficialmente interesse em Claudinho nem divulgou valores.",
+    "certo": "O TSP acompanha o assunto. Até a publicação, o Santos não confirmou oficialmente a proposta nem divulgou valores.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-negocia-contratacao-claudinho-eleicoes/"
+   },
+   {
+    "trecho": "O Santos terá calendário cheio no próximo ano, com Paulistão, Copa do Brasil, Brasileirão e a fase preliminar da Libertadores, na qual enfrenta o Everton, do Chile, em fevereiro. A necessidade de qualificar o elenco para tantas frentes ajuda a explicar a busca por nomes de maior experiência.",
+    "certo": "O Santos disputará a fase preliminar da Libertadores em 2027, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-negocia-contratacao-claudinho-eleicoes/"
+   }
+  ],
+  "motivo": "Removido o que não se confirma (nota do TSP de 20/12, calendário e adversário sem fonte listada, opinião sobre 'nomes de maior experiência'). A resistência do Al-Sadd só aparece no Mix Vale (fora da lista): sai do título e fica atribuída no corpo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Resistência do Al-Sadd só no Mix Vale, atribuída",
+    "Tema de punições/dívida da Fifa: Thiago deve olhar",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Neymar à TNT Sports no domingo (20); Ganso deixa o Fluminense após oito temporadas e fica livre; fala 'Se a gente mantiver o time, temos chance de brigar por muita coisa'",
+    "fonte": "https://revistaoeste.com/esporte/santos-contratar-ganso-o-que-disse-neymar/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "46 jogos, 2 gols, 2 assistências em 2026; contrato até o fim do ano; Fluminense avaliou renovar com valor menor; Neymar nos bastidores; Santos esperando a eleição",
+    "fonte": "https://abcdoabc.com.br/santos-tem-concorrencia-para-contratar-ganso/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mattos disse que o clube não vai ultrapassar o que pode gastar (matéria do TSP, link bloqueado na conferência)",
+    "fonte": "https://tudosobrepaulista.com.br/materia/mattos-diz-que-o-santos-nao-vai-ultrapassar-o-que-pode-gastar-e-evita-confirmar-ganso/",
+    "status": "NAO_CONFIRMADO (sai do texto)"
+   },
+   {
+    "fato": "Posse de Teixeira em 23/12, convite público de Neymar no início de dezembro, títulos juntos, orçamento enxuto: nenhuma fonte listada diz",
+    "fonte": "",
+    "status": "NAO_CONFIRMADO (sai do texto)"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Do lado da diretoria, não há confirmação. O TSP noticiou em 22 de dezembro que o vice-presidente Mattos disse que o clube não vai ultrapassar o que pode gastar e evitou confirmar o nome de Ganso.",
+    "certo": "Do lado da diretoria, até a publicação não há anúncio de acordo.",
+    "fonte": "https://abcdoabc.com.br/santos-tem-concorrencia-para-contratar-ganso/"
+   },
+   {
+    "trecho": "Ganso e Neymar conquistaram títulos juntos no Santos e o camisa 10 já havia feito o convite público ao meia no início de dezembro.",
+    "certo": "Segundo o ABCD do ABC, Neymar colocou Ganso na lista de desejos do Santos.",
+    "fonte": "https://abcdoabc.com.br/santos-tem-concorrencia-para-contratar-ganso/"
+   },
+   {
+    "trecho": ", em referência à fase preliminar da Libertadores e ao calendário de 2027",
+    "certo": "",
+    "fonte": "https://revistaoeste.com/esporte/santos-contratar-ganso-o-que-disse-neymar/"
+   },
+   {
+    "trecho": "A diretoria trabalha com orçamento enxuto em 2027 e ainda tenta regularizar punições da Fifa que impedem registrar reforços. Com a posse do presidente Marcelo Teixeira em 23 de dezembro, a expectativa é que as conversas avancem, segundo a reportagem do ABCD do ABC, que as vinculava ao resultado da eleição.",
+    "certo": "Segundo o ABCD do ABC, o Santos esperava a eleição presidencial do clube para avançar nas conversas por Ganso.",
+    "fonte": "https://abcdoabc.com.br/santos-tem-concorrencia-para-contratar-ganso/"
+   },
+   {
+    "trecho": "Neymar manifesta o desejo, mas a diretoria evita confirmar o nome.",
+    "certo": "Neymar manifesta o desejo, mas até a publicação não há anúncio de acordo.",
+    "fonte": "https://revistaoeste.com/esporte/santos-contratar-ganso-o-que-disse-neymar/"
+   }
+  ],
+  "motivo": "Fatos centrais (entrevista de Neymar, saída do Fluminense, números de 2026) conferem, atribuídos a Revista Oeste e ABCD do ABC (fora da lista, mantidos atribuídos). Saíram a nota do TSP sobre Mattos (não consegui abrir), a posse em 23/12, o convite público de dezembro, os títulos juntos e o orçamento, sem fonte listada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte principal Revista Oeste e ABCD do ABC (Somos FC): só atribuído",
+    "Mercado: interesse, não negócio fechado",
+    "Fonte TSP (Mattos) não verificada: tirar da lista de fontes ou conferir",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}
