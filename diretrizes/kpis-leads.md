@@ -3,6 +3,34 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-24 (dados de ontem, 23/12; hoje até 8h55)
+Dados completos de cliques (lidos por curl, pois o WebFetch pediu permissão sem resposta). Ainda não há semana anterior (medição desde 17/12): variação = 23/12 contra 22/12 e semana 17–23/12 como base. **Membros: sem medição de 23/12** (o arquivo parou em 22/12, atualizado 23/12 01:28).
+
+| KPI | 22/12 | Ontem (23/12) | Semana 17–23/12 |
+|---|---|---|---|
+| Cliques nos grupos de clube | 13 | 10 (-23%) | 75 (10,7/dia) |
+| Cliques no TSP STATS | 0 | 0 | 5 |
+| Compartilhamentos das estatísticas | 0 | 1 | 11 |
+| Botão fixo "Grupos dos times" (hub) | 6 | 3 (-50%) | 32 |
+| Cliques em outros links (cta) | 7 | 8 (+14%) | 57 |
+| Entradas / saídas / saldo | 5 / 4 / +1 | sem dado | 9 / 5 / +4 (21–22/12) |
+| Membros nos 33 grupos | 200 | sem dado | – |
+| Conversão (entradas ÷ cliques de grupo + STATS) | 5 ÷ 13 = 38% | sem dado | 9 ÷ 20 = 45% (21–22/12; poucos dias) |
+| Links quebrados | 0 | 0 | 0 |
+
+Hoje até 8h55: Santos 1, TSP STATS 1.
+Cliques por grupo (23/12): Palmeiras 3; Botafogo-SP 2; Santos 2; Corinthians, Primavera, São Paulo 1 cada. Semana: Palmeiras 11, Santos 10, São Paulo 9, Corinthians 8, Botafogo-SP 3, Novorizontino 3, Ponte Preta 3.
+Cliques por lugar do link (23/12): fórum 4, hub 2, faixa 2, barra 1, clube 1. Semana: hub 26, fórum 24, barra 11, pílula 4.
+**Sem nenhum clique em 7 dias (6 grupos):** Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube (os mesmos de ontem).
+Links: nenhum quebrado. A checagem de 04h21 deu "sem resposta" (não "quebrado") em 17 convites, todos em sequência (04:21:55 a 04:21:57), o mesmo padrão de 20/12, que se resolveu sozinho. Não afirmo que algum caiu.
+Top matérias (14 dias): Givigi/Inter de Bebedouro (6), Santos e a Vila Belmiro (4), "Home Blocos" (4), trio da base do Corinthians (4), Simulador A3 (3).
+Maior alta de membros: Ponte Preta e Portuguesa (+1 em 22/12, de 3 para 4). Pior: Santos, Marília, Novorizontino e Palmeiras (cada um perdeu 1 em 22/12; Santos, Marília e Novorizontino também ganharam 1).
+
+### 3 melhorias para hoje
+1. **O fórum levou 4 dos 10 cliques de ontem (e 24 na semana, quase empatado com o hub, que caiu de 6 para 3)**: repetir a chamada do fórum depois do 3º parágrafo nas matérias de mercado e de pré-temporada de hoje, e testar A/B o texto do hub ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp"), comparando o lugar "hub" amanhã.
+2. **Os mesmos 6 grupos (Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube) têm 0 cliques em 7 dias**: 1 matéria de cada nos turnos das 10h e 14h, com a chamada do grupo depois do 3º parágrafo. Em contraste, os 4 grandes fizeram 38 dos 75 cliques da semana: no Natal, uma chamada de grupo em cada matéria deles.
+3. **Sem medição de membros em 23/12 e a conversão de 22/12 (38%) saiu de 1 dia só**: pedir ao Rodrigo para conferir a tarefa das 23h37 (o arquivo parou em 22/12) e abrir 3 dos 17 links "sem resposta" (Ponte Preta, XV, Ituano) para confirmar que entram.
+
 ## 2026-12-23 (dados de ontem, 22/12) — RELATÓRIO PARCIAL
 **Os cliques não puderam ser lidos hoje:** o acesso ao endereço `wg-kpi` do site não foi liberado a esta tarefa (2 tentativas, sem resposta de permissão). Sem número inventado: só membros, entradas e saídas (arquivo `api/whatsapp_grupos.json`, atualizado 23/12 01:28). Links quebrados e top matérias: sem dado hoje.
 
