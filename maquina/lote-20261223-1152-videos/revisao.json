@@ -1,0 +1,43 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "MAC em Campo de 22/12 (segunda-feira) trata da aprovação da SAF e traz entrevista com Miguel Totti, conforme título do vídeo na MAC TV",
+    "fonte": "https://www.youtube.com/watch?v=TOdzUZGvPSw",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Programa apresentado por Roberto Marcondes, seg a sex 17h30 (descrição do canal, segundo o pedido)",
+    "fonte": "https://www.youtube.com/watch?v=TOdzUZGvPSw",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Conselho Deliberativo aprovou em 21/12, por unanimidade (17 votos favoráveis, 14 presenciais e 3 por videoconferência), o início da transição para SAF; 100% das ações ficam com o clube; não há entrada de investidor, só autorização para a diretoria conversar com parceiros",
+    "fonte": "https://www.futebolinterior.com.br/marilia-aprova-criacao-de-saf-e-inicia-transicao-para-novo-modelo-de-gestao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marília disputa a Série A2 do Paulistão 2027",
+    "fonte": "dados/jogos/paulistao_a2.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos da SAF batem com o Futebol Interior (1 fonte de veículo regional, só atribuída). Título/descrição do vídeo não conferidos na página (WebFetch do YouTube bloqueado); texto fica atribuído ao título e sem falas. Descrição de cena da foto não era verificável.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [
+    "Miniatura maxres2 do YouTube não vista pelo Chefe: Thiago/redator deve olhar se é quadro do vídeo e não arte com texto.",
+    "Página do YouTube não aberta: título, data e descrição só pelo pedido.",
+    "SAF sustentada por uma fonte de veículo (Futebol Interior)."
+   ],
+   "motivo": "Foto não confirmada."
+  }
+ }
+}
