@@ -3,6 +3,33 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-25 (dados de ontem, 24/12; hoje até 8h55: 0 cliques)
+Cliques lidos por curl (o WebFetch pediu permissão sem resposta). **Membros: sem medição desde 22/12** (arquivo atualizado em 23/12 01:28; 3 dias parado). Semana anterior ainda não existe (medição desde 17/12): comparo 24/12 com 23/12 e a semana 18–24/12 com 17–23/12.
+
+| KPI | 23/12 | Ontem (24/12) | Semana 18–24/12 (vs 17–23/12) |
+|---|---|---|---|
+| Cliques nos grupos de clube | 10 | 6 (-40%) | 71 (vs 75, -5%) |
+| Cliques no TSP STATS | 0 | 1 | 5 (vs 5) |
+| Compartilhamentos das estatísticas | 1 | 0 | 8 (vs 11, -27%) |
+| Botão fixo "Grupos dos times" (hub) | 3 | 3 (0%) | 34 (vs 32, +6%) |
+| Cliques em outros links (cta) | 8 | 11 (+38%; oferta 9) | 52 (vs 57, -9%) |
+| Entradas / saídas / saldo | sem dado | sem dado | sem dado (última: 22/12, 5 / 4 / +1) |
+| Membros nos 33 grupos | 200 (22/12) | sem dado | – |
+| Conversão (entradas ÷ cliques) | – | sem dado | – |
+| Links quebrados | 0 | 0 | 0 |
+
+Cliques por grupo (24/12): Santos 3, São Paulo 2, Palmeiras 1. Semana 18–24/12: Santos 13, Palmeiras 12, São Paulo 11, Corinthians 6, Botafogo-SP 3; os outros 18 grupos com cliques tiveram 1 ou 2 cada.
+Cliques por lugar do link (semana): hub 25, fórum 23, barra 9, faixa 4, topo 3, pílula 3, home 2, clube 2. Ontem: hub 2, faixa/fórum/topo/barra 1 cada.
+Outros links (cta): ontem 9 vieram de "oferta" (nas 4 semanas anteriores eram 1 a 2 por dia), sinal de que a matéria de Natal com oferta funcionou; relacionadas 2.
+**Sem nenhum clique em 7 dias (9 grupos):** Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube, Noroeste, Votuporanguense, XV de Piracicaba.
+Links: nenhum quebrado (18 de 33 com título "ok"). 14 convites + TSP STATS aparecem "sem resposta" na checagem de 04h21 (todos entre 04:21:57 e 04:21:58), o mesmo padrão de 20/12 e 24/12, que não é quebra. Não afirmo que algum caiu.
+Top matérias (14 dias): Achadinhos do Peixe/Santos (7), Givigi/Inter de Bebedouro (6), Vila Belmiro (4), Home Blocos (4), trio da base do Corinthians (4).
+
+### 3 melhorias para hoje
+1. **A página "Achadinhos do Peixe" (7 cliques) e a de oferta (9 cliques ontem) puxaram mais gente que qualquer matéria de grupo**: colocar, na página de produtos de cada um dos 4 grandes, a chamada do grupo do clube no topo e testar A/B: "Entre no grupo do Peixão e receba o resultado na hora" x "Grupos de WhatsApp dos times". Comparar o lugar "topo" amanhã (hoje 3 cliques na semana).
+2. **Os cliques nos grupos caíram de 10 para 6 (-40%) na véspera de Natal, com o fórum em 1 contra 2 a 4 nos dias anteriores**: hoje (feriado) repetir a chamada do fórum depois do 3º parágrafo nas matérias de mercado dos turnos das 10h e 14h, porque o hub e o fórum juntos são 48 dos 71 cliques da semana.
+3. **9 grupos com 0 cliques em 7 dias (Linense, Monte Azul, Portuguesa Santista, São José, Taubaté, Velo Clube, Noroeste, Votuporanguense, XV de Piracicaba)**: 1 matéria de cada, com a chamada do grupo, nos turnos das 10h, 14h e 18h (XV e Noroeste são prioritários pela cota). E pedir ao Rodrigo para conferir a tarefa das 23h37: o arquivo de membros está parado em 22/12; sem ele não há entradas, saldo nem conversão.
+
 ## 2026-12-24 (dados de ontem, 23/12; hoje até 8h55)
 Dados completos de cliques (lidos por curl, pois o WebFetch pediu permissão sem resposta). Ainda não há semana anterior (medição desde 17/12): variação = 23/12 contra 22/12 e semana 17–23/12 como base. **Membros: sem medição de 23/12** (o arquivo parou em 22/12, atualizado 23/12 01:28).
 
