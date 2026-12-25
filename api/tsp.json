@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T06:55:00-03:00",
+ "gerado": "2026-12-25T15:29:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -61593,6 +61593,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/novorizontino-vence-botafogo-sp-fora-de-casa-e-assume-vice-lideranca-da-serie-b/",
+    "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/botafogo-x-gremio-novorizontino-saf/833142"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001388,
+    "timestamp": 1788993000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Santa Cruz",
+     "city": "Ribeirão Preto"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 27"
+   },
+   "teams": {
+    "home": {
+     "id": 900032,
+     "name": "Botafogo-SP"
+    },
+    "away": {
+     "id": 900021,
+     "name": "Novorizontino"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 3
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "serie_b",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.gazetaesportiva.com/?p=3853833",
     "https://ohoje.com/2026/09/10/atletico-go-vence-o-ceara-mesmo-com-um-jogador-a-menos-e-encosta-no-g-6/"
    ],
@@ -77789,17 +77835,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 25,
+    "casa": 24,
     "empate": 26,
     "fora": 49,
     "placar": "0x1",
     "gols_esperados": [
-     0.96,
-     1.47
+     0.97,
+     1.49
     ],
     "base": [
      42,
-     37
+     38
     ]
    },
    "events": []
@@ -78234,17 +78280,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 44,
+    "casa": 46,
     "empate": 29,
-    "fora": 27,
+    "fora": 25,
     "placar": "1x0",
     "gols_esperados": [
-     1.25,
-     0.9
+     1.29,
+     0.88
     ],
     "base": [
-     41,
-     49
+     42,
+     50
     ]
    },
    "events": []
@@ -78818,7 +78864,7 @@
     "fora": 14,
     "placar": "1x0",
     "gols_esperados": [
-     1.96,
+     1.95,
      0.77
     ],
     "base": [
@@ -79494,16 +79540,16 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 61,
-    "empate": 23,
+    "casa": 62,
+    "empate": 22,
     "fora": 16,
     "placar": "1x0",
     "gols_esperados": [
-     1.79,
+     1.82,
      0.8
     ],
     "base": [
-     37,
+     38,
      42
     ]
    },
@@ -79813,14 +79859,14 @@
    "previsao": {
     "casa": 46,
     "empate": 28,
-    "fora": 26,
+    "fora": 25,
     "placar": "1x0",
     "gols_esperados": [
      1.33,
-     0.92
+     0.9
     ],
     "base": [
-     41,
+     42,
      42
     ]
    },
@@ -80259,17 +80305,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
-    "empate": 30,
+    "casa": 43,
+    "empate": 29,
     "fora": 28,
     "placar": "1x0",
     "gols_esperados": [
-     1.18,
-     0.9
+     1.23,
+     0.93
     ],
     "base": [
-     49,
-     36
+     50,
+     37
     ]
    },
    "events": []
@@ -80439,17 +80485,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 51,
+    "casa": 50,
     "empate": 25,
-    "fora": 24,
+    "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.62,
-     1.05
+     1.58,
+     1.04
     ],
     "base": [
      47,
-     41
+     42
     ]
    },
    "events": []
@@ -80542,17 +80588,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 28,
+    "casa": 27,
     "empate": 26,
-    "fora": 46,
+    "fora": 47,
     "placar": "1x1",
     "gols_esperados": [
-     1.12,
-     1.5
+     1.09,
+     1.52
     ],
     "base": [
-     37,
-     37
+     38,
+     38
     ]
    },
    "events": []
@@ -80595,20 +80641,81 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Botafogo-SP",
+      "Novorizontino"
+     ],
+     "ultimo": "09/09/2026, Série B (27ª rodada): Botafogo-SP 1x3 Novorizontino, Estádio Santa Cruz, Ribeirão Preto; gols de Rômulo (pênalti, 20' do 1º tempo), Robson e Matheus Bianqui para o Novorizontino e Felipe Vieira (29' do 1º tempo) para o Botafogo-SP (Gazeta Esportiva; Estadão Conteúdo via Tribuna do Sertão; CBF)",
+     "maiores": [],
+     "marcantes": [
+      "09/09/2026, Série B: Botafogo-SP 1x3 Novorizontino, Estádio Santa Cruz (Ribeirão Preto); gols de Rômulo (pênalti), Robson e Matheus Bianqui; Felipe Vieira descontou. A vitória levou o Novorizontino à vice-liderança, com 49 pontos (Gazeta Esportiva; Estadão Conteúdo via Tribuna do Sertão; CBF)",
+      "10/05/2026, Série B (8ª rodada): Novorizontino 1x0 Botafogo-SP, Estádio Jorge Ismael de Biasi (Novo Horizonte); gol de Robson no 2º tempo (O Liberal/Estadão Conteúdo; Gazeta Esportiva)",
+      "25/01/2026, Paulistão (5ª rodada): Novorizontino 2x0 Botafogo-SP, Estádio Jorge Ismael de Biasi (Novo Horizonte); gols de Rômulo, de pênalti, no 1º tempo, e Robson, aos 40' do 2º tempo (Gazeta Esportiva)",
+      "24/10/2025, Série B (34ª rodada): Novorizontino 1x1 Botafogo-SP, Estádio Jorge Ismael de Biasi (Novo Horizonte); Tavinho marcou para o Novorizontino e Guilherme Queiróz empatou (Gazeta Esportiva; CBF)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "Em 2026 os dois clubes se enfrentaram três vezes (uma no Paulistão e duas na Série B), e o Novorizontino venceu as três, segundo as matérias da Gazeta Esportiva e do Estadão Conteúdo.",
+      "Robson marcou nos três jogos de 2026 entre os dois clubes (Gazeta Esportiva)."
+     ],
+     "fontes": [
+      "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/novorizontino-vence-botafogo-sp-fora-de-casa-e-assume-vice-lideranca-da-serie-b/",
+      "https://tribunadosertao.com.br/esportes/2026/09/09/976107-novorizontino-conquista-5a-vitoria-consecutiva-ao-vencer-botafogo-sp-e-assume-vice-lideranca-da-serie-b",
+      "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/botafogo-x-gremio-novorizontino-saf/833142",
+      "https://www.oliberal.com/esportes/novorizontino-vence-duelo-paulista-contra-o-botafogo-e-entra-no-g6-da-serie-b-1.1119768",
+      "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-b-2026/novorizontino-x-botafogo-sp/239750/",
+      "https://www.gazetaesportiva.com/times/palmeiras/novorizontino-ganha-e-deixa-o-palmeiras-na-vice-lideranca-do-paulistao/",
+      "https://www.gazetaesportiva.com/minuto-a-minuto/paulistao-2026/novorizontino-x-botafogo-sp/237226/",
+      "https://www.gazetaesportiva.com/?p=3723670",
+      "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2025/gremio-novorizontino-saf-x-botafogo/830030"
+     ]
+    },
+    "retrospecto": "Botafogo-SP e Novorizontino viraram adversários frequentes nos últimos anos, com encontros no Paulistão e na Série B. O retrospecto recente pende para o time de Novo Horizonte: em 2026 foram três jogos e três vitórias do Novorizontino, 2 a 0 pelo Paulistão em 25/01, 1 a 0 pela Série B em 10/05, ambos no Jorjão, e 3 a 1 em 09/09, no Estádio Santa Cruz, em Ribeirão Preto, o último encontro entre eles. Naquela noite, Rômulo, de pênalti, Robson e Matheus Bianqui marcaram, Felipe Vieira descontou, e o resultado colocou o Novorizontino na vice-liderança da Série B (Gazeta Esportiva, Estadão Conteúdo). Em 24/10/2025, também pela Série B, o empate por 1 a 1 em Novo Horizonte teve gols de Tavinho e Guilherme Queiróz (Gazeta Esportiva, CBF). O TSP não encontrou levantamento do retrospecto total com duas fontes.",
+    "analise": [
+     "Botafogo-SP e Novorizontino se enfrentam pela 5ª rodada da 1ª fase do Paulistão 2027, no domingo, 24/01/2027. A competição tem 16 clubes, e cada um faz 8 jogos em turno único; os 8 primeiros vão às quartas de final e os 2 últimos caem para a Série A2. O mando é do Botafogo-SP, e a FPF ainda vai definir o horário e o estádio.",
+     "O Botafogo-SP ficou fora do mata-mata do Paulistão 2026: terminou em 10º, com 11 pontos, depois de perder em casa para o Capivariano na rodada final. Na Série B, fechou em 12º, com 51 pontos, a maior pontuação do clube na competição na era dos pontos corridos (TV Sim). Para 2027, renovou com o técnico Cláudio Tencati até dezembro (A Cidade ON) e anunciou o lateral-esquerdo Reverson, que jogou pelo CRB em 2026 (TNH1).",
+     "O Novorizontino vem do melhor ano de sua história. Foi o líder da 1ª fase do Paulistão 2026, tirou Santos e Corinthians do caminho e chegou à final, perdida nos dois jogos para o Palmeiras (Gazeta Esportiva). Depois conquistou a Série B pela primeira vez, com 73 pontos, e estreia na Série A em 2027 (CBF). Enderson Moreira segue no comando, o clube adotou o nome FURIA Novorizontino e trouxe o zagueiro Lucas Ribeiro, que estava no Goiás (Gazeta Esportiva, Mais Goiás).",
+     "O duelo coloca frente a frente dois clubes do interior que dividiram a Série B em 2026 e que, em 2027, estarão em divisões nacionais diferentes. Nos três encontros da temporada passada, o Novorizontino saiu vencedor, e o atacante Robson balançou a rede em todos eles (Gazeta Esportiva). Os dois times chegam ao Paulistão com técnicos mantidos, o que dá continuidade ao trabalho iniciado em 2026."
+    ],
+    "fontes": [
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://tvsimbrasil.com.br/sp/ribeirao-preto/esportes/noticia/2026/11/15/botafogo-sp-bate-recorde-pontos-serie-b-fecha-temporada",
+     "https://www.acidadeon.com/ribeiraopreto/esportes/botafogo-anuncia-renovacao-de-contrato-de-claudio-tencati-ate-o-fim-de-2027/",
+     "https://tnh1.com.br/noticia/nid/lateral-esquerdo-reverson-ex-crb-e-anunciado-por-time-da-serie-b-para-2027/",
+     "https://www.gazetaesportiva.com/?p=3898624",
+     "https://www.gazetaesportiva.com/?p=3757661",
+     "https://www.gazetaesportiva.com/?p=3765012",
+     "https://www.gazetaesportiva.com/?p=3896595",
+     "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/novorizontino-e-campeao-da-serie-b",
+     "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-parceria-furia-nome-2027/",
+     "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-nao-renovar-goias-zagueiro-anunciado-furia-novorizontino/",
+     "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/novorizontino-vence-botafogo-sp-fora-de-casa-e-assume-vice-lideranca-da-serie-b/",
+     "https://tribunadosertao.com.br/esportes/2026/09/09/976107-novorizontino-conquista-5a-vitoria-consecutiva-ao-vencer-botafogo-sp-e-assume-vice-lideranca-da-serie-b",
+     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/botafogo-x-gremio-novorizontino-saf/833142",
+     "https://www.oliberal.com/esportes/novorizontino-vence-duelo-paulista-contra-o-botafogo-e-entra-no-g6-da-serie-b-1.1119768",
+     "https://www.gazetaesportiva.com/minuto-a-minuto/brasileiro-serie-b-2026/novorizontino-x-botafogo-sp/239750/",
+     "https://www.gazetaesportiva.com/times/palmeiras/novorizontino-ganha-e-deixa-o-palmeiras-na-vice-lideranca-do-paulistao/",
+     "https://www.gazetaesportiva.com/minuto-a-minuto/paulistao-2026/novorizontino-x-botafogo-sp/237226/",
+     "https://www.gazetaesportiva.com/?p=3723670",
+     "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2025/gremio-novorizontino-saf-x-botafogo/830030"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": {
-    "casa": 27,
-    "empate": 28,
-    "fora": 45,
+    "casa": 25,
+    "empate": 27,
+    "fora": 47,
     "placar": "0x1",
     "gols_esperados": [
-     0.95,
-     1.31
+     0.94,
+     1.4
     ],
     "base": [
-     36,
-     37
+     37,
+     38
     ]
    },
    "events": []
@@ -80651,7 +80758,39 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Capivariano",
+      "Red Bull Bragantino"
+     ],
+     "ultimo": "O TSP não localizou, em fonte aceita, registro de jogo oficial entre as equipes profissionais de Capivariano e Red Bull Bragantino até 25/12/2026.",
+     "maiores": [],
+     "marcantes": [],
+     "decisoes": [],
+     "curiosidades": [
+      "Até 25/12/2026, o TSP não encontrou em veículo da lista de fontes aceitas um levantamento do retrospecto entre os dois clubes; por isso a página não traz número de jogos, vitórias ou empates."
+     ],
+     "fontes": []
+    },
+    "retrospecto": "O TSP não encontrou, em fontes jornalísticas aceitas, registro de partida oficial entre os times profissionais de Capivariano e Red Bull Bragantino, nem levantamento de retrospecto entre os dois. Sem fonte, a página não publica números do confronto; o histórico será atualizado se surgir registro confirmado.",
+    "analise": [
+     "Jogo da 5ª rodada da 1ª fase do Paulistão 2027, marcado para domingo, 24/01/2027, com horário e estádio ainda a definir pela FPF. A primeira fase reúne 16 clubes em turno único de 8 jogos: os 8 primeiros vão às quartas de final e os 2 últimos caem para a Série A2. O mando é do Capivariano.",
+     "O Capivariano voltou à Série A1 em 2026 como campeão da A2 de 2025 e fez a melhor campanha da sua história na elite: sob o comando de Élio Sizenando, terminou a 1ª fase em 7º lugar, com 13 pontos, e chegou pela primeira vez às quartas de final (Agência Brasil). Ali, parou no Palmeiras, que venceu por 4 a 0 em 21/02/2026 (Gazeta Esportiva). Em julho, o clube perdeu o atacante Matheus Guilherme, contratado pelo Guarani (Band). Até 20/12/2026, o TSP não havia localizado anúncio oficial de técnico e reforços para 2027.",
+     "O Red Bull Bragantino fechou a 1ª fase do Paulistão 2026 em 3º, com 16 pontos (Agência Brasil), mas foi eliminado nas quartas de final pelo São Paulo, que venceu por 2 a 1 em 21/02/2026 (O Liberal). No Brasileirão, terminou em 8º, com 53 pontos, após vencer o Fluminense por 2 a 1 na última rodada, e garantiu vaga na Copa Sul-Americana (O Liberal). Em 15/12/2026, o clube renovou o contrato do técnico Vagner Mancini até o fim de 2027 (Gazeta Esportiva).",
+     "O duelo coloca frente a frente um clube do interior que tenta repetir a campanha histórica de 2026 e um time da Série A do Brasileirão que, depois de cair nas quartas do último Paulistão, chega para 2027 com o técnico mantido e calendário que inclui a Sul-Americana. Com só 8 jogos na fase, cada ponto da 5ª rodada pesa na briga pelas quartas e contra a queda."
+    ],
+    "fontes": [
+     "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/paulistao-define-classificados-em-volta-de-neymar-e-goleada-do-santos",
+     "https://www.gazetaesportiva.com/campeonatos/paulista/palmeiras-goleia-capivariano-penalti-arias-semifinal-paulista/",
+     "https://www.band.com.br/band-multi/campinas-e-regiao/noticias/guarani-anuncia-matheus-guilherme-ex-capivariano-202607161634",
+     "https://www.oliberal.com/esportes/sao-paulo-supera-crise-politica-bate-o-bragantino-e-vai-as-semifinais-do-paulistao-1.1087982",
+     "https://www.oliberal.com/esportes/red-bull-bragantino-vence-o-fluminense-e-entra-na-sul-americana-1.1200760",
+     "https://www.gazetaesportiva.com/red-bull-bragantino/red-bull-bragantino-renova-contrato-com-o-tecnico-vagner-mancini/",
+     "https://www.gazetaesportiva.com/?p=3893752"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": null,
    "events": []
@@ -80694,7 +80833,82 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Corinthians",
+      "Santos"
+     ],
+     "ultimo": "30/08/2026, Brasileirão (25ª rodada): Corinthians 0x1 Santos, na Neo Química Arena, em São Paulo; gol de Christian Oliva no 1º tempo, no rebote de uma falta de Neymar que bateu na trave (Lance! e O Hoje)",
+     "maiores": [
+      "11/07/1920, Campeonato Paulista: Corinthians 11x0 Santos, apontada pelo Lance! como a maior goleada da história do Corinthians (Lance!, Lancepédia; uma só fonte)",
+      "01/2014, Campeonato Paulista: Santos 5x1 Corinthians, na Vila Belmiro, a maior vitória santista nos jogos do Paulistão em Santos listados pela Gazeta Esportiva desde 2010 (Gazeta Esportiva)"
+     ],
+     "marcantes": [
+      "09/03/2025, semifinal do Paulistão: Corinthians 2x1 Santos, na Neo Química Arena, em São Paulo; gols de Yuri Alberto e Rodrigo Garro (Corinthians) e Tiquinho Soares (Santos); o Corinthians foi à final (Diário do Grande ABC/Agência Estado e Lance!)",
+      "22/01/2026, Paulistão (4ª rodada): Santos 1x1 Corinthians, na Vila Belmiro; Yuri Alberto abriu o placar no 1º tempo e Gabigol empatou nos acréscimos do 2º tempo; Yuri Alberto também perdeu um pênalti (Diário do Grande ABC e Band)",
+      "15/03/2026, Brasileirão (6ª rodada): Santos 1x1 Corinthians, na Vila Belmiro; gols de Memphis Depay (Corinthians) e Gabigol (Santos), no 1º tempo (Gazeta Esportiva)",
+      "30/08/2026, Brasileirão (25ª rodada): Corinthians 0x1 Santos, na Neo Química Arena; gol de Christian Oliva, a primeira vitória do Santos em clássicos na temporada de 2026 (Lance! e O Hoje)"
+     ],
+     "decisoes": [
+      "09/03/2025, semifinal do Paulistão: Corinthians 2x1 Santos, na Neo Química Arena; o Corinthians eliminou o Santos e foi à final (Diário do Grande ABC/Agência Estado e Lance!)",
+      "Segundo levantamento do Lance! (Lancepédia), os dois clubes decidiram as finais do Paulistão de 2009 e 2013, vencidas pelo Corinthians, e a de 2011, vencida pelo Santos (uma só fonte; datas e placares não detalhados)"
+     ],
+     "curiosidades": [
+      "Levantamento do Lance! publicado em 24/10/2024 aponta 137 vitórias do Corinthians, 112 do Santos e 102 empates no clássico; é o número de uma só fonte, por isso não entra como total oficial do TSP",
+      "Nos 15 confrontos anteriores a 22/01/2026, segundo o Lance!, o Corinthians venceu 8, o Santos 4 e houve 3 empates (uma só fonte)",
+      "Pela Gazeta Esportiva, nos 12 jogos de Paulistão com mando do Santos entre 2010 e 2024, o Santos venceu 7, empatou 4 e perdeu 1 (o jogo de 2019, vencido pelo Santos no tempo normal e pelo Corinthians nos pênaltis, conta como vitória santista nesse levantamento)",
+      "Em 2026 foram três clássicos (Paulistão e duas vezes no Brasileirão): dois empates na Vila Belmiro e a vitória do Santos em Itaquera (Diário do Grande ABC, Band, Gazeta Esportiva, Lance! e O Hoje)"
+     ],
+     "fontes": [
+      "https://www.lance.com.br/futebol-nacional/santos-vence-o-corinthians-e-respira-no-brasileirao.html",
+      "https://ohoje.com/2026/08/30/santos-vence-corinthians-fora-de-casa-encerra-jejum-em-classicos-e-respira-na-luta-contra-o-z4/",
+      "https://www.gazetaesportiva.com/?p=3769681",
+      "https://www.dgabc.com.br/Noticia/4281035/corinthians-fica-confortavel-com-vantagem-magra-e-ve-gabigol-salvar-santos-com-empate-no-fim",
+      "https://www.band.com.br/esportes/gabigol-marca-no-fim-e-santos-arranca-empate-contra-o-corinthians-na-vila-202601222139",
+      "https://www.dgabc.com.br/Noticia/4208835/corinthians-aproveita-ausencia-de-neymar-derrota-o-santos-e-se-garante-na-final-do-paulistao",
+      "https://diariodonordeste.verdesmares.com.br/jogada/corinthians-aproveita-ausencia-de-neymar-derrota-o-santos-e-se-garante-na-final-do-paulistao-1.3627867",
+      "https://www.lance.com.br/santos/confira-o-retrospecto-recente-entre-santos-x-corinthians.html",
+      "https://www.gazetaesportiva.com/?p=3751912",
+      "https://www.lance.com.br/lancepedia/corinthians-santos-quem-venceu-mais-classicos.html",
+      "https://www.lance.com.br/lancepedia/maior-goleada-da-historia-do-corinthians.html",
+      "https://www.lance.com.br/lancepedia/corinthians-x-santos-em-mata-mata.html"
+     ]
+    },
+    "retrospecto": "O Clássico Alvinegro tem mais de um século de história. Um levantamento do Lance! de outubro de 2024 aponta vantagem corintiana, com 137 vitórias contra 112 do Santos e 102 empates, e o mesmo veículo registra como maior goleada do confronto o 11 a 0 do Corinthians em 11/07/1920, pelo Paulista. Nos mata-matas recentes, o Corinthians levou a melhor na semifinal do Paulistão de 2025: 2 a 1 na Neo Química Arena, em 09/03/2025, com gols de Yuri Alberto e Garro. Em 2026, os rivais empataram duas vezes na Vila Belmiro, ambas por 1 a 1 e com gol de Gabigol (Paulistão, em 22/01, e Brasileirão, em 15/03). O último encontro foi em 30/08/2026, pela 25ª rodada do Brasileirão: o Santos venceu por 1 a 0 em Itaquera, gol de Christian Oliva, e encerrou um jejum de vitórias em clássicos no ano.",
+    "analise": [
+     "Corinthians e Santos se enfrentam no domingo, 24/01/2027, pela 5ª rodada da 1ª fase do Paulistão 2027. São 16 clubes em turno único de 8 jogos: os 8 primeiros vão às quartas de final e os 2 últimos caem para a Série A2. O Corinthians tem o mando; horário e estádio ainda serão definidos pela Federação Paulista de Futebol.",
+     "O Corinthians terminou a 1ª fase do Paulistão 2026 em 5º, eliminou a Portuguesa nos pênaltis nas quartas e parou na semifinal diante do Novorizontino, que venceu por 1 a 0 em 28/02/2026. No Brasileirão, o clube trocou Fernando Diniz por Clarence Seedorf em 07/10/2026, com contrato até dezembro de 2027, e terminou em 12º, com 47 pontos, garantindo vaga na Copa Sul-Americana de 2027. Para a nova temporada, a presidência passa de Osmar Stabile para Sergio Janikian.",
+     "O Santos entrou nas quartas do Paulistão 2026 como 8º colocado, decidido no saldo de gols, e foi eliminado pelo Novorizontino, 2 a 1, em 22/02/2026. Com Cuca, contratado em março, o time reagiu no Brasileirão e fechou em 7º, com 56 pontos, voltando à Libertadores. Marcelo Teixeira foi reeleito presidente em 12/12/2026, e dois dias depois o clube renovou com Cuca até 31/12/2027.",
+     "O clássico chega com histórico recente equilibrado: em 2026, foram dois empates por 1 a 1 na Vila Belmiro e uma vitória santista por 1 a 0 em Itaquera, no último encontro. Na decisão mais recente entre os dois, porém, deu Corinthians, na semifinal estadual de 2025. Os dois rivais chegam a 2027 com técnico novo ou renovado e calendário continental pela frente."
+    ],
+    "fontes": [
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://www.gazetaesportiva.com/?p=3756954",
+     "https://www.gazetaesportiva.com/campeonatos/paulista/hugo-souza-brilha-nos-penaltis-corinthians-elimina-a-portuguesa-e-vai-a-semifinal/",
+     "https://www.band.com.br/esportes/novorizontino-vence-o-corinthians-e-vai-a-final-do-paulistao-202602282234",
+     "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-10/corinthians-anuncia-seedorf-como-novo-tecnico-ate-dezembro-de-2027",
+     "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-inicia-planejamento-de-2027-com-nova-gestao/",
+     "https://www.gazetaesportiva.com/times/corinthians/corinthians-evita-queda-licoes-temporada-2026/",
+     "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/paulistao-define-classificados-em-volta-de-neymar-e-goleada-do-santos",
+     "https://www.gazetaesportiva.com/?p=3756503",
+     "https://www.gazetaesportiva.com/?p=3898023",
+     "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+     "https://www.lance.com.br/futebol-nacional/santos-vence-o-corinthians-e-respira-no-brasileirao.html",
+     "https://ohoje.com/2026/08/30/santos-vence-corinthians-fora-de-casa-encerra-jejum-em-classicos-e-respira-na-luta-contra-o-z4/",
+     "https://www.gazetaesportiva.com/?p=3769681",
+     "https://www.dgabc.com.br/Noticia/4281035/corinthians-fica-confortavel-com-vantagem-magra-e-ve-gabigol-salvar-santos-com-empate-no-fim",
+     "https://www.band.com.br/esportes/gabigol-marca-no-fim-e-santos-arranca-empate-contra-o-corinthians-na-vila-202601222139",
+     "https://www.dgabc.com.br/Noticia/4208835/corinthians-aproveita-ausencia-de-neymar-derrota-o-santos-e-se-garante-na-final-do-paulistao",
+     "https://diariodonordeste.verdesmares.com.br/jogada/corinthians-aproveita-ausencia-de-neymar-derrota-o-santos-e-se-garante-na-final-do-paulistao-1.3627867",
+     "https://www.lance.com.br/santos/confira-o-retrospecto-recente-entre-santos-x-corinthians.html",
+     "https://www.gazetaesportiva.com/?p=3751912",
+     "https://www.lance.com.br/lancepedia/corinthians-santos-quem-venceu-mais-classicos.html",
+     "https://www.lance.com.br/lancepedia/maior-goleada-da-historia-do-corinthians.html",
+     "https://www.lance.com.br/lancepedia/corinthians-x-santos-em-mata-mata.html"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": {
     "casa": 42,
@@ -80750,7 +80964,52 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Guarani",
+      "Noroeste"
+     ],
+     "ultimo": "26/01/2025, Paulistão (4ª rodada da 1ª fase): Guarani 2x0 Noroeste, Estádio Brinco de Ouro da Princesa, Campinas; gols de Matheus Régis, aos 49 segundos do 1º tempo, e João Marcelo, no 2º tempo (A Cidade ON Campinas, com Agência Estado; JCNET/Sampi Bauru)",
+     "maiores": [],
+     "marcantes": [
+      "26/01/2025, Paulistão: Guarani 2x0 Noroeste, Brinco de Ouro da Princesa (Campinas); Matheus Régis abriu o placar com menos de um minuto e João Marcelo ampliou; o resultado deixou o Guarani na liderança do Grupo B, com 7 pontos (A Cidade ON Campinas; JCNET/Sampi Bauru)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "O TSP não encontrou registro de jogo oficial entre Guarani e Noroeste em 2026; o encontro mais recente localizado é o de 26/01/2025, pelo Paulistão."
+     ],
+     "fontes": [
+      "https://www.acidadeon.com/campinas/esportes/com-matheus-regis-fazendo-o-gol-mais-rapido-guarani-vence-noroeste-por-2-a-0/",
+      "https://sampi.net.br/bauru/noticias/2880915/esporte/2025/01/noroeste-perde-para-o-guarani-em-campinas-por-2-a-0",
+      "https://www.band.com.br/nacional/sp/noroeste-perde-para-o-guarani-fora-de-casa-pelo-paulistao"
+     ]
+    },
+    "retrospecto": "O último encontro entre Guarani e Noroeste localizado pelo TSP foi em 26/01/2025, pela 1ª fase do Paulistão, no Brinco de Ouro da Princesa, em Campinas. O Bugre venceu por 2 a 0, com um gol de Matheus Régis aos 49 segundos de jogo e outro de João Marcelo no segundo tempo, e assumiu a liderança do Grupo B (A Cidade ON Campinas; JCNET). O TSP não encontrou jogo oficial entre os dois em 2026 nem levantamento do retrospecto total com fonte.",
+    "analise": [
+     "Guarani e Noroeste se enfrentam pela 5ª rodada da 1ª fase do Paulistão 2027, no domingo, 24/01/2027. São 16 clubes e 8 jogos para cada um, em turno único; os 8 primeiros avançam às quartas de final e os 2 últimos são rebaixados para a Série A2. O Guarani tem o mando, e a FPF ainda vai definir o horário e o estádio.",
+     "O Guarani bateu na trave no Paulistão 2026: somou 12 pontos, os mesmos do Santos, e ficou fora das quartas pelo saldo de gols (Agência Brasil). Na Série C, terminou a 1ª fase em 10º e continua na terceira divisão em 2027 (Band). Para a nova temporada, o clube contratou o técnico Marquinhos Santos, que estava no Azuriz-PR e foi apresentado falando em reconstrução, e o executivo Carlos Frontini avisou que a folha salarial será menor (Band).",
+     "O Noroeste sofreu no Paulistão 2026, mas escapou: foi 14º na 1ª fase, com 8 pontos, e manteve a vaga na Série A1 (ABC do ABC). Na Série D, passou em 2º do grupo e caiu no mata-mata diante da Portuguesa-RJ; na Copa Paulista, parou na semifinal, eliminado pelo São José (Band). Para 2027, a SAF contratou o técnico Eduardo Souza, de 45 anos, que trabalhou no Atlético Goianiense na Série B de 2026, e anunciou nova comissão técnica (JCNET).",
+     "O jogo reúne dois clubes que chegam a 2027 com técnicos novos e em processo de reformulação depois de um Paulistão difícil. No encontro mais recente localizado, em janeiro de 2025, o Guarani venceu por 2 a 0 em Campinas (A Cidade ON; JCNET)."
+    ],
+    "fontes": [
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/paulistao-define-classificados-em-volta-de-neymar-e-goleada-do-santos",
+     "https://www.band.com.br/esportes/guarani-mais-concorrentes-c",
+     "https://www.band.com.br/esportes/guarani-anuncia-marquinhos-santos-como-novo-tecnico-para-2027",
+     "https://www.band.com.br/esportes/marquinhos-santos-fala-em-reconstrucao-e-pede-confianca-da-torcida-bugrina",
+     "https://www.band.com.br/esportes/frontini-confirma-reforcos-adiantados-e-folha-reduzida-no-guarani-para-2027",
+     "https://www.abcdoabc.com.br/paulistao-2026-confira-a-classificacao/",
+     "https://www.band.com.br/band-multi/bauru-e-marilia/noticias/noroeste-pede-para-a-portuguesa-rj-e-esta-fora-da-serie-d-202606290821",
+     "https://www.band.com.br/esportes/sao-jose-vence-noroeste-e-avanca-a-final-da-copa-paulista",
+     "https://sampi.net.br/bauru/noticias/3012872/esporte/2026/10/eduardo-souza-e-o-novo-tecnico-do-noroeste-para-o-paulistao-2027",
+     "https://sampi.net.br/bauru/noticias/3016720/esporte/2026/11/noroeste-anuncia-tres-reforcos-para-a-comissao-tecnica",
+     "https://www.acidadeon.com/campinas/esportes/com-matheus-regis-fazendo-o-gol-mais-rapido-guarani-vence-noroeste-por-2-a-0/",
+     "https://sampi.net.br/bauru/noticias/2880915/esporte/2025/01/noroeste-perde-para-o-guarani-em-campinas-por-2-a-0",
+     "https://www.band.com.br/nacional/sp/noroeste-perde-para-o-guarani-fora-de-casa-pelo-paulistao"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": null,
    "events": []
@@ -80793,7 +81052,50 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Mirassol",
+      "Primavera"
+     ],
+     "ultimo": "14/01/2026, Paulistão (2ª rodada): Primavera 3x1 Mirassol, no Estádio Ítalo Mário Limongi, em Indaiatuba; gols de Gabriel Poveda (pênalti), Ligger e Paulo Baya para o Primavera e de André Luís para o Mirassol (Terra; Estadão Conteúdo via IstoÉ; Gazeta Esportiva)",
+     "maiores": [],
+     "marcantes": [
+      "14/01/2026, Paulistão (2ª rodada): Primavera 3x1 Mirassol, Estádio Ítalo Mário Limongi (Indaiatuba), na reabertura do estádio reformado; gols de Gabriel Poveda (pênalti), Ligger e Paulo Baya; André Luís descontou. Foi a primeira vitória do Primavera na elite do Paulistão (Terra; Estadão Conteúdo via IstoÉ; Gazeta Esportiva)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "A vitória de 14/01/2026 foi a primeira do Primavera na história da Série A1 do Paulistão, segundo o Estadão Conteúdo (publicado pela IstoÉ).",
+      "O TSP não localizou, em fonte aceita, confrontos oficiais entre os dois clubes antes de 2026, ano de estreia do Primavera na Série A1."
+     ],
+     "fontes": [
+      "https://www.terra.com.br/esportes/mirassol/mirassol-e-derrotado-pelo-primavera-no-paulistao,c184ee8f31954048cbc023f1e5a306c2lb2evnzu.html",
+      "https://istoe.com.br/primavera-bate-o-forte-mirassol-e-comemora-a-sua-primeira-vitoria-na-historia-no-paulistao",
+      "https://www.gazetaesportiva.com/minuto-a-minuto/paulistao-2026/primavera-sp-x-mirassol/237203/"
+     ]
+    },
+    "retrospecto": "Mirassol e Primavera se enfrentaram pela primeira vez na elite paulista em 14/01/2026, pela 2ª rodada do Paulistão, e o caçula levou a melhor: 3 a 1 no Estádio Ítalo Mário Limongi, em Indaiatuba, reaberto após reforma. Gabriel Poveda, de pênalti, e Ligger abriram 2 a 0 ainda no primeiro tempo, André Luís descontou e Paulo Baya fechou o placar na etapa final (Terra; Estadão Conteúdo; Gazeta Esportiva). Foi a primeira vitória do Primavera na história da Série A1. O TSP não localizou, em fonte aceita, jogos oficiais anteriores entre os dois nem um levantamento do retrospecto total.",
+    "analise": [
+     "Mirassol e Primavera jogam no domingo, 24/01/2027, pela 5ª rodada da 1ª fase do Paulistão 2027, com mando do Mirassol. Horário e estádio ainda serão definidos pela FPF. São 16 clubes em turno único de 8 jogos na 1ª fase: os 8 primeiros avançam às quartas de final e os 2 últimos são rebaixados para a Série A2.",
+     "O Mirassol teve um 2026 de altos e baixos. No Paulistão, perdeu para a Portuguesa na última rodada da 1ª fase e terminou em 11º, fora das quartas (Band). Na estreia em Libertadores, parou nas oitavas de final diante da LDU, e no Brasileirão confirmou a permanência na rodada final, mesmo com a derrota por 1 a 0 para o Grêmio em 02/12/2026 (Lance!). Para 2027, Rafael Guanaes saiu ao fim do contrato (O Liberal), e o clube acertou em 09/12/2026 a volta de Mozart, técnico do primeiro acesso à Série A (Gazeta Esportiva).",
+     "O Primavera estreou na elite em 2026, se manteve na Série A1 e conquistou a primeira vaga de sua história na Série D, que disputa em 2027 (ABC do ABC). No ano do centenário, o clube anunciou em 09/10/2026 o técnico Ramon Menezes, ex-comandante da Seleção Brasileira, no lugar de Rafael Marques (Lance!). Até 20/12/2026, o TSP não havia localizado reforços oficializados pelo clube em fonte aceita.",
+     "O reencontro coloca frente a frente um clube que disputou Libertadores e Série A em 2026 e o caçula que o surpreendeu no único duelo entre eles na elite. Agora o jogo é no interior, com mando do Mirassol, e os dois chegam com técnicos novos: Mozart de um lado e Ramon Menezes do outro."
+    ],
+    "fontes": [
+     "https://www.terra.com.br/esportes/mirassol/mirassol-e-derrotado-pelo-primavera-no-paulistao,c184ee8f31954048cbc023f1e5a306c2lb2evnzu.html",
+     "https://istoe.com.br/primavera-bate-o-forte-mirassol-e-comemora-a-sua-primeira-vitoria-na-historia-no-paulistao",
+     "https://www.gazetaesportiva.com/minuto-a-minuto/paulistao-2026/primavera-sp-x-mirassol/237203/",
+     "https://www.nsctotal.com.br/esportes/primavera-x-mirassol-no-paulistao-2026-horario-e-onde-assistir-ao-vivo",
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://www.band.com.br/band-multi/rio-preto-e-aracatuba/noticias/mirassol-perde-para-a-portuguesa-e-se-despede-do-paulistao-2026-202602160951",
+     "https://www.lance.com.br/futebol-nacional/gremio-bate-o-mirassol-e-os-dois-se-mantem-na-serie-a.html",
+     "https://www.oliberal.com/esportes/mirassol-anuncia-saida-de-rafael-guanaes-apos-permanencia-na-serie-a-do-brasileirao-1.1201118",
+     "https://www.gazetaesportiva.com/times/mirassol/mirassol-acerta-retorno-de-mozart-para-2027/",
+     "https://abcdoabc.com.br/thales-oleques-primavera-permanencia-paulista/",
+     "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": null,
    "events": []
@@ -80836,7 +81138,60 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Palmeiras",
+      "Ferroviária"
+     ],
+     "ultimo": "26/02/2023, Paulistão (11ª rodada): Palmeiras 2x1 Ferroviária, no Allianz Parque, em São Paulo; gols de Gabriel Menino e Raphael Veiga para o Palmeiras e de Matheus Lucas para a Ferroviária (site oficial do Palmeiras; Gazeta Esportiva)",
+     "primeiro": "05/07/1953: Palmeiras 4x1 Ferroviária, na Fonte Luminosa, em Araraquara (levantamento do site oficial do Palmeiras, fonte única)",
+     "maiores": [],
+     "marcantes": [
+      "26/02/2023, Paulistão: Palmeiras 2x1 Ferroviária, Allianz Parque; Gabriel Menino e Raphael Veiga marcaram para o Palmeiras e Matheus Lucas descontou nos acréscimos (site oficial do Palmeiras; Gazeta Esportiva)",
+      "25/02/2017, Paulistão (6ª rodada): Palmeiras 4x1 Ferroviária, Allianz Parque; gols de Keno, Michel Bastos, Borja (na estreia pelo clube) e Róger Guedes; Alan Mineiro descontou de pênalti (site oficial do Palmeiras; Gazeta Esportiva)",
+      "28/02/2016, Paulistão (7ª rodada): Palmeiras 1x2 Ferroviária, Allianz Parque; Fernando Gabriel abriu o placar, Cristaldo empatou e Rafinha fez o gol da vitória visitante nos acréscimos (site oficial do Palmeiras; Lance!)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "Segundo levantamento do site oficial do Palmeiras, publicado em fevereiro de 2023 (fonte única), o jogo daquele ano foi o 97º entre os clubes, com 58 vitórias do Palmeiras, 26 empates e 13 vitórias da Ferroviária; 184 gols alviverdes e 101 da Ferroviária.",
+      "Pelo mesmo levantamento do Palmeiras (fonte única), de 1988 a fevereiro de 2023 foram 22 jogos, com 15 vitórias palmeirenses, 6 empates e só uma derrota, a de 2016 no Allianz Parque.",
+      "Depois do jogo de 2023, a Ferroviária caiu para a Série A2, e os clubes não se enfrentaram em jogo oficial em 2024, 2025 e 2026: o duelo de 2027 é o reencontro depois de quase quatro anos."
+     ],
+     "fontes": [
+      "https://www.palmeiras.com.br/?p=237581",
+      "https://www.gazetaesportiva.com/?p=3317210",
+      "https://www.palmeiras.com.br/?p=68872",
+      "https://www.gazetaesportiva.com/times/palmeiras/borja-estreia-com-gol-palmeiras-joga-bem-e-goleia-ferroviaria/",
+      "https://palmeiras.com.br/noticias/palmeiras-sofre-gol-no-ultimo-minuto-e-e-superado-pela-ferroviaria-no-allianz-parque/",
+      "https://www.lance.com.br/palmeiras/atuacoes-empaca-contra-organizada-ferroviaria.html"
+     ]
+    },
+    "retrospecto": "Palmeiras e Ferroviária se enfrentam desde 05/07/1953, quando o time da capital venceu por 4 a 1 em Araraquara. Levantamento do site oficial do Palmeiras, de fevereiro de 2023, aponta 97 jogos, com 58 vitórias alviverdes, 26 empates e 13 triunfos da Ferroviária (número de uma só fonte). O último encontro foi em 26/02/2023, pela 11ª rodada do Paulistão: 2 a 1 para o Palmeiras no Allianz Parque, com gols de Gabriel Menino e Raphael Veiga e desconto de Matheus Lucas no fim. Entre os jogos marcantes recentes estão a goleada por 4 a 1 de 25/02/2017, que teve a estreia de Borja com gol, e a vitória da Ferroviária por 2 a 1 em 28/02/2016, decidida por Rafinha nos acréscimos, em pleno Allianz Parque.",
+    "analise": [
+     "Palmeiras e Ferroviária se encontram no domingo, 24/01/2027, pela 5ª rodada da 1ª fase do Paulistão 2027, com mando do Palmeiras. Horário e estádio ainda serão definidos pela FPF. O torneio reúne 16 clubes em turno único de 8 jogos na 1ª fase: os 8 primeiros vão às quartas de final e os 2 últimos caem para a Série A2.",
+     "O Palmeiras chega como atual campeão paulista, depois de vencer o Novorizontino nos dois jogos da final de 2026 (Gazeta Esportiva). No restante do ano, levantou a Libertadores ao bater o Estudiantes por 1 a 0 em 28/11/2026 (CNN Brasil) e a Copa do Brasil ao superar o Grêmio por 2 a 1 em 06/12/2026 (Lance!). A única queda foi nos pênaltis diante do Mamelodi Sundowns, na Copa Intercontinental, em 12/12/2026 (Terra).",
+     "A Ferroviária volta à elite estadual depois de cair em 2023: conquistou o acesso em 2026 com a melhor campanha da Série A2 (Band). No segundo semestre, foi vice-campeã da Série C, perdendo a final para o Maringá, e garantiu lugar na Série B de 2027 (O Liberal). Em 14/12/2026, o diretor executivo Jorge Macedo, que montou os elencos dos três acessos, pediu para sair, segundo o site oficial do clube. Até 20/12/2026, o TSP não havia localizado anúncio oficial do técnico para 2027.",
+     "O confronto junta o clube mais vencedor da temporada brasileira de 2026 e um rival do interior que vive fase de reconstrução e de acessos seguidos. Será o primeiro encontro oficial entre eles desde 26/02/2023. Historicamente, o Palmeiras leva grande vantagem, mas a Ferroviária já surpreendeu no Allianz Parque, em 2016."
+    ],
+    "fontes": [
+     "https://www.palmeiras.com.br/?p=237581",
+     "https://www.gazetaesportiva.com/?p=3317210",
+     "https://www.palmeiras.com.br/?p=68872",
+     "https://www.gazetaesportiva.com/times/palmeiras/borja-estreia-com-gol-palmeiras-joga-bem-e-goleia-ferroviaria/",
+     "https://palmeiras.com.br/noticias/palmeiras-sofre-gol-no-ultimo-minuto-e-e-superado-pela-ferroviaria-no-allianz-parque/",
+     "https://www.lance.com.br/palmeiras/atuacoes-empaca-contra-organizada-ferroviaria.html",
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://www.gazetaesportiva.com/?p=3760361",
+     "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/",
+     "https://www.lance.com.br/futebol-nacional/campeao-palmeiras-vence-o-gremio-e-conquista-o-penta-da-copa-do-brasil.html",
+     "https://www.terra.com.br/esportes/palmeiras/gustavo-gomez-e-felipe-anderson-perdem-penaltis-e-palmeiras-cai-no-mundial,69ace6d1aaee90843d0925fcbd9a36aeyjawf15c.html",
+     "https://www.band.com.br/esportes/ituano-perde-penalti-e-ferroviaria-garante-volta-a-serie-a1-do-paulistao-202604302058",
+     "https://www.oliberal.com/esportes/maringa-vence-a-ferroviaria-em-araraquara-e-coroa-acesso-com-titulo-da-serie-c-1.1186438",
+     "https://ferroviariasaf.com/2026/12/16/apos-conquistar-tres-acessos-jorge-macedo-se-despede-da-ferroviaria/"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": null,
    "events": []
@@ -80879,7 +81234,71 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "Portuguesa",
+      "Juventus"
+     ],
+     "ultimo": "10/02/2019, Paulistão Série A2 (6ª rodada): Juventus 4 x 1 Portuguesa, na Rua Javari, com gols de Adilson (2), Medina e Cesinha para o Juventus e Lucas Bahia para a Lusa (Gazeta Esportiva). É o encontro mais recente que o TSP confirmou em fonte aceita; jogos posteriores, se houve, não tiveram o resultado confirmado.",
+     "maiores": [
+      "10/02/2019, Paulistão Série A2: Juventus 4 x 1 Portuguesa, na Rua Javari, com 4.504 torcedores (Gazeta Esportiva)"
+     ],
+     "marcantes": [
+      "30/01/2008, Paulistão (5ª rodada): Juventus 3 x 2 Portuguesa, na Rua Javari; gols de Lima, Marcos Vinícius e Alain Dellon para o Juventus e Christian (2) para a Portuguesa (Jornal de Brasília)",
+      "03/02/2016, Paulistão Série A2: Portuguesa 0 x 1 Juventus, no Canindé; gol de Adriano Paulista. Foi a primeira vitória do Juventus no Canindé em 33 anos (Lance!)",
+      "23/03/2017, Paulistão Série A2 (12ª rodada): Juventus 3 x 1 Portuguesa, na Rua Javari; gols de Caihame, Léo Ribeiro e Jorge Mauá para o Juventus e Leandro Domingues para a Lusa (Gazeta Esportiva)",
+      "15/08/2018, Copa Paulista (4ª rodada): Portuguesa 0 x 0 Juventus, no Canindé (Gazeta Esportiva)",
+      "10/02/2019, Paulistão Série A2: Juventus 4 x 1 Portuguesa, na Rua Javari; gols de Adilson (2), Medina e Cesinha; Lucas Bahia descontou (Gazeta Esportiva)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "Segundo o Lance!, antes do 1 a 0 de 03/02/2016, a última vitória do Juventus sobre a Portuguesa no Canindé tinha sido em 1983, também por 1 a 0, pelo Paulistão.",
+      "Em julho de 2017, pela Copa Paulista, a Portuguesa venceu por 3 a 0 no Canindé, com dois gols de Marcelinho Paraíba e um de Luizinho (Lance!). O dia exato do jogo não ficou claro na fonte.",
+      "Em 2018, a Gazeta Esportiva tratou o duelo como um confronto de 94 anos entre dois clubes tradicionais da capital.",
+      "Na Série A2 de 2018 houve ainda um 0 a 0 entre os dois, noticiado pela Gazeta Esportiva em 18/03/2018.",
+      "O TSP não encontrou em fonte aceita um levantamento do retrospecto total; por isso a página não traz número de jogos, vitórias ou empates."
+     ],
+     "fontes": [
+      "https://jornaldebrasilia.com.br/futebol/juventus-apronta-e-portuguesa-deve-se-complicar-na-tabela-do-paulistao/",
+      "https://www.lance.com.br/futebol-nacional/juventus-volta-vencer-portuguesa-caninde-apos-anos.html",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/juventus-faz-dois-no-fim-e-vence-a-portuguesa-pelo-paulista-a2/",
+      "https://www.gazetaesportiva.com/?p=2560090",
+      "https://www.gazetaesportiva.com/campeonatos/copa-paulista/tradicional-duelo-entre-lusa-e-juventus-acaba-empatado-sem-gols/",
+      "https://www.gazetaesportiva.com/campeonatos/paulista-a2/com-a-javari-lotada-juventus-goleia-a-portuguesa-pela-a2/",
+      "https://www.lance.com.br/portuguesa/massacra-juventus-mantem-invicta-copa-paulista.html"
+     ]
+    },
+    "retrospecto": "Portuguesa e Juventus fazem um dos clássicos mais antigos da capital, que a Gazeta Esportiva descreveu em 2018 como um duelo de 94 anos. Nos encontros mais recentes que o TSP confirmou em fonte aceita, o Juventus levou a melhor: venceu por 1 a 0 no Canindé em 03/02/2016, pela Série A2, encerrando um jejum de 33 anos sem ganhar da Lusa naquele estádio (Lance!), e fez 3 a 1 na Rua Javari em 23/03/2017 (Gazeta Esportiva). A Lusa respondeu com um 3 a 0 no Canindé pela Copa Paulista de julho de 2017, com dois gols de Marcelinho Paraíba (Lance!). Em 2018 houve dois empates sem gols, pela A2 e pela Copa Paulista (Gazeta Esportiva). O último encontro confirmado foi em 10/02/2019, pela A2, quando o Juventus goleou por 4 a 1 numa Javari lotada (Gazeta Esportiva). Não há levantamento do retrospecto total em fonte aceita.",
+    "analise": [
+     "Jogo da 5ª rodada da 1ª fase do Paulistão 2027, marcado para domingo, 24/01/2027, com horário e estádio ainda a definir pela FPF. A primeira fase reúne 16 clubes em turno único de 8 jogos: os 8 primeiros vão às quartas de final e os 2 últimos caem para a Série A2. O mando é da Portuguesa.",
+     "A Portuguesa terminou a 1ª fase do Paulistão 2026 em 4º, com 15 pontos (Agência Brasil), e caiu nas quartas de final para o Corinthians, nos pênaltis, em 22/02/2026 (Gazeta Esportiva). No Brasileiro, foi eliminada pelo Uberlândia na Série D e seguirá na quarta divisão em 2027 (Diário do Grande ABC). Para a nova temporada, acertou com o técnico Márcio Zanardi (Gazeta Esportiva), apresentou o atacante Romarinho, ex-Corinthians (CNN Brasil), e fechou com o atacante Ryan Evaristo, de 18 anos (Lance!). Com o Canindé em obras, a Lusa vai mandar seus jogos de 2027 na Arena Inamar, em Diadema (Diário do Grande ABC).",
+     "O Juventus volta à elite como campeão da Série A2 de 2026. O acesso veio contra o Votuporanguense, em 28/04/2026 (CNN Brasil), e o título saiu na final contra a Ferroviária, com gol nos acréscimos (Band e Gazeta Esportiva). Para a Série A1, o clube anunciou sete reforços, entre eles o lateral-esquerdo Mário Sérgio e os atacantes Pedrinho e Max (Gazeta Esportiva, 10/12/2026).",
+     "O reencontro marca a volta do clássico da capital à primeira divisão do Paulistão. Nos duelos que o TSP confirmou em fonte aceita entre 2016 e 2019, pela Série A2 e pela Copa Paulista, o Juventus venceu três vezes, a Portuguesa uma e houve dois empates. Agora, a Lusa, que vem de quartas de final, recebe um Juventus recém-promovido e com elenco reforçado, num jogo que pode pesar tanto na briga pelas quartas quanto na luta contra a queda."
+    ],
+    "fontes": [
+     "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-02/paulistao-define-classificados-em-volta-de-neymar-e-goleada-do-santos",
+     "https://www.gazetaesportiva.com/campeonatos/paulista/hugo-souza-brilha-nos-penaltis-corinthians-elimina-a-portuguesa-e-vai-a-semifinal/",
+     "https://www.dgabc.com.br/Noticia/4337411/portuguesa-e-eliminada-na-serie-d-e-frustra-planos-da-saf-de-voltar-a-primeira-divisao-em-2029",
+     "https://www.gazetaesportiva.com/times/portuguesa/",
+     "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/ex-corinthians-romarinho-e-apresentado-como-novo-reforco-da-portuguesa/",
+     "https://www.lance.com.br/corinthians/corinthians-acerta-saida-de-atacante-para-portuguesa.html",
+     "https://www.dgabc.com.br/Noticia/4368329/agua-santa-cede-arena-inamar-para-a-portuguesa-em-2027",
+     "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/juventus-elimina-votuporanguense-e-retorna-a-serie-a1-do-paulistao/",
+     "https://www.band.com.br/esportes/juventus-marca-nos-acrescimos-vence-a-ferroviaria-e-conquista-o-titulo-do-paulistao-a-2-202605132206",
+     "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-marca-no-fim-bate-ferroviaria-e-ganha-o-bi-da-serie-a2-do-paulista/",
+     "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/",
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://jornaldebrasilia.com.br/futebol/juventus-apronta-e-portuguesa-deve-se-complicar-na-tabela-do-paulistao/",
+     "https://www.lance.com.br/futebol-nacional/juventus-volta-vencer-portuguesa-caninde-apos-anos.html",
+     "https://www.gazetaesportiva.com/campeonatos/paulista-a2/juventus-faz-dois-no-fim-e-vence-a-portuguesa-pelo-paulista-a2/",
+     "https://www.gazetaesportiva.com/?p=2560090",
+     "https://www.gazetaesportiva.com/campeonatos/copa-paulista/tradicional-duelo-entre-lusa-e-juventus-acaba-empatado-sem-gols/",
+     "https://www.gazetaesportiva.com/campeonatos/paulista-a2/com-a-javari-lotada-juventus-goleia-a-portuguesa-pela-a2/",
+     "https://www.lance.com.br/portuguesa/massacra-juventus-mantem-invicta-copa-paulista.html"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": null,
    "events": []
@@ -80922,20 +81341,81 @@
     "away": null
    },
    "penaltis": "",
-   "prejogo": {},
+   "prejogo": {
+    "confronto": {
+     "times": [
+      "São Bernardo",
+      "São Paulo"
+     ],
+     "ultimo": "15/01/2026, Paulistão (2ª rodada): São Paulo 1x0 São Bernardo, no MorumBis, em São Paulo, às 21h45; gol de Luciano no 2º tempo, após escanteio (Gazeta Esportiva, Diário do Grande ABC e Band)",
+     "primeiro": "2011: São Paulo 3x0 São Bernardo, no Morumbi, apontado pela Gazeta Esportiva como o primeiro jogo da história entre os clubes (Gazeta Esportiva)",
+     "maiores": [
+      "2022, Paulistão: São Paulo 4x1 São Bernardo (Gazeta Esportiva; estádio e data exata não informados)",
+      "2016, Paulistão: São Bernardo 3x1 São Paulo, no Pacaembu (Gazeta Esportiva)"
+     ],
+     "marcantes": [
+      "23/02/2025, Paulistão (12ª e última rodada da fase de grupos): São Bernardo 1x3 São Paulo, no Estádio Primeiro de Maio, em São Bernardo do Campo; André Silva (2) e Arboleda para o São Paulo, Fabrício Daniel, de pênalti, para o São Bernardo; o São Paulo garantiu o 1º lugar do Grupo C (Diário do Grande ABC e Gazeta Esportiva)",
+      "2023, Paulistão: São Bernardo 1x0 São Paulo, no Morumbi (Gazeta Esportiva)",
+      "15/01/2026, Paulistão (2ª rodada): São Paulo 1x0 São Bernardo, no MorumBis, sob forte chuva; gol de Luciano no 2º tempo, primeira vitória do São Paulo naquele estadual (Gazeta Esportiva, Diário do Grande ABC e Band)"
+     ],
+     "decisoes": [],
+     "curiosidades": [
+      "Segundo a Gazeta Esportiva (15/01/2026), o São Paulo tinha, até ali, 50% de aproveitamento como mandante contra o São Bernardo: em quatro jogos, duas vitórias e duas derrotas (uma só fonte)",
+      "O São Bernardo já venceu o São Paulo dentro do Morumbi, por 1 a 0, em 2023 (Gazeta Esportiva)",
+      "Nos dois últimos encontros oficiais, em 2025 e 2026, deu São Paulo (Diário do Grande ABC, Gazeta Esportiva e Band)"
+     ],
+     "fontes": [
+      "https://www.gazetaesportiva.com/?p=3750086",
+      "https://www.dgabc.com.br/Noticia/4279701/sao-paulo-ganha-vida-com-luciano-bate-sao-bernardo-e-vence-a-primeira-pelo-paulistao",
+      "https://www.band.com.br/esportes/sao-paulo-sofre-mas-vence-o-sao-bernardo-no-morumbi-e-respira-no-paulistao-202601160002",
+      "https://www.dgabc.com.br/Noticia/4279406/sao-paulo-x-sao-bernardo-pelo-paulistao-veja-onde-assistir-e-provaveis-escalacoes",
+      "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-possui-aproveitamento-ruim-como-mandante-diante-do-sao-bernardo-veja/",
+      "https://www.dgabc.com.br/Noticia/4205886/com-2-gols-de-andre-silva-sao-paulo-volta-a-vencer-no-paulista-e-joga-quartas-no-morumbis",
+      "https://www.gazetaesportiva.com/?p=3629060"
+     ]
+    },
+    "retrospecto": "São Bernardo e São Paulo têm um confronto recente e alternado. Segundo a Gazeta Esportiva, o primeiro jogo foi em 2011, com vitória são-paulina por 3 a 0 no Morumbi; o time do ABC respondeu com um 3 a 1 no Pacaembu em 2016 e com um 1 a 0 dentro do Morumbi em 2023, enquanto o Tricolor fez 4 a 1 em 2022. Nos dois encontros seguintes, deu São Paulo: 3 a 1 no Primeiro de Maio, em 23/02/2025, com dois gols de André Silva, e 1 a 0 no MorumBis, em 15/01/2026, gol de Luciano no 2º tempo, sob forte chuva, pela 2ª rodada do Paulistão. Esse é o último encontro entre os clubes.",
+    "analise": [
+     "São Bernardo e São Paulo jogam no domingo, 24/01/2027, pela 5ª rodada da 1ª fase do Paulistão 2027. São 16 clubes em turno único de 8 jogos: os 8 primeiros avançam às quartas de final e os 2 últimos são rebaixados para a Série A2. O mando é do São Bernardo; horário e estádio ainda dependem da definição da Federação Paulista de Futebol.",
+     "O São Bernardo fechou o Paulistão 2026 em 13º, com duas vitórias, dois empates e quatro derrotas. Na estreia na Série B, chegou a liderar a competição, mas perdeu força e terminou em 11º, com 53 pontos, longe do acesso. Vinícius Bergantin saiu para a Chapecoense, e em 02/12/2026 o clube apresentou Cauan de Almeida, de 37 anos, que em 2026 conquistou a Recopa Catarinense e a Copa Sul-Sudeste pelo Avaí.",
+     "O São Paulo foi 6º na 1ª fase do Paulistão 2026, eliminou o Red Bull Bragantino nas quartas e caiu na semifinal para o Palmeiras, 2 a 1, em 01/03/2026. No Brasileirão, terminou em 11º, com 49 pontos; o empate com o Athletico-PR na última rodada marcou a despedida de Dorival Júnior. O presidente eleito Marcelo Portugal Gouvêa, que assume em 01/01/2027, confirmou acertos com técnico e executivo; segundo Terra e ESPN, são Rafael Guanaes, ex-Mirassol, e Cícero Souza.",
+     "Os dois times chegam a 2027 com técnico novo. O São Paulo venceu os dois encontros mais recentes, em 2025 e 2026, mas o São Bernardo já sabe o que é derrotar o Tricolor, inclusive dentro do Morumbi, em 2023. Desta vez o mando é do clube do ABC."
+    ],
+    "fontes": [
+     "https://www.gazetaesportiva.com/?p=3893752",
+     "https://www.dgabc.com.br/Noticia/4368101/paulistao-2027-veja-os-oito-adversarios-do-sao-bernardo-fc",
+     "https://www.gazetaesportiva.com/?p=3757661",
+     "https://www.dgabc.com.br/Noticia/4369143/apos-termino-da-serie-b-sao-bernardo-fc-busca-substituto-para-bergantin",
+     "https://www.dgabc.com.br/Noticia/4372031/sao-bernardo-fc-anuncia-cauan-de-almeida-como-novo-tecnico-para-2027",
+     "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/novorizontino-e-campeao-da-serie-b",
+     "https://www.gazetaesportiva.com/?p=3896595",
+     "https://www.oliberal.com/esportes/sao-paulo-supera-crise-politica-bate-o-bragantino-e-vai-as-semifinais-do-paulistao-1.1087982",
+     "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-sao-paulo-semifinal-paulistao/",
+     "https://www.gazetaesportiva.com/?p=3897574",
+     "https://www.terra.com.br/esportes/sao-paulo/novo-presidente-do-sao-paulo-confirma-acertos-com-executivo-e-tecnico,c0272ed6d9be801632fb5e4d3ea614e4w38058c9.html",
+     "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17628275/lucas-fica-luciano-que-sao-paulo-planeja-2027-guanaes-como-base-deve-ganhar-espaco",
+     "https://www.gazetaesportiva.com/?p=3750086",
+     "https://www.dgabc.com.br/Noticia/4279701/sao-paulo-ganha-vida-com-luciano-bate-sao-bernardo-e-vence-a-primeira-pelo-paulistao",
+     "https://www.band.com.br/esportes/sao-paulo-sofre-mas-vence-o-sao-bernardo-no-morumbi-e-respira-no-paulistao-202601160002",
+     "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-possui-aproveitamento-ruim-como-mandante-diante-do-sao-bernardo-veja/",
+     "https://www.dgabc.com.br/Noticia/4205886/com-2-gols-de-andre-silva-sao-paulo-volta-a-vencer-no-paulista-e-joga-quartas-no-morumbis",
+     "https://www.gazetaesportiva.com/?p=3629060"
+    ],
+    "atualizado": "2026-12-25T15:28:00-03:00"
+   },
    "escalacoes": {},
    "previsao": {
-    "casa": 49,
-    "empate": 26,
-    "fora": 25,
+    "casa": 47,
+    "empate": 27,
+    "fora": 26,
     "placar": "1x0",
     "gols_esperados": [
-     1.48,
-     0.99
+     1.41,
+     0.98
     ],
     "base": [
-     37,
-     41
+     38,
+     42
     ]
    },
    "events": []
@@ -81202,7 +81682,7 @@
     "placar": "1x0",
     "gols_esperados": [
      1.8,
-     0.61
+     0.6
     ],
     "base": [
      48,
@@ -81308,17 +81788,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 42,
-    "empate": 30,
-    "fora": 28,
+    "casa": 45,
+    "empate": 29,
+    "fora": 26,
     "placar": "1x0",
     "gols_esperados": [
-     1.19,
-     0.91
+     1.24,
+     0.88
     ],
     "base": [
-     41,
-     36
+     42,
+     37
     ]
    },
    "events": []
@@ -81627,12 +82107,12 @@
     "fora": 26,
     "placar": "1x0",
     "gols_esperados": [
-     1.4,
-     0.98
+     1.43,
+     0.97
     ],
     "base": [
-     37,
-     36
+     38,
+     37
     ]
    },
    "events": []
@@ -81680,14 +82160,14 @@
    "previsao": {
     "casa": 25,
     "empate": 30,
-    "fora": 46,
+    "fora": 45,
     "placar": "0x1",
     "gols_esperados": [
      0.82,
-     1.23
+     1.2
     ],
     "base": [
-     41,
+     42,
      48
     ]
    },
@@ -81734,16 +82214,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 47,
+    "casa": 46,
     "empate": 28,
-    "fora": 25,
+    "fora": 26,
     "placar": "1x0",
     "gols_esperados": [
-     1.33,
-     0.87
+     1.32,
+     0.92
     ],
     "base": [
-     36,
+     37,
      42
     ]
    },
@@ -81919,16 +82399,16 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 43,
+    "casa": 42,
     "empate": 26,
-    "fora": 31,
+    "fora": 32,
     "placar": "1x1",
     "gols_esperados": [
-     1.44,
-     1.17
+     1.43,
+     1.21
     ],
     "base": [
-     49,
+     50,
      47
     ]
    },
@@ -81975,17 +82455,17 @@
    "prejogo": {},
    "escalacoes": {},
    "previsao": {
-    "casa": 67,
+    "casa": 66,
     "empate": 21,
     "fora": 13,
     "placar": "1x0",
     "gols_esperados": [
-     1.92,
+     1.9,
      0.69
     ],
     "base": [
-     37,
-     41
+     38,
+     42
     ]
    },
    "events": []
@@ -95241,6 +95721,52 @@
    "temporada": 2026,
    "obs": "",
    "fontes": [
+    "https://www.terra.com.br/esportes/mirassol/mirassol-e-derrotado-pelo-primavera-no-paulistao,c184ee8f31954048cbc023f1e5a306c2lb2evnzu.html",
+    "https://www.gazetaesportiva.com/minuto-a-minuto/paulistao-2026/primavera-sp-x-mirassol/237203/"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001390,
+    "timestamp": 1768428000,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "Estádio Ítalo Mário Limongi",
+     "city": "Indaiatuba"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900067,
+     "name": "Primavera"
+    },
+    "away": {
+     "id": 900015,
+     "name": "Mirassol"
+    }
+   },
+   "goals": {
+    "home": 3,
+    "away": 1
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a1_2026",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
     "https://www.dgabc.com.br/Noticia/4279474/allan-marca-e-palmeiras-derrota-o-santos-em-classico-com-destaque-para-goleiros-no-paulistao",
     "https://jovempan.com.br/esportes/futebol/palmeiras/palmeiras-vence-o-santos-por-1-a-0-com-gol-de-allan.html"
    ],
@@ -95393,6 +95919,52 @@
      "detail": "Normal Goal"
     }
    ]
+  },
+  {
+   "liga": "paulistao_a1_2026",
+   "temporada": 2026,
+   "obs": "",
+   "fontes": [
+    "https://www.gazetaesportiva.com/?p=3750086",
+    "https://www.dgabc.com.br/Noticia/4279701/sao-paulo-ganha-vida-com-luciano-bate-sao-bernardo-e-vence-a-primeira-pelo-paulistao"
+   ],
+   "sem_hora": false,
+   "fonte_calendario": "",
+   "fixture": {
+    "id": 91001389,
+    "timestamp": 1768524300,
+    "status": {
+     "short": "FT",
+     "elapsed": 90
+    },
+    "venue": {
+     "name": "MorumBis",
+     "city": "São Paulo"
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900009,
+     "name": "São Paulo"
+    },
+    "away": {
+     "id": 900031,
+     "name": "São Bernardo"
+    }
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
   },
   {
    "liga": "paulistao_a1_2026",
@@ -101134,17 +101706,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 38,
+    "casa": 40,
     "empate": 28,
-    "fora": 34,
+    "fora": 33,
     "placar": "1x1",
     "gols_esperados": [
-     1.21,
-     1.14
+     1.27,
+     1.13
     ],
     "base": [
      41,
-     36
+     37
     ]
    },
    "events": []
@@ -101388,17 +101960,17 @@
    },
    "escalacoes": {},
    "previsao": {
-    "casa": 48,
-    "empate": 31,
+    "casa": 49,
+    "empate": 30,
     "fora": 21,
     "placar": "1x0",
     "gols_esperados": [
-     1.18,
+     1.22,
      0.68
     ],
     "base": [
      38,
-     49
+     50
     ]
    },
    "events": []
@@ -102018,12 +102590,12 @@
     "fora": 23,
     "placar": "1x0",
     "gols_esperados": [
-     1.61,
-     0.99
+     1.6,
+     0.96
     ],
     "base": [
      34,
-     37
+     38
     ]
    },
    "events": []
@@ -103338,15 +103910,15 @@
    "previsao": {
     "casa": 28,
     "empate": 25,
-    "fora": 47,
+    "fora": 48,
     "placar": "1x1",
     "gols_esperados": [
      1.18,
-     1.59
+     1.62
     ],
     "base": [
      44,
-     37
+     38
     ]
    },
    "events": []
