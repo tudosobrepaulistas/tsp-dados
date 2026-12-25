@@ -1,0 +1,196 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Camisa dos 75 anos lançada em 17/04/2025, R$ 239,90, frase 'Onde mora o coração grená', selo na edição de colecionador",
+    "fonte": "https://www.acidadeon.com/esportes/ferroviaria-lanca-camisa-em-homenagem-aos-75-anos-preco-e-de-r-23990/amp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aniversário em 12 de abril (fonte: 'celebrado no último sábado (12)', abril de 2025)",
+    "fonte": "https://www.acidadeon.com/esportes/ferroviaria-lanca-camisa-em-homenagem-aos-75-anos-preco-e-de-r-23990/amp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferrinha é apelido do clube",
+    "fonte": "https://www.acidadeon.com/esportes/ferroviaria-lanca-camisa-em-homenagem-aos-75-anos-preco-e-de-r-23990/amp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acesso à A1 com o Juventus; volta da final na Fonte Luminosa em 13/05/2026",
+    "fonte": "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária na tabela do Paulistão 2027 (1ª rodada 10/01/2027, tabela FPF)",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Juventus chegou à decisão em 6 de maio, com empate sem gols fora de casa, e a final",
+    "certo": "O Juventus chegou à decisão com empate sem gols fora de casa, diante do Votuporanguense, e a final"
+   }
+  ],
+  "motivo": "12 de abril confirmado pela fonte (sábado 12/04/2025). Corrigida data errada '6 de maio' (era data de publicação da Trivela; jogo foi em abril).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trivela não está na lista da regra 3, mas o fato central tem A Cidade ON",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final A2 2025: 0 a 0 fora e 2 a 1 do Capivariano em Indaiatuba sobre o Primavera",
+    "fonte": "https://trivela.com.br/brasil/primavera-indaiatuba-elite-futebol-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Terceira participação em 2026 (2015 e 2016); 14 campeões mantidos; 24 reforços; Élio Sizenando; Carlos Colnaghi; Popó, Guilherme Nogueira, Lucas Dias",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulistao-capivariano-aposta-em-continuidade-e-reforcos-para-se-manter-na-elite.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capivariano na A1 2027",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o clube voltou à A1 em 2026 após sete anos e quer",
+    "certo": "o clube voltou à A1 em 2026 e quer"
+   },
+   {
+    "trecho": "voltou à A1 em 2026, depois de sete anos fora, e tenta",
+    "certo": "voltou à A1 em 2026 e tenta"
+   },
+   {
+    "trecho": "Voltou à elite em 2026, após sete anos, e disputou",
+    "certo": "Voltou à elite em 2026 e disputou"
+   },
+   {
+    "trecho": "voltou à Série A1 após sete anos, o título",
+    "certo": "voltou à Série A1, o título"
+   }
+  ],
+  "motivo": "Fontes discordam do tempo fora da elite (Lance: sete anos; Trivela: dez; 2016 a 2026 = dez), então o número saiu. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tempo fora da elite omitido por conflito de fontes"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Acesso com 0 a 0 fora com o Votuporanguense; primeira A1 desde 2008; SAF 83% em junho de 2025; R$ 480 milhões em 10 anos; metas 2028/2033/2035; Rua Javari 5 mil para 15 mil (plano); FPF exige mais de 10 mil; gramado sintético; títulos",
+    "fonte": "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "R$ 20 milhões à sede social são adicionais aos R$ 480 milhões ('além de')",
+    "fonte": "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Thiago Carvalho assumiu a posição deixada por Sérgio Soares",
+    "fonte": "https://trivela.com.br/brasil/juventus-mooca-acesso-paulistao-saf-metas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Juventus volta à elite em 2027, virou SAF no fim de 2025, campeão da A2 2026 (Itatiaia não cita Thiago Carvalho nem 2008)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/de-volta-ao-paulistao-apos-19-anos-clube-anuncia-ex-real-madrid-e-cria-do-flamengo/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "sendo R$ 20 milhões para a sede social",
+    "certo": "além de R$ 20 milhões para a sede social"
+   },
+   {
+    "trecho": "A comissão técnica é comandada por Thiago Carvalho, que substituiu Sérgio Soares durante a campanha do acesso.",
+    "certo": "Na campanha do acesso, Thiago Carvalho assumiu o cargo deixado por Sérgio Soares, segundo a Trivela."
+   },
+   {
+    "trecho": "A previsão era reformar o estádio para a A1, ampliando",
+    "certo": "A previsão é reformar o estádio para a A1, ampliando"
+   }
+  ],
+  "motivo": "Itatiaia aberta: confirma só a volta e o SAF; os demais fatos vêm da Trivela. Corrigidos R$ 20 milhões (adicional) e o cargo de Thiago Carvalho (não há confirmação de que siga em 2027).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trivela é a fonte principal e não consta na lista da regra 3",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final A2 2025, semifinal Taubaté (2 a 0 e 2 a 1), quartas Santo André (0 a 0 e 1 a 0), 7V 7E 1D, SAF 11/08/2022 por unanimidade, 2022-2024, Indaiatuba 27 km de Campinas e 265 mil hab., apelido",
+    "fonte": "https://trivela.com.br/brasil/primavera-indaiatuba-elite-futebol-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "SAF aprovada por unanimidade",
+    "fonte": "https://www.futebolinterior.com.br/primavera-aprova-criacao-da-saf-por-unanimidade/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Primavera na A1 2027 (tabela FPF)",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube já aparece na tabela do Paulistão 2027 divulgada pela FPF; datas e horários podem mudar.",
+    "certo": "O Primavera estreia no Paulistão 2027 em 10 de janeiro, como mandante, contra o Botafogo-SP; horário e estádio ainda serão definidos pela FPF."
+   }
+  ],
+  "motivo": "Fatos conferem na Trivela (única fonte efetiva; o Lance listado não trata do Primavera, mas basta 1 fonte confiável do tema). Estreia confirmada na base (tabela FPF de 25/11).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Lance! listado nas fontes não sustenta fatos do Primavera",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}

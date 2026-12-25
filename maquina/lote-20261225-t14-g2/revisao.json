@@ -1,0 +1,80 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Vaga de CEO divulgada no LinkedIn pela Page Executive, contratada pelo clube",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/sao-paulo/sao-paulo-anuncia-vaga-para-ceo-no-linkedin-veja-requisitos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Requisitos (CEO/diretor-geral/CFO, recuperação financeira, esporte como diferencial, presencial em SP, dedicação exclusiva) e atribuições",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/sao-paulo/sao-paulo-anuncia-vaga-para-ceo-no-linkedin-veja-requisitos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vaga divulgada em 22/12/2026; Marcelo Portugal Gouvêa presidente eleito 2027-2029; Cícero Souza já aceitou ser executivo de futebol; clube confirmou ao ge",
+    "fonte": "https://www.bahianoticias.com.br/esportes/noticia/81502-sao-paulo-busca-novo-ceo-no-mercado-e-publica-anuncio-de-vaga-em-plataforma-profissional",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sem prazo de candidatura na página",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/sao-paulo/sao-paulo-anuncia-vaga-para-ceo-no-linkedin-veja-requisitos",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O São Paulo abriu um processo seletivo",
+    "certo": "Desde 22 de dezembro, o São Paulo tem aberto um processo seletivo",
+    "fonte": "https://www.bahianoticias.com.br/esportes/noticia/81502-sao-paulo-busca-novo-ceo-no-mercado-e-publica-anuncio-de-vaga-em-plataforma-profissional"
+   },
+   {
+    "trecho": "A vaga surge na gestão do presidente Marcelo Portugal Gouvêa, que assume o clube para 2027 com um discurso de contenção de gastos. O departamento de futebol segue separado: Cícero Souza já atua como executivo de futebol, e o CEO ficará com a frente institucional e financeira.",
+    "certo": "O anúncio não cita o nome do clube; o São Paulo confirmou ao ge que a vaga é para o Morumbi, segundo o Bahia Notícias. Marcelo Portugal Gouvêa é o presidente eleito para o mandato 2027-2029, e o plano dele inclui a contratação de um executivo corporativo na administração. Cícero Souza já aceitou ser o executivo de futebol, e o clube ainda busca um gerente para a área."
+   },
+   {
+    "trecho": "Não. O texto de apoio indica que o futebol tem comando próprio, com Cícero Souza como executivo de futebol.",
+    "certo": "As atribuições divulgadas não citam o futebol. Cícero Souza já aceitou ser o executivo de futebol do clube."
+   }
+  ],
+  "motivo": "Fatos da vaga conferidos (Band, Bahia Notícias). Removidos: 'discurso de contenção de gastos', 'futebol segue separado' e divisão de funções do CEO, que nenhuma fonte diz. Fato é de 22-23/12, texto agora diz 'desde 22 de dezembro'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Gazeta Esportiva (3ª fonte) não abriu no momento; Band e Bahia Notícias bastam",
+    "Foto: pendente, usar Morumbis (Commons) ou foto oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Claudinho e Danilo como alvos e créditos com o Botafogo por Jair e John",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pedidos-natal-torcida-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tema já coberto no site: 10/12 (Claudinho), 10/12 (Danilo plano A), 14/12, 18/12 (Palmieri, Claudinho e Ganso) e 24/12 (Palmieri; 'acordos encaminhados' com Claudinho, o que contradiz 'operação difícil'). Única novidade é o crédito com o Botafogo, insuficiente para matéria; sugerir encaixar em matéria de mercado do Santos futura.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplica pauta e contradiz matéria de 24/12"
+   ],
+   "motivo": "Repetição de tema"
+  }
+ }
+}

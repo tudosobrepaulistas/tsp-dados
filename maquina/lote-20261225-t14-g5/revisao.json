@@ -1,0 +1,143 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Evento de 19/12 na Leão Mania, 10 famílias, patrocinadores, estreia 17/1 contra o Ituano",
+    "fonte": "https://www.futebolinterior.com.br/inter-limeira-natal-da-familia-leonina/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fonte única, Futebol Interior (portal especializado, fora da lista da regra 3 e não é site do clube). Sem segunda fonte nem comunicado oficial da Inter (site oficial bloqueado para consulta). Refazer com site/rede oficial da Inter ou jornal regional de Limeira.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": false,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fonte única fora da regra 3."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "25 anos, canhoto, pré-contrato até 2028, 15º reforço, Figueirense, Santos 2021 com 4 jogos, clubes, técnico Fausto Dias",
+    "fonte": "https://jornalopiniao.net/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "mesmos dados; 26 jogos, 1 gol, 2 assistências na última temporada",
+    "fonte": "https://www.agenciarazao.com.br/noticia/5309/esporte/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "estreia no fim de semana de 17/1 contra a Inter de Limeira",
+    "fonte": "https://www.agenciarazao.com.br/noticia/5309/esporte/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Revelado no Corinthians → Formado nas bases de Corinthians e Santos (subtítulo): fonte diz que começou na base do Corinthians",
+    "certo": "",
+    "fonte": "https://www.agenciarazao.com.br/noticia/5309/esporte/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense.html"
+   },
+   {
+    "trecho": "(fontes) 'em 2026' → 'na última temporada' (títulos H2, resumo e FAQ): fontes não citam o ano",
+    "certo": "",
+    "fonte": "https://www.agenciarazao.com.br/noticia/5309/esporte/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense.html"
+   },
+   {
+    "trecho": "(fontes) 'O contrato é de pré-contrato' → 'O vínculo é um pré-contrato'",
+    "certo": "",
+    "fonte": "https://jornalopiniao.net/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense"
+   }
+  ],
+  "motivo": "Correções já aplicadas no JSON. Notícia original é do ge (Jornal Opinião credita o ge); Razão repete. Foto de FFC corretamente não usada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "As duas fontes são republicações do mesmo texto do ge; foto precisa ser do Ituano (embed oficial)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "24 anos, canhoto, Manaus, empréstimo do Metropolitano-SC, pré-contrato, exames médicos, clubes, FC Noah 2024/25, 18 jogos/4 gols/2 assistências em 2026 (Série B catarinense e Copa SC)",
+    "fonte": "https://www.reporterdiario.com.br/noticia/3924367/ramalhao-contrata-lateral-com-passagem-pelo-futebol-europeu-para-a-serie-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "mesmos dados, vínculo até fim da A2 e Copa Paulista 2027, 11º reforço",
+    "fonte": "https://www.dgabc.com.br/Noticia/4367202/santo-andre-acerta-contratacao-do-lateral-esquerdo-marcos-pedro-",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "estreia 17/1 contra o Votuporanguense no Estádio Bruno José Daniel",
+    "fonte": "https://www.dgabc.com.br/Noticia/4371919/santo-andre-conhece-tabela-da-serie-a-2-com-maratona-de-jogos",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Removido o apelido 'Brunão' (texto e FAQ): fonte cita só 'Estádio Bruno José Daniel'",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4371919/santo-andre-conhece-tabela-da-serie-a-2-com-maratona-de-jogos"
+   }
+  ],
+  "motivo": "Repórter Diário e Diário do Grande ABC são jornais regionais do ABC (equivalentes regionais da regra 3) e concordam. Notícia de 5-6/11, o texto já data e avisa que não achou apresentação oficial.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Notícia de novembro; checar se já houve apresentação oficial antes de publicar."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Renovação até 31/12/2027, 73 jogos e 4 gols desde 2025 (dados do clube), 27 anos, camisa 5, Supercopa 2025, Brasileiro 2026, divulgado em 22/12",
+    "fonte": "https://www.saopaulofc.net/karla-alves-assina-renovacao-e-segue-no-tricolor-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "27 anos, veio do Santos em 2025, titular nas duas finais contra o Corinthians, Supercopa e Brasileiro",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-renova-contrato-com-karla-alves-ate-o-fim-de-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Site oficial do clube e Gazeta Esportiva concordam. Notícia com 2 fontes; feminino profissional, foto provisória do banco, sem crédito de agência.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Garantir painel feminino atualizado (regra 19) e foto autorizada."
+   ],
+   "motivo": ""
+  }
+ }
+}
