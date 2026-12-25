@@ -56,3 +56,9 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 - Gravados: Liga Portugal jornada 15 completa (Rio Ave 2x5 Benfica, Famalicão 3x4 Porto, Braga 3x2 Viseu, Sporting 3x1 Estoril, com intervalo) e LaLiga r17 completa (Athletic 2x1 Betis, intervalo e cartões pelo laliga.com; escanteios ficaram de fora porque a página não rotula o time).
 - As outras 4 ligas estão em recesso/sem jogo novo (Ligue 1 r15 só em 02/01; PL r17 em 26/12).
 - Liga Portugal: faltam as jornadas 1 a 6. Para a jornada 6 só achei o placar em 1 fonte (Executive Digest, sem data/hora e com um time faltando) e páginas da Sapo; sem data/hora com fonte, NÃO gravada. Próxima rotina: jornada 6 (Famalicão x Sporting 13/09 20:30 hora de Lisboa pelo PDF da ligaportugal.pt; Benfica 3x1 Gil Vicente, Braga 1x0 Estoril, Casa Pia 1x4 Porto, Viseu 2x1 Vitória, Arouca 1x2 Santa Clara, Rio Ave 3x3 Estrela, Moreirense 3x1 Marítimo, Nacional x Alverca 1x3 ainda a confirmar com 2ª fonte e data/hora) e depois 5 a 1.
+
+## Rotina de 25/12/2026
+- Liga Portugal: gravadas as jornadas 6, 5, 4, 3 e 2 (45 jogos, todos com 2 fontes; hora = calendário da Liga em hora de Lisboa menos 4h). Falta só a jornada 1 (depois fecha 100% e vale `conferir`; a tabela só confere com a oficial quando as 17 jornadas jogadas estiverem na base).
+- Atenção: moreirense-benfica (J3) foi jogado em 09/09, estrela-braga (J3) em 10/09 (no estádio de Alverca) e braga-gil vicente (J2) em 19/10; ficaram sem hora porque a fonte não confirma.
+- Números do jogo (intervalo, cartões, escanteios) das jornadas 2 a 6: só Benfica 3x1 Gil Vicente (intervalo 1x1) e Sporting 3x2 Vitória (intervalo 3x0); o resto ficou sem fonte direta do número.
+- Outras 5 ligas: 100% das rodadas jogadas; sem jogo novo (recesso de Natal). Premier League volta em 26/12.
