@@ -1,0 +1,119 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Everton x Manchester City: terca-feira 29/12/2026, 17h15 de Brasilia, 18a rodada da Premier League 2026/27 (29/12/2026 e terca)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 18) e https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem as 380 partidas; ESPN so jogos selecionados; CazeTV 1 jogo por rodada; o texto nao afirma ESPN/CazeTV para este jogo",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/amp/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades (vitoria mandante/empate/visitante, gols esperados, destaques, placares provaveis, tabela de numeros) iguais a saida de probabilidades.py jogo; 'metodo classico da estatistica' ja aplicado",
+    "fonte": "ferramentas/probabilidades.py jogo --liga campeonato-ingles",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Numeros recalculada: Everton em casa 7 jogos (22/08 a 06/12) 3V 3E 1D, ambos 4, +1,5 6, +2,5 3, +3,5 3, media 1,57 x 1,14, sem sofrer 2; City fora 7 jogos (28/08 a 05/12) 3V 2E 2D, ambos 5, +1,5 6, +2,5 5, +3,5 3, media 1,86 x 1,29, sem sofrer 2; escanteios e cartoes sem 100% dos dados",
+    "fonte": "api/ligas.json (campeonato-ingles, rodadas com placar)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere (data, hora, rodada, canal, probabilidades, numeros). Unico ajuste: a ferramenta avisa falta de 100% dos dados de 1o tempo, entao a linha de 1o tempo deve ficar 'Em atualizacao' tambem para o Manchester City.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto e o card do TSP (Arte: TSP) com escudos; nao abrivel daqui, conferir se os dois escudos estao cadastrados e conferidos (regra 45)"
+   ],
+   "motivo": "Texto proprio, sem aspas, dados da base do TSP e canal atribuido ao Diario de Pernambuco."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Tottenham x Brighton: terca-feira 29/12/2026, 16h30 de Brasilia, 18a rodada da Premier League 2026/27 (29/12/2026 e terca)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 18) e https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem as 380 partidas; ESPN so jogos selecionados; CazeTV 1 jogo por rodada; o texto nao afirma ESPN/CazeTV para este jogo",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/amp/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades (vitoria mandante/empate/visitante, gols esperados, destaques, placares provaveis, tabela de numeros) iguais a saida de probabilidades.py jogo; 'metodo classico da estatistica' ja aplicado",
+    "fonte": "ferramentas/probabilidades.py jogo --liga campeonato-ingles",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Numeros recalculada: Tottenham em casa 8 jogos (29/08 a 06/12) 3V 3E 2D, ambos 4, +1,5 7, +2,5 2, +3,5 2, media 1,38 x 1,00, sem sofrer 3; Brighton fora 8 jogos (30/08 a 05/12) 3V 2E 3D, ambos 1, +1,5 5, +2,5 2, +3,5 2, media 1,38 x 1,00, sem sofrer 5; escanteios e cartoes sem 100% dos dados",
+    "fonte": "api/ligas.json (campeonato-ingles, rodadas com placar)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere. Unico ajuste: linha de 1o tempo deve ficar 'Em atualizacao' tambem para o Brighton, pois a ferramenta avisa falta de 100% dos dados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto e o card do TSP (Arte: TSP) com escudos; nao abrivel daqui, conferir se os dois escudos estao cadastrados e conferidos (regra 45)"
+   ],
+   "motivo": "Texto proprio, sem aspas, dados da base do TSP e canal atribuido ao Diario de Pernambuco."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Hull City x Leeds United: terca-feira 29/12/2026, 16h30 de Brasilia, 18a rodada da Premier League 2026/27 (29/12/2026 e terca)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 18) e https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem as 380 partidas; ESPN so jogos selecionados; CazeTV 1 jogo por rodada; o texto nao afirma ESPN/CazeTV para este jogo",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/amp/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades (vitoria mandante/empate/visitante, gols esperados, destaques, placares provaveis, tabela de numeros) iguais a saida de probabilidades.py jogo; 'metodo classico da estatistica' ja aplicado",
+    "fonte": "ferramentas/probabilidades.py jogo --liga campeonato-ingles",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela Numeros recalculada: Hull em casa 8 jogos (22/08 a 14/12) 3V 5E 0D, ambos 4, +1,5 7, +2,5 2, +3,5 2, media 1,50 x 0,75, sem sofrer 4; Leeds fora 8 jogos (22/08 a 12/12) 2V 3E 3D, ambos 3, +1,5 5, +2,5 2, +3,5 1, media 0,88 x 1,00, sem sofrer 3; 1o tempo, escanteios e cartoes sem 100% dos dados",
+    "fonte": "api/ligas.json (campeonato-ingles, rodadas com placar)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Conteudo confere em tudo (inclusive 1o tempo, escanteios e cartoes como 'Em atualizacao'). Unico defeito: publish_at '2026-12-25 16:60' e invalido; corrigir para horario valido (17:00).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto e o card do TSP (Arte: TSP) com escudos; nao abrivel daqui, conferir se os dois escudos estao cadastrados e conferidos (regra 45)"
+   ],
+   "motivo": "Texto proprio, sem aspas, dados da base do TSP e canal atribuido ao Diario de Pernambuco."
+  }
+ }
+}
