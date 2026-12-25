@@ -1,0 +1,161 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Rescisão: termos definidos entre clube e jogador; entrave é a exigência de Pepe Chamorro, ex-empresário, US$ 1 mi (R$ 6 mi) à vista; jurídico tenta parcelar",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17669354/rescisao-sao-paulo-arboleda-trava-exigencia-empresario",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Arboleda 35 anos, no São Paulo desde junho/2017, contrato até dez/2027, salário estimado R$ 700 mil",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "32 jogos, 1 gol e 1 assistência em 2026",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17669354/rescisao-sao-paulo-arboleda-trava-exigencia-empresario",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Preferência por voltar ao Equador; Barcelona de Guayaquil principal candidato; LDU possibilidade sem negociação",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cícero Souza conduz as conversas; não pretende se reapresentar em 2/1",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Tolói não terá contrato renovado",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/rafael-guanaes-pede-reforco-a-diretoria-do-sao-paulo,9cd48f86a0ae48cc77da688d30c3bd972hhaluf6.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Patrick (Novorizontino) e Kanu (Bahia) encaminhados; anúncios após posse em 1/1 de Marcelo Portugal Gouvêa",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-encaminha-contratacao-de-segundo-reforco-para-2027,e65e261ab1fa467d591379ab51a8f8c69srs6hmg.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "convocado para 2 de janeiro no CT da Barra Funda",
+    "certo": "com reapresentação marcada para 2 de janeiro",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026"
+   },
+   {
+    "trecho": "com conversas já iniciadas por representantes do clube, e cita",
+    "certo": "e cita",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026"
+   },
+   {
+    "trecho": "A nova diretoria sinalizou que aceita a saída, e as conversas",
+    "certo": "As conversas",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026"
+   }
+  ],
+  "motivo": "Fatos conferidos; 3 detalhes sem apoio nas fontes saem do texto. Tema: disputa financeira/cobrança de ex-empresário, nomeando terceiro (Pepe Chamorro); não há processo judicial nas fontes, mas vai ao Thiago por prudência.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Cobrança de US$ 1 mi por ex-empresário nomeado (Pepe Chamorro): versão dele só aparece via ESPN, sem resposta direta dele",
+    "Salário estimado de R$ 700 mil atribuído ao 1News",
+    "Rescisão não oficial: texto deixa claro que não há anúncio",
+    "Foto provisória (fachada do Morumbis, Commons CC BY-SA)"
+   ],
+   "motivo": "Tema sensível (cobrança/disputa financeira envolvendo terceiro nomeado). Texto atribuído e sem adjetivo."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Guanaes, contrato de duas temporadas, saiu do Mirassol após o Brasileirão (16/12)",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17646417/sao-paulo-rafael-guanaes-assinam-contrato-duas-temporadas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "93 jogos em dois anos; G-4; mata-mata da Libertadores; escapou do rebaixamento; 11 jogadores nas fases ofensiva e defensiva; base",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17646417/sao-paulo-rafael-guanaes-assinam-contrato-duas-temporadas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo x Mirassol, domingo 10/1, 20h30, Morumbis (1ª rodada)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes pediu zagueiro destro; Kanu (Bahia) encaminhado; Patrick (Novorizontino) primeiro reforço; anúncios após posse em 1/1",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-encaminha-contratacao-de-segundo-reforco-para-2027,e65e261ab1fa467d591379ab51a8f8c69srs6hmg.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Willian Machado, ex-capitão do Mirassol, indicado por Guanaes, monitorado sem proposta oficial; Danielzinho e Lucas Ramon trabalharam com ele no Mirassol",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-estuda-contratacao-de-reforco-indicado-por-rafael-guanaes,331f6506bf8c79b045107a96de3596038abqlebw.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cícero Souza, diretor de futebol recém-contratado; Marcelo Portugal Gouvêa presidente",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17646417/sao-paulo-rafael-guanaes-assinam-contrato-duas-temporadas",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Terra detalha que o contrato depende da assinatura do presidente, que toma posse em 1º de janeiro.",
+    "certo": "O presidente toma posse em 1º de janeiro, segundo o Terra.",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-encaminha-contratacao-de-segundo-reforco-para-2027,e65e261ab1fa467d591379ab51a8f8c69srs6hmg.html"
+   },
+   {
+    "trecho": "o documento depende da assinatura do presidente que toma posse em 1º de janeiro",
+    "certo": "o presidente toma posse em 1º de janeiro",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-encaminha-contratacao-de-segundo-reforco-para-2027,e65e261ab1fa467d591379ab51a8f8c69srs6hmg.html"
+   },
+   {
+    "trecho": "Parte do elenco já conhece o método do treinador. O Terra lembra que Danielzinho e Lucas Ramon trabalharam com ele no Mirassol e hoje estão no São Paulo.",
+    "certo": "",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-estuda-contratacao-de-reforco-indicado-por-rafael-guanaes,331f6506bf8c79b045107a96de3596038abqlebw.html"
+   },
+   {
+    "trecho": "A reapresentação do grupo está marcada para 2 de janeiro, no CT da Barra Funda, oito dias",
+    "certo": "A reapresentação do grupo está marcada para 2 de janeiro, oito dias",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026"
+   },
+   {
+    "trecho": "Em 2 de janeiro de 2027, no CT da Barra Funda, segundo a imprensa que acompanha o clube.",
+    "certo": "Em 2 de janeiro de 2027, segundo a imprensa que acompanha o clube.",
+    "fonte": "https://1news.correiobraziliense.com.br/noticia/916822/esportes/arboleda-esta-saindo-do-sao-paulo-e-ja-sabe-onde-quer-jogar-23122026"
+   },
+   {
+    "trecho": "o executivo de futebol recém-contratado",
+    "certo": "o diretor de futebol recém-contratado",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17646417/sao-paulo-rafael-guanaes-assinam-contrato-duas-temporadas"
+   },
+   {
+    "trecho": "terminou a última edição do torneio nacional fora da zona de rebaixamento",
+    "certo": "escapou do rebaixamento na última edição do torneio nacional",
+    "fonte": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17646417/sao-paulo-rafael-guanaes-assinam-contrato-duas-temporadas"
+   }
+  ],
+  "motivo": "Placar/data da estreia batem com a FPF (Gazeta). Contradição interna removida: ESPN diz que o contrato foi assinado, texto dizia que dependia de assinatura (sem fonte). Parágrafo duplicado sobre Danielzinho/Lucas Ramon: remover o primeiro (o segundo fica). CT Barra Funda não confirmado nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Hora da estreia (20h30) é da tabela FPF sujeita a alteração",
+    "Foto provisória (fachada do Morumbis, Commons CC BY-SA)"
+   ],
+   "motivo": "Sem tema sensível; fatos atribuídos."
+  }
+ }
+}

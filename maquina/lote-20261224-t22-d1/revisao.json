@@ -1,0 +1,63 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos, datas, mandos e adversários do Comercial no Grupo 1 (7 em casa, 7 fora); 14/02 domingo, 17/02 quarta, 10/04 sábado",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1: América, Barretos, Taquaritinga, Grêmio São-Carlense, Lemense, Tanabi, VOCEM",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários padrão FPF (dom 16h/15h; qua 20h/15h) e prazo 5/1/2027 para sugestões",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas 18 e 25/4, semis 2 e 9/5, finais 16 e 23/5; 4 primeiros avançam; finalistas sobem à A3 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reforma do gramado (descompactação, corte vertical, aeração) e bancos de reservas; Grupo 13 da Copinha (Comercial, Botafogo-RJ, Capivariano, QFC-RN), 2 a 25/1; pré-temporada 4/1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'desde meados de dezembro' e 'apresentação do elenco em 3 de janeiro, já noticiado pelo TSP' não constam das fontes",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "passa por reforma desde meados de dezembro, com descompactação",
+    "certo": "passa por reforma, com descompactação",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A pré-temporada do elenco profissional do Comercial está marcada para 4 de janeiro, e a apresentação do elenco para 3 de janeiro, conforme já noticiado pelo TSP.",
+    "certo": "A pré-temporada do elenco profissional do Comercial está marcada para 4 de janeiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "Datas e jogos conferem. Saem a data de início da reforma e a apresentação do elenco, que as fontes não trazem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: redator escolhe foto autorizada",
+    "Fonte única regional (A Cidade ON), aceita pela regra de fonte única confiável"
+   ],
+   "motivo": ""
+  }
+ }
+}
