@@ -1,0 +1,188 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fábio Manfio presidente; equipe multidisciplinar (Vitor Lomba, Lucas Bulking, João Otávio, Débora Sommer); Leverus retomada; CT recuperado; acordo renovado; FEMA",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulinho McLaren, 63 anos; A4 2026: 13º, 3V 6E 6D em 15 jogos",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 (América, Barretos, Comercial, Grêmio São-Carlense, Lemense, Tanabi, Taquaritinga); início 14/2; regulamento; Copinha Grupo 5 no Tonicão com datas e horários",
+    "fonte": "https://boainformacao.com.br/2026/12/vocem-de-assis-apresenta-estrutura-e-planejamento-para-paulistao-a4/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Duas fontes concordam em todos os fatos. Tudo é informação do clube, atribuída no texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Futebol Interior e Boa Informação são regionais/especializados, fora da lista nominal; informação é do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Presidente José de Araújo Cândido; técnico Wagner de Souza (Wagnão) fica; reforços a partir de 5/1; lista B no Hotel Fazenda APM; meta de acesso à A3 2028; Grupo 2 e regulamento; início 14/2",
+    "fonte": "https://www.futebolinterior.com.br/direcao-do-colorado-projeta-temporada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fundado em setembro de 2019; profissional em 2021 na Segunda Divisão; Wagner Souza assumiu no fim de 2023",
+    "fonte": "https://www.ultimadivisao.com.br/o-cartao-de-visitas-do-colorado-caieiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acesso à A4 veio da campanha de 2024 (A4 disputada desde 2025)",
+    "fonte": "https://www.ultimadivisao.com.br/o-cartao-de-visitas-do-colorado-caieiras/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na temporada de 2026, o time oscilou, mas garantiu a permanência na divisão.",
+    "certo": "O clube disputa a Série A4 desde 2025.",
+    "fonte": "https://www.ultimadivisao.com.br/o-cartao-de-visitas-do-colorado-caieiras/"
+   },
+   {
+    "trecho": "na antiga Segunda Divisão, então a quarta divisão paulista.",
+    "certo": "na Segunda Divisão.",
+    "fonte": "https://www.ultimadivisao.com.br/o-cartao-de-visitas-do-colorado-caieiras/"
+   }
+  ],
+  "motivo": "Removidos o desempenho de 2026 e o nível da divisão em 2021 (nenhuma fonte confirma).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Catarina Ferreira: janeiro/2024, sub-20 14 jogos e 3 gols, 47 jogos e 1 gol no profissional com Humberto Simão, Copa Paulista Feminina 2025, contrato até dez/2028",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/red-bull-bragantino-renova-contrato-com-a-zagueira-catarina,157e7ffc54d4c14f1f8fad608ad526d45a1fnbo9.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ana Carla: janeiro/2025, vinda do Santos, 57 jogos e 10 gols, Copa Paulista 2025, semifinais, contrato até dez/2028",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-prolonga-vinculo-com-a-meio-campista-ana-carla,83ba5f56bc8d5b08cac16f763e772ffcn44u8wyv.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Del Trecco: julho/2025, Dux Logroño, 42 jogos e 11 gols, Seleção Argentina, Copa Paulista 2025, contrato até dez/2028",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-prorroga-contrato-da-argentina-martina-del-trecco,a885909a99e2aeb85845b3179abffa87gwpg3307.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "conquistou a titularidade na última temporada, com 47 partidas e um gol. Foi peça importante no título da Copa Paulista Feminina de 2025.",
+    "certo": "soma 47 partidas e um gol com Humberto Simão. Foi campeã da Copa Paulista Feminina de 2025.",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/red-bull-bragantino-renova-contrato-com-a-zagueira-catarina,157e7ffc54d4c14f1f8fad608ad526d45a1fnbo9.html"
+   },
+   {
+    "trecho": "Em 42 jogos, marcou 11 gols e é a artilheira das Bragantinas. A atacante também foi convocada com frequência para a Seleção Argentina e conquistou",
+    "certo": "Em 42 jogos, marcou 11 gols. A atacante já foi convocada para a Seleção Argentina e conquistou",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-prorroga-contrato-da-argentina-martina-del-trecco,a885909a99e2aeb85845b3179abffa87gwpg3307.html"
+   },
+   {
+    "trecho": "O time chegou às semifinais do Paulistão Feminino e do Brasileirão Feminino. No Paulistão, caiu diante da Ferroviária, que foi à final.",
+    "certo": "O time chegou às semifinais do Paulistão Feminino e do Brasileirão Feminino.",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-prorroga-contrato-da-argentina-martina-del-trecco,a885909a99e2aeb85845b3179abffa87gwpg3307.html"
+   }
+  ],
+  "motivo": "Renovações confirmadas pelo Terra. Removidos 'titularidade', 'peça importante', 'artilheira', 'com frequência' e o confronto com a Ferroviária (não estão nas matérias).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: Terra publicou foto Carla Cenci/Red Bull Bragantino, usar só a do site oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação em 1/2/1932; acesso à elite em 11/12/1985; título da Segunda Divisão no Pacaembu, 1x1 com o Tanabi; 1992 Copa 90 Anos e Grupo Amarelo; 1993 Torneio Ricardo Teixeira; rebaixado em 1994 e título da A2 em 1995; sub-20 campeão 2006 e 2013 (João Burse, Botafogo-RP), vice 2011; vice da Série C 2001",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-mogi-mirim-completa-85-anos-nesta-quarta-feira-1o-de-fevereiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta ao profissional em 2026 na Segunda Divisão, fora desde a queda da A4 em 2023; Grupo 2 com Catanduvense, São Carlos, Matonense, Santacruzense e Independente de Limeira",
+    "fonte": "https://www.futebolinterior.com.br/mogi-mirim-retorna-futebol-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vadão (Oswaldo Alvarez) treinou o Mogi a partir de 1992, Carrossel Caipira com Rivaldo, Leto e Válber, Rivaldo lançado",
+    "fonte": "https://www.espn.com.br/historias-da-bola/artigo/_/id/6978306/legado-de-vadao-treinador-moldou-dois-melhores-mundo-era-homem-de-palavra-ousado-destemido",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Sapão da Mogiana, tem fundação",
+    "certo": "tem fundação",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-mogi-mirim-completa-85-anos-nesta-quarta-feira-1o-de-fevereiro/"
+   },
+   {
+    "trecho": "(titulo) Sapão da Mogiana: Mogi Mirim, fundado em 1932, tem acesso à elite em 1985 e título da A2 em 1995",
+    "certo": "Mogi Mirim, fundado em 1932, chegou à elite em 1985 e foi campeão da A2 em 1995",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-mogi-mirim-completa-85-anos-nesta-quarta-feira-1o-de-fevereiro/"
+   },
+   {
+    "trecho": "na Segunda Divisão, a Bezinha.",
+    "certo": "na Segunda Divisão.",
+    "fonte": "https://www.futebolinterior.com.br/mogi-mirim-retorna-futebol-profissional/"
+   },
+   {
+    "trecho": "campeão paulista sub-20 em 2006, com Lins, Gil e Robinho citados no elenco, foi vice",
+    "certo": "campeão paulista sub-20 em 2006, foi vice",
+    "fonte": "https://www.futebolinterior.com.br/paulista-a2-mogi-mirim-completa-85-anos-nesta-quarta-feira-1o-de-fevereiro/"
+   }
+  ],
+  "motivo": "Histórico confirmado. Removidos o apelido 'Sapão da Mogiana' (nenhuma fonte abre), o apelido 'Bezinha' (regra de divisão) e o elenco do sub-20 de 2006 (fonte diz só que os três vieram da base). Título do 'Sapão' também sai.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: escudo via Commons/site oficial",
+    "Matéria de história: fontes de 2017 e 2020, datas são históricas"
+   ],
+   "motivo": ""
+  }
+ }
+}

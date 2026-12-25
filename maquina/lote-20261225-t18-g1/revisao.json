@@ -1,0 +1,191 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Baptistella, 19 anos, do Kharkiv, empréstimo ao sub-20; opção de compra 2028 ~4 mi euros (R$ 24,1 mi, ESPN via Lance!)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-encaminha-chegada-de-meia-destaque-da-copinha-para-o-sub-20-e-mira-promessa-do-gremio.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Nascido em Benevento, filho de Cleyton Baptistella, campeão da Copinha pelo Cruzeiro, venda ao Kharkiv por 5 mi euros",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-encaminha-chegada-de-meia-destaque-da-copinha-para-o-sub-20-e-mira-promessa-do-gremio.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Roger, 18 anos, Santa Maria; opção de 1,5 mi euros (GE via Lance!); 6 jogos no Gauchão e 2 no Brasileirão; renovou até 2028; sem relação com Bruno Rodrigues",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-encaminha-chegada-de-meia-destaque-da-copinha-para-o-sub-20-e-mira-promessa-do-gremio.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Modelo Larson e Fabiano; formato da opção é a única pendência",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-encaminha-chegada-de-meia-destaque-da-copinha-para-o-sub-20-e-mira-promessa-do-gremio.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "acertou o empréstimo do meia Cauan Baptistella",
+    "certo": "encaminhou o empréstimo do meia Cauan Baptistella",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-encaminha-chegada-de-meia-destaque-da-copinha-para-o-sub-20-e-mira-promessa-do-gremio.html"
+   }
+  ],
+  "motivo": "Fatos conferem com o Lance!. Como não há anúncio oficial e há só 1 fonte, o lide passa de 'acertou' para 'encaminhou' (coerente com o título). Valores em reais e reapresentação de Roger (quarta, 23/12, deduzida da data) ok.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negócio do Mercado da Bola com 1 fonte (Lance!) e sem anúncio oficial; Thiago decide se publica",
+    "Valores atribuídos a ESPN e GE via Lance!",
+    "Foto pendente"
+   ],
+   "motivo": "Mercado sem 2 fontes nem anúncio oficial"
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "4 títulos, 74 jogos, 3 vices em 2025, melhor temporada sob Abel (avaliação do veículo)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-afasta-fantasma-e-fecha-melhor-temporada-sob-comando-de-abel.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Libertadores 1 a 0 no Estudiantes, gol de Ramón Sosa, tetra, primeiro sob Leila Pereira; 2025 perdeu para o Flamengo em Lima; Copa do Brasil sobre o Grêmio uma semana depois",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-afasta-fantasma-e-fecha-melhor-temporada-sob-comando-de-abel.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulista sobre o Novorizontino; Abel desde fim de 2020; diretoria manteve a comissão",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-afasta-fantasma-e-fecha-melhor-temporada-sob-comando-de-abel.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 2 x 1 Toluca, Derbi das Américas da Fifa, 9/12/2026",
+    "fonte": "https://www.palmeiras.com.br/pt-br/noticias/palmeiras-vence-toluca-por-2-a-1-e-conquista-trofeu-derbi-das-americas-da-fifa/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Palmeiras já tem a tabela do Paulistão 2027 e a Supercopa Rei contra o Flamengo, em Brasília, em 24 de janeiro. Datas e horários podem ser alterados; confira sempre a tabela oficial.",
+    "certo": "O Palmeiras já tem a tabela do Paulistão 2027. Datas e horários podem ser alterados; confira sempre a tabela oficial.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-afasta-fantasma-e-fecha-melhor-temporada-sob-comando-de-abel.html"
+   }
+  ],
+  "motivo": "Tudo confere, exceto a Supercopa Rei (Flamengo, Brasília, 24/01): a página só traz chamada lateral, sem data. Removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Lance! grafa 'Novohorizontino'; o texto usa a grafia correta"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Akaoui reeleito, 2027/2029, 22/12 na Vila Belmiro, 127 x 49 x 1 abstenção (177), desembargador do TJ-SP",
+    "fonte": "https://www.lance.com.br/santos/fernando-akaoui-supera-oposicao-e-e-reeleito-presidente-do-conselho-deliberativo-do-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Votação e posse de Marcelo Teixeira na mesma sessão",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesa: Carlos Henrique Paganetto Roma Junior, Vidal Sion Neto, Raphael Vita Costa, Antonio Celso Pires Gonçalves",
+    "fonte": "https://www.lance.com.br/santos/fernando-akaoui-supera-oposicao-e-e-reeleito-presidente-do-conselho-deliberativo-do-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Teixeira no oitavo mandato (eleição 12/12); 104 cadeiras da base e 47 da chapa de Luduvice (barreira 20%); Mattos candidato a vice no grupo de Luduvice",
+    "fonte": "https://www.lance.com.br/santos/fernando-akaoui-supera-oposicao-e-e-reeleito-presidente-do-conselho-deliberativo-do-santos.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos conferem com Lance! e Gazeta Esportiva (as cadeiras só no Lance!, fonte da lista).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Política interna do clube, sem acusação"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Entrevista ao Mesa Redonda (Curitiba), Lance! de 23/12",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citações de Cuca sobre treinos, Neymar e elenco conferidas literalmente",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Troféus e medalhas já comprados para 2027; divergências ocasionais; Gabigol, Arthur, Cebolinha e Coutinho citados",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com assédio constante do público e fila para fotos",
+    "certo": "com assédio constante do público e uma fila de gente",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html"
+   },
+   {
+    "trecho": " O Santos estreia no Paulistão 2027 contra o Guarani, em São José dos Campos.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html"
+   },
+   {
+    "trecho": "Quando o Santos estreia no Paulistão 2027?",
+    "certo": "Quando Cuca deu a entrevista?",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html"
+   },
+   {
+    "trecho": "Contra o Guarani, em São José dos Campos.",
+    "certo": "O Lance! publicou a entrevista em 23 de dezembro de 2026.",
+    "fonte": "https://www.lance.com.br/santos/cuca-detalha-relacao-com-neymar-elogia-elenco-e-revela-bastidores-dos-treinos-do-santos.html"
+   }
+  ],
+  "motivo": "Citações conferem. 'Fila para fotos' não está na fonte (diz 'fila de gente'); estreia contra o Guarani em São José dos Campos só aparece em chamada lateral, fora do texto: removida do corpo e do FAQ.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Entrevista de terceiro: aspas atribuídas ao Lance!"
+   ],
+   "motivo": ""
+  }
+ }
+}

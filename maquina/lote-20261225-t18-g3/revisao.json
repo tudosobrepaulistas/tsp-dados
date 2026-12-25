@@ -1,0 +1,195 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 14 com Coritiba, I9 e União ABC-MS; Botafogo-SP joga 3/1 16h45 (Coritiba), 6/1 18h45 (I9), 9/1 16h45 (União ABC-MS)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 14 sediado em Cravinhos; Coritiba no mesmo grupo",
+    "fonte": "https://www.umdoisesportes.com.br/futebol-paranaense/coritiba-athletico-copinha-2027-grupos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha 2027 de 2 a 25 de janeiro; Botafogo-RJ no Grupo 13 em Ribeirão Preto com Comercial, QFC-RN e Capivariano",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio José Vessi e transmissão no YouTube do Paulistão: só Revista Oeste (fora da lista, não vale)",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(subtitulo) Time sub-20 de Ribeirão Preto enfrenta ainda I9 e União ABC-MS no estádio José Vessi; jogos têm transmissão no canal do Paulistão no YouTube",
+    "certo": "Time sub-20 de Ribeirão Preto enfrenta ainda I9 e União ABC-MS na primeira fase",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   },
+   {
+    "trecho": "Os jogos do grupo acontecem em Cravinhos, no interior paulista, no estádio José Vessi.",
+    "certo": "Os jogos do grupo acontecem em Cravinhos, no interior paulista.",
+    "fonte": "https://www.umdoisesportes.com.br/futebol-paranaense/coritiba-athletico-copinha-2027-grupos/"
+   },
+   {
+    "trecho": "Pela tabela divulgada pela Federação Paulista de Futebol, o Botafogo-SP faz",
+    "certo": "Segundo o A Cidade ON, o Botafogo-SP faz",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   },
+   {
+    "trecho": "Segundo a tabela publicada pela Revista Oeste, todos os jogos do Grupo 14 passam no canal do Paulistão no YouTube. A programação pode mudar; confira a tabela atualizada da FPF antes de cada partida.",
+    "certo": "A transmissão dos jogos do Grupo 14 ainda não foi confirmada nas fontes consultadas pelo TSP; confira a tabela atualizada da FPF antes de cada partida.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/"
+   }
+  ],
+  "motivo": "Datas, horários, grupo e adversários confirmados (A Cidade ON + Um Dois Esportes). Estádio José Vessi e transmissão só na Revista Oeste, fora da lista: removidos.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Estádio e transmissão removidos por fonte única fora da lista"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ericson, zagueiro, 27 anos, cinco temporadas no Botafogo-SP, contrato até o fim da Série C (Band, 22/12/2026)",
+    "fonte": "https://www.band.com.br/esportes/guarani-oficializa-dois-reforcos-e-faz-jogo-treino-contra-inter-de-limeira",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vinicius Balieiro, ex-Chapecoense, contrato até fim da Série C 2027; Guarani estreia no Paulistão contra o Santos, data a definir pela FPF",
+    "fonte": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ericson entre 13 reforços encaminhados (Correio da Manhã, 16/12/2026)",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/amp/343641-bugre-encaminha-13-reforcos-para-a-proxima-temporada.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Marquinhos Santos; nove nomes previstos (Band)",
+    "fonte": "https://www.band.com.br/esportes/guarani-oficializa-dois-reforcos-e-faz-jogo-treino-contra-inter-de-limeira",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Band cita, com base em fontes do jornal, outros nove nomes previstos: Gustavo Fagundes (zagueiro), Ruan (lateral-direito), João Galdino e Rodrigo Souza (meio-campistas), e os atacantes",
+    "certo": "Segundo a Band, o clube projeta anunciar outros nove nomes: Gustavo Fagundes (zagueiro), Ruan (lateral), João Galdino e Rodrigo Souza (volantes), e os atacantes",
+    "fonte": "https://www.band.com.br/esportes/guarani-oficializa-dois-reforcos-e-faz-jogo-treino-contra-inter-de-limeira"
+   }
+  ],
+  "motivo": "Band e Gazeta confirmam o essencial. Corrigido: Band não cita 'fontes do jornal'; Ruan é lateral-direito na Band e lateral-esquerdo (Ruan Teixeira) no Correio da Manhã, então só 'lateral'; posição de Galdino e Rodrigo Souza como na Band.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Nomes previstos ainda são negociação, atribuídos à Band"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "FURIA Novorizontino a partir de 2027; estreia contra o Corinthians no Paulistão em 10/1; FURIA assume marca, marketing, patrocínios, comunicação, conteúdo e comercial; futebol segue com a equipe atual; Cabrera (conselheiro) e Akkari (CEO da TMG)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/novorizontino-revela-parceria-com-a-furia-a-partir-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novo Horizonte 38.324 hab. (Censo 2022); clube fundado em 2010, SAF; vice do Paulistão 2026; campeão da Série B 2026; 1 a 0 no Criciúma; opção de compra",
+    "fonte": "https://www.correio24horas.com.br/esportes/time-de-cidade-com-38-mil-habitantes-estreia-na-serie-a-e-anuncia-mudanca-de-nome-1126",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Parceria, divisão de funções e Série A 2027",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/?p=187117",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Correio informa que o acordo prevê opção de compra do clube pela FURIA, mas descreve isso como etapa futura, e não como transferência imediata de controle.",
+    "certo": "O Correio informa que o acordo inclui uma opção de compra do clube pela FURIA, descrita pelo CEO André Akkari como \"uma opção de compra\".",
+    "fonte": "https://www.correio24horas.com.br/esportes/time-de-cidade-com-38-mil-habitantes-estreia-na-serie-a-e-anuncia-mudanca-de-nome-1126"
+   },
+   {
+    "trecho": "O que a FURIA diz sobre a parceria?",
+    "certo": "O que dizem os dirigentes sobre a parceria?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/novorizontino-revela-parceria-com-a-furia-a-partir-de-2027/"
+   },
+   {
+    "trecho": "Em 2027, o clube estreia na Série A depois de montar elenco com reforços como Eduardo, Neto Moura, Perotti e Lucas Ribeiro.",
+    "certo": "Em 2027, o clube estreia na Série A.",
+    "fonte": "https://www.correio24horas.com.br/esportes/time-de-cidade-com-38-mil-habitantes-estreia-na-serie-a-e-anuncia-mudanca-de-nome-1126"
+   }
+  ],
+  "motivo": "Fatos centrais confirmados. Removidos os reforços (nenhuma fonte abriu os nomes), a frase 'etapa futura' (não está na fonte) e Cabrera, conselheiro do clube, não fala pela FURIA.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Parceria comercial/esports: sem tema sensível"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fuzato acerta com a Portuguesa para 2027; contrato com o Vasco até 31/12/2026 sem renovação; chegou no início de 2025 como reserva de Léo Jardim; 8 jogos; Walter renovou com o Mirassol; Paulistão e Série D em 2027 (Lance!, 21/12/2026)",
+    "fonte": "https://www.lance.com.br/vasco/sem-renovacao-com-o-vasco-daniel-fuzato-acerta-com-a-portuguesa-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "29 anos, já treina com o elenco; contrato inicial até o fim do Paulistão 2027 (Super Rádio Tupi, 21/12/2026)",
+    "fonte": "https://www.tupi.fm/esportes/daniel-fuzato-acerta-com-a-portuguesa-apos-saida-do-vasco-e-ja-treina-com-novo-clube-para-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Prazo do contrato: Lance! (dez/2027) x Tupi (fim do Paulistão) divergem; o texto mostra a divergência atribuída",
+    "fonte": "https://www.lance.com.br/vasco/sem-renovacao-com-o-vasco-daniel-fuzato-acerta-com-a-portuguesa-para-2027.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Lance! (lista) confirma o acerto e os dados do Vasco. A divergência de prazo está exposta e atribuída, sem afirmar um dos lados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Prazo do contrato divergente entre fontes, já atribuído"
+   ],
+   "motivo": ""
+  }
+ }
+}
