@@ -1,0 +1,154 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Posse em 1º de janeiro de 2027 sem cerimônia no Salão Nobre; nota de 14/12/2026",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gouvêa presidente eleito, Alfano Vieira vice, Fábio Mariz de Oliveira presidente do Conselho Deliberativo",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nova-diretoria-cancela-cerimonia-de-posse-para-economizar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Assinatura digital do termo por presidente e vice; formalização pelo presidente do Conselho e membro da mesa",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas 'essencialmente formal' (comunicado, só na Tribuna; a Gazeta usa outra redação)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nova-diretoria-cancela-cerimonia-de-posse-para-economizar/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Coletiva no início de janeiro, sem data",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nova-diretoria-cancela-cerimonia-de-posse-para-economizar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nenhuma fonte traz custo/economia",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nova-diretoria-cancela-cerimonia-de-posse-para-economizar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Triarii contratada; Alfano coordena transição (Gazeta não diz que começou em 14/12)",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "10/12: gerente de futebol, executivo e treinador já escolhidos trabalhando, bônus (esportivo, redução de orçamento, base)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/marcelo-portugal-gouvea-fala-pela-primeira-vez-como-presidente-eleito-do-sao-paulo-e-detalha-planos-para-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação em 2/1 e estreia em 10/1 contra o Mirassol: NÃO consta nas fontes",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na nota, a chapa de Gouvêa e do vice Eduardo Alfano Vieira afirma que o ato seria",
+    "certo": "Na nota, segundo a Tribuna de Jundiaí, a chapa de Gouvêa e do vice Eduardo Alfano Vieira afirma que o ato seria",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nova-diretoria-cancela-cerimonia-de-posse-para-economizar/"
+   },
+   {
+    "trecho": "segundo a Gazeta Esportiva, ela começou em 14 de dezembro, com a contratação da consultoria Triarii, e é coordenada por Alfano.",
+    "certo": "segundo a Gazeta Esportiva, a nova diretoria contratou a consultoria Triarii e o grupo de transição é coordenado por Alfano.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   },
+   {
+    "trecho": "Para o torcedor, o primeiro dia de 2027 tem uma agenda enxuta no Morumbis. No dia seguinte, 2 de janeiro, o elenco se reapresenta no CT da Barra Funda, e a estreia no Paulistão acontece em 10 de janeiro, contra o Mirassol.",
+    "certo": "Para o torcedor, o primeiro dia de 2027 tem uma agenda enxuta no Morumbis: apenas a assinatura digital do termo de posse.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   }
+  ],
+  "motivo": "Fatos centrais conferidos nas duas fontes. Saem reapresentação de 2/1 e estreia de 10/1 contra o Mirassol (sem fonte na lista) e a data de início da transição; aspas atribuídas à Tribuna.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (Morumbis, Commons CC BY-SA); trocar por foto oficial do clube",
+    "Tema: austeridade financeira do clube, sem acusação"
+   ],
+   "motivo": "Texto original, fatos atribuídos, sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reportagem da Gazeta de 12/12/2026; 11 nomes citados, Osorio e Djhordney mais usados, Santana e Lucca com minutos",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cícero Souza executivo de futebol conduz a reformulação",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes técnico, avaliação na pré-temporada",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Valorização da base reduz folha e dá retorno do investimento; contratações pontuais com cautela",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ryan Francisco: LCA e menisco do joelho esquerdo em 2025, recuperação começou no sub-20, contrato até fim de 2029",
+    "fonte": "https://www.lance.com.br/sao-paulo/ryan-francisco-volta-ao-radar-e-disputa-espaco-no-sao-paulo.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ryan recuperado e disponível",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "10/12: bônus ligados à base nos contratos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/marcelo-portugal-gouvea-fala-pela-primeira-vez-como-presidente-eleito-do-sao-paulo-e-detalha-planos-para-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação em 2/1 não consta nas fontes; Gouvêa dizer que jovens terão papel importante não consta na Gazeta; voltar a treinar com elenco principal em 2026 não consta no Lance; posição 'atacante' não consta",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o presidente eleito, Marcelo Portugal Gouvêa, indicou que os jovens terão papel importante no novo ciclo, com a chegada do executivo Cícero Souza.",
+    "certo": "a valorização da base faz parte da reformulação conduzida pelo executivo de futebol Cícero Souza.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/"
+   },
+   {
+    "trecho": "e a avaliação deve ocorrer na pré-temporada, que começa com a reapresentação de 2 de janeiro.",
+    "certo": "e a avaliação deve ocorrer ao longo da pré-temporada.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-planeja-ampliar-espaco-para-jovens-de-cotia-em-2027/"
+   }
+  ],
+  "motivo": "Corpo confere com Gazeta, Lance! e Tribuna, exceto atribuição a Gouvêa, volta ao elenco principal, posição do atleta e data de 2/1, que saem. Atenção ao Lance! de agosto: contrato renovado ficou atribuído a ele.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (Morumbis, Commons CC BY-SA); trocar por foto oficial",
+    "Menciona lesão de atleta (dado do Lance!, atribuído)"
+   ],
+   "motivo": "Texto original e atribuído; lesão antiga já reportada, sem tema sensível adicional."
+  }
+ }
+}
