@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T06:54:00-03:00",
+ "gerado": "2026-12-25T06:55:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,82 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-24-gustavo-paulista",
+   "data": "2026-12-24",
+   "jogador": "Gustavo",
+   "posicao": "Goleiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "Gustavo Gomes da Silva, 37 anos, 1,94 m; reforço para a Série A3 de 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Paulista",
+    "slug": "paulista-jundiai",
+    "id": 900122,
+    "escudo": ""
+   },
+   "blocos": [
+    "d3"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://jr.jor.br/2026/12/24/paulista-anuncia-goleiro-gustavo-para-a-serie-a3-de-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "paulista-jundiai"
+  },
+  {
+   "id": "2026-12-22-antonio-falcao-portuguesa-santista",
+   "data": "2026-12-22",
+   "jogador": "Antônio Falcão",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "reforço para o Paulistão A2 de 2027; em 2026 atuou pelo Manauara no Amazonense e na Série D",
+   "de": {
+    "nome": "Manauara",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://costanorte.com.br/esportes/portuguesa-santista-anuncia-contratacao-de-meia-para-o-paulistao-a2-de-2027.html"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
   {
    "id": "2026-12-21-vinicius-balieiro-guarani",
    "data": "2026-12-21",
@@ -17202,7 +17278,7 @@
    "nascimento": "",
    "numeros": {
     "jogos": 8,
-    "gols": 1,
+    "gols": 2,
     "minutos": 676,
     "minutos_estimados": false,
     "clube": "Botafogo-SP",
