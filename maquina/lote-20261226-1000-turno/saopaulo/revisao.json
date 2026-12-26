@@ -1,0 +1,80 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Sete inscritos: Osório, Isac, Igor Felisberto, Djhordney, Pedro Bezerra, Pedro Ferreira, Tetê",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tetê, 19 anos, 9 jogos pelo profissional em 2026",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-lista de 40, nascidos 2006-2010, 10 cortes até 2/1, lista final de 30",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Júlio Baptista comanda na fase de grupos",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 4/1 19h vs Quixadá-CE (CazéTV); 7/1 17h Capitão Poço-PA (Record); 10/1 11h Grêmio São-Carlense (Record); Grupo 15, São Carlos, estádio Luiz Augusto de Oliveira",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tetê vice da Copinha 2026; decisão da diretoria e comissão; ao menos 3 jogos; Rafael Guanaes decide depois",
+    "fonte": "https://boca.com.br/esportes/sao-paulo-anuncia-retorno-de-tete-para-copa-sao-paulo-de-futebol-junior",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Igor Felisberto, Djhordney e Pedro Ferreira cedidos ao Sul-Americano sub-20; Tetê fora",
+    "fonte": "https://boca.com.br/esportes/sao-paulo-anuncia-retorno-de-tete-para-copa-sao-paulo-de-futebol-junior",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A lista divulgada pelo clube em 23 de dezembro traz",
+    "certo": "A lista inclui",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/"
+   },
+   {
+    "trecho": " São atletas que tiveram chances ou conviveram com a rotina do elenco principal ao longo de 2026.",
+    "certo": "",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/"
+   },
+   {
+    "trecho": " Avançam à segunda fase os dois primeiros colocados.",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/"
+   },
+   {
+    "trecho": "A Copinha começa antes mesmo de o elenco principal voltar aos treinos: a reapresentação do time de Guanaes está marcada para 2 de janeiro, dois dias antes da estreia dos garotos. A base, que também tem peso na reformulação em curso no clube, ganha uma vitrine para mostrar quem pode subir de patamar em 2027.",
+    "certo": "A Copinha é uma vitrine para a base: o torneio mostra quem pode subir de patamar em 2027, e a decisão sobre Tetê fica com o novo técnico, Rafael Guanaes, depois da fase de grupos.",
+    "fonte": "https://boca.com.br/esportes/sao-paulo-anuncia-retorno-de-tete-para-copa-sao-paulo-de-futebol-junior"
+   },
+   {
+    "trecho": "segundo a lista divulgada pelo São Paulo em 23 de dezembro.",
+    "certo": "segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/"
+   }
+  ],
+  "motivo": "Nomes, idade, números e jogos confirmados. Saem: data '23 de dezembro' (fontes são de 24/12), reapresentação em 2/1 (Boca não cita), 'dois primeiros avançam' e 'reformulação em curso' (sem fonte), frase genérica sobre rotina do elenco.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Sem tema sensível; foto pendente provisória."
+  }
+ }
+}
