@@ -250,7 +250,7 @@ def texto(L, casa, fora, n, html):
         o.append(f'<p><strong>Probabilidade TSP:</strong> média ponderada de 5 leituras: casa/fora (peso 5), geral (4), últimos 5 casa/fora (3), últimos 5 geral (2) e gols esperados do modelo (6). Exemplo, vitória do {casa}:</p>'
                  f'<table><thead><tr><th>Leitura</th><th>Peso</th><th>{casa}</th><th>{fora}</th><th>Resultado</th></tr></thead><tbody>{tab}</tbody></table>')
     F = m['F']
-    o.append(f'<p><strong>A leitura do modelo:</strong> usamos o método-base do mercado para estimar resultados (modelo de Dixon-Coles), '
+    o.append(f'<p><strong>A leitura do modelo:</strong> usamos o modelo de Dixon-Coles, método estatístico clássico para estimar resultados, '
              f'só com os jogos da {L.nome} registrados pelo TSP. A força de ataque e de defesa de cada time vem dos últimos {n} jogos dele, em casa e fora, '
              f'com mais peso para os recentes; jogar em casa nesta liga rende {round(100 * (F["H"] - 1))}% a mais de gols. '
              f'Ataque do {casa}: {round(100 * F["a"].get(casa, 1))}% da média; defesa do {fora}: deixa passar {round(100 * F["d"].get(fora, 1))}%. '

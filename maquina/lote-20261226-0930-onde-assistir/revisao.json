@@ -1,0 +1,329 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Aston Villa x Liverpool, quarta-feira 30/12, 17h15 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/01.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas. Destaques de cartões removidos de propósito (sem 100% dos dados); os que restam batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fulham x Arsenal, quarta-feira 30/12, 16h30 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/02.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Manchester United x Sunderland, quarta-feira 30/12, 16h30 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/03.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ipswich Town x Chelsea, quarta-feira 30/12, 17h15 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/04.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Gol no 1º tempo 83% (média da Premier League 2026/27: 69%); ",
+    "certo": "",
+    "fonte": "ferramentas/probabilidades.py; dados/ligas.json (regra 40: só com 100% dos dados)"
+   }
+  ],
+  "motivo": "Erro real: o destaque \"Gol no 1º tempo\" sai com amostra incompleta (Ipswich Town tem 6 de 7 jogos em casa com placar do intervalo) e contradiz a tabela, onde o 1º tempo está \"Em atualização\". Remover o item do parágrafo de destaques (regra 40). Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Newcastle x Nottingham Forest, quarta-feira 30/12, 16h30 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/05.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Crystal Palace x Bournemouth, quarta-feira 30/12, 16h30 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/06.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Coventry City x Brentford, quarta-feira 30/12, 16h30 (Brasília), 18ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json (rodada 18); https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/ (não abriu no WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão Disney+ (380 jogos de 2026/27)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html (não abriu no WebFetch; fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades de vitória/empate/derrota, gols esperados, lista de indicadores, placares, tabela das 5 leituras e texto do modelo batem com probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela \"Quais são os números\": campanha, ambos marcam, mais de 1,5/2,5/3,5, médias, jogos sem sofrer gol e período do recorte batem com a base; 1º tempo, escanteios e cartões sem 100% dos dados estão \"Em atualização\"",
+    "fonte": "dados/ligas.json / ferramentas/probabilidades.py (Liga.jogos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FAQ (hora, canal, probabilidades) consistente com o corpo",
+    "fonte": "maquina/lote-20261226-0930-onde-assistir/07.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "; Gol no 1º tempo 78% (média da Premier League 2026/27: 69%)",
+    "certo": "",
+    "fonte": "ferramentas/probabilidades.py; dados/ligas.json (regra 40: só com 100% dos dados)"
+   }
+  ],
+  "motivo": "Erro real: o destaque \"Gol no 1º tempo\" sai com amostra incompleta (Brentford tem 6 de 7 jogos fora com placar do intervalo) e contradiz a tabela, onde o 1º tempo está \"Em atualização\". Remover o item do parágrafo de destaques (regra 40). Data, hora e mandante/visitante batem com dados/ligas.json (rodada 18). Premier League e Diário de Pernambuco não abriram no WebFetch (permissão não respondida); calendário conferido só pela base e o canal Disney+ pela fonte listada, não aberta. Probabilidades, lista, placares, tabela de leituras e tabela de números batem com probabilidades.py/base. Sem termos proibidos; número da base como recorte com datas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Páginas da Premier League e do Diário de Pernambuco não abriram no WebFetch; calendário conferido pela base",
+    "Foto = card do TSP, crédito Arte: TSP (só existe no site após o push)"
+   ],
+   "motivo": ""
+  }
+ }
+}
