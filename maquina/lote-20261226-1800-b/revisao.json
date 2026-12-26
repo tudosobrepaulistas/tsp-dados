@@ -1,0 +1,23 @@
+{
+"01.json": {"veredito":"aprovado",
+ "conferidos":[
+ {"fato":"Dieguinho, 19 anos; interesse de Fortaleza (empréstimo de uma temporada) e Bragantino (compra); sem proposta oficial; estafe aberto a ouvir ofertas","fonte":"https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/","status":"CONFIRMADO"},
+ {"fato":"2026: 31 jogos, 2 gols, 1 assistência, 6 como titular; com Seedorf 3 jogos, 1 como titular; 2025: 1 assistência em 14 jogos, 4 titular, Dorival Júnior","fonte":"https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/","status":"CONFIRMADO"},
+ {"fato":"Contrato renovado em outubro de 2025 até fim de 2029; multa R$ 109 mi nacional e 100 mi de euros (cerca de R$ 604,9 mi) exterior","fonte":"https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/","status":"CONFIRMADO"},
+ {"fato":"Corinthians quer reduzir folha e fazer caixa; duas restrições de contratação da Fifa; informação da Itatiaia","fonte":"https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/","status":"ATRIBUIDO"},
+ {"fato":"Reapresentação 2/1 e estreia no Paulistão 9/1 às 16h contra Novorizontino na Neo Química Arena","fonte":"https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/","status":"CONFIRMADO"}],
+ "correcoes":[],"motivo":"Tudo confere; é interesse, não negócio fechado, e o texto diz isso. Fonte única confiável (CNN Brasil).",
+ "compliance":{"status":"APROVADO","originalidade":true,"atribuicoes":true,"aspas_conferidas":true,"foto_direitos":true,"data_correta":true,"riscos":["Mercado: só interesse, sem proposta"],"motivo":"Atribuído à CNN Brasil/Itatiaia; foto pendente autorizada."}},
+"02.json": {"veredito":"corrigir",
+ "conferidos":[
+ {"fato":"Estreia 3/1 às 19h contra Olímpica de Itabaiana em Araras, CazéTV; viagem 2/1","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html","status":"CONFIRMADO"},
+ {"fato":"Porto Vitória 6/1 17h30 Record; União São João 9/1 19h CazéTV","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html","status":"CONFIRMADO"},
+ {"fato":"128 equipes, 32 grupos de quatro, dois avançam, mata-mata, final em 25/1","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html","status":"CONFIRMADO"},
+ {"fato":"Elano gerente da base desde março de 2026, jogou a Copinha quatro vezes; Elder Campos do sub-17 ao sub-20; Vinícius Marques auxiliar fixo; três times com revezamento","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html","status":"CONFIRMADO"},
+ {"fato":"Tricampeão, busca o quarto título, 54ª participação","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html","status":"CONFIRMADO"}],
+ "correcoes":[
+ {"trecho":"O gerente resumiu o objetivo","certo":"Sobre a competição, o gerente disse","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html"},
+ {"trecho":"Porque a gente quer que os meninos estejam no profissional","certo":"A gente chega numa competição onde eu joguei quatro vezes, sei o quanto isso é importante e que o Santos tem um peso.","fonte":"https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html"}],
+ "motivo":"A citação do texto não aparece na fonte; trocada pela frase que o Lance! reproduz de Elano. Demais fatos conferem.",
+ "compliance":{"status":"APROVADO","originalidade":true,"atribuicoes":true,"aspas_conferidas":true,"foto_direitos":true,"data_correta":true,"riscos":[],"motivo":"Após a troca da aspa, aspas conferidas; base sem menor citado por nome."}}
+}
