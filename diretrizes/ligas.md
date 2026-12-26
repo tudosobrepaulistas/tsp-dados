@@ -62,3 +62,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 - Atenção: moreirense-benfica (J3) foi jogado em 09/09, estrela-braga (J3) em 10/09 (no estádio de Alverca) e braga-gil vicente (J2) em 19/10; ficaram sem hora porque a fonte não confirma.
 - Números do jogo (intervalo, cartões, escanteios) das jornadas 2 a 6: só Benfica 3x1 Gil Vicente (intervalo 1x1) e Sporting 3x2 Vitória (intervalo 3x0); o resto ficou sem fonte direta do número.
 - Outras 5 ligas: 100% das rodadas jogadas; sem jogo novo (recesso de Natal). Premier League volta em 26/12.
+
+## Rotina de 26/12/2026
+- Liga Portugal: gravada a jornada 1 (9 jogos, 2 fontes cada) e a liga chegou a 100% das jornadas jogadas (1 a 15). Hora de Moreirense x Braga e Benfica x Viseu ficou de fora (a Liga marcou "sujeito a confirmação"). Intervalo: Estoril, Marítimo, Porto, Moreirense, Santa Clara; cartões só Marítimo x Casa Pia. `conferir` NÃO feito: falta tabela oficial completa (Porto 43 x Benfica 40 bate com matéria de 21/12, mas Estoril x Marítimo está adiado).
+- Outras 5 ligas: sem rodada nova jogada (recesso); Premier League r17 começa hoje (26/12) e só entra amanhã.
