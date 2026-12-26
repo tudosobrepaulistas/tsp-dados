@@ -3,6 +3,34 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2026-12-26 (dados de ontem, 25/12; hoje até 8h55: 1 clique)
+Cliques lidos por curl (o WebFetch pediu permissão sem resposta). **Membros: sem medição desde 22/12** (arquivo atualizado em 23/12 01:28; 4 dias parado). Semana 19–25/12 contra 12–18/12. "Cliques nos grupos" aqui = grupos de clube, sem o botão fixo (hub), que vai em linha própria.
+
+| KPI | 24/12 | Ontem (25/12, Natal) | Semana 19–25/12 (vs 12–18/12) |
+|---|---|---|---|
+| Cliques nos grupos de clube | 6 | 7 (+17%) | 56 (vs 32, +75%) |
+| Cliques no TSP STATS | 1 | 0 | 3 (vs 3) |
+| Compartilhamentos das estatísticas | 0 | 1 | 7 (vs 5, +40%) |
+| Botão fixo "Grupos dos times" (hub) | 3 | 1 (-67%) | 30 (vs 6; o botão fixo só entrou em 18/12) |
+| Cliques em outros links (cta) | 11 | 1 (-91%) | 46 (vs 23, +100%) |
+| Entradas / saídas / saldo | sem dado | sem dado | sem dado (última: 22/12, 5 / 4 / +1) |
+| Membros nos 33 grupos | – | sem dado | 200 em 22/12 (São Paulo 44, Santos 20, Palmeiras 17, Corinthians 13) |
+| Conversão (entradas ÷ cliques) | – | sem dado | – |
+| Links quebrados | 0 | 0 | 0 |
+
+Cliques por grupo (25/12): Palmeiras 2; Água Santa, Corinthians, Santos, São Paulo e Votuporanguense 1 cada. Hoje até 8h55: Capivariano 1.
+Semana 19–25/12: Santos 13, Palmeiras 12, São Paulo 8, Corinthians 5; Novorizontino, Primavera, Ponte Preta e Botafogo-SP 2 cada.
+Cliques por lugar do link (semana): fórum 22, hub 11, barra 9, faixa 4, topo 3, pílula 3, home 2, clube 2. Semana anterior: fórum 5, barra 4, topo 2. O fórum virou o lugar que mais leva gente aos grupos.
+Outros links (cta, semana): relacionadas 18, lateral 17, oferta 11.
+**Sem nenhum clique em 7 dias (14 grupos):** Capivariano, Ferroviária, Guarani, Inter de Limeira, Ituano, Linense, Monte Azul, Noroeste, Portuguesa Santista, São José, Sertãozinho, Taubaté, Velo Clube, XV de Piracicaba.
+Links: nenhum quebrado. A checagem de 04h21 de hoje deu título "ok" em 13 de 33 e "sem resposta" em 20 (inclui TSP STATS), todos entre 04:21:4x e 04:21:5x, mesmo padrão de limite do WhatsApp visto nos dias anteriores. Não é quebra confirmada.
+Top matérias (14 dias): Achadinhos do Peixe/Santos (8), Givigi/Inter de Bebedouro (6), obras na Vila Belmiro (4), trio da base do Corinthians (4), Home Blocos (4), Achadinhos do Tricolor (3), Simulador do Paulistão A3 (3).
+
+### 3 melhorias para hoje
+1. **O fórum levou 22 dos 56 cliques da semana (39%), contra 5 de 32 na anterior**: repetir a chamada do fórum depois do 3º parágrafo em todas as matérias do turno das 10h e 14h (mercado, elenco e A3), e medir amanhã se "forum" passa de 3 cliques por dia.
+2. **14 grupos com 0 cliques em 7 dias (Guarani, XV de Piracicaba, Noroeste e Capivariano são prioritários pela cota)**: 1 matéria de cada nos turnos das 10h, 14h e 18h com a chamada do grupo do clube; a matéria do Givigi/Inter de Bebedouro trouxe 6 cliques à matéria, bom modelo de técnico falando do grupo. Teste A/B no texto: "Entre no grupo do <clube> e receba o resultado na hora" x "Grupos de WhatsApp dos times".
+3. **Membros parados em 22/12 (4 dias) e 20 de 33 convites "sem resposta" na checagem**: pedir ao Rodrigo para ver se a tarefa das 23h37 (`whatsapp_grupos.py registrar`) ainda roda no WhatsApp Web; sem ela não há entradas, saldo nem conversão. Pedir também para abrir 3 convites "sem resposta" (Ponte Preta, XV, Ituano) para confirmar que entram.
+
 ## 2026-12-25 (dados de ontem, 24/12; hoje até 8h55: 0 cliques)
 Cliques lidos por curl (o WebFetch pediu permissão sem resposta). **Membros: sem medição desde 22/12** (arquivo atualizado em 23/12 01:28; 3 dias parado). Semana anterior ainda não existe (medição desde 17/12): comparo 24/12 com 23/12 e a semana 18–24/12 com 17–23/12.
 
