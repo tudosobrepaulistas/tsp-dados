@@ -1,0 +1,120 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovação de Arthur Melo até o fim de 2028, anúncio na noite de 23/12; 30 anos; Goiânia; camisa 6; Grêmio, Barcelona, Girona, Juventus, Fiorentina, Liverpool; 11 jogos e 1 assistência",
+    "fonte": "https://www.lance.com.br/santos/santos-anuncia-renovacao-de-contrato-de-arthur.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Valores não divulgados",
+    "fonte": "https://www.lance.com.br/santos/santos-anuncia-renovacao-de-contrato-de-arthur.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gabigol pertence ao Cruzeiro até dezembro de 2028; Neymar oficializado 'na última segunda' (21/12); Everton Cebolinha assegurado",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 4/1 em Atibaia; estreia vs Guarani em 10/1; Santos quer concluir renovações de Arthur e Coutinho nos próximos dias",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato de Coutinho 'vence em pouco mais de uma semana': a Gazeta diz só que contratos de 'alguns dos principais jogadores' terminam em pouco mais de uma semana; sem data nem nome",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Philippe Coutinho, cujo contrato vence em pouco mais de uma semana, e sobre Gabigol",
+    "certo": "Philippe Coutinho, cuja renovação o clube quer concluir nos próximos dias, e sobre Gabigol",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/"
+   }
+  ],
+  "motivo": "Confere com Lance! e Gazeta Esportiva. Ajuste: a Gazeta não diz que o contrato de Coutinho especificamente vence em pouco mais de uma semana, só que contratos de jogadores importantes terminam nesse prazo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Renovação anunciada pelo clube e noticiada por Lance!/Gazeta; sem tema sensível; foto pendente oficial."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos quer concluir renovação de Coutinho nos próximos dias; tendência é que fique mais uma temporada, como Neymar",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gabigol: contrato com Cruzeiro até dezembro de 2028; Cruzeiro não quer novo empréstimo; Santos precisa achar composição dentro das possibilidades financeiras; sem valores",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marcelo Teixeira, reeleito para 2027-2029, considera Arthur, Coutinho e Gabigol fundamentais e confia em desfecho positivo",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Neymar oficializado em 21/12 ('última segunda'); Cebolinha assegurado; Arthur renovou até 2028",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-acerta-a-renovacao-de-arthur-melo-ate-o-fim-de-2028/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 4/1 em Atibaia; estreia vs Guarani 10/1",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato de Coutinho 'vence em pouco mais de uma semana': fonte só fala de contratos de 'alguns dos principais jogadores'",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Presidente Marcelo Teixeira considera os dois fundamentais e confia em desfecho positivo; contrato de Coutinho vence em pouco mais de uma semana",
+    "certo": "Presidente Marcelo Teixeira considera os dois fundamentais e confia em desfecho positivo; clube quer concluir a renovação de Coutinho nos próximos dias",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/"
+   },
+   {
+    "trecho": "O contrato do meia vence em pouco mais de uma semana, e o clube quer concluir",
+    "certo": "Segundo a Gazeta Esportiva, o clube quer concluir",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/"
+   },
+   {
+    "trecho": "Quando vence o contrato de Coutinho?",
+    "certo": "Coutinho já renovou com o Santos?",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/"
+   },
+   {
+    "trecho": "Em pouco mais de uma semana a partir de 23 de dezembro, segundo a Gazeta Esportiva.",
+    "certo": "Ainda não. O Santos quer concluir a renovação nos próximos dias, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-arthur-coutinho-gabigol/"
+   }
+  ],
+  "motivo": "Gabigol, Cruzeiro, Neymar, Teixeira e datas conferem. Ajuste: o vencimento do contrato de Coutinho em 'pouco mais de uma semana' não é dito para ele, só para contratos de jogadores importantes em geral (lead, subtítulo e FAQ). Lead ganha a atribuição à Gazeta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação em andamento (Gabigol/Cruzeiro): texto sem valor e sem afirmação de acordo; fonte única Gazeta (regra 3)"
+   ],
+   "motivo": "Sem tema sensível; foto pendente oficial."
+  }
+ }
+}

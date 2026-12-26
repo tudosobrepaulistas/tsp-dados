@@ -1,0 +1,50 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia Inter x Ituano 16/1 16h no Limeirão; 7 jogos em casa e 8 fora; 15 rodadas até 20/3",
+    "fonte": "https://portalveloz.com.br/inter-de-limeira-estreia-no-limeirao-confira-a-tabela-de-jogos-do-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário completo da Inter (datas, horários, adversários e mandos dos 15 jogos)",
+    "fonte": "https://portalveloz.com.br/inter-de-limeira-estreia-no-limeirao-confira-a-tabela-de-jogos-do-paulista-a2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter x Ituano 16/1 16h confere com a tabela do Ituano",
+    "fonte": "https://www.jornaldeitu.com.br/ituano-estreia-contra-a-inter-de-limeira-no-paulistao-a2-2027-confira-a-tabela-completa",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dérbi XV x Inter 10/3 20h, 13ª rodada, Barão da Serra Negra",
+    "fonte": "https://xvpiracicaba.com.br/noticias/tabela-do-paulistao-a2-e-definida-e-xv-estreara-com-o-osasco-sporting-em-16-de-janeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter de Limeira disputa a Série B em 2027 (subiu da Série C em out/2026)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/serie-b-de-2027-tem-os-20-participantes-definidos-veja-a-lista/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Inter de Limeira, que disputa a Série B em 2027, usa o estadual como parte da preparação.",
+    "certo": "A Inter de Limeira, que subiu à Série B e a disputa em 2027, também está na A2.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/serie-b-de-2027-tem-os-20-participantes-definidos-veja-a-lista/"
+   }
+  ],
+  "motivo": "Tabela confere em duas fontes regionais e no site oficial do XV. 'Usa o estadual como parte da preparação' é inferência do TSP sem fonte; Série B 2027 não estava nas fontes listadas (acrescentar a da Tribuna de Jundiaí à lista de fontes).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Tabela conferida em fontes regionais independentes."
+  }
+ }
+}

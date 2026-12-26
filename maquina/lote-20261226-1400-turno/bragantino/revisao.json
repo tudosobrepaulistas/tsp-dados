@@ -1,0 +1,43 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Girotto saiu do Bragantino, 85 jogos, 3 gols, chegou em jan/2025, 2 a 1 no Fluminense na última rodada",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ex-corinthians-gabriel-girotto-deixa-o-bragantino-e-fica-livre-no-mercado.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Trajetória (Botafogo, Palmeiras, Corinthians, Inter, Athletico; Copa do Brasil 2015, Brasileirão 2016 e 2017)",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ex-corinthians-gabriel-girotto-deixa-o-bragantino-e-fica-livre-no-mercado.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aspas de despedida: o Lance! resume a fala (triste por ser o último dia; 'Faltou, sim, título'); a frase entre aspas da matéria não aparece igual",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ex-corinthians-gabriel-girotto-deixa-o-bragantino-e-fica-livre-no-mercado.html",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada sob Vagner Mancini e estreia no Brasileirão contra o Grêmio",
+    "fonte": "(nenhuma fonte listada)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Notícia do Lance! de 04/12/2026, 22 dias atrás: desatualizada para o turno de 26/12, sem conserto por correção de trecho (a matéria inteira é o fato velho). Além disso: a frase entre aspas não aparece igual na fonte; o trecho de Mancini/Grêmio não tem fonte listada; o texto não diz que a data é antiga. Sem segunda fonte nem anúncio do clube.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "notícia de 04/12 apresentada como atual",
+    "aspas não conferidas",
+    "trecho sem fonte (Mancini/Grêmio)"
+   ],
+   "motivo": "Barrar por estar desatualizada; aspas e trecho final sem fonte."
+  }
+ }
+}

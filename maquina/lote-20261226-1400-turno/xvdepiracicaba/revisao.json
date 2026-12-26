@@ -1,0 +1,55 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "XV 1 a 0 São Bento, terça 22/12, gol de Richard Franco (volante), Barão da Serra Negra",
+    "fonte": "https://xvpiracicaba.com.br/noticias/com-jogo-treino-incluido-xv-realiza-ultimas-atividades-antes-da-parada-para-o-natal/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Fernando Marchiori; parada de Natal; quarta 23 parte do grupo treinou e foi liberada",
+    "fonte": "https://xvpiracicaba.com.br/noticias/com-jogo-treino-incluido-xv-realiza-ultimas-atividades-antes-da-parada-para-o-natal/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação sábado 26/12; Rio Claro 30/12 10h; XV de Jaú 5/1 11h; Paulista 9/1 10h, em Piracicaba",
+    "fonte": "https://xvpiracicaba.com.br/noticias/com-jogo-treino-incluido-xv-realiza-ultimas-atividades-antes-da-parada-para-o-natal/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia A2: Osasco Sporting x XV, 16/1 15h, Liberatti, Osasco; XV x Santo André 23/1 17h, Barão da Serra Negra",
+    "fonte": "https://xvpiracicaba.com.br/noticias/tabela-do-paulistao-a2-e-definida-e-xv-estreara-com-o-osasco-sporting-em-16-de-janeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 16 clubes, turno único, 15 rodadas, 8 avançam, quartas ida e volta, 2 últimos caem para a A3 de 2028",
+    "fonte": "https://xvpiracicaba.com.br/noticias/tabela-do-paulistao-a2-e-definida-e-xv-estreara-com-o-osasco-sporting-em-16-de-janeiro/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Resultados dos outros jogos-treino: 6 a 0 (Americana), 4 a 0 (Saltinho), 2 a 1 para o União São João (derrota do XV)",
+    "fonte": "https://xvpiracicaba.com.br/noticias/com-jogo-treino-incluido-xv-realiza-ultimas-atividades-antes-da-parada-para-o-natal/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o XV soma quatro vitórias nos jogos-treino divulgados: 6 a 0 em Americana, no Estádio Décio Vitta; 4 a 0 em Saltinho, no CT XV-Raízen; 2 a 1 sobre o União São João, em Piracicaba; e agora o 1 a 0 sobre o São Bento.",
+    "certo": "o XV tem três vitórias e uma derrota nos jogos-treino divulgados: venceu por 6 a 0 em Americana, no Estádio Décio Vitta, e por 4 a 0 em Saltinho, no CT XV-Raízen; perdeu por 2 a 1 para o União São João, em Piracicaba; e agora bateu o São Bento por 1 a 0.",
+    "fonte": "https://xvpiracicaba.com.br/noticias/com-jogo-treino-incluido-xv-realiza-ultimas-atividades-antes-da-parada-para-o-natal/"
+   }
+  ],
+  "motivo": "O 2 a 1 foi derrota do XV (gol de Keven; o União São João venceu), então não são 'quatro vitórias'; e a fonte fala em 'parada para o Natal', não 'folga'. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fonte oficial do clube + site oficial da tabela; texto próprio."
+  }
+ }
+}

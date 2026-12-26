@@ -1,0 +1,47 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reforma do gramado do Palma Travassos: descompactação, corte vertical, aeração; bancos de reservas; fonte não diz quem executa nem prazo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Copinha 2 a 25/1; Grupo 13 no Palma Travassos: Comercial, Botafogo-RJ, Capivariano, QFC-RN; pré-temporada em 4/1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "A4: estreia 14/2 fora no Lemense; 17/2 (qua) Barretos em casa, 2ª rodada, Grupo 1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", possíveis partidas da segunda fase",
+    "certo": "",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": " Até lá, o gramado deve estar em recuperação, já que a Copinha começa em 2 de janeiro.",
+    "certo": "",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "'Segunda fase' não aparece na fonte; a frase 'Até lá, o gramado deve estar em recuperação' é suposição do TSP. Reportagem é de 14/12, e o texto já a atribui ao ACidade ON sem 'hoje/amanhã'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "reportagem-base de 14/12; confirmar se o clube divulgou novidade"
+   ],
+   "motivo": "Fonte regional; texto atribui ao veículo."
+  }
+ }
+}

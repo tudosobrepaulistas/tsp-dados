@@ -1,0 +1,45 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Colorado x Jabaquara 17/2 (qua), 2ª rodada; Jabaquara x Colorado 21/3 (dom), 9ª rodada",
+    "fonte": "https://costanorte.com.br/esportes/jabaquara-conhece-tabela-da-serie-a4-do-paulistao-2027-veja-partidas-e-datas.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2: Colorado Caieiras, Desportivo Brasil, ECUS, Independente, Jabaquara, Jacareí, São Caetano, União Suzano",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/paulistao-a4-2027-regulamento-grupos-tabela.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Início 14/2 e final 23/5; 4 primeiros de cada grupo ao mata-mata; 2 acessos à A3",
+    "fonte": "https://costanorte.com.br/esportes/jabaquara-conhece-tabela-da-serie-a4-do-paulistao-2027-veja-partidas-e-datas.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O último colocado de cada grupo é rebaixado.",
+    "certo": "Os dois últimos colocados de cada grupo são rebaixados à Segunda Divisão.",
+    "fonte": "https://costanorte.com.br/esportes/jabaquara-conhece-tabela-da-serie-a4-do-paulistao-2027-veja-partidas-e-datas.html"
+   },
+   {
+    "trecho": "por causa de transmissões de TV ou de pedidos da Polícia Militar",
+    "certo": "por decisão da FPF",
+    "fonte": "https://costanorte.com.br/esportes/jabaquara-conhece-tabela-da-serie-a4-do-paulistao-2027-veja-partidas-e-datas.html"
+   }
+  ],
+  "motivo": "Regulamento: as duas fontes dizem que os DOIS últimos de cada grupo caem. O trecho da Polícia Militar não está nas fontes listadas (só na matéria do ACidade ON sobre outro clube). Datas e grupo conferem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Duas fontes (jornal regional e site especializado local) concordam."
+  }
+ }
+}

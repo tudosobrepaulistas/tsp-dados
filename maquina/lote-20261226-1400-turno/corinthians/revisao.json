@@ -1,0 +1,119 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Dieguinho, 19 anos; Fortaleza sinaliza empréstimo de uma temporada; Bragantino avalia compra; sem oferta oficial; apuração da Itatiaia, publicada pela CNN em 26/12",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estafe entende que precisa de minutos e aceita ouvir ofertas",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "2025 (Dorival): 1 assistência em 14 jogos, 4 como titular; 2026 (Seedorf): 2 gols, 1 assistência, 31 jogos, 6 como titular; 3 jogos (1 titular) sob Seedorf",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Renovação em outubro de 2025 até o fim de 2029; multa R$ 109 mi / 100 mi de euros (R$ 604,9 mi)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians com 2 transfer bans; quer reduzir folha e fazer caixa; Fortaleza com 6 (podem ser 7, dívida Benevenuto) e confiante em resolver até o fim do ano",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Decisão 'depois da reapresentação e da gestão de Sergio Janikian em janeiro': a CNN não menciona reapresentação, nova gestão nem Janikian",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A tendência é que a situação de Dieguinho seja definida só depois da reapresentação do elenco e do início da gestão do novo presidente, Sergio Janikian, em janeiro. Por ora, nada está decidido.",
+    "certo": "Por ora, não há oferta oficial e nada está decidido.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/"
+   }
+  ],
+  "motivo": "Números, contrato, multa, interessados e transfer bans conferem com a CNN Brasil (fonte da regra 3, apuração Itatiaia atribuída). Sai a previsão de prazo e a menção a Janikian, que a CNN não traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Interesse de mercado sem proposta oficial, texto deixa isso claro"
+   ],
+   "motivo": "Sem tema sensível; foto oficial pendente (Agência Corinthians)."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Guilherme Nascimento, técnico do sub-17, convidado como auxiliar de Seedorf e elo base-profissional",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Moisés Campos deve assumir preparação de goleiros do time principal",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Os dois participaram do trabalho que levou o sub-17 aos títulos do Brasileiro e da Supercopa da categoria em 2026",
+    "fonte": "https://abcdoabc.com.br/corinthians-convida-tecnico-do-sub-17/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Publicado em 24/12; Janikian presidente eleito, posse em janeiro (4/1 segundo a Tribuna)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "As duas matérias têm o mesmo autor (João Vitor / Somos FC); nenhuma cita comunicado oficial do clube; nenhuma é da lista da regra 3",
+    "fonte": "https://abcdoabc.com.br/corinthians-convida-tecnico-do-sub-17/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " É um movimento que combina com o discurso de dar mais espaço a atletas formados no clube.",
+    "certo": "",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/"
+   },
+   {
+    "trecho": "Por que os dois foram escolhidos?",
+    "certo": "O que os dois fizeram na base?",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/"
+   },
+   {
+    "trecho": "o Corinthians ainda não divulgou comunicado oficial com a confirmação dos dois na comissão. A nova gestão, do presidente eleito Sergio Janikian, assume em janeiro, e a definição da comissão deve acompanhar a reformulação do departamento de futebol.",
+    "certo": "as reportagens não citam comunicado oficial do clube com a confirmação dos dois na comissão. O presidente eleito, Sergio Janikian, assume em janeiro.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/"
+   }
+  ],
+  "motivo": "Os fatos do convite conferem com Tribuna de Jundiaí e ABC do ABC, mas os dois são do mesmo autor/agência (Somos FC), nenhum é da lista da regra 3 e não há comunicado do clube: fonte fraca, não independente. Saem a opinião 'combina com o discurso' e a causa 'escolhidos por' (fontes só dizem que participaram do trabalho) e a previsão sobre a reformulação. Segue como rascunho para o Thiago decidir se publica ou espera segunda fonte/oficial.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte fraca: 2 veículos regionais com a mesma autoria (Agência Somos FC), fora da regra 3, sem comunicado oficial",
+    "Convite noticiado, ainda não confirmado pelo Corinthians",
+    "Sub-17 mencionado, sem menor identificado"
+   ],
+   "motivo": "Fonte única não confiável (regra 2 do CLAUDE.md): publicar só com confirmação oficial ou veículo da lista; foto Agência Corinthians pendente."
+  }
+ }
+}
