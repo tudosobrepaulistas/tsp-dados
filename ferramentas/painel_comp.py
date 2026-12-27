@@ -113,18 +113,29 @@ def paulistas(comps, times):
         else:
             import unicodedata
             L.sort(key=lambda r: unicodedata.normalize('NFD', r['time']).encode('ascii', 'ignore').decode().lower())
+        # 27/12/2026 (Thiago): Paulistão A4 2027 em 2 grupos (Grupo 1 e Grupo 2): uma tabela por grupo, cada uma em ordem própria
+        gr_de = {}
+        for j in js:
+            if j.get('grupo'):
+                gr_de[j['casa']] = gr_de[j['fora']] = str(j['grupo'])
+        grupos = []
+        if gr_de:
+            for g in sorted(set(gr_de.values())):
+                grupos.append(dict(nome='Grupo ' + g, chave=g, tabela=[r for r in L if gr_de.get(next(k for k, v in tab.items() if v is r)) == g]))
         rod = {}
         for j in sorted(js, key=lambda x: x['data']):
             dt = datetime.datetime.fromisoformat(j['data'])
             rod.setdefault(str(j.get('rodada') or ''), []).append(dict(
                 id=j.get('id'), data=dt.strftime('%d/%m'), dia=DIAS[dt.weekday()], hora='' if j.get('sem_hora') else dt.strftime('%Hh%M'),
                 casa=nome(j['casa']), fora=nome(j['fora']), sc=slug(j['casa']), sf=slug(j['fora']), ic=(times.get(j['casa']) or {}).get('id'), if_=(times.get(j['fora']) or {}).get('id'),
-                gc=j.get('gols_casa'), gf=j.get('gols_fora'), status=j.get('status'), estadio=j.get('estadio') or ''))
+                gc=j.get('gols_casa'), gf=j.get('gols_fora'), status=j.get('status'), estadio=j.get('estadio') or '', g=str(j.get('grupo') or '')))
         chaves = sorted(rod, key=lambda x: int(x) if x.isdigit() else 999)
         atual = next((r for r in chaves if any(g['status'] != 'encerrado' for g in rod[r])), chaves[-1] if chaves else '')
         out[ch] = dict(nome=c.get('nome', ch), temporada=c.get('temporada'), ordem='classificacao' if jogou else 'alfabetica',
                        tabela=L, rodadas={k: rod[k] for k in chaves}, atual=atual, inicio=c.get('inicio', ''),
                        fonte=c.get('fonte_calendario', ''))
+        if grupos:
+            out[ch]['grupos'] = grupos
     return out
 
 

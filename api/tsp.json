@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T15:21:00-03:00",
+ "gerado": "2026-12-27T01:21:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -8591,7 +8591,10 @@
    "nome": "Paulistão A4",
    "temporada": 2027,
    "formato": "pontos",
-   "status": "aguardando"
+   "status": "aguardando",
+   "nome_oficial": "Campeonato Paulista de Futebol Profissional da Segunda Divisão - Série A4 2027",
+   "inicio": "2027-02-14",
+   "fim": "2027-05-23"
   },
   {
    "chave": "copa_paulista",
@@ -9896,6 +9899,78 @@
    "chave": "brasiliense",
    "nome": "Brasiliense",
    "slug_tsp": "",
+   "wiki": ""
+  },
+  "900199": {
+   "chave": "barretos",
+   "nome": "Barretos",
+   "slug_tsp": "barretos",
+   "wiki": ""
+  },
+  "900200": {
+   "chave": "taquaritinga",
+   "nome": "Taquaritinga",
+   "slug_tsp": "taquaritinga",
+   "wiki": ""
+  },
+  "900201": {
+   "chave": "lemense",
+   "nome": "Lemense",
+   "slug_tsp": "lemense",
+   "wiki": ""
+  },
+  "900202": {
+   "chave": "tanabi",
+   "nome": "Tanabi",
+   "slug_tsp": "tanabi",
+   "wiki": ""
+  },
+  "900203": {
+   "chave": "colorado-caieiras",
+   "nome": "Colorado Caieiras",
+   "slug_tsp": "colorado-caieiras",
+   "wiki": ""
+  },
+  "900204": {
+   "chave": "desportivo-brasil",
+   "nome": "Desportivo Brasil",
+   "slug_tsp": "desportivo-brasil",
+   "wiki": ""
+  },
+  "900205": {
+   "chave": "ecus",
+   "nome": "ECUS",
+   "slug_tsp": "ecus",
+   "wiki": ""
+  },
+  "900206": {
+   "chave": "independente",
+   "nome": "Independente",
+   "slug_tsp": "independente",
+   "wiki": ""
+  },
+  "900207": {
+   "chave": "jabaquara",
+   "nome": "Jabaquara",
+   "slug_tsp": "jabaquara",
+   "wiki": ""
+  },
+  "900208": {
+   "chave": "jacarei",
+   "nome": "Jacareí",
+   "slug_tsp": "jacarei",
+   "wiki": ""
+  },
+  "900209": {
+   "chave": "sao-caetano",
+   "nome": "São Caetano",
+   "slug_tsp": "saocaetano",
+   "wiki": ""
+  },
+  "900210": {
+   "chave": "uniao-suzano",
+   "nome": "União Suzano",
+   "slug_tsp": "uniao-suzano",
    "wiki": ""
   }
  },
@@ -93218,6 +93293,4822 @@
     "away": {
      "id": 900125,
      "name": "Penapolense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001391,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001392,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001393,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001394,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001395,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001396,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001397,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001398,
+    "timestamp": 1802617200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 1 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001399,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001400,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001401,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001402,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001403,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001404,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001405,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001406,
+    "timestamp": 1802876400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 2 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001407,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001408,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001409,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001410,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001411,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001412,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001413,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001414,
+    "timestamp": 1803222000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 3 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001415,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001416,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001417,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001418,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001419,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001420,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001421,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001422,
+    "timestamp": 1803826800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 4 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001423,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001424,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001425,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001426,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001427,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001428,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001429,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001430,
+    "timestamp": 1804086000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 5 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001431,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001432,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001433,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001434,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001435,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001436,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001437,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001438,
+    "timestamp": 1804431600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 6 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001439,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001440,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001441,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001442,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001443,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001444,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001445,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001446,
+    "timestamp": 1805036400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 7 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001447,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001448,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001449,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001450,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001451,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001452,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001453,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001454,
+    "timestamp": 1805295600,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 8 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001455,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001456,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001457,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001458,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001459,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001460,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001461,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001462,
+    "timestamp": 1805641200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 9 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001463,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001464,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001465,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001466,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001467,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001468,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001469,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001470,
+    "timestamp": 1805900400,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 10 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001471,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001472,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001473,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001474,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001475,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001476,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001477,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001478,
+    "timestamp": 1806246000,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 11 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001479,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001480,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001481,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001482,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001483,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001484,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001485,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001486,
+    "timestamp": 1806505200,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 12 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001487,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900202,
+     "name": "Tanabi"
+    },
+    "away": {
+     "id": 900201,
+     "name": "Lemense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001488,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900156,
+     "name": "Comercial"
+    },
+    "away": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001489,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900140,
+     "name": "Vocem"
+    },
+    "away": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001490,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    },
+    "away": {
+     "id": 900199,
+     "name": "Barretos"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001491,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900207,
+     "name": "Jabaquara"
+    },
+    "away": {
+     "id": 900208,
+     "name": "Jacareí"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001492,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900206,
+     "name": "Independente"
+    },
+    "away": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001493,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    },
+    "away": {
+     "id": 900209,
+     "name": "São Caetano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Horário e estádio a definir pela FPF.",
+   "fontes": [],
+   "sem_hora": true,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001494,
+    "timestamp": 1806850800,
+    "status": {
+     "short": "TBD",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 13 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900205,
+     "name": "ECUS"
+    },
+    "away": {
+     "id": 900210,
+     "name": "União Suzano"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001495,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900201,
+     "name": "Lemense"
+    },
+    "away": {
+     "id": 900140,
+     "name": "Vocem"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001496,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900200,
+     "name": "Taquaritinga"
+    },
+    "away": {
+     "id": 900156,
+     "name": "Comercial"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001497,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900199,
+     "name": "Barretos"
+    },
+    "away": {
+     "id": 900202,
+     "name": "Tanabi"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001498,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 1"
+   },
+   "teams": {
+    "home": {
+     "id": 900160,
+     "name": "Grêmio São-Carlense"
+    },
+    "away": {
+     "id": 900136,
+     "name": "América de Rio Preto"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001499,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900208,
+     "name": "Jacareí"
+    },
+    "away": {
+     "id": 900203,
+     "name": "Colorado Caieiras"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001500,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900209,
+     "name": "São Caetano"
+    },
+    "away": {
+     "id": 900206,
+     "name": "Independente"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001501,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900210,
+     "name": "União Suzano"
+    },
+    "away": {
+     "id": 900207,
+     "name": "Jabaquara"
+    }
+   },
+   "goals": {
+    "home": null,
+    "away": null
+   },
+   "penaltis": "",
+   "prejogo": {},
+   "escalacoes": {},
+   "previsao": null,
+   "events": []
+  },
+  {
+   "liga": "paulistao_a4",
+   "temporada": 2027,
+   "obs": "Estádio a definir pela FPF. Horário (15h) definido na tabela oficial para toda a última rodada da 1ª fase.",
+   "fontes": [],
+   "sem_hora": false,
+   "fonte_calendario": "Tabela básica oficial do Paulistão A4 2027 (FPF, divulgada em 21/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726)",
+   "fixture": {
+    "id": 91001502,
+    "timestamp": 1807380000,
+    "status": {
+     "short": "NS",
+     "elapsed": null
+    },
+    "venue": {
+     "name": "",
+     "city": ""
+    },
+    "referee": ""
+   },
+   "league": {
+    "round": "Rodada 14 - Grupo 2"
+   },
+   "teams": {
+    "home": {
+     "id": 900204,
+     "name": "Desportivo Brasil"
+    },
+    "away": {
+     "id": 900205,
+     "name": "ECUS"
     }
    },
    "goals": {
