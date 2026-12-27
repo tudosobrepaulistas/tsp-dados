@@ -1,0 +1,289 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Supercopa Feminina em ida e volta, 30/1 e 6/2, Inter (Copa do Brasil) x São Paulo (Brasileirão A1), um mando para cada finalista",
+    "fonte": "https://www.lance.com.br/futebol-feminino/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-datas.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Brasileirão A1 com 20 clubes, 14/2 a 3/10, pausa na Copa do Mundo",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Mundo Feminina no Brasil, 24/6 a 25/7",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Brasil Feminina 66 para 68 clubes, 7/4 a 14/11",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estaduais com janela de 4/8 a 22/12",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário divulgado pela CBF em 16/12 (quarta-feira)",
+    "fonte": "https://www.lance.com.br/futebol-feminino/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-datas.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A CBF não detalhou, no calendário, os estádios nem a ordem dos mandos. A Supercopa é a primeira competição nacional do ano no futebol feminino.",
+    "certo": "Estádios e ordem dos mandos ainda não foram divulgados.",
+    "fonte": "https://www.lance.com.br/futebol-feminino/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-datas.html"
+   },
+   {
+    "trecho": "Para o Paulistão Feminino, isso indica uma edição no segundo semestre, depois da Copa do Mundo. A Federação Paulista ainda não divulgou o calendário da competição.",
+    "certo": "Cada federação define as datas do seu estadual dentro dessa janela.",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/calendario-do-futebol-feminino-em-2027-tera-pausa-para-copa-do-mundo/"
+   },
+   {
+    "trecho": "O time de Thiago Viana chega à decisão com o título nacional de 2026 e com a renovação de Crivelari até o fim de 2027, já noticiada pelo TSP. O treinador garantiu, no início de dezembro, que permanece no clube e que o elenco está fechado. As definições de estádio e horário dos dois jogos devem sair nas próximas semanas, e o TSP atualiza esta página quando houver confirmação.",
+    "certo": "O São Paulo chega à decisão como campeão do Brasileirão Feminino A1 de 2026. Estádio e horário dos dois jogos ainda não foram divulgados.",
+    "fonte": "https://www.lance.com.br/futebol-feminino/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-datas.html"
+   }
+  ],
+  "motivo": "Calendário confere com Lance e Gazeta Esportiva (16/12). Saem afirmações sem fonte listada (Thiago Viana, Crivelari, fala do treinador, primeira competição do ano, inferência sobre o Paulistão Feminino).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória pendente de troca (crédito do site do SPFC)"
+   ],
+   "motivo": "Após as correções só restam fatos das duas fontes; notícia de 16/12, ainda atual."
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Nath Pitbull renovou até dezembro de 2027",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/santos-blinda-peca-importante-do-elenco-feminino-ate-2027,87f8f9b9a63fd886a1db6bdd3bffa4bfvoj5bbhf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Meio-campista (volante) que também atua como zagueira; chegou em maio de 2024; mais de 70 jogos e 6 gols; 17 jogos em 2026",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/santos-blinda-peca-importante-do-elenco-feminino-ate-2027,87f8f9b9a63fd886a1db6bdd3bffa4bfvoj5bbhf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'Sou suspeita para falar do Santos! É um privilégio poder representar as Sereias da Vila.'",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/santos-blinda-peca-importante-do-elenco-feminino-ate-2027,87f8f9b9a63fd886a1db6bdd3bffa4bfvoj5bbhf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carol Baiana, Letícia Santos e Rafa Andrade também confirmadas",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/santos-blinda-peca-importante-do-elenco-feminino-ate-2027,87f8f9b9a63fd886a1db6bdd3bffa4bfvoj5bbhf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tricampeonato da Copa Paulista Feminina sobre o Corinthians e 13º lugar no ranking CBF com 8.140 pontos",
+    "fonte": "(sem fonte listada na matéria)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "A Terra publicou a notícia em 4/11/2026 (53 dias antes). A matéria não diz a data da renovação e o parágrafo final traz fatos sem fonte listada. Só vale se reescrita como retomada com data clara (renovação anunciada em 4/11) e com fonte para a Copa Paulista e o ranking; decisão humana.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Notícia antiga de 4/11 apresentada sem data",
+    "Copa Paulista Feminina e ranking CBF sem fonte"
+   ],
+   "motivo": "Data desatualizada."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia na A2 em 10/1, 1x1 com o Grêmio Prudente fora",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Liderou entre a 8ª e a 13ª rodada; 3º na 1ª fase com 28 pontos",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quadrangular: 10 pontos (3V 1E 2D), 2º do Grupo 2",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal: derrota por 1 a 0 em Itu (gol nos acréscimos) e 1 a 1 em Araraquara; Mezenga perdeu pênalti",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série C: estreia 5/4, 2x0 no Anápolis; 15º com 6V 4E 9D e 22 pontos",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mazola saiu em setembro por acordo, 157 jogos, maior marca do clube",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fausto Dias, pré-temporada de mais de 45 dias, 15 reforços",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dez jogos sem perder; Novelli Júnior como local da estreia; eliminação confirmada após derrota para o Paysandu; abertura contra a Inter de Limeira",
+    "fonte": "(não consta nas fontes)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "publicado pelo ge e pelo Agora Litoral na sexta-feira (26)",
+    "certo": "publicado pelo ge e reproduzido pelo Agora Litoral no sábado (26)",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/"
+   },
+   {
+    "trecho": "Teve sequência de dez jogos sem perder, liderou",
+    "certo": "Liderou",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/"
+   },
+   {
+    "trecho": "sobre o Anápolis, no Novelli Júnior.",
+    "certo": "sobre o Anápolis.",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/"
+   },
+   {
+    "trecho": "A eliminação foi confirmada antes da última rodada, após derrota em casa para o Paysandu.",
+    "certo": "O time perdeu a última partida para o Floresta.",
+    "fonte": "https://jornalopiniao.net/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido"
+   },
+   {
+    "trecho": ", que o Ituano abre contra a Inter de Limeira, como o TSP publicou. A tabela completa da A2 está na página da competição.",
+    "certo": ".",
+    "fonte": "https://agoralitoral.com.br/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido/"
+   }
+  ],
+  "motivo": "Fonte única: as duas fontes são o mesmo texto do ge (Agora Litoral reproduz; Jornal Opinião cita 'Fonte: ge'). O ge é confiável, mas não consegui abrir o original para comparar a redação; dia da semana errado (26/12/2026 é sábado) e quatro fatos sem fonte saem.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duas fontes são o mesmo texto do ge; originalidade não comparada com o original do ge",
+    "Atribuir o balanço ao ge no corpo"
+   ],
+   "motivo": "Falta confirmar que o texto não acompanha o ge frase a frase."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Zagueiro, 29 anos, 16º reforço do Santo André para 2027",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "211 jogos e 10 gols; Goiano 2021 (Grêmio Anápolis); Copa Paulista 2025 (XV de Piracicaba, 2x1 no agregado sobre o Primavera)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato até outubro de 2027",
+    "fonte": "https://www.futebolinterior.com.br/santo-andre-fez-amistoso-sao-bernardo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Amistoso Santo André 1x0 São Bernardo, sexta-feira 27/11, Bruno José Daniel, gol de Vitor Mariano",
+    "fonte": "https://www.futebolinterior.com.br/santo-andre-fez-amistoso-sao-bernardo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vem do Água Santa",
+    "fonte": "DGABC não informa; Futebol Interior diz que jogou no Água Santa e no Foz do Iguaçu em 2026 e traz chamada contraditória",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citações de Douglas Leite entre aspas",
+    "fonte": "Fonte parafraseia, não reproduz a frase",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Defensor chega vindo do Água Santa, soma 211 jogos",
+    "certo": "Defensor soma 211 jogos",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal"
+   },
+   {
+    "trecho": "e vem do Água Santa, segundo o Diário",
+    "certo": "segundo o Diário",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal"
+   },
+   {
+    "trecho": "Vem do Água Santa e tem vínculo",
+    "certo": "Tem vínculo",
+    "fonte": "https://www.futebolinterior.com.br/santo-andre-fez-amistoso-sao-bernardo/"
+   },
+   {
+    "trecho": "Do Água Santa.",
+    "certo": "As fontes divergem sobre o último clube; o Diário do Grande ABC não o informa.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal"
+   },
+   {
+    "trecho": "ex-Água Santa e ",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal"
+   },
+   {
+    "trecho": " O clube não divulgou valores.",
+    "certo": "",
+    "fonte": "https://www.dgabc.com.br/Noticia/4370744/santo-andre-amplia-elenco-e-confirma-chegada-de-gabriel-vidal"
+   },
+   {
+    "trecho": "disse ter visto \"muitos aspectos positivos dentro de campo\", mas também \"pontos que precisam ser aprimorados\".",
+    "certo": "destacou aspectos positivos e pontos a aprimorar, segundo a Futebol Interior.",
+    "fonte": "https://www.futebolinterior.com.br/santo-andre-fez-amistoso-sao-bernardo/"
+   },
+   {
+    "trecho": "O Ramalhão estreia na Série A2 de 2027 pela tabela divulgada pela Federação Paulista, que o TSP detalha na página da competição.",
+    "certo": "",
+    "fonte": "https://www.futebolinterior.com.br/santo-andre-fez-amistoso-sao-bernardo/"
+   }
+  ],
+  "motivo": "Clube de origem diverge entre as fontes (Futebol Interior com chamada 'fecha com Água Santa' e carreira com Foz do Iguaçu); sai. Aspas e 'valores' sem confirmação saem. Lista de clubes da carreira só conferida em parte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Último clube do jogador em conflito entre fontes",
+    "Lista longa de clubes da carreira não conferida item a item"
+   ],
+   "motivo": "Conflito de fontes sobre procedência."
+  }
+ }
+}
