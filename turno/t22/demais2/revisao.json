@@ -1,0 +1,143 @@
+{
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Apresentação de estrutura e planejamento em 19/12; presidente Fábio Manfio; Leverus retomada; sindicato renovado; FEMA",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cerca de 70% das dívidas herdadas resolvidas (informação do clube)",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "CT passou por processo de recuperação (informação do clube)",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Equipe multidisciplinar: Vitor Lomba (médico), Lucas Bulking (nutricionista), João Otávio (fisioterapeuta), Débora Sommer (psicóloga)",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulinho McLaren, 63 anos, técnico; elenco 2027 não oficializado",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa SP: Grupo 5 (Vitória-BA, CSA-AL, Fluminense-PI), Tonicão, 3/1 18h15, 6/1 16h, 9/1 18h15",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A4: início previsto 14/2, Grupo 1 com 7 adversários, 4 primeiros às quartas, finalistas sobem à A3 de 2028, estreia não confirmada",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Vocem diz ter quitado cerca de 70% das dívidas herdadas e recuperou o CT para a Série A4 de 2027",
+    "certo": "Vocem diz que cerca de 70% das dívidas herdadas foram resolvidas e que o CT passou por recuperação para a Série A4 de 2027",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   },
+   {
+    "trecho": "cerca de 70% das dívidas herdadas foram quitadas, o Centro de Treinamento passou por recuperação",
+    "certo": "cerca de 70% das dívidas herdadas foram resolvidas, o Centro de Treinamento passou por recuperação",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   },
+   {
+    "trecho": "O Vocem diz ter quitado cerca de 70% das dívidas herdadas e recuperou o CT.",
+    "certo": "O Vocem diz que cerca de 70% das dívidas herdadas foram resolvidas e que o CT passou por recuperação.",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   },
+   {
+    "trecho": "Cerca de 70% das dívidas herdadas, segundo o clube.",
+    "certo": "Segundo o clube, cerca de 70% das dívidas herdadas foram resolvidas.",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   },
+   {
+    "trecho": "Vocem quita 70% das dívidas e se prepara para a A4 de 2027",
+    "certo": "Vocem diz ter resolvido 70% das dívidas e se prepara para a A4 de 2027",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   },
+   {
+    "trecho": "A Série A4 começa em 14 de fevereiro, em turno e returno.",
+    "certo": "A Série A4 tem início previsto para 14 de fevereiro, em turno e returno.",
+    "fonte": "https://www.futebolinterior.com.br/vocem-apresenta-estruturae-planejamento/"
+   }
+  ],
+  "motivo": "Fatos batem com a fonte. Corrigir: a fonte diz 'resolvidas' (não 'quitadas') e 'processo de recuperação' (não 'recuperou'); no título/meta isso virava afirmação do jornal sobre finança do clube. Data do fato (19/12) está explícita no texto. Série A4 correta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (Futebol Interior, 19/12/2026): vale pela regra de 30/11; o veículo consta em CONFIAVEIS da ferramenta e em diretrizes/fontes-a3-a4.md (portal regional), mas não está nomeado na lista literal da regra 3 do CLAUDE.md ('grandes jornais regionais e equivalentes').",
+    "Tema finanças de clube: só vale com atribuição ao clube em título, lide, resumo, FAQ e meta (aplicar as correções). Não é crise de salário nem fraude."
+   ],
+   "motivo": "Sem acusação nem crise de salário; informação do próprio clube atribuída, após correções do verbo."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Goleiro João Carlos, 38 anos, contratado pela Inter de Limeira para a A2; matéria de 15/12",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Natural de Paranavaí-PR, base no Athletico-PR",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026 no Cuiabá: 28 jogos, 25 gols sofridos, capitão, Copa FMF e vaga na Copa do Brasil",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2020 acesso do Cuiabá à Série A, 33 jogos na Série B; até 2023 com 102 jogos",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-SP 2024-2025, 47 jogos; CRB, Fortaleza, Ponte Preta, CSA, Boa Esporte, Nacional-MG, Ipatinga, Atlético-GO",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada no CT do Atlético de Sorocaba, técnico Matheus Costa; 12/12 vitória 1x0 sobre Paulista de Jundiaí em jogo-treino, pênalti de Miguel Bianconi",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia na A2 contra o Ituano, no Limeirão, em 17/1",
+    "fonte": "https://www.futebolinterior.com.br/inter-de-limeira-acerta-goleiro-cuiaba/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos, números, nomes, idade e divisão (Série A2) batem com a fonte. Data da chegada (15/12) explícita no texto, sem 'hoje/amanhã'. Observação: a fonte cita a foto como AssCom Dourado, então não reaproveitar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (Futebol Interior, 19/12/2026): vale pela regra de 30/11; o veículo consta em CONFIAVEIS da ferramenta e em diretrizes/fontes-a3-a4.md (portal regional), mas não está nomeado na lista literal da regra 3 do CLAUDE.md ('grandes jornais regionais e equivalentes').",
+    "Fato de 15/12 (mais de 48h), sem confirmação de apresentação oficial; texto não promete nada além da fonte."
+   ],
+   "motivo": "Contratação relatada por veículo confiável, sem tema sensível."
+  }
+ }
+}

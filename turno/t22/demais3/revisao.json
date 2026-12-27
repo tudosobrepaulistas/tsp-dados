@@ -1,0 +1,72 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fundação 11/08/1900 por estudantes do Colégio Culto à Ciência perto de ponte de madeira; endereço Praça Dr. Francisco Ursaia, 1900",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Moysés Lucarelli (Limeira), com Olímpio Dias Porto e José Cantúsio, adquiriu a Chácara Maranhão (~30 mil m²); escritura em 1944; quase 2 anos de terraplenagem com máquinas do governo estadual",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha do Tijolo, trabalho em fins de semana, pedra fundamental 13/08/1944 com ~5 mil pessoas",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inauguração 12/09/1948, 0x3 para o XV de Piracicaba, obra inacabada; 1ª vitória 24/10/1948, 5x1 Taubaté",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Projeto para ~35 mil; antes Campo do Cruzeiro, Hipódromo Campineiro, Júlio de Mesquita; 'time de onze camisas'",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 1x0 Ponte em 16/08/1970, gol de Pelé",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inauguração em 1948 e participação da torcida na obra",
+    "fonte": "https://www.band.com.br/nacional/brasil/ponte-preta-126-anos-a-torcida-tem-muito-para-comemorar",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ponte Preta em 2027 disputa Série C e Série A2",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html",
+    "status": "NAO CONFIRMADO: sem fonte"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Hoje, o Majestoso segue como palco do clube, que em 2027 disputa a Série C e a Série A2 do Paulistão.",
+    "certo": "O Majestoso segue como palco da Ponte Preta.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html"
+   },
+   {
+    "trecho": "com gol do Rei, em um jogo que levou grande público ao estádio.",
+    "certo": "com gol do Rei, em um jogo marcado pela presença de Pelé no Majestoso.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/especial-campinas-e-regiao/2026/08/313843-majestoso-o-estadio-erguido-pelas-maos-de-seus-torcedores.html"
+   }
+  ],
+  "motivo": "Fatos históricos conferem. Divisões de 2027 não constam em nenhuma fonte: saem. 'Grande público' sem número: trocado. Divergência de tamanho (Band: 2º maior do país; Correio: 3º maior) ficou fora do texto, correto; só os 35 mil do projeto, do Correio. Texto original, sem frases copiadas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: candidata Commons CC BY-SA, conferir crédito antes de usar"
+   ],
+   "motivo": "Aprovado após as correções."
+  }
+ }
+}

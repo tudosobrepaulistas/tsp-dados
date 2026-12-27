@@ -1,30 +1,46 @@
 {
  "01.json": {
-  "veredito": "aprovado",
+  "veredito": "corrigir",
   "conferidos": [
    {
-    "fato": "Oferta de 5 mi de euros + direitos de Emiliano e Felipe Anderson (RTI, 22/12)",
-    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html",
-    "status": "ATRIBUIDO"
-   },
-   {
-    "fato": "Alexsander: 26 jogos em 2026, 52 jogos/2 gols, contrato até 31/12/2029, custo 5,5 mi de euros",
-    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html",
+    "fato": "Grupo 25 com Cascavel-PR, Pinheiro e Santa Cruz-PE; Arena Crefisa Barueri; quarta edição consecutiva em Barueri",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Emiliano 27 anos, 83 jogos, US$ 7,5 mi, contrato até dez/2029; Felipe Anderson contrato dez/2027, R$ 1,6 mi",
-    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html",
+    "fato": "Copinha começa em 2/1, final em 25/1, 128 clubes em 32 grupos",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Diretoria admite negociar os dois; Felipe sem propostas oficiais (ge via Correio, 21/12)",
-    "fonte": "https://1news.correiobraziliense.com.br/noticia/916634/esportes/com-aval-de-abel-ferreira-palmeiras-busca-negociar-dupla-de-jogadores-21122026",
+    "fato": "Jogos: 5/1 (ter) 21h Pinheiro; 8/1 (sex) 21h Cascavel; 11/1 (seg) 19h Santa Cruz; segunda fase 12 e 13/1",
+    "fonte": "https://tribunadejundiai.com.br/noticias/veja-a-tabela-do-palmeiras-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão: CazéTV (5 e 11/1) e Record (8/1)",
+    "fonte": "https://tribunadejundiai.com.br/noticias/veja-a-tabela-do-palmeiras-na-copinha-2027-e-onde-assistir/",
     "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Time principal se reapresenta em 6/1",
+    "fonte": "https://www.bnewssaopaulo.com.br/noticias/esportes/palmeiras-define-data-de-reapresentacao-do-elenco-para-temporada-2027.html",
+    "status": "CONFIRMADO"
    }
   ],
-  "correcoes": [],
-  "motivo": "Texto já ajustado: tirei 'clubes não confirmaram' e detalhes sem fonte.",
+  "correcoes": [
+   {
+    "trecho": "contra o Pinheiro, do Maranhão, na Arena Crefisa Barueri.",
+    "certo": "contra o Pinheiro, na Arena Crefisa Barueri.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/"
+   },
+   {
+    "trecho": "O Grupo 25 tem Palmeiras, Cascavel (PR), Pinheiro (MA) e Santa Cruz (PE).",
+    "certo": "O Grupo 25 tem Palmeiras, Cascavel (PR), Pinheiro e Santa Cruz (PE).",
+    "fonte": "https://tribunadejundiai.com.br/noticias/veja-a-tabela-do-palmeiras-na-copinha-2027-e-onde-assistir/"
+   }
+  ],
+  "motivo": "Datas, horários e grupo batem. O estado do Pinheiro diverge: site do Palmeiras diz MA, Tribuna de Jundiaí diz AC. Pela regra 8 o estado sai do texto. Nenhum hoje/amanhã.",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -33,32 +49,58 @@
    "foto_direitos": true,
    "data_correta": true,
    "riscos": [
-    "Negociação não confirmada pelos clubes (rumor atribuído à RTI)"
+    "Horários e transmissão vêm só da Tribuna de Jundiaí (a página do Palmeiras ainda dizia que a tabela detalhada não saíra); texto já avisa que podem mudar"
    ],
-   "motivo": ""
+   "motivo": "Foto sugerida é da assessoria do clube. Sem frase copiada."
   }
  },
  "02.json": {
-  "veredito": "aprovado",
+  "veredito": "corrigir",
   "conferidos": [
    {
-    "fato": "Cinco jovens se reapresentam em 28/12 e posições",
-    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-prepara-jovens-para-campeonato-paulista-e-deve-usar-time-da-copinha/",
-    "status": "CONFIRMADO"
-   },
-   {
-    "fato": "Belé pode ir ao Bragantino com Lucas Barbosa (possibilidade); rodadas 9 a 13/01",
-    "fonte": "https://www.cartacapital.com.br/esporte/palmeiras-prepara-equipe-alternativa-para-abrir-o-paulistao/",
+    "fato": "Abel: \"Podem ter certeza absoluta de que eu não vou estar presente nos primeiros jogos do Paulistão\"",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
     "status": "ATRIBUIDO"
    },
    {
-    "fato": "Estreia Paulistão dia 10 contra Capivariano; Copinha 5/01 vs Pinheiro-MA em Barueri; Kauan Lima e Belé no sub-20 (4/01)",
-    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
+    "fato": "Abel: \"Quero já expectativas bem baixas em relação àquilo que será o Paulista.\" (matéria publicada em 13/12)",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Elenco volta em 6/1, exames em 7/1, Abel volta algumas semanas depois",
+    "fonte": "https://www.bnewssaopaulo.com.br/noticias/esportes/palmeiras-define-data-de-reapresentacao-do-elenco-para-temporada-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capivariano x Palmeiras 9/1 sáb 20h30; Palmeiras x Santos 13/1; Primavera x Palmeiras 16/1",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
     "status": "CONFIRMADO"
    }
   ],
-  "correcoes": [],
-  "motivo": "Texto ajustado: tirei 'cinco ficam fora da Copinha' e 'titular' sem fonte.",
+  "correcoes": [
+   {
+    "trecho": "A nossa preocupação no Paulista será seguramente preparar a equipe para essas competições — Abel Ferreira, técnico do Palmeiras",
+    "certo": "Quero já expectativas bem baixas em relação àquilo que será o Paulista — Abel Ferreira, técnico do Palmeiras",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/"
+   },
+   {
+    "trecho": "A tendência, portanto, é que o Palmeiras use o Paulistão para dar minutos a jogadores que atuaram menos em 2026 e para avaliar o elenco.",
+    "certo": "Segundo a Tribuna de Jundiaí, o técnico deu a declaração depois da eliminação do Palmeiras na final da Copa Intercontinental, nos pênaltis, contra o Mamelodi Sundowns.",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/"
+   },
+   {
+    "trecho": "Palmeiras estreia em 9 de janeiro, contra o Capivariano, e deve usar formação alternativa",
+    "certo": "Palmeiras estreia em 9 de janeiro, contra o Capivariano",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Abel Ferreira não estará nos primeiros jogos do Paulistão 2027 e baixa expectativa",
+    "certo": "Abel Ferreira, do Palmeiras, não estará nos primeiros jogos do Paulistão 2027 e baixa expectativa",
+    "fonte": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/"
+   }
+  ],
+  "motivo": "A 2ª citação (\"preocupação ... preparar a equipe para essas competições\") não está na fonte; a fala confirmada é outra (\"expectativas bem baixas\"), então foi trocada. Saiu a previsão sem fonte (minutos a quem jogou menos) e 'formação alternativa' do subtítulo. Aspas de fonte única (Tribuna de Jundiaí, veículo aceito), atribuídas. Fala de 13/12 já datada no texto.",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -67,32 +109,39 @@
    "foto_direitos": true,
    "data_correta": true,
    "riscos": [
-    "Plano é intenção, não anúncio oficial"
+    "Aspas vêm de uma única fonte (Tribuna de Jundiaí); sem vídeo da coletiva conferido",
+    "aspas_conferidas só vale depois da correção da 2ª citação"
    ],
-   "motivo": ""
+   "motivo": "Foto sugerida é do site do clube ou Commons com licença livre."
   }
  },
  "03.json": {
-  "veredito": "aprovado",
+  "veredito": "corrigir",
   "conferidos": [
    {
-    "fato": "Renovação até dez/2027, corte de ~50%, encaminhada",
-    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
+    "fato": "Reapresentação adiada de 26/12 para 2/1/2027 no CT Joaquim Grava; decidido em 22/12 (terça) por Ricardinho, Julio César e comissão de Seedorf; motivo: descanso",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Contrato até 31/12/2026, extensão por metas, recusou Grêmio, Santos e Vasco (RTI, 23/12)",
-    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-renova-com-andre-ramalho-apos-corte-de-50-no-salario,341a6b61713c5b04ce2713dbef735ef21nyfcqxc.html",
-    "status": "ATRIBUIDO"
+    "fato": "Diretoria de futebol e comissão definiram o cronograma em 22/12; reapresentação sábado 2/1",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
    },
    {
-    "fato": "Ramalho 34 anos, liderança, evolução com Seedorf",
-    "fonte": "https://cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-mostra-otimismo-para-renovar-com-andre-ramalho-entenda-o-cenario",
+    "fato": "Corinthians x Novorizontino 9/1 16h (mandante Corinthians); Noroeste 14/1 19h30; São Paulo 17/1 20h30; Capivariano 21/1 21h30 (casa); 8 jogos até 14/2",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
     "status": "CONFIRMADO"
    }
   ],
-  "correcoes": [],
-  "motivo": "Texto ajustado: 'salários atrasados' não consta nas fontes; trocado pelo que a ESPN diz.",
+  "correcoes": [
+   {
+    "trecho": "A categoria de base tem calendário próprio: na Copinha, o Corinthians estreia no dia 3 de janeiro, em Sorocaba, antes mesmo de o elenco profissional se reapresentar.",
+    "certo": "A categoria de base tem calendário próprio: a Copinha 2027 começa em 2 de janeiro.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/"
+   }
+  ],
+  "motivo": "Estreia do Corinthians na Copinha em 3/1 em Sorocaba não aparece em nenhuma fonte listada (CNN e Gazeta nem citam a Copinha): sai. O resto bate. Neo Química Arena é o estádio do mandante, sem as fontes citarem o nome do estádio.",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -101,32 +150,32 @@
    "foto_direitos": true,
    "data_correta": true,
    "riscos": [
-    "Renovação ainda não oficial"
+    "Cargos de Ricardinho divergem entre fontes (CNN: executivo de futebol; Gazeta: executivo técnico); o texto não usa cargo individual"
    ],
-   "motivo": ""
+   "motivo": "Sem aspas, sem cópia. Foto sugerida do clube ou Commons."
   }
  },
  "04.json": {
   "veredito": "aprovado",
   "conferidos": [
    {
-    "fato": "Seedorf pediu Ramalho, Angileri e Vitinho a Janikian",
-    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
+    "fato": "Em casa: Novorizontino 9/1 16h, Capivariano 21/1 21h30, Santos 24/1 20h30, Primavera 7/2 20h30",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Hugo, Lingard e Carrillo não são prioridade, saída prevista",
-    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
+    "fato": "Fora: Noroeste 14/1 19h30, São Paulo 17/1 20h30, Palmeiras 31/1 16h (6ª rodada, mando palmeirense), Botafogo 14/2 20h30",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
     "status": "CONFIRMADO"
    },
    {
-    "fato": "Memphis único atacante; Yuri Alberto saiu; Pedro Raul emprestado ao Internacional; restrições quitadas, pagamentos pendentes",
-    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
+    "fato": "Reapresentação em 2/1 no CT Joaquim Grava; data original 26/12",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
     "status": "CONFIRMADO"
    }
   ],
   "correcoes": [],
-  "motivo": "Tirei Kaio César, Allan, Matheus Pereira, Hugo Farias e a fonte Terra/Jogada10 (fonte fraca; ainda 'emprestado ao Al-Hilal' estava invertido). Sobrou só o que a ESPN confirma.",
+  "motivo": "Todas as datas e horários batem nas duas fontes; dias da semana corretos. ja-tem do título: 'nada'; só a consulta ampla acusa a matéria de 26/12 00:43 (Corinthians x São Paulo, Santos e Palmeiras), que cobre 3 dos 8 jogos; o recorte aqui (mando de campo, 4 em casa e 4 fora) é diferente. Estádio 'Neo Química Arena' não vem nas fontes (só o mando).",
   "compliance": {
    "status": "APROVADO",
    "originalidade": true,
@@ -134,8 +183,11 @@
    "aspas_conferidas": true,
    "foto_direitos": true,
    "data_correta": true,
-   "riscos": [],
-   "motivo": ""
+   "riscos": [
+    "Sobreposição parcial de tema com a matéria publicada em 26/12 às 00:43 sobre a sequência do Corinthians",
+    "Foto Commons CC0 (Piderit) não foi aberta; conferir licença antes de usar"
+   ],
+   "motivo": "Foto sugerida é Commons CC0 com crédito."
   }
  }
 }
