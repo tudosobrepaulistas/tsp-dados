@@ -121,7 +121,7 @@ def paulistas(comps, times):
         grupos = []
         if gr_de:
             for g in sorted(set(gr_de.values())):
-                grupos.append(dict(nome='Grupo ' + g, chave=g, tabela=[r for r in L if gr_de.get(next(k for k, v in tab.items() if v is r)) == g]))
+                grupos.append(dict(nome='Grupo ' + (g.zfill(2) if g.isdigit() else g), chave=g, tabela=[r for r in L if gr_de.get(next(k for k, v in tab.items() if v is r)) == g]))
         rod = {}
         for j in sorted(js, key=lambda x: x['data']):
             dt = datetime.datetime.fromisoformat(j['data'])
