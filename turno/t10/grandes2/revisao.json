@@ -1,0 +1,252 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Bobadilla, volante paraguaio, 25 anos; empresário Diego Serrati; proposta europeia 'muito concreta' dita à Ñanduti TV",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Citação 'quatro ou cinco oportunidades com times europeus' antes do Mundial",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/volante-paraguaio-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lesão de cerca de dois meses após a Copa impediu saída na janela do meio do ano",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "40 jogos, 4 gols, 7 assistências",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Presidente Marcelo Portugal Gouvêa quer reduzir folha, aumentar arrecadação e reduzir dívidas",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Volante paraguaio de 25 anos, que jogou a Copa do Mundo, ganhou mercado; segundo o empresário, o negócio depende do aval do jogador e o clube quer reduzir a folha",
+    "certo": "Volante paraguaio de 25 anos, que jogou a Copa do Mundo, tem proposta de clube europeu, segundo o empresário; o presidente do São Paulo quer reduzir a folha",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "Serrati afirmou que o negócio pode ser fechado se o atleta concordar com as condições. Ele contou ainda que, antes da Copa do Mundo,",
+    "certo": "Serrati contou que, antes da Copa do Mundo,",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "e se valorizou ao disputar a Copa do Mundo pela seleção do Paraguai.",
+    "certo": "segundo a Itatiaia.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "O clube vive uma reestruturação financeira sob o novo presidente, Marcelo Portugal Gouvêa, que assume em 1º de janeiro. A meta é cortar a folha salarial, aumentar a receita e reduzir dívidas, e o São Paulo está aberto a negociar atletas quando chegam ofertas.",
+    "certo": "O presidente do São Paulo, Marcelo Portugal Gouvêa, busca reduzir a folha salarial, aumentar a arrecadação e diminuir as dívidas, segundo a Itatiaia.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "Até a publicação desta matéria, o São Paulo não havia se manifestado oficialmente sobre a proposta, e não há acordo entre clubes confirmado.",
+    "certo": "Nenhum acordo entre clubes foi confirmado, e o clube europeu não foi identificado.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "O negócio pode sair se o jogador aceitar; clube e valores não foram revelados.",
+    "certo": "O clube europeu e os valores não foram revelados.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   },
+   {
+    "trecho": "O São Paulo reestrutura as finanças e aceita vender se houver oferta.",
+    "certo": "O presidente do São Paulo busca reduzir a folha salarial.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/volante-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/"
+   }
+  ],
+  "motivo": "Rumor está atribuído ao empresário. Saíram fatos sem fonte: 'depende do aval do jogador', 'novo presidente que assume em 1º de janeiro', 'aberto a negociar', 'se valorizou', 'São Paulo não se manifestou'. CNN é texto baseado na Itatiaia (não independente), mas aspas batem.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rumor de negociação atribuído ao empresário, sem clube identificado",
+    "Menciona lesão do atleta (saúde)",
+    "CNN reproduz a Itatiaia, fonte efetivamente única"
+   ],
+   "motivo": "Tema com lesão; revisão humana antes de publicar."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tolói: contrato até dezembro de 2026, não deve ficar, não atingiu meta de jogos",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Domingos Duarte: ligamento cruzado do joelho direito em setembro, operado, volta em meados de 2027",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sabino: cirurgia na cartilagem do joelho direito em novembro, tendência de não começar o ano",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Arboleda até dezembro de 2027; Alan Franco emprestado ao Tigres até junho de 2027, vínculo até dez/2028; Ferraresi negociado com Botafogo; Dória rescindiu; Osorio e Isac de Cotia; Newton usado como zagueiro",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reportagem do Lance! é de 6/12/2026",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "De acordo com o Lance!, Rafael Tolói tem contrato",
+    "certo": "De acordo com o Lance!, em reportagem de 6 de dezembro, Rafael Tolói tem contrato",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   },
+   {
+    "trecho": "Domingos Duarte, contratado na janela do meio do ano, rompeu",
+    "certo": "Domingos Duarte rompeu",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   },
+   {
+    "trecho": "Tolói não atingiu a meta de jogos para renovação automática, e a ideia de renovar o elenco e dar mais espaço à base pesa contra a permanência, segundo o Lance!.",
+    "certo": "Tolói não atingiu a meta de jogos para renovação automática, segundo o Lance!.",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   },
+   {
+    "trecho": "o papel dele em 2027 depende do técnico Rafael Guanaes.",
+    "certo": "o papel dele em 2027 depende da comissão técnica.",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   },
+   {
+    "trecho": "Osorio e Isac, de Cotia, são opções, e o setor precisa de reforços.",
+    "certo": "Osorio e Isac, de Cotia, são opções, e o setor deve passar por mudanças.",
+    "fonte": "https://www.lance.com.br/sao-paulo/defesa-sao-paulo-tera-de-mexer-na-estrutura-do-setor-para-2027.html"
+   }
+  ],
+  "motivo": "Fonte única (Lance!, 6/12), atribuída. Saíram: 'contratado na janela do meio do ano', 'dar mais espaço à base' e o nome do técnico (Guanaes só aparece em chamada lateral, sem formalização). Matéria tem 3 semanas e o contrato de Tolói vence em dias: o texto agora data a fonte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Lesões e cirurgias (saúde)",
+    "Fonte de 6/12; conferir se Tolói já teve destino anunciado antes de publicar"
+   ],
+   "motivo": "Tema de saúde e fonte antiga; revisão humana."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos propôs abater do Botafogo o que tem a receber por Jair e John para contratar Danilo; cerca de R$ 41 milhões; sem acordo (7/12)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-danilo-botafogo-dividas-jair-john/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Danilo, volante, 25 anos, contrato até dezembro de 2029; Palmeiras ofereceu 28 milhões de euros (~R$ 160 milhões) no meio da temporada e foi recusado",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-danilo-botafogo-dividas-jair-john/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "SBT Sports: dinheiro, atletas e contrato de quatro temporadas; 42 jogos, 13 gols, 3 assistências, artilheiro; Vasco sondou; Botafogo rebaixado; UOL: transfer ban por dívida de R$ 15 milhões com comissão de Caixinha",
+    "fonte": "https://acritica.net/esportes/futebol/santos-avanca-por-contratacao-de-danilo-e-disputa-volante-do-botafogo-com-o-palmeiras/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Em 25/12 a Gazeta ainda cita Danilo nos planos e a operação como difícil",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pedidos-natal-torcida-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A informação mais recente apurada é que não havia acordo fechado.",
+    "certo": "Em 25 de dezembro, a Gazeta Esportiva ainda citava Danilo nos planos do meio-campo santista e tratava a operação como difícil; não há acordo fechado.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pedidos-natal-torcida-2027/"
+   },
+   {
+    "trecho": "Danilo é volante revelado pelo Palmeiras, defendeu a seleção brasileira na Copa do Mundo deste ano e tem contrato com o Botafogo até dezembro de 2029.",
+    "certo": "Danilo é volante do Botafogo, tem 25 anos e contrato até dezembro de 2029.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-danilo-botafogo-dividas-jair-john/"
+   }
+  ],
+  "motivo": "Negociação de 7/12, mas a Gazeta de 25/12 confirma que segue em pauta (difícil), então não está superada; o texto passa a registrar isso. Saíram 'revelado pelo Palmeiras' e 'seleção brasileira na Copa', que nenhuma fonte confirma. Redator deve checar novidade antes de publicar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação em andamento, atribuída a Gazeta Esportiva, A Crítica, SBT Sports e UOL",
+    "Dívida de cerca de R$ 15 milhões com comissão técnica e transfer ban (salário/Justiça)",
+    "Apuração de 7/12; checar novidade"
+   ],
+   "motivo": "Tema de dívida salarial e negociação antiga; revisão humana."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovação até 31/12/2027 anunciada em 14/12/2026; quarta passagem; 2008, 2018 e 2020-2021; final da Libertadores perdida para o Palmeiras; sem títulos pelo Santos",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reunião com Marcelo Teixeira, Alexandre Mattos e CEO Neymar Pai; 2/12 último jogo, presidente e CEO diziam querer Cuca",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeira vez em 12 anos; 7º lugar com 56 pontos; vaga na fase preliminar da Libertadores; início em março de 2026",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/cuca-renovacao-santos-feito-inedito-11-temporadas/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Shandong Luneng dez/2013 a dez/2015, Copa e Supercopa da China",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/cuca-renovacao-santos-feito-inedito-11-temporadas/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A classificação para a Libertadores foi o primeiro passo, e a renovação mantém a comissão técnica para a temporada de 2027.",
+    "certo": "A renovação vale até 31 de dezembro de 2027, segundo o Lance!.",
+    "fonte": "https://www.lance.com.br/santos/santos-renova-contrato-com-cuca-ate-o-fim-de-2027.html"
+   }
+  ],
+  "motivo": "Tudo confere, inclusive datas. Saiu a frase sobre manter a comissão técnica (sem fonte) e a opinião 'primeiro passo'. O Lance! não traz o '12 anos' (só a Gazeta, cujo título diz 11 temporadas e corpo 12); fica como dado da Gazeta. Fato de 14/12, escrito com data.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "'12 anos' vem só da Gazeta Esportiva (título 11, corpo 12)"
+   ],
+   "motivo": "Sem cópia nem aspas."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Treinos desde 16/12, lista inicial de 40, final de 30 até 2/1, comissão de Allan Barcellos",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 5/1 21h vs Pinheiro-MA em Barueri; Grupo 25 com Cascavel-PR e Santa Cruz-PE",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos 2022 e 2023; Coutinho 20 anos, quarta Copinha, estreia profissional em novembro, citação 'nossa Copa do Mundo'",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Benedetti, Erick Belé, Luis Pacheco, Fabiano e Heittor se reapresentam em 28/12",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Robson, 20 anos, treinando como volante; terceira Copinha; 28 jogos em Barueri (20V 5E 3D); data 21/12",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-avanca-na-preparacao-para-a-copinha-de-2027-e-mira-caminho-na-primeira-fase.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " e joga em Barueri pelo quarto ano seguido.",
+    "certo": " e joga em Barueri.",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/"
+   },
+   {
+    "trecho": " A situação deles pode mudar a lista final do Sub-20.",
+    "certo": "",
+    "fonte": "https://palmeiras.com.br/noticias/sub-20-inicia-preparacao-para-copinha-e-coutinho-projeta-torneio-apos-estreia-no-profissional/"
+   }
+  ],
+  "motivo": "Retirado 'quarto ano seguido' (não está nas fontes listadas) e especulação sobre a lista final.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Abel Ferreira confirmou a volta em Doha em 11/12",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/raphael-veiga-retorna-ao-palmeiras-em-2027-confirma-abel/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América: 35 jogos, 5 gols, 8 assistências; ~R$ 33 mi; opção de compra perdeu força",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/raphael-veiga-retorna-ao-palmeiras-em-2027-confirma-abel/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "América optou por não exercer a opção; primeiro reforço; contrato até dez/2028; volta no fim de fevereiro; cirurgia no ombro; vaga mantida",
+    "fonte": "https://www.lance.com.br/fora-de-campo/torcida-do-palmeiras-reage-a-volta-de-veiga-nunca.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "378 jogos, 109 gols, 54 assistências; lista de títulos; 2025: 53 jogos, 7 gols, 11 assistências",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/raphael-veiga-retorna-ao-palmeiras-em-2027-confirma-abel/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Ele faz o tratamento no Núcleo de Saúde e Performance do clube, o que permite acompanhar a evolução de perto.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/fora-de-campo/torcida-do-palmeiras-reage-a-volta-de-veiga-nunca.html"
+   },
+   {
+    "trecho": "depois de se recuperar de um procedimento no ombro",
+    "certo": "depois de se recuperar de uma cirurgia no ombro",
+    "fonte": "https://www.lance.com.br/fora-de-campo/torcida-do-palmeiras-reage-a-volta-de-veiga-nunca.html"
+   }
+  ],
+  "motivo": "Retirado o Núcleo de Saúde (ausente das fontes). Tema saúde (cirurgia): revisão humana. Notícia de 11/12, ainda válida.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tema saúde: cirurgia no ombro",
+    "Notícia de 11/12 (16 dias)"
+   ],
+   "motivo": "Saúde sensível"
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Napoli: 15 mi de euros + 5 mi em bônus (~R$ 93 mi / R$ 124 mi); Janikian conduz; ESPN deu primeiro",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Direitos 60/30/10 (Corinthians/André/Diogo Silva); clube ficaria com ao menos 70% = 10,5 mi de euros",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Empresário deve abrir mão da cláusula de 10%",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-encaminha-venda-de-andre-para-o-napoli.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "André 20 anos, 56 jogos (36 titular), 8 gols, 2 assist., contrato até 12/2029, 1ª convocação em novembro",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "22/12: negociação avançada; punição que impede registro; reapresentação em 2/1",
+    "fonte": "https://abcdoabc.com.br/corinthians-detalha-programacao-para-pre-tempor/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Revelado na base, André estreou no time profissional no fim de 2025 e soma 56 jogos",
+    "certo": "André soma 56 jogos",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-negociacao-venda-andre-124-milhoes/"
+   },
+   {
+    "trecho": "O Corinthians se reapresenta em 2 de janeiro e estreia no Paulistão em 9 de janeiro, contra o Novorizontino, na Neo Química Arena. Uma eventual saída de André precisa ser resolvida antes ou durante essa preparação curta.",
+    "certo": "O Corinthians se reapresenta em 2 de janeiro, segundo o ABC do ABC.",
+    "fonte": "https://abcdoabc.com.br/corinthians-detalha-programacao-para-pre-tempor/"
+   }
+  ],
+  "motivo": "Retirado 'revelado na base/estreou em 2025' (sem fonte), data de estreia (ABC diz 10/1, outras 9/1) e especulação. Negócio em andamento, atribuído e sem apresentar como fechado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação não oficial, valores atribuídos à Gazeta/ESPN"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Janikian confirmou Seedorf em 2027; posse em 4/1; reapresentação 2/1 no CT Joaquim Grava",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Fernando Alba diretor estatutário, Ricardinho executivo técnico, Julio Cesar gerente",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia 9/1 16h vs Novorizontino na Neo Química Arena (ABC do ABC diz 10/1, divergência; mantida a data de Gazeta e clube)",
+    "fonte": "https://www.gremionovorizontino.com.br/2026/12/22/duas-estreias-em-janeiro-furia-novorizontino-abre-o-paulistao-contra-o-corinthians-e-o-brasileirao-diante-do-coritiba/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seedorf em evento do Real Madrid; Santos 28/12, São Paulo 2/1, Palmeiras 6/1",
+    "fonte": "https://abcdoabc.com.br/corinthians-detalha-programacao-para-pre-tempor/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A data foi definida pela diretoria executiva de futebol com a comissão técnica. O plano inicial dividia o elenco em dois grupos, de acordo com minutos jogados e desgaste. Pela nova versão, relatada pelo ABC do ABC, todo o elenco masculino profissional volta em 2 de janeiro.",
+    "certo": "Segundo o ABC do ABC, todo o elenco masculino profissional volta em 2 de janeiro.",
+    "fonte": "https://abcdoabc.com.br/corinthians-detalha-programacao-para-pre-tempor/"
+   },
+   {
+    "trecho": "conforme divulgado pela Federação Paulista de Futebol",
+    "certo": "como divulgaram a Gazeta Esportiva e o site do Novorizontino",
+    "fonte": "https://www.gremionovorizontino.com.br/2026/12/22/duas-estreias-em-janeiro-furia-novorizontino-abre-o-paulistao-contra-o-corinthians-e-o-brasileirao-diante-do-coritiba/"
+   }
+  ],
+  "motivo": "Retirado trecho sobre definição da data e plano em dois grupos (sem fonte); corrigida a atribuição da data de estreia. ABC do ABC cita 10/1 contra Gazeta e clube (9/1): citar 9/1 só com Gazeta e Novorizontino.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Divergência de data de estreia (ABC 10/1)"
+   ],
+   "motivo": ""
+  }
+ }
+}
