@@ -343,9 +343,21 @@ def checar_citacoes(corpo):
     e = []
     if re.search(r"(tambem foi confirmad|confirmad[oa]s? (tambem )?(por|pelo|pela)|duas fontes|fontes consultadas|segundo as fontes|de acordo com as fontes|checad[oa] (em|com))", t):
         e.append("não escreva sobre a checagem no texto ('confirmado também por X', 'duas fontes'): as fontes já aparecem no rodapé da matéria")
-    n = len(re.findall(r"\b(segundo (o|a|os|as)|de acordo com (o|a)|conforme (o|a|publicou|informou)|informou (o|a)|publicou (o|a)|apurou (o|a)|divulgou (o|a))\b", t))
+    n = len(re.findall(r"\b(segundo|de acordo com|conforme)\b", t))
+    # 28/12/2026 (Thiago: "excesso de citação de outros veículos, algo muito robótico"): conta também os nomes de veículo
+    # e os verbos de relato ("o jornal lembra", "o Metrópoles informa", "diz que") no texto.
+    veic = re.findall(r"\b(ge|globo esporte|uol|espn|lance|gazeta esportiva|cnn( brasil)?|portal terra|estadao|folha|o globo|agencia brasil|metropoles|"
+                      r"o povo|itatiaia|super radio tupi|radio tupi|jovem pan|band|record|sportv|premiere|futebol interior|dgabc|diario do nordeste|"
+                      r"estado de minas|gazeta do povo|zero hora|jornal do commercio|o jornal|a reportagem|o portal|o site|a emissora|a radio)\b", t)
+    relato = re.findall(r"\b(informa|informou|diz que|disse que|afirma|lembra|lembrou|destaca|destacou|aponta|apontou|apurou|noticiou|publicou|chama de|reportagens?)\b", t)
     if n > 2:
-        e.append(f"excesso de atribuição no texto ({n}x 'segundo o/de acordo com'): cite o veículo só se a informação for exclusiva dele ou se ele for parte da notícia; nota oficial e coletiva: 'em nota', 'na coletiva', uma vez")
+        e.append(f"excesso de atribuição ({n}x 'segundo/de acordo com/conforme'): no máximo 2")
+    if len(veic) > 2:
+        e.append(f"o texto cita veículos {len(veic)} vezes ({', '.join(sorted(set(v[0] if isinstance(v, tuple) else v for v in veic)))}): fato público (data, horário, local, quem joga, preço oficial) não precisa de crédito no texto; "
+                 "as fontes já estão no rodapé. Cite um veículo no máximo 2 vezes, de forma natural, só quando a informação for dele (exclusiva) ou quando a notícia é o que ele publicou")
+    if len(relato) > 3:
+        e.append(f"texto com cara de relatório ({len(relato)} verbos de relato: 'informa', 'diz que', 'lembra'...): conte a notícia com a voz do TSP, explique o que ela significa para o clube e o torcedor")
+    return e
     return e
 
 
@@ -856,6 +868,13 @@ def cmd_adicionar(a):
             and not re.search(r"copinha feminina|\bsub[- ]?\d{2}\b", it.get("titulo", ""), re.I):
         erros.append("base feminina (Copinha Feminina, Sub-20, Sub-17...): ponha 'Copinha Feminina' ou 'Sub-20' no TÍTULO para a matéria ir para "
                      "Categorias de base e nunca para o bloco do feminino profissional (regra do Thiago, 29/11/2026)")
+    # 28/12/2026 (Thiago): "não cobrimos basquete; deixa fora basquete e outros esportes". O TSP é só futebol de campo
+    # (masculino, feminino e base). Basquete (NBB, LNB), vôlei (Superliga), futsal, handebol etc. são recusados.
+    _outro = re.search(r"\b(basquete|basketball|nbb|lnb|nba|wnba|v[oô]lei|voleibol|futsal|liga nacional de futsal|handebol|hand?ball|"
+                       r"beach soccer|futebol de areia|futebol americano|f[oó]rmula ?1|\bf1\b|t[eê]nis de mesa|nata[cç][aã]o|atletismo|"
+                       r"\bmma\b|\bufc\b|boxe|e-?sports?|skate|surfe|j[uú]d[oô]|gin[aá]stica)\b", " ".join([it.get("titulo", ""), it.get("subtitulo", ""), texto_todo[:1500]]), re.I)
+    if _outro:
+        erros.append(f"outro esporte ('{_outro.group(0)}'): o TSP cobre só futebol (regra do Thiago, 28/12/2026). Não escreva esta pauta")
     if re.search(r"\bbezinha\b", texto_todo, re.I):
         erros.append("não use o apelido 'Bezinha': escreva 'Segunda Divisão' (5º nível, Sub-23). A Série A4 é outra divisão")
     for num in re.findall(r"\b(\d+) d[oa]s (\d+)\b", it.get("titulo", "")):

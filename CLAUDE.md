@@ -260,3 +260,8 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     conferido um a um na auditoria (maquina/auditoria/escudos_aprovados_20261222.json). NUNCA a imagem principal de um artigo
     da Wikipédia (saiu a foto da cidade de Brighton) e nunca a inicial do time num círculo. Sem os dois escudos conferidos, o card
     não existe (tema 1.62.0 devolve 404) e o pré-jogo espera: cadastre o escudo (`ligas.py time --escudo` e dados/escudos_mundo.json).
+
+46. **Texto natural e só futebol (28/12/2026, regra do Thiago):** matéria com voz do TSP, fluida e reflexiva (o que a notícia significa
+    para o clube e o torcedor). Fato público não leva crédito no texto (fica no rodapé); veículo citado no máximo 2 vezes, de forma
+    natural, só para informação exclusiva. O TSP cobre só futebol: basquete, vôlei, futsal e outros esportes nunca entram
+    (`maquina.py` recusa). Como escrever: `diretrizes/maquina.md`, seção "Texto natural".

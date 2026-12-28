@@ -59,7 +59,7 @@ Faça **um commit e push depois de cada matéria** (se a execução cair no meio
 - Em `fontes`, coloque **todas** as fontes usadas: as 2 do cruzamento (ou a única, em coletiva/história), com o **nome do veículo**
   e o **link exato da matéria/post** (nunca a página inicial). Elas aparecem no fim da matéria ("Fontes e transparência"),
   no editor do WordPress e na tela da Máquina, para o administrador checar.
-- No texto, atribua a informação: "segundo o site oficial do clube", "de acordo com a Folha da Região". Fala entre aspas sempre com quem disse e onde.
+- No texto, crédito só quando precisa (veja "Texto natural" abaixo). Fala entre aspas sempre com quem disse e onde.
 - Na foto, `fonte` = a página exata de onde a imagem veio.
 
 ## Texto (SEO, GEO e AEO, sem forçar)
@@ -80,6 +80,26 @@ Faça **um commit e push depois de cada matéria** (se a execução cair no meio
   informou"; "na coletiva, o técnico disse"). Fala entre aspas sempre com quem disse. A ferramenta recusa texto com
   mais de 2 "segundo o/de acordo com" ou que fale da checagem.
 - Proibido: apostas/odds/palpites, boato, "segundo informações" sem dizer de quem, opinião ofensiva.
+
+## Texto natural, com a voz do TSP (28/12/2026, regra do Thiago)
+> "Tá muito robótico, excesso de citação de outros veículos. Quero que o texto flua mais, seja natural e reflexivo, e cite de onde
+> tirou a informação de maneira mais natural."
+- **Escreva como um repórter que conhece o clube**, não como quem resume reportagens. Nada de "o Metrópoles informa", "o jornal
+  lembra", "segundo o portal X" a cada parágrafo.
+- **Fato público não leva crédito no texto**: data, horário, estádio, quem joga, tabela, preço e regra oficiais, resultado. Isso
+  é notícia de todo mundo; as fontes já ficam no rodapé ("Fontes e transparência").
+- **Crédito só quando a informação é de alguém**: furo, bastidor, número exclusivo, entrevista. Aí cite UMA vez, de forma natural,
+  dentro da frase: "Quem antecipou a negociação foi o ge" / "Em nota, o clube confirmou...". No máximo 2 veículos citados no texto.
+- **Reflexivo**: depois do lide, explique o que a notícia significa (para o clube, o elenco, a temporada, o torcedor), com contexto
+  verdadeiro: momento do clube, último jogo, próximo compromisso, histórico (número da base = recorte, regra 16). Análise sim,
+  opinião inventada não: nada de "a torcida está empolgada" sem fato que mostre isso.
+- **Ritmo**: frases de tamanhos diferentes, parágrafos que puxam o próximo, sem repetir a mesma estrutura ("X informou... Y disse...").
+- A ferramenta recusa: mais de 2 menções a veículos no texto, mais de 2 "segundo/de acordo com/conforme" e mais de 3 verbos de
+  relato ("informa", "diz que", "lembra", "aponta"...).
+
+## Só futebol (28/12/2026, regra do Thiago)
+O TSP cobre só futebol de campo (masculino, feminino e base). **Basquete (NBB, LNB), vôlei, futsal, handebol e outros esportes
+não entram**, mesmo de clube paulista (Corinthians, Palmeiras, Franca...). A ferramenta recusa a pauta.
 
 ## Foto (sempre com crédito)
 Ordem de preferência:

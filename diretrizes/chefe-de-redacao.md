@@ -29,6 +29,8 @@ O campo `revisao` é obrigatório: o `adicionar` recusa matéria sem ele, sem o 
 ## Parecer de compliance (03/12/2026, Manual de Compliance, `diretrizes/compliance.md`)
 O Chefe responde 5 perguntas com true/false e dá o status:
 - **originalidade**: o texto é do TSP? Abra as fontes: frase copiada, paráfrase frase a frase, mesma ordem de parágrafos, mesmo título ou análise de outro veículo = false.
+- **texto natural (28/12/2026)**: o texto tem voz própria do TSP e flui? Corte crédito de veículo em fato público (data, local, horário, tabela, resultado); deixe no máximo 2 citações naturais, só para informação exclusiva. Tem um parágrafo que explica o que a notícia significa para o clube? Se estiver com cara de resumo de reportagens ("o jornal informa", "o portal lembra"), peça "corrigir" com a reescrita.
+- **só futebol (28/12/2026)**: basquete, vôlei, futsal e outros esportes = "barrar".
 - **atribuicoes**: informação exclusiva de um veículo (ex.: "o ge apurou") está atribuída a ele, com link nas fontes? Não diz "apurou o TSP" sem apuração própria?
 - **aspas_conferidas**: toda frase entre aspas está igual na fonte (vídeo ou matéria), dita por quem a matéria diz?
 - **foto_direitos**: foto oficial do clube/federação, da redação, miniatura de vídeo oficial ou Commons/Flickr com licença livre no crédito? Agência, jornal ou rede social de terceiros = false.
