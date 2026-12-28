@@ -1,0 +1,191 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados batem com a tabela da FPF. Ajuste: '8h45 um dos mais cedo da rodada' (é o mais cedo da tabela) e frase de 'clube não divulgou' sem fonte.",
+  "conferidos": [
+   {
+    "fato": "Grupo 2 em José Bonifácio: estreia 3/1 15h x América-RJ; 6/1 8h45 x José Bonifácio; 9/1 12h45 x Olímpico-SE; Estádio Antônio Pereira Braga",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022-24 2ª fase, 2025 oitavas, 2026 3ª fase",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos 3 jogos",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "8h45 é o horário mais cedo da tabela; 6/1/2027 é quarta-feira",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 128 clubes, 32 grupos de 4, 3 rodadas, 2 primeiros avançam, jogo único, pênaltis direto, final 25/1 no Pacaembu",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O horário do meio da semana pede atenção do torcedor: às 8h45, é um dos jogos mais cedo da rodada, e o time local joga em casa.",
+    "certo": "O horário do meio da semana pede atenção do torcedor: o jogo é na quarta-feira, às 8h45, o horário mais cedo de toda a tabela da 1ª fase."
+   },
+   {
+    "trecho": "O TSP não cita atletas nem comissão porque o clube ainda não divulgou, até agora, a lista oficial de inscritos para 2027. Assim que sair, o guia será atualizado.",
+    "certo": "O TSP não cita atletas nem comissão técnica porque ainda não confirmou a lista de inscritos de 2027 em fonte oficial."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Texto de guia padronizado; fontes FPF não foram abertas por WebFetch (página dinâmica), conferido pelo api/copinha.json",
+    "Foto: trocar o card provisório"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados batem. Ajuste só na frase sem fonte sobre a lista de inscritos.",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 em Votuporanga: 3/1 18h15 x Fortaleza; 6/1 18h45 x Votuporanguense; 9/1 16h x Paulistano-MT; Arena Dr. Plínio Marin",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 quartas, 2023 oitavas, 2024 2ª fase, 2025 e 2026 3ª fase",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos 3 jogos",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 128 clubes, 32 grupos de 4, 3 rodadas, 2 primeiros avançam, jogo único, pênaltis direto, final 25/1 no Pacaembu",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube não divulgou, até agora, a lista oficial de inscritos para 2027, e por isso o TSP não cita jogadores nem comissão técnica por ora.",
+    "certo": "O TSP não cita atletas nem comissão técnica porque ainda não confirmou a lista de inscritos de 2027 em fonte oficial."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes FPF conferidas via api/copinha.json",
+    "Foto: trocar o card provisório"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados batem. Ajuste só na frase sem fonte sobre a lista de inscritos.",
+  "conferidos": [
+   {
+    "fato": "Grupo 4 em Olímpia: 3/1 20h x Goiás; 6/1 19h x Olímpia; 9/1 18h45 x Juventude-SAMAS; Estádio Maria Tereza Breda",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2026, 2025 e 2023 oitavas; 2024 e 2022 2ª fase",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos 3 jogos",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 128 clubes, 32 grupos de 4, 3 rodadas, 2 primeiros avançam, jogo único, pênaltis direto, final 25/1 no Pacaembu",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A lista oficial de inscritos de 2027 não foi divulgada até agora, então o TSP não cita atletas nem comissão por ora.",
+    "certo": "O TSP não cita atletas nem comissão técnica porque ainda não confirmou a lista de inscritos de 2027 em fonte oficial."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes FPF conferidas via api/copinha.json",
+    "Foto: trocar o card provisório"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados batem. Ajuste só na frase sem fonte sobre a lista de inscritos.",
+  "conferidos": [
+   {
+    "fato": "Grupo 1: 3/1 16h x Paulistano-MT (jogo 1 da tabela); 6/1 18h45 x Mirassol; 9/1 18h15 x Fortaleza; Arena Plínio Marin",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 2º do grupo com 7 pontos atrás do Grêmio, parou na 2ª fase; Grêmio foi à semifinal; 2025 2º colocado e 2ª fase; 2022 3ª fase",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos 3 jogos",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 128 clubes, 32 grupos de 4, 3 rodadas, 2 primeiros avançam, jogo único, pênaltis direto, final 25/1 no Pacaembu",
+    "fonte": "api/copinha.json (tabela oficial da FPF, gerado em 28/12/2026)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A lista oficial de inscritos do clube para 2027 não apareceu até agora, por isso o TSP não cita jogadores nem comissão por ora.",
+    "certo": "O TSP não cita atletas nem comissão técnica porque ainda não confirmou a lista de inscritos de 2027 em fonte oficial."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes FPF conferidas via api/copinha.json",
+    "Foto provisória: Arena Plínio Marin (domínio público) no banco de imagens, ok"
+   ],
+   "motivo": ""
+  }
+ }
+}

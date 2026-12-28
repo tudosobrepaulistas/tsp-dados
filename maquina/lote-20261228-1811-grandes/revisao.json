@@ -1,0 +1,300 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Datas, horários, TV, adversários e histórico batem com api/copinha.json e fontes. Erros: 'só o 1º avança' (são 2), 'terceira data/três dias' (quarta data/dois dias), 'voltou aos treinos' (Lance diz 'deu sequência') e final do Sub-20 atribuída à base do TSP (fonte é o site do Palmeiras e foi jogo de volta).",
+  "conferidos": [
+   {
+    "fato": "Estreia 5/1 (terça) 21h x Pinheiro-MA, Arena Crefisa Barueri; Cascavel 8/1 21h; Santa Cruz 11/1 19h",
+    "fonte": "api/copinha.json (tabela FPF, jogos 91001213/277/342)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Pinheiro e Santa Cruz no YouTube Paulistão e CazéTV; Cascavel no Record/R7/RecordPlus",
+    "fonte": "api/copinha.json (tv)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 25 com Cascavel-PR, Pinheiro-MA e Santa Cruz-PE; 128 clubes, 32 grupos; 2 a 25/1",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quarta edição consecutiva em Barueri; 28 jogos, 20V 5E 3D",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-conhece-sede-e-adversarios-na-primeira-fase-da-copinha-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Trabalhos específicos desde 16/12; 40 pré-inscritos; Allan Barcellos e André Mello; Robson, 20 anos, 2 meses no Betis",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-avanca-na-preparacao-para-a-copinha-de-2027-e-mira-caminho-na-primeira-fase.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Copinha: campeão 2022 e 2023, 3ª fase 2024, quartas 2025 e 2026",
+    "fonte": "api/copinha.json (times.palmeiras.hist)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final Paulista Sub-20: Palmeiras 2x1 Corinthians em 30/11 em Barueri (volta; ida 3x1)",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-bate-corinthians-novamente-e-conquista-paulista-sub-20/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians estreia 3/1 em Sorocaba",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Só o primeiro colocado do grupo avança no formato da competição, que reúne 128 equipes em 32 grupos.",
+    "certo": "Os dois primeiros colocados de cada grupo avançam à 2ª fase, no formato da competição, que reúne 128 equipes em 32 grupos.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "e voltou aos treinos na Academia de Futebol no dia 21.",
+    "certo": "e deu sequência aos treinos na manhã do dia 21.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-avanca-na-preparacao-para-a-copinha-de-2027-e-mira-caminho-na-primeira-fase.html"
+   },
+   {
+    "trecho": "O time chega embalado pela conquista estadual: na base de dados do TSP, o Palmeiras aparece com a vitória por 2 a 1 sobre o Corinthians, em 30 de novembro, na final do Paulista Sub-20, também disputada em Barueri.",
+    "certo": "O time chega embalado pelo título estadual: o Palmeiras venceu o Corinthians por 2 a 1 em 30 de novembro, em Barueri, no jogo da volta da final do Paulista Sub-20, depois de ganhar por 3 a 1 na ida.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-bate-corinthians-novamente-e-conquista-paulista-sub-20/"
+   },
+   {
+    "trecho": "O Palmeiras entra em campo na terceira data do torneio, três dias depois de o Corinthians estrear, em Sorocaba.",
+    "certo": "O Palmeiras entra em campo na quarta data do torneio, dois dias depois de o Corinthians estrear, em Sorocaba."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Link do jogo no YouTube (regra 18) ainda não existe: redator deve pôr no lide e em Onde assistir quando o canal Paulistão publicar",
+    "Foto: usar card provisório e trocar"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Números e contratos batem com o Lance. Ajustes: informação exclusiva do Lance (sondagens) sem atribuição, 'propostas' vs 'sondagens', e o verbo 'apostar' no resumo (evitar radical de aposta).",
+  "conferidos": [
+   {
+    "fato": "Luiz Fernando, 19 anos, 8 anos no clube, 21 gols em 46 jogos no Sub-20 em 2026; 11 gols Sub-17 2023, 10 em 2024, 10 Sub-20 2025",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sondagens de Apoel (Chipre), Karpaty Lviv (Ucrânia) e São Bernardo (Série B)",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Iago Machado: 2 jogos e 135 min no Brasileirão 2026 (Diniz), 27 jogos/4 gols/2 assist. na base, Mundial Sub-17, futsal como pivô, contrato até abril/2028",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caramico: Palmeiras no Sub-10 antes do Corinthians, 22 gols em 33 jogos Sub-17, 9 jogos/4 gols na Seleção de base, contrato até maio/2028 sem renovação fechada",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gui Amorim: Itaim Paulista, chegou aos 11 anos pelo futsal, 34 jogos/5 gols/1 assist./2.599 min no Sub-20, relacionado contra o Juventude, Sub-17 21 gols e 15 assist. em 36 jogos, vínculo até dez/2028",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transfer bans: seis retirados em 23-24/12, dois seguem e impedem registrar reforços (texto 'restrições' correto)",
+    "fonte": "https://www.lance.com.br/corinthians/fifa-retira-transfer-bans-do-corinthians-e-afasta-risco-de-rebaixamento.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha: 3/1 11h x Cerrado-GO em Sorocaba, Grupo 8 com Tirol-CE e Real Soccer-SP; 11 títulos",
+    "fonte": "api/copinha.json; https://www.lance.com.br/corinthians/veja-a-tabela-de-jogos-do-corinthians-na-copinha-de-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Recebeu propostas do Apoel, do Chipre, do Karpaty Lviv, da Ucrânia, e do São Bernardo, da Série B.",
+    "certo": "Segundo o Lance!, recebeu sondagens do Apoel, do Chipre, do Karpaty Lviv, da Ucrânia, e do São Bernardo, da Série B."
+   },
+   {
+    "trecho": "O Corinthians pode apostar na base em 2027",
+    "certo": "O Corinthians pode contar com a base em 2027"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Atletas de base (alguns menores): só dados esportivos e contratuais publicados pelo Lance, sem tema sensível",
+    "Fonte única (Lance), confiável pela regra de 30/11; atribuída uma vez no texto"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Biografia e números de Kanu batem com o Lance. Erros: Patrick chamado de 'primeiro reforço confirmado' (nenhuma fonte diz isso e a contratação não está oficializada), exclusiva do Lance sem atribuição, 'dividiu o gramado com Neymar' (fonte diz treinou ao lado) e frase de opinião sem fonte sobre custo.",
+  "conferidos": [
+   {
+    "fato": "Kanu, 29 anos, Bahia; acerto de bases salariais, contrato de duas temporadas; pagamento ao Bahia em parcelas ligadas a metas; Bahia mantém percentual dos direitos; sem anúncio oficial",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato com o Bahia até dezembro de 2027",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Victor Hugo Soares dos Santos, nascido em Duque de Caxias em 7/3/1997; base Flamengo, Vasco e Botafogo",
+    "fonte": "https://www.lance.com.br/sao-paulo/treino-com-neymar-e-base-em-tres-grandes-do-rio-conheca-kanu-reforco-do-sao-paulo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo: 138 jogos, 4 gols, 2 assistências, capitão; Bahia desde 2023: 137 jogos, 6 gols; total 275 jogos e 10 gols",
+    "fonte": "https://www.lance.com.br/sao-paulo/treino-com-neymar-e-base-em-tres-grandes-do-rio-conheca-kanu-reforco-do-sao-paulo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos: Série B 2021, Baiano 2023/2025/2026, Copa do Nordeste 2025; 2026: 16 jogos, 1.287 min, 1 gol",
+    "fonte": "https://www.lance.com.br/sao-paulo/treino-com-neymar-e-base-em-tres-grandes-do-rio-conheca-kanu-reforco-do-sao-paulo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Treino com a Seleção em 2017 ao lado de Neymar",
+    "fonte": "https://www.lance.com.br/sao-paulo/treino-com-neymar-e-base-em-tres-grandes-do-rio-conheca-kanu-reforco-do-sao-paulo.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Patrick (Novorizontino) em negociação avançada, não oficializado; 'primeiro reforço' não confirmado",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-patrick/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O São Paulo está perto de fechar com o zagueiro Kanu",
+    "certo": "O São Paulo está perto de fechar, segundo o Lance!, com o zagueiro Kanu"
+   },
+   {
+    "trecho": "Patrick, que veio do Novorizontino e é o primeiro reforço confirmado para 2027, e agora com Kanu",
+    "certo": "Patrick, zagueiro do Novorizontino cuja contratação também está encaminhada, e agora com Kanu"
+   },
+   {
+    "trecho": "Para o clube, é uma contratação sem custo imediato alto, o que conversa com a necessidade de controlar gastos na janela.",
+    "certo": "Como o pagamento ao Bahia será parcelado e ligado a metas, o custo da operação fica diluído ao longo do contrato."
+   },
+   {
+    "trecho": "e dividiu o gramado com Neymar",
+    "certo": "e treinou ao lado de Neymar"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negócio ainda não oficial: texto deixa claro 'encaminha'; Thiago pode preferir esperar o anúncio",
+    "Fonte única (Lance, que cita Gabriel Sá); aceita pela regra de 30/11",
+    "Status de Patrick tem fontes conflitantes (Lance 'contratado', Tribuna 'sem oficialização'): texto neutro"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados da Gazeta Esportiva conferem. Ajustes: 'contribuições mais pontuais' e 'mais utilizado' sem apoio (jogos de Nadson, Alencar e Pierri não informados); frase sobre dívida/compensações sem fonte exata; foto provisória de print do YouTube SantosTV não é permitida.",
+  "conferidos": [
+   {
+    "fato": "Sete estreantes: Gustavinho (21, volante, estreia em janeiro 2x1 Novorizontino no Paulista, 36 jogos), Ananias (19, zagueiro, 2x2 Bahia em abril, 14 jogos)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-sete-jovens-da-base-estrearam-no-profissional-em-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gonzaga (estreou em abril na Sul-Americana, 8 jogos), Davizinho (9 jogos), Nadson Juan (fevereiro, Noroeste, Paulista), João Alencar (19, outubro, 2x1 Fluminense no Maracanã), Pierri",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-sete-jovens-da-base-estrearam-no-profissional-em-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "35,9 mil minutos de formados no Brasileirão, à frente de Athletico-PR e Cruzeiro; 31.993 min sem Neymar e Gabigol, 1.910 de vantagem",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-base-elano-balanco-numeros-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "33 formados (Santos e Grêmio), 19 no próprio clube e 14 em 12 equipes; 6 de 7 categorias nas semifinais do Paulista; 68 atletas subiram",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-base-elano-balanco-numeros-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha: 3/1 19h x Olímpica de Itabaiana-SE, Araras; 6/1 Porto Vitória-ES; 9/1 União São João; 2026 oitavas",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos com transfer bans em aberto e dívidas a quitar para voltar a contratar",
+    "fonte": "https://www.lance.com.br/santos/mais-de-r-35-milhoes-veja-o-que-o-santos-precisa-pagar-para-voltar-a-contratar-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cuca renovado até 31/12/2027",
+    "fonte": "https://timesbrasil.com.br/esportes/santos-confirma-renovacao-de-cuca-ate-o-fim-de-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O volante Gustavinho foi o mais utilizado: 36 jogos.",
+    "certo": "O volante Gustavinho somou 36 jogos."
+   },
+   {
+    "trecho": "enquanto Samuel Pierri, Nadson Juan e João Alencar tiveram contribuições mais pontuais.",
+    "certo": "enquanto Samuel Pierri, Nadson Juan e João Alencar completam a lista."
+   },
+   {
+    "trecho": "com Gustavinho liderando, com 36 jogos",
+    "certo": "com Gustavinho somando 36 jogos"
+   },
+   {
+    "trecho": "Quem mais jogou entre os estreantes?",
+    "certo": "Quantos jogos Gustavinho fez em 2026?"
+   },
+   {
+    "trecho": "Com transfer ban, dívida alta e limite para pagar compensações, o clube deve olhar com atenção para o que tem em casa.",
+    "certo": "Com transfer bans em aberto e dívidas a quitar para voltar a contratar, o clube deve olhar com atenção para o que tem em casa.",
+    "fonte": "https://www.lance.com.br/santos/mais-de-r-35-milhoes-veja-o-que-o-santos-precisa-pagar-para-voltar-a-contratar-em-2027.html"
+   },
+   {
+    "trecho": "Provisório: foto do banco de imagens 452bc28ade (Reprodução/YouTube SantosTV) só se o redator confirmar, senão card /tsp-card/pre-j91001200.jpg (Arte: TSP).",
+    "certo": "Provisório: card /tsp-card/pre-j91001200.jpg (Arte: TSP); não usar print do YouTube SantosTV."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Idade de Alencar/Ananias/Gustavinho vem da Gazeta; menores não identificados como tal",
+    "Foto: trocar o card por foto oficial do clube"
+   ],
+   "motivo": ""
+  }
+ }
+}

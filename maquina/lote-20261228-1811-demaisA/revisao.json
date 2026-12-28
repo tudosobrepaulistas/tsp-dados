@@ -1,0 +1,290 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 2 com 8 clubes; 14 jogos; estreia 14/2 União Suzano (fora); 17/2 Jabaquara em casa; última rodada 10/4 Jacareí fora; 7 jogos em casa",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela básica FPF 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro primeiros às quartas (18 e 25/4), semis 2 e 9/5, finais 16 e 23/5, finalistas sobem à A3 2028, horários padrão",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'dois dos três últimos compromissos em Caieiras'",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "ERRADO (só 1 dos 3 últimos; 2 dos 4 últimos)"
+   },
+   {
+    "fato": "'rival que também luta pelo G4' e 'clube que nasceu em 2019'",
+    "fonte": "nenhuma",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O detalhe que chama atenção está no fim: o Colorado joga dois dos três últimos compromissos em Caieiras, contra Independente e São Caetano, e termina a fase de grupos na casa de um rival que também luta pelo G4.",
+    "certo": "O detalhe que chama atenção está no fim: o Colorado joga dois dos quatro últimos compromissos em Caieiras, contra Independente e São Caetano, e termina a fase de grupos fora de casa, diante do Jacareí.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Para um clube que nasceu em 2019 e se mantém na A4, uma sequência como essa significa",
+    "certo": "Uma sequência como essa significa",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Contagem dos últimos jogos em casa estava errada; cortada a especulação sobre rival no G4 e o ano de fundação, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista; só Facebook oficial do clube cadastrado.",
+    "Página da FPF (Noticia=33726) não abriu na conferência (permissão negada): mandos e datas conferidos na base dados/jogos/paulistao_a4.json (que cita a tabela da FPF de 21/12/2026) e, para o Grupo 1, na tabela do ACidade ON."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Obra no gramado: descompactação, corte vertical, aeração; bancos de reservas; sem prazo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Copinha de 2 a 25/1; Palma Travassos sede do Grupo 13 (Comercial, Botafogo-RJ, Capivariano, QFC-RN); possíveis jogos da 2ª fase; pré-temporada em 4/1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A4: Comercial estreia 14/2 fora contra o Lemense; 17/2 em casa contra o Barretos; apelido Bafo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Valmir Israel; Palma Travassos aberto em 1964; 'time deve treinar numa estrutura que também recebe a base'; gramado 'drena melhor e reage menos ao desgaste'",
+    "fonte": "nenhuma das fontes da matéria",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o elenco profissional de Valmir Israel entra em campo",
+    "certo": "o elenco profissional entra em campo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Com a pré-temporada marcada para 4 de janeiro, o time deve treinar numa estrutura que também recebe a base.",
+    "certo": "A pré-temporada do Comercial está marcada para 4 de janeiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "Um gramado descompactado drena melhor e reage menos ao desgaste de uma maratona de jogos. É o tipo de trabalho que o torcedor não vê no placar, mas que costuma aparecer no ritmo da bola. O Palma Travassos, aberto em 1964, tem uma sequência",
+    "certo": "É o tipo de trabalho que o torcedor não vê no placar, mas que pode aparecer no ritmo da bola. O Palma Travassos tem uma sequência",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "Fatos centrais conferem com o ACidade ON. Cortados nome do técnico, ano de abertura do estádio, afirmação técnica sobre drenagem e previsão de treino, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Matéria apoiada em uma matéria do ACidade ON (atribuída no texto); foto do jornal NÃO pode ser usada, procurar Commons/clube.",
+    "Reescrita própria, mas confira semelhança com a matéria do ACidade ON.",
+    "Página da FPF (Noticia=33726) não abriu na conferência (permissão negada): mandos e datas conferidos na base dados/jogos/paulistao_a4.json (que cita a tabela da FPF de 21/12/2026) e, para o Grupo 1, na tabela do ACidade ON."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 com 8 clubes; Lemense x Comercial 14/2 em casa; Comercial x Lemense 17/3; demais 12 jogos e mandos (7 em casa e 7 fora)",
+    "fonte": "dados/jogos/paulistao_a4.json e https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última rodada 10/4 Lemense x VOCEM em Leme; quartas 18 e 25/4; semis 2 e 9/5; finais 16 e 23/5; acesso à A3 2028; horários padrão",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Danilo Sacramento no começo de sua era; Estádio Bruno Lazzarini é a casa do Lemense",
+    "fonte": "matérias do próprio TSP (links não abriram: permissão negada)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", mas também pode trazer pressão extra para um time que, no começo da era de Danilo Sacramento, tenta se firmar na competição.",
+    "certo": ", mas também pode trazer pressão extra.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Tabela e mandos conferem. Cortada a frase sobre a 'era de Danilo Sacramento' (não pude abrir a matéria do TSP que a sustenta).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Estádio Bruno Lazzarini sustentado só por matéria do TSP (não aberta na conferência).",
+    "Foto não vista.",
+    "Página da FPF (Noticia=33726) não abriu na conferência (permissão negada): mandos e datas conferidos na base dados/jogos/paulistao_a4.json (que cita a tabela da FPF de 21/12/2026) e, para o Grupo 1, na tabela do ACidade ON."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1; estreia 14/2 em casa contra o VOCEM; 17/2 Comercial fora; 21/2 São-Carlense em casa; 28/2 Taquaritinga fora; 3/3 Lemense fora; 7/3 América em casa; returno e 10/4 Tanabi em casa; 7 jogos em casa",
+    "fonte": "dados/jogos/paulistao_a4.json e https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, quartas, semis, finais, acesso à A3 2028, horários padrão, PM/TV podem mudar",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido Touro do Vale",
+    "fonte": "dados/guia_clubes.json (fontes do guia)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Tanabi fora (14/3) e VOCEM fora (17/3) 'em dias seguidos de calendário'",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "ERRADO (são 3 dias de intervalo; são duas viagens seguidas)"
+   },
+   {
+    "fato": "Estádio Fortaleza, 13 mil lugares; reforma do estádio para a Copinha; 'calendário definitivo mais perto de cada rodada'",
+    "fonte": "nenhuma",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "VOCEM fora (17/03), em dias seguidos de calendário",
+    "certo": "VOCEM fora (17/03), duas viagens em sequência",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Com sete jogos em casa, o Estádio Fortaleza, de 13 mil lugares, tende a ser o ponto de apoio da campanha.",
+    "certo": "Com sete jogos em casa, o mando de campo tende a ser o ponto de apoio da campanha.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Os clubes só têm o calendário definitivo mais perto de cada rodada.",
+    "certo": "Os mandantes podem sugerir datas e horários até 5 de janeiro de 2027.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Para quem acompanha o time desde a reforma que prepara o estádio para a Copinha, é uma campanha",
+    "certo": "É uma campanha",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": ", no Fortaleza",
+    "certo": "",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Estádio Fortaleza",
+    "certo": "Estádio do Barretos",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Mandos conferem com a base. Corrigido 'dias seguidos' (errado) e cortados nome/capacidade do estádio e reforma, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista; escudo do Barretos (banco 3835e11af4) como provisória é permitido.",
+    "Página da FPF (Noticia=33726) não abriu na conferência (permissão negada): mandos e datas conferidos na base dados/jogos/paulistao_a4.json (que cita a tabela da FPF de 21/12/2026) e, para o Grupo 1, na tabela do ACidade ON."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Cosmopolitano: 49 pts, 20 jogos, 15V 4E 1D, 60 gols pró, 20 contra, saldo 40, aproveitamento 82%",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-11, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Posição 5ª na lista de oito do resumo, atrás de Palmeiras 68, Corinthians 59, Santos 52, Bragantino 52 e à frente de São Paulo 47, I9 47, Sfera 39",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "79 clubes, 608 jogos, 1.599 gols, 28/3 a 13/12/2026, média 2,6; final Bragantino 0x0 Palmeiras (5/12, Bragança) e Palmeiras 5x1 (13/12, Barueri)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'60 gols em 20 jogos acima da média geral' (3,0 gols do clube por jogo contra 2,6 de gols totais por jogo)",
+    "fonte": "cálculo",
+    "status": "ERRADO (compara coisas diferentes; jogos do clube têm 4,0 gols por partida)"
+   },
+   {
+    "fato": "Título/texto 'entre os oito primeiros do Paulista' (ranking oficial)",
+    "fonte": "resumo da FPF lista só 8 clubes; jogos por clube diferem (18 a 24)",
+    "status": "NAO_CONFIRMADO como colocação oficial"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "49 pontos e ficou entre os oito primeiros do Paulista da categoria em 2026",
+    "certo": "49 pontos em 20 jogos no Paulista da categoria em 2026",
+    "fonte": "https://www.futebolpaulista.com.br/Competicoes/Calendario.aspx"
+   },
+   {
+    "trecho": "o que ajuda a explicar a posição entre os oito primeiros de um campeonato com 79 clubes.",
+    "certo": "o que ajuda a explicar a posição entre os oito primeiros do resumo da FPF, num campeonato com 79 clubes.",
+    "fonte": "https://www.futebolpaulista.com.br/Competicoes/Calendario.aspx"
+   },
+   {
+    "trecho": "Nesse cenário, os 60 gols do Cosmopolitano em 20 jogos ficaram acima da média geral do campeonato.",
+    "certo": "Nos jogos do Cosmopolitano, a média foi de 4 gols por partida (60 marcados e 20 sofridos em 20 jogos), acima da média geral do campeonato.",
+    "fonte": "https://www.futebolpaulista.com.br/Competicoes/Calendario.aspx"
+   }
+  ],
+  "motivo": "Números da base conferem. Corrigida comparação de gols (comparava gols do clube com gols totais por jogo) e retirada a ideia de colocação oficial no título.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte é só o resumo da FPF na base (link genérico da FPF, não conferido na página); é recorte, o texto avisa.",
+    "Categoria de base Sub-11 (crianças): só estatística de equipe, sem nome de atleta.",
+    "Foto não vista; usar card/arte própria ou foto de clube."
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 5: Vocem, Vitória (BA), CSA (AL), Fluminense-PI",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 3/1 18h15 Fluminense-PI, 6/1 21h CSA, 9/1 18h15 Vitória, todos em Assis, YouTube Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Antônio Viana da Silva, 'Tonicão'; manutenção do gramado pela Prefeitura; quarto ano consecutivo como sede; Vocem no revezamento local",
+    "fonte": "https://www.assiscity.com/vocem-adversarios-copinha-2027-grupo-assis/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sorteio em 24/11/2026 na sede da FPF; formato (2 primeiros avançam, mata-mata em jogo único)",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vocem na Copinha 2023 (0 pt, 1 gol) e 2024 (1 pt, 3 gols, 6 sofridos), ambas 1ª fase, em Assis",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Jogar em casa nas três rodadas e começar contra o Fluminense-PI, o adversário de menor tradição do grupo, pode ser o caminho para os primeiros pontos.",
+    "certo": "Jogar em casa nas três rodadas e começar contra o Fluminense-PI pode ajudar o Vocem a buscar a vaga na segunda fase.",
+    "fonte": "https://www.assiscity.com/vocem-adversarios-copinha-2027-grupo-assis/"
+   }
+  ],
+  "motivo": "Fatos conferem. Corrigido juízo de valor sobre o adversário (menor tradição), sem fonte e fora do tom neutro.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista (card provisório); trocar pela foto da FPF/clube.",
+    "FPF (futebolpaulista.com.br tabela) não abriu na conferência: datas, horários e TV conferidos na base (api/copinha.json, gerada da tabela oficial) e grupos/formato no Terra e Placar. Fotos não vistas (foto_pendente honesta, entra em fotos_a_trocar)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 3: América, Athletic-MG, Araucária-PR, Grêmio; sede Rio Preto",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 2/1 12h45 Athletic-MG (abertura), 5/1 8h45 Araucária, 8/1 11h Grêmio (YouTube Paulistão e CazéTV); Estádio Benedito Teixeira",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América na Copinha 2023 (0 pt, 2 gols pró, 8 contra, grupo do Palmeiras campeão) e 2026 (2 empates, 1 derrota, 0 gol pró, 4 contra, em casa)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dois primeiros avançam; jogo único depois",
+    "fonte": "https://placar.com.br/placar/copinha-2027-grupos-sedes-e-regulamento-sao-divulgados-confira/?media=tv&content=geral",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a base e com Terra/Placar. Foto provisória do banco (b78f1fe641, Commons CC BY 3.0) existe e é autorizada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista; trocar por foto/print da FPF.",
+    "FPF (futebolpaulista.com.br tabela) não abriu na conferência: datas, horários e TV conferidos na base (api/copinha.json, gerada da tabela oficial) e grupos/formato no Terra e Placar. Fotos não vistas (foto_pendente honesta, entra em fotos_a_trocar)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 32: Ibrachina, Paysandu (PA), Brasiliense (DF), Atlético-GO, sede Ibrachina Arena em São Paulo",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 4/1 10h Paysandu, 7/1 13h15 Brasiliense, 10/1 11h Atlético-GO, YouTube Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022 a 2026 (2ª fase, oitavas, oitavas, 3ª fase, semifinal) e 2026: 7 pts, 2V 1E, 8 gols pró, 2 contra",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Time da Mooca' / grupo 'sediado na Mooca'",
+    "fonte": "nenhuma fonte da matéria",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Time da Mooca está no Grupo 32",
+    "certo": "Time paulistano está no Grupo 32",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html"
+   },
+   {
+    "trecho": "O time da Mooca estreia",
+    "certo": "O time paulistano estreia",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html"
+   },
+   {
+    "trecho": "no mesmo grupo sediado na Mooca,",
+    "certo": "no mesmo grupo, também sediado na Ibrachina Arena,",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html"
+   },
+   {
+    "trecho": "Mooca",
+    "certo": "São Paulo",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html"
+   }
+  ],
+  "motivo": "Bairro da Mooca não aparece em nenhuma fonte da matéria nem na base: cortado. Demais fatos conferem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista; trocar por foto oficial do clube ou print FPF.",
+    "FPF (futebolpaulista.com.br tabela) não abriu na conferência: datas, horários e TV conferidos na base (api/copinha.json, gerada da tabela oficial) e grupos/formato no Terra e Placar. Fotos não vistas (foto_pendente honesta, entra em fotos_a_trocar)."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 6: Grêmio Prudente, Chapecoense, Bangu, Rio Branco-ES; Estádio Paulo Constantino",
+    "fonte": "https://www.terra.com.br/esportes/futebol/copinha-2027-saiba-como-ficaram-os-grupos-da-competicao,24e3f001b5d0d388de18255cf2c53de8epugwrb4.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 3/1 17h15 Rio Branco-ES, 6/1 18h45 Bangu, 9/1 17h15 Chapecoense, YouTube Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 3 vitórias, 9 pts, 8 gols pró, 2 contra, 3ª fase; grupo com Ceará (quartas), Olímpico-SE, Carajás-PA; única edição na base",
+    "fonte": "api/copinha.json (base TSP, tabela FPF, recorte)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base e fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto não vista (card provisório).",
+    "FPF (futebolpaulista.com.br tabela) não abriu na conferência: datas, horários e TV conferidos na base (api/copinha.json, gerada da tabela oficial) e grupos/formato no Terra e Placar. Fotos não vistas (foto_pendente honesta, entra em fotos_a_trocar)."
+   ],
+   "motivo": ""
+  }
+ }
+}
