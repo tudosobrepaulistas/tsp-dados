@@ -1,0 +1,67 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reintegração a pedido de Seedorf, informada pelo UOL (22/12) e confirmada pelo Lance!",
+    "fonte": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Contrato até fim de 2029, 30 jogos pelo profissional, capitão da Copinha 2024, títulos paulistas de base",
+    "fonte": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem espaço com Diniz, separado do grupo após empréstimo ao Criciúma; avisado que fará parte da reapresentação em janeiro",
+    "fonte": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Concorrentes Matheuzinho e Pedro Milans",
+    "fonte": "https://www.nsctotal.com.br/esportes/corinthians-atende-pedido-de-seedorf-e-confirma-reforco-para-posicao-estrategica-em-2027",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "segundo informações divulgadas pelo UOL e repercutidas pelo Lance! e pelo NSC Total.",
+    "certo": "segundo informações divulgadas pelo UOL em 22 de dezembro e repercutidas pelo Lance! e pelo NSC Total.",
+    "fonte": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html"
+   },
+   {
+    "trecho": "A definição de quem será titular dependerá das decisões de Seedorf na pré-temporada.",
+    "certo": "",
+    "fonte": "https://www.nsctotal.com.br/esportes/corinthians-atende-pedido-de-seedorf-e-confirma-reforco-para-posicao-estrategica-em-2027"
+   },
+   {
+    "trecho": "O Corinthians monta o elenco para a temporada de 2027 com o Campeonato Paulista no início do ano. A volta de Léo Mana é uma opção de peça da base para a lateral-direita, em um período em que o clube ainda define quem fica e quem sai do grupo.",
+    "certo": "Segundo o Lance!, Léo Mana foi avisado de que fará parte do elenco profissional na reapresentação, em janeiro.",
+    "fonte": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html"
+   },
+   {
+    "trecho": "tinha 30 jogos pelo time profissional, de acordo com o Lance!.",
+    "certo": "tinha 30 jogos pelo time profissional.",
+    "fonte": ""
+   },
+   {
+    "trecho": "De acordo com o NSC Total, Léo Mana vai brigar",
+    "certo": "Léo Mana vai brigar",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Removidas projeções sem fonte (titularidade na pré-temporada, 'quem fica e quem sai'); data da informação (22/12) explicitada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato de 22/12: matéria não deve usar 'hoje'"
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Bertinato, 28 anos, renovou por 6 meses até junho de 2027, com confirmação do clube (Tribuna, 18/12)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-renova-com-goleiro-e-planeja-testes-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Lomba, 40 anos, conversa avançada por 1 ano, faltam trâmites burocráticos (Lance!, 22/12)",
+    "fonte": "https://www.lance.com.br/palmeiras/unicos-em-fim-de-contrato-no-palmeiras-goleiros-ja-encaminham-renovacoes-para-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bertinato e Lomba únicos com contrato até fim de 2026; Carlos Miguel titular",
+    "fonte": "https://www.lance.com.br/palmeiras/unicos-em-fim-de-contrato-no-palmeiras-goleiros-ja-encaminham-renovacoes-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bertinato contratado em setembro após se destacar na Portuguesa, ainda sem estrear; plano de observá-lo no Paulistão",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-renova-com-goleiro-e-planeja-testes-no-paulistao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia no Paulistão em 9/1/2027 (Itatiaia 22/12, matéria da FPF detalha jogos do Palmeiras)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/fpf-detalha-paulistao-veja-datas-e-horarios-dos-jogos-do-palmeiras/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Palmeiras confirma renovação do goleiro Bertinato até junho e negocia com Lomba",
+    "certo": "Palmeiras renova Bertinato até junho e negocia com Lomba",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-renova-com-goleiro-e-planeja-testes-no-paulistao/"
+   },
+   {
+    "trecho": "conforme a Tribuna de Jundiaí, que cita a confirmação do clube.",
+    "certo": "conforme a Tribuna de Jundiaí, que em 18 de dezembro citou a confirmação do clube.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-renova-com-goleiro-e-planeja-testes-no-paulistao/"
+   },
+   {
+    "trecho": "O Lance! diz que as conversas com Lomba",
+    "certo": "O Lance! diz, em reportagem de 22 de dezembro, que as conversas com Lomba",
+    "fonte": "https://www.lance.com.br/palmeiras/unicos-em-fim-de-contrato-no-palmeiras-goleiros-ja-encaminham-renovacoes-para-2027.html"
+   },
+   {
+    "trecho": "O Palmeiras estreia no Paulistão em 9 de janeiro de 2027, e o elenco se reapresenta em 6 de janeiro, segundo a BNews SP.",
+    "certo": "O Palmeiras estreia no Paulistão em 9 de janeiro de 2027, segundo a Itatiaia.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/fpf-detalha-paulistao-veja-datas-e-horarios-dos-jogos-do-palmeiras/"
+   },
+   {
+    "trecho": "Ainda de acordo com a reportagem, o planejamento",
+    "certo": "O planejamento",
+    "fonte": ""
+   },
+   {
+    "trecho": ", conforme a Tribuna de Jundiaí, que em 18 de dezembro citou a confirmação do clube.",
+    "certo": ", com confirmação do clube citada em 18 de dezembro.",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Título trocado de 'confirma' (fontes de 22/12 ainda falam em acordo encaminhado) por 'renova' com atribuição à Tribuna e datas das fontes no texto. Reapresentação em 6/1 (BNews SP) sai porque a BNews não está em fontes; o redator pode reincluir adicionando a fonte (BNews 14/12 confirma 6/1). Fonte do 9/1: Itatiaia FPF (22/12), incluir na lista de fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rumor/negociação de Lomba só atribuído ao Lance!",
+    "Adicionar nas fontes a Itatiaia FPF (estreia 9/1)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Venda começa segunda 28/12 às 14h, com reconhecimento facial (Metrópoles 23-24/12)",
+    "fonte": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-tera-inicio-as-14h-da-segunda-feira-28-12",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Venda em 28/12 (Tupi 24/12; sem horário)",
+    "fonte": "https://www.tupi.fm/esportes/rascuvenda-ingressos-supercopa-comeca-segunda-feiranho-automatico-9/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo único 24/1/2027, 16h, Mané Garrincha, pênaltis se empatar",
+    "fonte": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-tera-inicio-as-14h-da-segunda-feira-28-12",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "24/1 domingo 16h; Arena Elo Mané Garrincha; Flamengo campeão brasileiro, Palmeiras da Copa do Brasil; Corinthians campeão em fev/2026",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/22/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Preços e setores não divulgados até 24/12; anúncio esperado nos próximos dias",
+    "fonte": "https://www.tupi.fm/esportes/rascuvenda-ingressos-supercopa-comeca-segunda-feiranho-automatico-9/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "começa nesta segunda-feira, 28 de dezembro, às 14h, segundo o Metrópoles e a Super Rádio Tupi.",
+    "certo": "começa nesta segunda-feira, 28 de dezembro, segundo a Super Rádio Tupi, às 14h, de acordo com o Metrópoles.",
+    "fonte": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-tera-inicio-as-14h-da-segunda-feira-28-12"
+   },
+   {
+    "trecho": "Preços e setores ainda não haviam sido divulgados nas reportagens consultadas pelo TSP, e a Super Rádio Tupi diz que a expectativa é de anúncio nos próximos dias.",
+    "certo": "Preços e setores não tinham sido divulgados até 24 de dezembro, data das reportagens do Metrópoles e da Super Rádio Tupi, que diz que a expectativa é de anúncio nos próximos dias.",
+    "fonte": "https://www.tupi.fm/esportes/rascuvenda-ingressos-supercopa-comeca-segunda-feiranho-automatico-9/"
+   },
+   {
+    "trecho": "estádio que a CBF chama de Arena Elo Mané Garrincha, conforme o jornal O Povo",
+    "certo": "que o jornal O Povo chama de Arena Elo Mané Garrincha",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/22/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia.html"
+   },
+   {
+    "trecho": ", que também tem estreia no Paulistão marcada para 9 de janeiro, segundo o calendário já divulgado pela Federação Paulista.",
+    "certo": ".",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/22/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia.html"
+   },
+   {
+    "trecho": ", segundo a Super Rádio Tupi, às 14h, de acordo com o Metrópoles.",
+    "certo": ", às 14h, segundo o Metrópoles.",
+    "fonte": ""
+   },
+   {
+    "trecho": "os pênaltis, segundo o Metrópoles.",
+    "certo": "os pênaltis.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Ingressos Supercopa Rei: venda de Flamengo x Palmeiras começa 28/12",
+    "certo": "Supercopa Rei: venda de ingressos de Flamengo x Palmeiras",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Horário atribuído só ao Metrópoles; removido 'CBF chama' (fonte não diz) e a estreia no Paulistão (sem fonte na lista); datas das fontes explicitadas. Publicar até segunda 14h.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Matéria perde atualidade após 28/12 14h; checar se preços saíram antes de publicar"
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 4/1 15h contra Vila Nova; 7/1 15h Atlético Guaratinguetá; 10/1 8h45 Rio Grande-RN; Grupo 24 em Guaratinguetá, Dario Rodrigues Leite (mando e datas conferem)",
+    "fonte": "dados/jogos/base_copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 2026: invicto na 1ª fase, 7 pts (0x0 Juventude, 2x1 Atlético Guaratinguetá, 1x0 Nacional-AM), 3x0 Botafogo-RJ na 2ª fase, melhor desde 2007, segunda participação seguida",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Renato Santiago, coordenador, destaca importância para o projeto de formação (paráfrase, não aspas)",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Final em 25 de janeiro",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-vila-atletico-cerrado-conhecem-tabela-detalhada-copinha-2027-veja-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão no canal Paulistão (YouTube)",
+    "fonte": "dados/jogos/base_copinha.json (obs da tabela oficial)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Estar novamente na Copa São Paulo é muito importante para o nosso projeto de formação. — Renato Santiago, coordenador do São José",
+    "certo": "",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027"
+   },
+   {
+    "trecho": "Enquanto a base joga a Copinha, o time profissional se prepara para a Série A2 do Paulistão de 2027, que começa em fevereiro.",
+    "certo": "",
+    "fonte": "dados/jogos/paulistao_a2.json (1º jogo em 17/01/2027; início em fevereiro não confirmado)"
+   }
+  ],
+  "motivo": "Aspas de Renato Santiago eram paráfrase da Band, não fala literal: removidas (o parágrafo anterior já atribui a ideia). Removido início da A2 em fevereiro, que a base contradiz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "aspas literais não confirmadas (removidas)"
+   ],
+   "motivo": "Aprovado após a remoção."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos, datas e mandos do Comercial na 1ª fase (14/02 a 10/04), Grupo 1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesma tabela na base FPF (14 rodadas, mandos iguais)",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Padrão de horários domingo 16h/15h, quarta 20h/15h",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas 18 e 25/4, semis 2 e 9/5, finais 16 e 23/5; finalistas sobem à A3 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palma Travassos: descompactação, corte vertical, aeração, bancos de reservas; sedia Grupo 13 da Copinha; sem data de conclusão",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada em 4 de janeiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "14ª rodada (sábado 10/04) às 15h",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O estádio deve receber jogos do Grupo 13 da Copinha, entre 2 e 25 de janeiro, e partidas da Série A4.",
+    "certo": "O estádio deve receber os jogos do Grupo 13 da Copinha, que será disputada de 2 a 25 de janeiro, e partidas da Série A4.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "com apresentação do elenco marcada para 3 de janeiro, conforme já noticiado pelo TSP.",
+    "certo": "",
+    "fonte": "não confirmada na fonte"
+   },
+   {
+    "trecho": "Comercial conhece os 14 jogos da primeira fase da Série A4 de 2027; estreia é em 14 de fevereiro, contra o Lemense",
+    "certo": "Comercial conhece os 14 jogos da Série A4 de 2027; estreia é em 14 de fevereiro, contra o Lemense",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Tabela confere com A Cidade ON e com a base. Ajustado o período da Copinha (datas são do torneio, não dos jogos do Grupo 13) e removida a apresentação em 3/1, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

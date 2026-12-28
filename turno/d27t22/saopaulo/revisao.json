@@ -1,0 +1,55 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 15 (Quixadá-CE, Capitão Poço-PA, Grêmio São-Carlense); estreia 4/1/2027 19h em São Carlos, Estádio Professor Luiz Augusto de Oliveira; CazéTV; dois primeiros avançam",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-lista de 40 nomes, redução a 30 até 2/1; sete inscritos que passaram pelo profissional em 2026",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-inscreve-jogadores-profissional-copinha-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "41 jogadores nascidos entre 2006 e 2010 (Tribuna de Jundiaí e ABC do ABC; a lista do ABC tem 40 nomes, discrepância já explicada no texto)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-na-copinha-2027-veja-os-inscritos/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Júlio Baptista técnico do sub-20 do São Paulo",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-anuncia-julio-baptista-como-novo-tecnico-da-equipe-sub-20/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo perdeu a final da Copinha 2026 para o Cruzeiro no Pacaembu (janeiro de 2026)",
+    "fonte": "https://www.gazetaesportiva.com/times/../campeonatos/copa-sao-paulo/sao-paulo-x-cruzeiro-copinha-2026/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", como o TSP registrou em 6 de dezembro. A competição é a vitrine tradicional da base do clube, que pretende dar mais espaço a jovens de Cotia na reformulação do elenco profissional para 2027.",
+    "certo": ", em janeiro de 2026, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/sao-paulo-x-cruzeiro-copinha-2026/"
+   },
+   {
+    "trecho": "De acordo com a Gazeta Esportiva, o técnico",
+    "certo": "O técnico",
+    "fonte": ""
+   }
+  ],
+  "motivo": "A final de 2026 foi em janeiro (não 6 de dezembro) e a intenção de dar espaço a jovens de Cotia não tem fonte; removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

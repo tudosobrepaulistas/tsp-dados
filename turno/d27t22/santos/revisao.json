@@ -1,0 +1,163 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Sondagem inicial, ideia de empréstimo com opção de compra por metas acessíveis; Al-Sadd não quer liberar",
+    "fonte": "https://www.lance.com.br/santos/em-meio-a-divida-e-transfer-bans-santos-prioriza-renovacoes-e-conversa-por-palmieri.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "29 anos, contrato até 2029, base do Santos, saída em 2015 sem estrear para o Corinthians, clubes, Zenit até jan/2025, Al-Sadd, ouro olímpico em Tóquio; interesse revelado pela ESPN, conversas em 8/12",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-negocia-contratacao-claudinho-eleicoes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Prioridades 2027: goleiro, zagueiro, lateral-esquerdo e meia/volante; quatro transfer bans; estreia 10/1 contra o Guarani em São José dos Campos",
+    "fonte": "https://www.lance.com.br/santos/em-meio-a-divida-e-transfer-bans-santos-prioriza-renovacoes-e-conversa-por-palmieri.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 4 de janeiro (antes 2/1), em Atibaia",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "a proposta santista é de empréstimo, e não de compra, em linha com a estratégia de contratar sem custo de transferência e pagar apenas salários.",
+    "certo": "houve uma sondagem inicial com o estafe do jogador, com a ideia de empréstimo com opção de compra atrelada a metas. A estratégia do clube, segundo o Lance!, é contratar sem custo de transferência e pagar apenas salários.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O Santos fez proposta por Claudinho?",
+    "certo": "O Santos procurou Claudinho?",
+    "fonte": ""
+   },
+   {
+    "trecho": "Segundo o Lance!, o clube tenta um empréstimo com opção de compra atrelada a metas acessíveis.",
+    "certo": "Segundo o Lance!, houve uma sondagem inicial com o estafe do jogador, com a ideia de um empréstimo com opção de compra atrelada a metas acessíveis.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O clube também enfrenta quatro restrições de registro na Fifa e precisa resolver pendências financeiras antes de inscrever novos jogadores.",
+    "certo": "O clube também tem quatro transfer bans ativos na Fifa, ligados a pendências com o ex-técnico Pedro Caixinha e sua comissão técnica, e não pode arcar com compensações em compras definitivas, segundo o Lance!.",
+    "fonte": ""
+   },
+   {
+    "trecho": "marcada para 2 de janeiro de 2027,",
+    "certo": "marcada para 4 de janeiro de 2027, em Atibaia,",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html"
+   }
+  ],
+  "motivo": "repetido: o site já tem matéria sobre Claudinho no Santos",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Gabriel Menino volta ao Atlético-MG: 26 jogos, 4 gols, 1 assistência, meia e lateral-direito, contrato até dez/2028",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-saida-cinco-jogadores-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lima volta ao Fluminense: chegou em setembro, 6 jogos, vínculo até o fim de 2027",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-saida-cinco-jogadores-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nathan (Juventude), Patrick (Remo) e Hayner (Vila Nova) são do Santos, cedidos, com contrato até dezembro sem renovação (não são emprestados ao Santos)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-saida-cinco-jogadores-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marcelo Teixeira reeleito; Neymar, Arthur Melo, Coutinho e Cebolinha devem permanecer; Palmieri prioridade na lateral esquerda; Claudinho e Danilo interessam; quatro transfer bans",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-saida-cinco-jogadores-temporada-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação em 4 de janeiro (a data de 2/1 está desatualizada)",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "110 minutos de Lima (só a Revista Oeste, fora da lista de fontes aceitas)",
+    "fonte": "https://revistaoeste.com/esporte/quem-sair-santos-2027-saidas-definidas/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "segundo a Gazeta Esportiva e a Revista Oeste.",
+    "certo": "segundo a Gazeta Esportiva.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Contratado no início de 2026, Gabriel Menino jogou",
+    "certo": "Em 2026, Gabriel Menino jogou",
+    "fonte": ""
+   },
+   {
+    "trecho": "disputou seis jogos, com 110 minutos em campo, segundo a Revista Oeste. O Fluminense deve avaliar o futuro do meia, que tem vínculo com o clube carioca até dezembro de 2027.",
+    "certo": "disputou seis jogos, sem participar diretamente de gols, segundo a Gazeta Esportiva. O meia tem vínculo com o Fluminense até o fim de 2027.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Seis jogos desde setembro, com 110 minutos em campo.",
+    "certo": "Seis jogos desde setembro.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Nathan, Patrick e outro jogador emprestado, que terminam o contrato em dezembro, também não fazem parte dos planos de 2027, segundo a Gazeta Esportiva. A diretoria de Marcelo Teixeira quer manter a base, com Neymar, Arthur, Philippe Coutinho e Everton Cebolinha, e busca o lateral-esquerdo Emerson Palmieri e o meia Claudinho.",
+    "certo": "O lateral Nathan, cedido ao Juventude, o meia Patrick, cedido ao Remo, e outro atleta cedido a um clube de fora têm contrato com o Santos até dezembro, sem renovação, segundo a Gazeta Esportiva. Reeleito presidente, Marcelo Teixeira tem entre os primeiros desafios definir o elenco de 2027. Segundo a Gazeta, Neymar, Arthur Melo, Philippe Coutinho e Everton Cebolinha devem permanecer; a prioridade para a lateral esquerda é Emerson Palmieri, e Claudinho e Danilo interessam para o meio-campo.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O elenco se reapresenta em 2 de janeiro.",
+    "certo": "O elenco se reapresenta em 4 de janeiro, em Atibaia, segundo o Lance!.",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html"
+   },
+   {
+    "trecho": "Em 2 de janeiro de 2027, segundo o Lance!.",
+    "certo": "Em 4 de janeiro de 2027, em Atibaia, segundo o Lance!.",
+    "fonte": ""
+   },
+   {
+    "trecho": "entre cinco baixas do elenco, segundo a Gazeta Esportiva.",
+    "certo": "entre cinco baixas do elenco.",
+    "fonte": ""
+   },
+   {
+    "trecho": "diretamente de gols, segundo a Gazeta Esportiva.",
+    "certo": "diretamente de gols.",
+    "fonte": ""
+   },
+   {
+    "trecho": "sem renovação, segundo a Gazeta Esportiva.",
+    "certo": "sem renovação.",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Revista Oeste fora da lista (110 minutos removido; tirar Revista Oeste da lista de fontes); Nathan/Patrick são cedidos pelo Santos, não emprestados a ele; 'contratado no início de 2026' e 'Fluminense deve avaliar' sem fonte; reapresentação é 4/1.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

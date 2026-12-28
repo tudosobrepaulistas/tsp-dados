@@ -1,0 +1,178 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Lemense x Comercial 14/02 (1ª rodada, Lemense mandante, domingo) e Comercial x Lemense 17/03 (8ª, quarta); Grupo 1 e Grupo 2; fase de grupos 14/02 a 10/04; quartas, semis, finais; subida à A3 2028; prazo 5/1; padrões de horário. Fonte única A Cidade ON (jornal regional, lista da regra 3); base FPF bate",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas e mandos na base",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Danilo Sacramento técnico e apelido Zulão (matérias do TSP já revisadas com Futebol Interior)",
+    "fonte": "https://www.futebolinterior.com.br/lemense-danilo-sacramento-para-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", chega ao campeonato com 11 reforços já anunciados até o início de dezembro, como o TSP mostrou, e com a base do sub-20 ao sub-12 em estruturação.",
+    "certo": ".",
+    "fonte": "sem fonte para o Lemense (o '11 reforços' revisado antes era do Grêmio Prudente)"
+   }
+  ],
+  "motivo": "Calendário aprovado (fonte regional única confiável + base). Removido o número de reforços e a base sub-20 ao sub-12, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "VOCEM: Comercial x VOCEM 28/02 (4ª) e VOCEM x Comercial 28/03 (11ª), domingos; Grupo 1; calendário; padrões de horário; prazo 5/1. Fonte única A Cidade ON (jornal regional); base FPF bate",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas e mandos na base",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 5 da Copinha em Assis, VOCEM como mandante",
+    "fonte": "dados/jogos/base_copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Paulinho MacLaren (grafia da revisão anterior do TSP, Jornal da Segunda; não reabri a página)",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "será comandado por Paulinho McLaren, que retornou ao cargo para 2027,",
+    "certo": "será comandado por Paulinho MacLaren,",
+    "fonte": "https://www.jornaldasegunda.com.br/b282-vocem-estreia-dia-14-de-fevereiro-em-barretos-time-se-apresenta-dia-2/"
+   }
+  ],
+  "motivo": "Calendário aprovado (fonte regional única confiável + base). Grafia do técnico ajustada e removido 'retornou ao cargo', sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Natascha melhor jogadora; premiação em 21/12; Palmeiras com 4 na seleção; R$ 3 mi; 99 gols em 38 jogos; 29ª edição; atletas de Ferroviária, São Paulo, Corinthians e Bragantino",
+    "fonte": "https://www.gov.br/esporte/pt-br/noticias/premiacao-do-paulistao-feminino-2026-reconhece-os-destaques-da-temporada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final: Ferroviária 1x3 Palmeiras, 20/12, Arena Fonte Luminosa; gols Brena Carolina, Glaucia, Lorena Benítez; ida 1x1 em Barueri; Natascha titular; quinto título (2001, 2022, 2024, 2025, 2026), tricampeonato seguido; técnico Bruno Proton",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal: derrota 0x1 na ida, 1x0 na volta (gol de Fe Palermo) e 4x3 nos pênaltis; Natascha defendeu cobrança de Bia Menezes e converteu uma",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/ e https://www.gazetaesportiva.com/times/palmeiras/natascha-celebra-titulo-paulista-feminino-palmeiras-superacao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lesão grave no joelho esquerdo em maio de 2025, volta em agosto de 2026, Seleção em 2026",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/natascha-celebra-titulo-paulista-feminino-palmeiras-superacao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fala de Natascha: só paráfrase no Lance; citação literal na Gazeta é outra",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/natascha-celebra-titulo-paulista-feminino-palmeiras-superacao/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Goleira do Palmeiras, que decidiu a semifinal nos pênaltis e foi titular na final, também lidera o grupo de quatro palmeirenses na seleção do campeonato",
+    "certo": "Goleira do Palmeiras, que defendeu um pênalti na semifinal e foi titular na final, é uma das quatro palmeirenses na seleção do campeonato",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/"
+   },
+   {
+    "trecho": "realizada na noite de 21 de dezembro, em São Paulo.",
+    "certo": "realizada na noite de 21 de dezembro.",
+    "fonte": "https://www.gov.br/esporte/pt-br/noticias/premiacao-do-paulistao-feminino-2026-reconhece-os-destaques-da-temporada"
+   },
+   {
+    "trecho": "o Palmeiras perdeu por 1 a 0 na ida, empatou na volta, na Arena Barueri, e se classificou nos pênaltis.",
+    "certo": "o Palmeiras perdeu por 1 a 0 na ida, venceu por 1 a 0 na volta, na Arena Crefisa Barueri, com gol de Fe Palermo, e se classificou nos pênaltis por 4 a 3.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/"
+   },
+   {
+    "trecho": " Na ida, o jogo terminou 1 a 1, em Barueri, e o agregado foi de 4 a 2 para o Palmeiras.",
+    "certo": " Na ida, o jogo terminou 1 a 1, em Barueri.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/"
+   },
+   {
+    "trecho": "“Conquistar um título com a camisa do Palmeiras é sempre uma felicidade enorme”, afirmou a goleira, que voltou a atuar em agosto de 2026 depois de um período afastada dos gramados e voltou a ser chamada para a Seleção Brasileira neste ano.",
+    "certo": "“Tenho um carinho enorme por este clube e muito orgulho de fazer parte desse grupo”, disse a goleira, que voltou a jogar em agosto de 2026, depois de uma grave lesão no joelho esquerdo, sofrida em maio de 2025, e voltou a defender a Seleção Brasileira em 2026.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/natascha-celebra-titulo-paulista-feminino-palmeiras-superacao/"
+   },
+   {
+    "trecho": ", e lidera o ranking de campeões da competição. Na fase de classificação, a equipe somou 7 vitórias, 2 empates e 2 derrotas em 11 jogos, com 18 gols marcados e 6 sofridos.",
+    "certo": ".",
+    "fonte": "não consta nas fontes"
+   },
+   {
+    "trecho": "O Palmeiras bateu a Ferroviária por 3 a 1 na final e fechou o agregado em 4 a 2.",
+    "certo": "O Palmeiras bateu a Ferroviária por 3 a 1 na final, depois do 1 a 1 na ida.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/"
+   },
+   {
+    "trecho": " Agregado de 4 a 2 para o Palmeiras.",
+    "certo": "",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-vence-ferroviaria-e-conquista-pentacampeonato-do-paulistao-f/"
+   },
+   {
+    "trecho": "Natascha é eleita a melhor jogadora do Paulistão Feminino 2026, em premiação da FPF",
+    "certo": "Palmeiras: Natascha é eleita a melhor jogadora do Paulistão Feminino 2026",
+    "fonte": ""
+   },
+   {
+    "trecho": "Natascha, do Palmeiras, é a melhor jogadora do Paulistão Feminino 2026",
+    "certo": "Palmeiras: Natascha é a melhor do Paulistão Feminino 2026",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Removido o agregado 4x2 e o 'decidiu nos pênaltis'; corrigida a volta da semifinal (1x0, 4x3 nos pênaltis); aspas trocadas pela citação literal da Gazeta; removidos ranking de campeões e campanha de 11 jogos, sem fonte. Lesão relatada só como as fontes dizem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "menção a lesão (apenas como as fontes relatam)"
+   ],
+   "motivo": "Aprovado após correções."
+  }
+ }
+}

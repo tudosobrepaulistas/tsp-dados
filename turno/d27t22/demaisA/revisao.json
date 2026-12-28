@@ -1,0 +1,137 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Os 8 jogos do Capivariano na 1ª fase (datas e horários) e rodadas, tabela da FPF de 22/12 (conferido também com dados/jogos/paulistao_a1.json)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "HBO Max 64 jogos, TNT Sports 22, Record 14, CazéTV 14; divisão por jogo não definida",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádios não informados na tabela da FPF",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Élio Sizenando técnico e Capivariano campeão da Série A2 de 2025",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulistao-capivariano-aposta-em-continuidade-e-reforcos-para-se-manter-na-elite.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O time do técnico Élio Sizenando, campeão da Série A2 em 2025, tem 20 reforços confirmados para a temporada, segundo o TSP em 23 de dezembro. A sequência tem dois clássicos do interior, contra Novorizontino e Primavera, e três jogos contra clubes da capital e da Grande São Paulo.",
+    "certo": "O time é comandado pelo técnico Élio Sizenando e foi campeão da Série A2 em 2025.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/paulistao-capivariano-aposta-em-continuidade-e-reforcos-para-se-manter-na-elite.html"
+   }
+  ],
+  "motivo": "Datas e horários batem. Saíram o número de reforços (autorreferência, sem fonte aceita) e a análise de 'clássicos' e jogos contra clubes da capital, que nenhuma fonte traz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Juventus anunciou o centroavante Paulo Sérgio, 37 anos, para o Paulistão 2027",
+    "fonte": "https://www.futebolinterior.com.br/juventus-aposta-em-artilheiro-da-serie-c-para-retorno-a-elite-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acerto com o Juventus-SP e 3 temporadas/33 gols no Náutico",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732358-confira-novo-clube-de-jogadores-que-deixaram-o-nautico-na-atual-janela.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "72 jogos, 16/33 (2024), 8/17 (2025), 9/22 (2026), pênalti contra o Brusque, contrato encerrado sem renovação, homenagem em 2/12",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730647-paulo-sergio-deixa-o-nautico-e-recebe-homenagem-do-clube.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Artilheiro da Série C 2024 com 10 gols",
+    "fonte": "https://www.futebolinterior.com.br/juventus-aposta-em-artilheiro-da-serie-c-para-retorno-a-elite-paulista/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Juventus x São Bernardo, 10/1, 15h",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", com lesões importantes no último ano",
+    "certo": "",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11730647-paulo-sergio-deixa-o-nautico-e-recebe-homenagem-do-clube.html"
+   },
+   {
+    "trecho": "O Juventus, comandado por Thiago Carvalho, monta o elenco para o primeiro Paulistão na elite em 19 anos e já anunciou outros reforços, como o volante Juan Zuluaga e o lateral Abner. O Paulistão 2027 começa",
+    "certo": "O Paulistão 2027 começa",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   }
+  ],
+  "motivo": "Contratação confirmada por Futebol Interior (anúncio do clube) e Diario de Pernambuco. Saíram lesões, técnico, 'primeiro Paulistão em 19 anos' e reforços Zuluaga/Abner, que as fontes citadas não trazem. Duração do contrato segue sem informação, como o texto já diz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem comunicado oficial do clube acessado; vale a imprensa aceita (Futebol Interior e Diario de Pernambuco)"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Capacidade de até 10 mil, cerca de 3 mil a mais que antes; mínimo exigido pela FPF; custo R$ 6 a 8 milhões; camarotes, salas PM e antidoping, cabines de imprensa e VAR; jogos noturnos voltam após 31 anos",
+    "fonte": "https://www.seudinheiro.com/2026/economia/estadio-de-estreante-do-paulistao-tem-gramado-de-copa-do-mundo-ja-recebeu-jogo-de-messi-e-vai-receber-primeira-partida-noturna-em-31-anos-otrp/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capacidade anterior de 6.914, novo gramado e torres de iluminação, estreia na elite em 2026",
+    "fonte": "https://www.nsctotal.com.br/?p=7814678",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primavera mandante 4 vezes na 1ª fase de 2027 (Botafogo, Palmeiras, Capivariano, Guarani); tabela sem estádios",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ramon Menezes técnico e 2027 como centenário do clube",
+    "fonte": "https://www.lance.com.br/futebol-nacional/ramon-menezes-e-o-novo-treinador-do-primavera-sp-em-2027.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os números e itens da obra conferem. Ramon Menezes e centenário confirmados pelo Lance!, que não está na lista de fontes da matéria; recomendo acrescentá-lo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
