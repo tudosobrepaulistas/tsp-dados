@@ -66,3 +66,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 ## Rotina de 26/12/2026
 - Liga Portugal: gravada a jornada 1 (9 jogos, 2 fontes cada) e a liga chegou a 100% das jornadas jogadas (1 a 15). Hora de Moreirense x Braga e Benfica x Viseu ficou de fora (a Liga marcou "sujeito a confirmação"). Intervalo: Estoril, Marítimo, Porto, Moreirense, Santa Clara; cartões só Marítimo x Casa Pia. `conferir` NÃO feito: falta tabela oficial completa (Porto 43 x Benfica 40 bate com matéria de 21/12, mas Estoril x Marítimo está adiado).
 - Outras 5 ligas: sem rodada nova jogada (recesso); Premier League r17 começa hoje (26/12) e só entra amanhã.
+
+## Rotina de 28/12/2026
+- Nada gravado. Premier League r17 (26 e 27/12): só achei placar em Sowetan/Reuters e NationPress (Fulham 0x4 Brighton, Villa 2x0 Leeds, Tottenham 1x0 Bournemouth, Everton 0x2 Sunderland, Ipswich 0x0 Brentford), fontes fora da lista da regra 3; sem BBC/Sky/ge/ESPN/site oficial. Não registrado. Próxima rotina: buscar esses jogos e os de 27/12 em fonte aceita.
+- Liga Portugal 100% das jornadas jogadas; Itália, Alemanha, França e Espanha sem rodada nova (recesso).
