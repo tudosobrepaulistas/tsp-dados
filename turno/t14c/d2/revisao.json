@@ -1,0 +1,286 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Guarani Sub-13: 18 jogos, 15V 1E 2D, 50 GP, 11 GC, 46 pontos, 7º na tabela dos oito primeiros (recalculado)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulista Sub-13: 87 times, 664 jogos, 2150 gols, 04/04 a 05/12/2026",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians 70 pts, 23V 1E em 24 jogos; Palmeiras 60; Santos 56; Cosmopolitano 41 (8º)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "83% de aproveitamento em vitórias (15/18=83,3%) e média de 0,61 gol sofrido por jogo",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os números batem com a base FPF do TSP e o texto traz recorte com período.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte citada é a home da FPF; os números vêm da base TSP (dados/fpf_base/resumo_2026.json, tabelas FPF)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "São Paulo Sub-14: 24 jogos, 21V 2E 1D, 113 GP, 9 GC, 65 pts, 1º entre os oito primeiros; melhor ataque dos oito (Palmeiras 82)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 59 pts (2º); Mirassol 55, Guarani 54, Bragantino 50; 87 times",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "28/11 São Paulo 2x1 Santos em Cotia; 06/12 Santos 0x2 São Paulo em Santos (último jogo, fim 06/12)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "14 a 0 no São Bento em 16/08; é a 2ª maior goleada do campeonato (atrás do 15 a 0 do Palmeiras no mesmo dia)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Média 4,7 gols por jogo (113/24)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "a maior goleada são-paulina registrada no recorte do TSP",
+    "certo": "a segunda maior goleada da competição, atrás só do 15 a 0 do Palmeiras sobre o AD Guarulhos no mesmo dia",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Afirmação de 'maior goleada são-paulina' não era comprovada; corrigida para o que a base mostra.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte citada é a home da FPF; números vêm da base TSP."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos Sub-15: 27 jogos, 24V 1E 2D, 106 GP, 17 GC, 73 pts, líder dos oito; Bragantino 70, Mirassol 68, Palmeiras 64, Ibrachina 62",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "93 times, 780 jogos, de 25/04 a 06/12/2026; Palmeiras 133 gols em 24 jogos (melhor ataque dos oito)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "28/11 Bragantino 2x0 Santos em Bragança; 06/12 Santos x Bragantino sem placar na base (competição com 779 de 780 jogos encerrados)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Santos Sub-15 terminou o Campeonato Paulista da categoria em 2026 com 73 pontos em 27 jogos",
+    "certo": "O Santos Sub-15 somava 73 pontos em 27 jogos no Campeonato Paulista da categoria em 2026, na tabela registrada pelo TSP",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "sofreu 17 e liderou a tabela registrada pelo TSP, três pontos",
+    "certo": "sofreu 17 e liderava a tabela, três pontos",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "As duas derrotas vieram em quase 30 jogos",
+    "certo": "Foram duas derrotas em 27 jogos",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Palmeiras fez o melhor ataque: 133 gols em 24 jogos.",
+    "certo": "O Palmeiras teve o melhor ataque entre os oito primeiros: 133 gols em 24 jogos.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Palmeiras, com 133 gols em 24 jogos.",
+    "certo": "O Palmeiras, entre os oito primeiros da tabela, com 133 gols em 24 jogos.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Liderou a tabela, à frente",
+    "certo": "Liderava a tabela, à frente",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "e liderou a tabela.",
+    "certo": "e liderava a tabela.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "O jogo de 06/12 contra o Bragantino está sem placar na base: não dá para dizer que o Santos 'terminou' líder.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Último jogo do Sub-15 sem placar na base; texto fala em 'somava/liderava'."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ferroviária Sub-15 feminina: 13 jogos, 10V 1E 2D, 28 GP, 5 GC, 31 pts; São Paulo 29 (2º), AD Centro Olímpico 22, Corinthians 21",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "15 times, 63 jogos, 16/05 a 17/10/2026",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "11/10 Ferroviária 1x0 São Paulo em Araraquara; 17/10 São Paulo 2x0 Ferroviária em Santana de Parnaíba",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "AD Centro Olímpico 32 gols (melhor ataque dos oito primeiros); Ferroviária lidera Sub-13, Sub-15, Sub-20 e Copinha Feminina na base",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Centro Olímpico teve o melhor ataque, com 32 gols.",
+    "certo": "O Centro Olímpico teve o melhor ataque entre os oito primeiros da tabela, com 32 gols.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "A AD Centro Olímpico, com 32 gols.",
+    "certo": "A AD Centro Olímpico, com 32 gols, entre os oito primeiros da tabela.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Números batem; só delimitado o 'melhor ataque' aos oito da tabela registrada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte citada é a home da FPF; números vêm da base TSP. Base feminina: categoria de base, não feminino profissional."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Quartas 28/11: Taubaté 0x0 São José no Joaquinzão, Taubaté, vaga nos pênaltis por 5x4",
+    "fonte": "dados/jogos/fem_copa_paulista.json (id 91000616; FPF + Futebol Interior)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semi 02/12: Corinthians 1x0 Taubaté, gol de Jaqueline, na Fazendinha (SP)",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/corinthians-e-santos-vencem-semifinais-e-decidem-titulo-da-copa-paulista-feminina/ (via base: Gazeta + Futebol Interior)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinalistas: Santos, Taubaté, Corinthians e Realidade Jovem",
+    "fonte": "dados/jogos/fem_copa_paulista.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 3x2 Realidade Jovem na semi",
+    "fonte": "Gazeta bloqueada (PROVENANCE_REQUIRED); só Futebol Interior no registro; retirado",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "de 2026,. Nas quartas, em 28/11, empatou sem gols com o São José, em Taubaté.",
+    "certo": "de 2026. Nas quartas, em 28/11, empatou sem gols com o São José, em Taubaté, e avançou nos pênaltis por 5 a 4.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641"
+   },
+   {
+    "trecho": "terminou 0 a 0, e o Taubaté avançou à semifinal, que teve ainda Santos, Corinthians e Realidade Jovem.",
+    "certo": "terminou 0 a 0 no tempo normal, e o Taubaté avançou nos pênaltis por 5 a 4. A semifinal teve ainda Santos, Corinthians e Realidade Jovem.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Santos, que bateu o Realidade Jovem por 3 a 2 no outro jogo, também avançou.",
+    "certo": "O Santos também avançou e decide o título com o Corinthians.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Empate sem gols com o São José nas quartas e derrota",
+    "certo": "Empate sem gols com o São José nas quartas (vaga nos pênaltis) e derrota",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Empatou sem gols com o São José nas quartas, em 28/11.",
+    "certo": "Empatou sem gols com o São José nas quartas, em 28/11, e avançou nos pênaltis por 5 a 4.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "0 a 0 com o São José, em 28/11/2026, em Taubaté.",
+    "certo": "0 a 0 com o São José, em 28/11/2026, em Taubaté, com vaga nos pênaltis por 5 a 4.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "empatou com o São José nas quartas e perdeu",
+    "certo": "avançou nos pênaltis contra o São José nas quartas e perdeu",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "O texto omitia os pênaltis (5x4) que deram a vaga, tinha erro de pontuação e um placar do Santos de fonte única/bloqueada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Placar de Santos x Realidade Jovem retirado por falta de confirmação."
+   ],
+   "motivo": ""
+  }
+ }
+}

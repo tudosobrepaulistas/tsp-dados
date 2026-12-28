@@ -1,0 +1,130 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grêmio Prudente x Rio Branco-ES, 3/1 17h15, Estádio Paulo Constantino, Grupo 6",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bangu 6/1 18h45 e Chapecoense 9/1 17h15, todos em Presidente Prudente",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 2026: 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão canal Paulistão (YouTube)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase 12 e 13/1; final 25/1 no Pacaembu; desempate vitórias, saldo, gols",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com a tabela oficial da FPF; fontes ajustadas para a FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fatos ancorados na tabela oficial da FPF."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Capivariano x Botafogo-RJ 3/1 21h, Palma Travassos, Ribeirão Preto, Paulistão e CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comercial 6/1 16h45; QFC-RN 9/1 12h45; Grupo 13",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2ª fase em 2023-25, 1ª fase em 2026; Comercial é paulista",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com a tabela oficial da FPF; fontes ajustadas para a FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fatos ancorados na tabela oficial da FPF."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Itaquaquecetuba x Sobradinho-DF 4/1 12h45, Ildeu Silvestre do Carmo, Grupo 22",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária 7/1 15h; América-MG 10/1 11h",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 2026: oitavas de final; Ferroviária é de Araraquara (SP)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com a tabela oficial da FPF; fontes ajustadas para a FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fatos ancorados na tabela oficial da FPF."
+  }
+ },
+ "04.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Portuguesa Santista x CRB 4/1 19h, CERET, Grupo 28",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos corretos, mas é duplicata da matéria c2/03 (mesma Portuguesa Santista x CRB, mesmo dia), que traz o técnico e mais contexto. Duas matérias iguais no mesmo turno.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Duplicata."
+  }
+ }
+}

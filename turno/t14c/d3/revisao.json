@@ -1,0 +1,235 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "25 jogadores mantidos; 11 saídas (Patrick Brey, Leandro Maciel, Marco Antônio, Guilherme Queiróz)",
+    "fonte": "https://cbnribeirao.com.br/com-25-remanescentes-e-seis-reforcos-botafogo-sp-aposta-na-continuidade-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação segunda 07/12 no Santa Cruz, após pouco mais de 3 semanas de férias; técnico Cláudio Tencati",
+    "fonte": "https://cbnribeirao.com.br/com-25-remanescentes-e-seis-reforcos-botafogo-sp-aposta-na-continuidade-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Três citações de Jonathan iguais às da matéria",
+    "fonte": "https://cbnribeirao.com.br/com-25-remanescentes-e-seis-reforcos-botafogo-sp-aposta-na-continuidade-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 10/01, 17h, Primavera x Botafogo-SP, Indaiatuba; jogo-treino vitória sobre Sertãozinho",
+    "fonte": "https://cbnribeirao.com.br/botafogo-sp-intensifica-preparacao-para-estreia-no-campeonato-paulista-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série B 2026: 12º, 51 pontos",
+    "fonte": "api/tsp.json classificacao serie_b",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lista e número de reforços (Heron/Derek x Eron; 6 x 5 nomes)",
+    "fonte": "as duas matérias da CBN divergem; retirado",
+    "status": "CONFLITANTE"
+   },
+   {
+    "fato": "Jonathan: 34 anos, lateral-direito, contrato até 2027, 18 jogos/1 gol/1 assistência; 37 sessões e 3 jogos-treinos",
+    "fonte": "não consta nas páginas lidas; retirado",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Botafogo-SP aposta na continuidade para 2027: 25 jogadores mantidos e seis reforços",
+    "certo": "Botafogo-SP aposta na continuidade para 2027 e mantém 25 jogadores",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "lateral Jonathan, de 34 anos, defende",
+    "certo": "Jonathan defende",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "25 jogadores foram mantidos e seis reforços já foram anunciados",
+    "certo": "25 jogadores foram mantidos e reforços já foram anunciados",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": " Os seis reforços são os laterais-esquerdos Heron e Reverson, o zagueiro Ivan Alvariño, o volante Gustavo Barreto e os atacantes Bruno José e Derek.",
+    "certo": "",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "os reforços entram para cobrir lacunas pontuais e o tempo de trabalho antes da estreia é considerável",
+    "certo": "os reforços chegam para somar ao grupo e ainda há tempo de trabalho antes da estreia",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "é o lateral-direito Jonathan, de 34 anos, com contrato renovado até o fim de 2027. Em 2026 ele disputou 18 partidas, marcou um gol e deu uma assistência, numa sequência prejudicada por lesões.",
+    "certo": "é Jonathan.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Jonathan, lateral-direito do Botafogo-SP",
+    "certo": "Jonathan, jogador do Botafogo-SP",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "A preparação acontece em Ribeirão Preto, com 37 sessões de treinamento e três jogos-treinos. A estreia no Paulistão está marcada para 10 de janeiro, fora de casa,",
+    "certo": "Antes do Natal, o time venceu o Sertãozinho em jogo-treino, em que o técnico Cláudio Tencati testou uma formação diferente. A estreia no Paulistão está marcada para 10 de janeiro, às 17h, fora de casa,",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Botafogo-SP manteve 25 jogadores e anunciou seis reforços para 2027.",
+    "certo": "O Botafogo-SP manteve 25 jogadores e anunciou reforços para 2027.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O elenco se reapresentou em 7 de dezembro no Santa Cruz, com 37 treinos e três jogos-treinos previstos.",
+    "certo": "O elenco se reapresentou em 7 de dezembro no Santa Cruz.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Jonathan, de 34 anos, renovou até o fim de 2027 e defende manter uma espinha dorsal.",
+    "certo": "Jonathan defende manter uma espinha dorsal de um ano para o outro.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Quais são os seis reforços do Botafogo-SP?",
+    "certo": "Quem reforçou o Botafogo-SP para 2027?",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Os laterais-esquerdos Heron e Reverson, o zagueiro Ivan Alvariño, o volante Gustavo Barreto e os atacantes Bruno José e Derek.",
+    "certo": "O clube já anunciou reforços; a lista completa será atualizada quando todas as fontes coincidirem.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Botafogo-SP mantém 25 jogadores e tem seis reforços para 2027",
+    "certo": "Botafogo-SP mantém 25 jogadores para 2027",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "25 atletas mantidos, seis reforços, pré-temporada com 37 treinos e estreia",
+    "certo": "25 atletas mantidos, reforços anunciados e estreia",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Lista de reforços diverge entre as fontes; idade, posição, contrato e números de Jonathan e a contagem de treinos não foram confirmados.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Notícia de 07/12, publicada em 28/12: dar contexto de data.",
+    "Fonte única regional (CBN Ribeirão) para os números do elenco; Tribuna Ribeirão não abriu."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fabrício Daniel, 29 anos, 3ª passagem pelo Noroeste (2015 e 2020), anunciado quinta 24/12 para o Paulistão 2027",
+    "fonte": "https://sampi.net.br/bauru/noticias/3027574/esporte/2026/12/noroeste-anuncia-retorno-de-fabricio-daniel-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2020: 6 gols em 11 jogos na A3; artilheiro do Mirassol no título da Série D com 11 gols (ano não informado)",
+    "fonte": "https://sampi.net.br/bauru/noticias/3027574/esporte/2026/12/noroeste-anuncia-retorno-de-fabricio-daniel-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026 São Bernardo: 32 jogos, 5 gols, 2 assistências",
+    "fonte": "https://agoralitoral.com.br/2026/12/25/noroeste-acerta-o-retorno-do-atacante-fabricio-daniel/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação quarta 23/12 no Complexo Alfredo de Castilho; técnico Eduardo Souza; contrato não informado",
+    "fonte": "https://sampi.net.br/bauru/noticias/3027574/esporte/2026/12/noroeste-anuncia-retorno-de-fabricio-daniel-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "09/01/2027 18h45 Bragantino x Noroeste; 14/01 19h30 Noroeste x Corinthians (Bauru)",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empréstimo da Ferroviária em 2015; 'naquele mesmo ano' (2020) no Mirassol; jogo-treino com Marília e atividades individuais; nome dos estádios",
+    "fonte": "só Futebol Interior (fora da lista) ou ausente das fontes; retirado",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "estreou pelo Noroeste em 2015, por empréstimo da Ferroviária, e voltou",
+    "certo": "estreou pelo Noroeste em 2015 e voltou",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "Naquele mesmo ano foi artilheiro do Mirassol na campanha do título da Série D, com 11 gols.",
+    "certo": "Pelo Mirassol, foi artilheiro da campanha do título da Série D, com 11 gols.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": " Não participou do jogo-treino contra o Marília e fez atividades individuais.",
+    "certo": "",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "A chegada de um atacante que já conhece o ambiente de Bauru tende a encurtar o tempo de adaptação, num elenco que vem sendo montado em ritmo constante nas últimas semanas. Experiência no clube e na divisão pesa a favor, ainda que o desempenho em 2026 mostre um jogador de números moderados.",
+    "certo": "A chegada de um atacante que já conhece o ambiente de Bauru tende a encurtar o tempo de adaptação. Para o torcedor, é um nome de casa: na última passagem, em 2020, foram seis gols em 11 jogos pela A3.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "no Estádio Cícero de Souza Marques, em Bragança Paulista",
+    "certo": "em Bragança Paulista",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Retirados o empréstimo, o ano do título da Série D, o jogo-treino (só Futebol Interior), o ritmo do elenco e o juízo de 'números moderados'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Número de jogos/gols de 2026: Série B (4 gols em 22) vem só do JCNET."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Natal da Família Leonina, 19/12, Leão Mania, dez famílias",
+    "fonte": "https://www.futebolinterior.com.br/inter-limeira-natal-da-familia-leonina/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nenhuma segunda fonte (veículo da lista da regra 3 ou site oficial do clube) achada por busca",
+    "fonte": "WebSearch sem resultado",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Matéria inteira depende de uma única fonte, o Futebol Interior, que não está na lista da regra 3; não achei confirmação em veículo aceito nem no site do clube.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": false,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Fonte única fora da lista aceita."
+  }
+ }
+}
