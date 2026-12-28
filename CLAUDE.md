@@ -266,3 +266,11 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     para o clube e o torcedor). Fato público não leva crédito no texto (fica no rodapé); veículo citado no máximo 2 vezes, de forma
     natural, só para informação exclusiva. O TSP cobre só futebol: basquete, vôlei, futsal e outros esportes nunca entram
     (`maquina.py` recusa). Como escrever: `diretrizes/maquina.md`, seção "Texto natural".
+
+47. **Copinha 2027: o maior hub do Brasil (28/12/2026, regra do Thiago):** de 28/12/2026 até o fim da 1ª fase (11/01/2027), no mínimo
+    40 matérias de Copinha por dia (10 por turno), todas como RASCUNHO para o Thiago publicar (inclusive os pós-jogos da Copinha, que a
+    Máquina escreve com `"pedido": true`). Títulos com os termos que o torcedor busca, de forma natural: "Copinha 2027", "tabela",
+    "jogos de hoje", "grupos", "times", "data", "ingressos", "onde assistir" e o nome do clube ("Copinha 2027 Corinthians").
+    Mistura por dia: pós de todos os jogos do dia, "jogos de hoje" + pré dos jogos grandes, clubes (todos os paulistas e os tradicionais do
+    Brasil), buscas (ingressos na plataforma oficial da FPF, onde assistir, regulamento, campeões) e personagens. Dados: api/copinha.json.
+    Home: bloco da Copinha logo abaixo do Paulistão A1, com contagem regressiva até a abertura (tema 1.65.0).
