@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T06:55:00-03:00",
+ "gerado": "2026-12-28T06:54:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -16001,7 +16001,7 @@
    "sairam": []
   },
   "portuguesa": {
-   "atualizado": "2026-12-02",
+   "atualizado": "2026-12-23",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -16107,6 +16107,29 @@
       "contrato": "até o fim da Série D 2027"
      },
      "comissao": false
+    },
+    {
+     "nome": "Echaporã",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 4,
+      "gols": 1,
+      "minutos": 180,
+      "minutos_estimados": true,
+      "clube": "São Bernardo",
+      "clubes": [
+       "São Bernardo"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "São Bernardo",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -16145,6 +16168,12 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-12-02"
+    },
+    {
+     "nome": "Echaporã",
+     "de": "São Bernardo",
+     "tipo": "Contratação",
+     "data": "2026-12-23"
     }
    ],
    "sairam": []
@@ -18300,7 +18329,7 @@
    "sairam": []
   },
   "guarani": {
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-24",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -18376,6 +18405,43 @@
      "de": "Chapecoense",
      "ficha": {},
      "comissao": false
+    },
+    {
+     "nome": "Ruan Teixeira",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Júnior Todinho",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 3,
+      "gols": 2,
+      "minutos": 112,
+      "minutos_estimados": true,
+      "clube": "Náutico",
+      "clubes": [
+       "Náutico"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {
+       "Náutico": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+      }
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Náutico",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -18402,6 +18468,18 @@
      "de": "Chapecoense",
      "tipo": "Contratação",
      "data": "2026-12-21"
+    },
+    {
+     "nome": "Ruan Teixeira",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-24"
+    },
+    {
+     "nome": "Júnior Todinho",
+     "de": "Náutico",
+     "tipo": "Volta de empréstimo",
+     "data": "2026-12-24"
     }
    ],
    "sairam": []
@@ -18835,7 +18913,7 @@
    "sairam": []
   },
   "portuguesasantista": {
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-24",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -19037,6 +19115,30 @@
      "comissao": false
     },
     {
+     "nome": "João Fernandes",
+     "posicao": "Goleiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Santos",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Jean Mineiro",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "Joinville",
+     "ficha": {},
+     "comissao": false
+    },
+    {
      "nome": "Sérgio Guedes",
      "posicao": "Treinador",
      "foto": {
@@ -19120,6 +19222,18 @@
      "de": "Manauara",
      "tipo": "Contratação",
      "data": "2026-12-22"
+    },
+    {
+     "nome": "João Fernandes",
+     "de": "Santos",
+     "tipo": "Empréstimo",
+     "data": "2026-12-24"
+    },
+    {
+     "nome": "Jean Mineiro",
+     "de": "Joinville",
+     "tipo": "Contratação",
+     "data": "2026-12-24"
     }
    ],
    "sairam": []
@@ -19218,7 +19332,15 @@
     }
    ],
    "chegaram": [],
-   "sairam": []
+   "sairam": [
+    {
+     "nome": "João Fernandes",
+     "para": "Portuguesa Santista",
+     "tipo": "Empréstimo",
+     "data": "2026-12-24",
+     "estava_no_elenco": false
+    }
+   ]
   }
  }
 }

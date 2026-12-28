@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T06:55:00-03:00",
+ "gerado": "2026-12-28T06:54:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -12,6 +12,171 @@
   "permanece": "Segue no elenco"
  },
  "itens": [
+  {
+   "id": "2026-12-24-ruan-teixeira-guarani",
+   "data": "2026-12-24",
+   "jogador": "Ruan Teixeira",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "já passou pela Ponte Preta (2018) e Orlando City",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.band.com.br/esportes/guarani-anuncia-ruan-teixeira-e-junior-todinho-para-temporada-de-2027"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "guarani"
+  },
+  {
+   "id": "2026-12-24-junior-todinho-guarani",
+   "data": "2026-12-24",
+   "jogador": "Júnior Todinho",
+   "posicao": "Atacante",
+   "tipo": "retorno",
+   "tipo_nome": "Volta de empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "terceira passagem pelo clube; 33 anos",
+   "de": {
+    "nome": "Náutico",
+    "slug": "",
+    "id": 900036,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+   },
+   "para": {
+    "nome": "Guarani",
+    "slug": "guarani",
+    "id": 900084,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.band.com.br/esportes/guarani-anuncia-ruan-teixeira-e-junior-todinho-para-temporada-de-2027"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 3,
+    "gols": 2,
+    "minutos": 112,
+    "minutos_estimados": true,
+    "clube": "Náutico",
+    "clubes": [
+     "Náutico"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {
+     "Náutico": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/nautico.png"
+    }
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "guarani"
+  },
+  {
+   "id": "2026-12-24-joao-fernandes-portuguesa-santista",
+   "data": "2026-12-24",
+   "jogador": "João Fernandes",
+   "posicao": "Goleiro",
+   "tipo": "emprestimo",
+   "tipo_nome": "Empréstimo",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "emprestado pelo Santos",
+   "de": {
+    "nome": "Santos",
+    "slug": "santos",
+    "id": 900008,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://abcdoabc.com.br/portuguesasantista-anuncia-tres-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
+  {
+   "id": "2026-12-24-jean-mineiro-portuguesa-santista",
+   "data": "2026-12-24",
+   "jogador": "Jean Mineiro",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "clube de origem = último de 2026 citado pela fonte",
+   "de": {
+    "nome": "Joinville",
+    "slug": "",
+    "id": 0,
+    "escudo": "https://raw.githubusercontent.com/tudosobrepaulistas/tsp-dados/main/api/escudos/joinville.png"
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://abcdoabc.com.br/portuguesasantista-anuncia-tres-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
   {
    "id": "2026-12-24-gustavo-paulista",
    "data": "2026-12-24",
@@ -49,6 +214,55 @@
    "ficha": {},
    "comissao": false,
    "dono": "paulista-jundiai"
+  },
+  {
+   "id": "2026-12-23-echapora-portuguesa",
+   "data": "2026-12-23",
+   "jogador": "Echaporã",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "contrato até o fim do Paulistão 2027; camisa 11",
+   "de": {
+    "nome": "São Bernardo",
+    "slug": "saobernardo",
+    "id": 900031,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa",
+    "slug": "portuguesa",
+    "id": 900111,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://abcdoabc.com.br/ex-sao-bernardo-echapora-anunciado-lusa/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 4,
+    "gols": 1,
+    "minutos": 180,
+    "minutos_estimados": true,
+    "clube": "São Bernardo",
+    "clubes": [
+     "São Bernardo"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesa"
   },
   {
    "id": "2026-12-22-antonio-falcao-portuguesa-santista",
@@ -597,7 +811,7 @@
    "para": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "blocos": [
@@ -2111,13 +2325,13 @@
    "de": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -2374,13 +2588,13 @@
    "de": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -2450,13 +2664,13 @@
    "de": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -2938,7 +3152,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -2985,7 +3199,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -3503,7 +3717,7 @@
    "para": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "blocos": [
@@ -3859,7 +4073,7 @@
    "para": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "blocos": [
@@ -3904,7 +4118,7 @@
    "para": {
     "nome": "Jacareí",
     "slug": "jacarei",
-    "id": 0,
+    "id": 900208,
     "escudo": ""
    },
    "blocos": [
@@ -3950,7 +4164,7 @@
    "para": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "blocos": [
@@ -7383,7 +7597,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -7820,7 +8034,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -7873,7 +8087,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -8220,7 +8434,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -8321,7 +8535,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -8724,13 +8938,13 @@
    "de": {
     "nome": "Desportivo Brasil",
     "slug": "desportivo-brasil",
-    "id": 0,
+    "id": 900204,
     "escudo": ""
    },
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -8909,7 +9123,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -9501,7 +9715,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -10137,13 +10351,13 @@
    "de": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -10295,7 +10509,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -10357,7 +10571,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -10389,13 +10603,13 @@
    "de": {
     "nome": "Independente",
     "slug": "independente",
-    "id": 0,
+    "id": 900206,
     "escudo": ""
    },
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -10745,13 +10959,13 @@
    "de": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -14335,8 +14549,8 @@
    "obs": "",
    "de": {
     "nome": "Tanabi",
-    "slug": "",
-    "id": 0,
+    "slug": "tanabi",
+    "id": 900202,
     "escudo": ""
    },
    "para": {
@@ -14729,7 +14943,7 @@
    "para": {
     "nome": "ECUS",
     "slug": "ecus",
-    "id": 0,
+    "id": 900205,
     "escudo": ""
    },
    "blocos": [
@@ -15337,7 +15551,7 @@
    "para": {
     "nome": "Taquaritinga",
     "slug": "taquaritinga",
-    "id": 0,
+    "id": 900200,
     "escudo": ""
    },
    "blocos": [
@@ -15861,7 +16075,7 @@
    "para": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "blocos": [
@@ -17365,7 +17579,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -18041,7 +18255,7 @@
    "para": {
     "nome": "Independente",
     "slug": "independente",
-    "id": 0,
+    "id": 900206,
     "escudo": ""
    },
    "blocos": [
@@ -21108,7 +21322,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -21603,7 +21817,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -26903,7 +27117,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -26951,7 +27165,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -27066,7 +27280,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -27586,7 +27800,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -28590,7 +28804,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -29418,7 +29632,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -29575,7 +29789,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -29648,13 +29862,13 @@
    "de": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -30066,7 +30280,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -30313,7 +30527,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -30355,8 +30569,8 @@
    "obs": "",
    "de": {
     "nome": "Lemense",
-    "slug": "",
-    "id": 0,
+    "slug": "lemense",
+    "id": 900201,
     "escudo": ""
    },
    "para": {
@@ -30669,7 +30883,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -30725,7 +30939,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -30783,7 +30997,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -31399,7 +31613,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -32190,7 +32404,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -34161,7 +34375,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -34524,7 +34738,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -35063,7 +35277,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -35699,7 +35913,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -36692,7 +36906,7 @@
    "para": {
     "nome": "Tanabi",
     "slug": "tanabi",
-    "id": 0,
+    "id": 900202,
     "escudo": ""
    },
    "blocos": [
@@ -36845,7 +37059,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -36897,7 +37111,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -37567,7 +37781,7 @@
    "de": {
     "nome": "São Caetano",
     "slug": "saocaetano",
-    "id": 0,
+    "id": 900209,
     "escudo": ""
    },
    "para": {
@@ -37773,7 +37987,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -37854,7 +38068,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -37980,7 +38194,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -38940,7 +39154,7 @@
    "para": {
     "nome": "Lemense",
     "slug": "lemense",
-    "id": 0,
+    "id": 900201,
     "escudo": ""
    },
    "blocos": [
@@ -39022,13 +39236,13 @@
    "de": {
     "nome": "Independente",
     "slug": "independente",
-    "id": 0,
+    "id": 900206,
     "escudo": ""
    },
    "para": {
     "nome": "Independente",
     "slug": "independente",
-    "id": 0,
+    "id": 900206,
     "escudo": ""
    },
    "blocos": [
@@ -39136,7 +39350,7 @@
    "para": {
     "nome": "Barretos",
     "slug": "barretos",
-    "id": 0,
+    "id": 900199,
     "escudo": ""
    },
    "blocos": [
@@ -39549,13 +39763,13 @@
    "de": {
     "nome": "União Suzano",
     "slug": "uniao-suzano",
-    "id": 0,
+    "id": 900210,
     "escudo": ""
    },
    "para": {
     "nome": "União Suzano",
     "slug": "uniao-suzano",
-    "id": 0,
+    "id": 900210,
     "escudo": ""
    },
    "blocos": [
