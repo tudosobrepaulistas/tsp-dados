@@ -70,3 +70,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 ## Rotina de 28/12/2026
 - Nada gravado. Premier League r17 (26 e 27/12): só achei placar em Sowetan/Reuters e NationPress (Fulham 0x4 Brighton, Villa 2x0 Leeds, Tottenham 1x0 Bournemouth, Everton 0x2 Sunderland, Ipswich 0x0 Brentford), fontes fora da lista da regra 3; sem BBC/Sky/ge/ESPN/site oficial. Não registrado. Próxima rotina: buscar esses jogos e os de 27/12 em fonte aceita.
 - Liga Portugal 100% das jornadas jogadas; Itália, Alemanha, França e Espanha sem rodada nova (recesso).
+
+## Rotina de 29/12/2026
+- Nada gravado. Premier League r17 (26 e 27/12): as buscas só trouxeram Al Jazeera, Goal, NST/Citizen (reprodução de agência) e Sana; nenhuma fonte da lista (BBC, Sky, Guardian, ge, ESPN, site oficial). Sem placar confirmado, não registrado (Man City venceu o Newcastle e Liverpool empatou com o Hull, mas sem placar aceito). r18 começa hoje (29/12). Próxima rotina: buscar r17 e r18 em BBC/Sky/premierleague.com.
+- Outras ligas sem rodada nova (recesso); Portugal, Espanha, Itália, Alemanha e França seguem 100% das rodadas jogadas.
