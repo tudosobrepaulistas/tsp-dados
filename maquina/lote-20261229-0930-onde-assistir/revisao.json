@@ -1,0 +1,224 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Brighton x Manchester United: sábado 02/01/2027 09:30 (Brasília), 19ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json rodadas.19 (calendário PL: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos; ESPN exibe jogos selecionados; CazéTV 1 jogo por rodada no YouTube (escolha não confirmada para este jogo, como diz o texto)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades (vitória/empate/derrota, gols esperados, destaques, placares, tabela de indicadores, tabela Probabilidade TSP, leitura do modelo) idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, over 1,5/2,5/3,5, médias, jogos sem sofrer gol, contagens e período recalculados dos jogos com placar de Brighton (só em casa) e Manchester United (só fora)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo, escanteios e cartões estão 'Em atualização' (nenhum dos dois times tem 100% dos dados)",
+    "fonte": "dados/ligas.json (intervalo/escanteios/cartoes incompletos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "2,62",
+    "certo": "2,63",
+    "fonte": "dados/ligas.json: Brighton em casa fez 21 gols em 8 jogos = 2,625; arredondamento comum dá 2,63 (o texto usou 2,62)"
+   }
+  ],
+  "motivo": "Data, hora, mandante/visitante, rodada, canal, probabilidades e tabela de números conferem. Sem aposta, palpite, odd, mercado, bet ou 'vale a pena' (o 'dica' que a busca acha é só 'indicador'). Foto: card do TSP, crédito Arte: TSP. Observação: a página do calendário da Premier League não pôde ser aberta pelo Chefe (permissão negada); data/hora conferidas contra dados/ligas.json, como pedido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Matéria de estatística própria do TSP, sem aspas, sem tema sensível, foto é arte do TSP; publish_at antes do jogo."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Arsenal x Ipswich Town: sábado 02/01/2027 12:00 (Brasília), 19ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json rodadas.19 (calendário PL: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos; ESPN exibe jogos selecionados; CazéTV 1 jogo por rodada no YouTube (escolha não confirmada para este jogo, como diz o texto)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades (vitória/empate/derrota, gols esperados, destaques, placares, tabela de indicadores, tabela Probabilidade TSP, leitura do modelo) idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, over 1,5/2,5/3,5, médias, jogos sem sofrer gol, contagens e período recalculados dos jogos com placar de Arsenal (só em casa) e Ipswich Town (só fora)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo, escanteios e cartões estão 'Em atualização' (nenhum dos dois times tem 100% dos dados)",
+    "fonte": "dados/ligas.json (intervalo/escanteios/cartoes incompletos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante/visitante, rodada, canal, probabilidades e tabela de números conferem. Sem aposta, palpite, odd, mercado, bet ou 'vale a pena' (o 'dica' que a busca acha é só 'indicador'). Foto: card do TSP, crédito Arte: TSP. Observação: a página do calendário da Premier League não pôde ser aberta pelo Chefe (permissão negada); data/hora conferidas contra dados/ligas.json, como pedido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Matéria de estatística própria do TSP, sem aspas, sem tema sensível, foto é arte do TSP; publish_at antes do jogo."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Liverpool x Coventry City: sábado 02/01/2027 12:00 (Brasília), 19ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json rodadas.19 (calendário PL: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos; ESPN exibe jogos selecionados; CazéTV 1 jogo por rodada no YouTube (escolha não confirmada para este jogo, como diz o texto)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades (vitória/empate/derrota, gols esperados, destaques, placares, tabela de indicadores, tabela Probabilidade TSP, leitura do modelo) idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, over 1,5/2,5/3,5, médias, jogos sem sofrer gol, contagens e período recalculados dos jogos com placar de Liverpool (só em casa) e Coventry City (só fora)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo, escanteios e cartões estão 'Em atualização' (nenhum dos dois times tem 100% dos dados)",
+    "fonte": "dados/ligas.json (intervalo/escanteios/cartoes incompletos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante/visitante, rodada, canal, probabilidades e tabela de números conferem. Sem aposta, palpite, odd, mercado, bet ou 'vale a pena' (o 'dica' que a busca acha é só 'indicador'). Foto: card do TSP, crédito Arte: TSP. Observação: a página do calendário da Premier League não pôde ser aberta pelo Chefe (permissão negada); data/hora conferidas contra dados/ligas.json, como pedido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Matéria de estatística própria do TSP, sem aspas, sem tema sensível, foto é arte do TSP; publish_at antes do jogo."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Manchester City x Tottenham: domingo 03/01/2027 13:30 (Brasília), 19ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json rodadas.19 (calendário PL: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos; ESPN exibe jogos selecionados; CazéTV 1 jogo por rodada no YouTube (escolha não confirmada para este jogo, como diz o texto)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades (vitória/empate/derrota, gols esperados, destaques, placares, tabela de indicadores, tabela Probabilidade TSP, leitura do modelo) idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, over 1,5/2,5/3,5, médias, jogos sem sofrer gol, contagens e período recalculados dos jogos com placar de Manchester City (só em casa) e Tottenham (só fora)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo, escanteios e cartões estão 'Em atualização' (nenhum dos dois times tem 100% dos dados)",
+    "fonte": "dados/ligas.json (intervalo/escanteios/cartoes incompletos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante/visitante, rodada, canal, probabilidades e tabela de números conferem. Sem aposta, palpite, odd, mercado, bet ou 'vale a pena' (o 'dica' que a busca acha é só 'indicador'). Foto: card do TSP, crédito Arte: TSP. Observação: a página do calendário da Premier League não pôde ser aberta pelo Chefe (permissão negada); data/hora conferidas contra dados/ligas.json, como pedido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Matéria de estatística própria do TSP, sem aspas, sem tema sensível, foto é arte do TSP; publish_at antes do jogo."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Chelsea x Newcastle: domingo 03/01/2027 11:00 (Brasília), 19ª rodada, mandante/visitante",
+    "fonte": "dados/ligas.json rodadas.19 (calendário PL: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos; ESPN exibe jogos selecionados; CazéTV 1 jogo por rodada no YouTube (escolha não confirmada para este jogo, como diz o texto)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades (vitória/empate/derrota, gols esperados, destaques, placares, tabela de indicadores, tabela Probabilidade TSP, leitura do modelo) idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, over 1,5/2,5/3,5, médias, jogos sem sofrer gol, contagens e período recalculados dos jogos com placar de Chelsea (só em casa) e Newcastle (só fora)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo, escanteios e cartões estão 'Em atualização' (nenhum dos dois times tem 100% dos dados)",
+    "fonte": "dados/ligas.json (intervalo/escanteios/cartoes incompletos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "; Gol no 1º tempo 79% (média da Premier League 2026/27: 69%)",
+    "certo": "",
+    "fonte": "Regra 40: indicador de 1º tempo só com 100% dos placares de intervalo; Chelsea em casa tem 8 de 9 e Newcastle fora 6 de 8. A tabela já mostra 'Em atualização', então o destaque também sai."
+   }
+  ],
+  "motivo": "Tudo confere, exceto o destaque 'Gol no 1º tempo 79%', que viola a regra 40 (amostra sem 100% do intervalo) e sai; os outros dois destaques ficam. Sem aposta/palpite/odd/mercado/bet. Foto: card do TSP (Arte: TSP). A página do calendário da PL não abriu para o Chefe; data/hora conferidas em dados/ligas.json.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Matéria de estatística própria do TSP, sem aspas, sem tema sensível, foto é arte do TSP; publish_at antes do jogo."
+  }
+ }
+}
