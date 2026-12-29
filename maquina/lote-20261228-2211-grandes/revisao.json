@@ -1,0 +1,260 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Frase sobre poucos minutos de Bertinato não tem fonte. Resto confere.",
+  "conferidos": [
+   {
+    "fato": "Cinco jogadores se reapresentaram em 28/12 (Bertinato, Larson, Luis Pacheco, Fabiano, Heittor/Heitor)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ativação, trabalho físico em campo; Bertinato com bolas; mesmo gramado do sub-20",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco volta em 6/1 (quarta)",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/elenco-se-reapresenta-na-academia-de-futebol-e-bertinato-renova-contrato,11432a98abc3e2e1cbae6bd896833a73xjkawczc.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 9/1, 20h30, Capivariano x Palmeiras, Carlos Colnaghi, Capivari",
+    "fonte": "api/tsp.json / https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bertinato chegou em agosto de 2026, contrato renovado até junho de 2027",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/elenco-se-reapresenta-na-academia-de-futebol-e-bertinato-renova-contrato,11432a98abc3e2e1cbae6bd896833a73xjkawczc.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Mesmo sem muitos minutos em campo desde que chegou, o goleiro foi um dos primeiros a se apresentar e já trabalha com quem inicia a temporada.",
+    "certo": "Ele está entre os cinco que abriram os trabalhos e treinou com bolas.",
+    "fonte": "https://www.terra.com.br/esportes/palmeiras/elenco-se-reapresenta-na-academia-de-futebol-e-bertinato-renova-contrato,11432a98abc3e2e1cbae6bd896833a73xjkawczc.html"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Grafia Heittor (Gazeta) x Heitor (Terra): conferir no site do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Frases sem fonte (receita no caixa da modalidade, substituta de Duda, 'tirou do bastidor') removidas.",
+  "conferidos": [
+   {
+    "fato": "Venda por 1,05 mi de euros (~R$ 6,37 mi), 80% dos direitos, pouco mais de R$ 5 mi",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Duda, 25 anos, 4 temporadas, tricampeã Libertadores e Brasileirão",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas de Armando Mendonça à ESPN (as duas)",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "ge antecipou a negociação em 21/12",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-encaminha-venda-de-duda-sampaio-a-time-dos-eua-por-preco-recorde-no-pais-saiba-valores,6b566b7fefa6b38c0349a4474c6944f17iz51sdf.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mendonça é presidente em exercício",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A fala de Mendonça tirou o assunto do campo do bastidor e deu ao torcedor a confirmação do clube.",
+    "certo": "A fala de Mendonça é a confirmação do clube.",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil"
+   },
+   {
+    "trecho": "A duração do contrato com o Kansas City Current não foi detalhada pelo clube.",
+    "certo": "A duração do contrato com o Kansas City Current não foi divulgada.",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil"
+   },
+   {
+    "trecho": "Para o Corinthians, a receita entra no caixa da modalidade, e o clube ainda não disse quem ocupará o lugar de Duda no elenco.",
+    "certo": "Mendonça disse que o dinheiro da venda de Duda e da saída de André dá fôlego ao próximo presidente, Sergio Janikian.",
+    "fonte": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683370/corinthians-confirma-saida-duda-sampaio-maior-venda-futebol-feminino-historia-brasil"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Valor em reais difere entre fontes (ESPN 6,37 mi; Terra 6,8 mi): texto usa ESPN"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Cotia, 'orçamento como régua' e meta do planejamento não têm fonte; crédito do Lance em fato público cortado.",
+  "conferidos": [
+   {
+    "fato": "Marcelo Portugal Gouvêa presidente 2027-2029",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes técnico, Cícero Souza executivo",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis jogadores sem custo de direitos em 2026",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kanu (Bahia): sem custo inicial, valor ligado a metas; Bahia pagou 2 mi de euros em 2023",
+    "fonte": "https://www.goal.com/br/not%C3%ADcias/sao-paulo-encaminha-acertos-adson-kanu-avanca-reformulacao-elenco-2027/blt1fdc07c2cffdf775",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Adson, 26 anos, empréstimo com opção de compra, divisão de salário com Vasco",
+    "fonte": "https://www.goal.com/br/not%C3%ADcias/sao-paulo-encaminha-acertos-adson-kanu-avanca-reformulacao-elenco-2027/blt1fdc07c2cffdf775",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Patrick (Novorizontino) em definitivo; Barletta (Sport) travou por condições financeiras",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "contratações pontuais, sem grandes desembolsos de entrada e com o orçamento como régua",
+    "certo": "contratações pontuais e sem grandes desembolsos de entrada",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html"
+   },
+   {
+    "trecho": "A meta é evitar investimentos altos sem retorno esportivo claro e dar uma chance a jogadores do elenco atual e da base de Cotia.",
+    "certo": "A reformulação deve ser gradual, sem pressa para fechar nomes de impacto.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html"
+   },
+   {
+    "trecho": "O Lance! destaca que, na última janela de 2026, o São Paulo trouxe seis jogadores",
+    "certo": "Na última janela de 2026, o São Paulo trouxe seis jogadores",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-muda-estrategia-no-mercado-e-busca-reforcos-alinhados-a-nova-realidade-financeira.html"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociações em andamento, não oficiais"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "7 de dezembro, 60 dias e drenagem não aparecem nas fontes (só 'dezembro'); Atlético-MG fora da Vila é 'deve ser'.",
+  "conferidos": [
+   {
+    "fato": "Estreia 10/1, 16h, Santos x Guarani, Martins Pereira, São José dos Campos",
+    "fonte": "api/tsp.json / https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro de Maio barrado por pendência de laudo dos Bombeiros",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Juventus, São Paulo, Portuguesa com local a definir; preferência pela capital",
+    "fonte": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atlético-MG na 2ª rodada deve ser fora da Vila",
+    "fonte": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Volta na segunda quinzena de fevereiro; piso híbrido",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "4 jogos sem vencer e sem marcar, 11 gols sofridos, placares, último triunfo 3x1 Juventude em 4/8/2025",
+    "fonte": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 4/1 em Atibaia, ~90 km de São José dos Campos, Cuca",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Obras começaram em 7 de dezembro;",
+    "certo": "Obras começaram em dezembro;",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "A substituição do gramado começou em 7 de dezembro e deve levar cerca de 60 dias. O novo piso é híbrido, com grama natural reforçada por fibras sintéticas, e o sistema de drenagem também será modernizado.",
+    "certo": "A substituição do gramado começou em dezembro. O novo piso será híbrido, combinando grama natural e fibras sintéticas.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "O Atlético-MG, na 2ª rodada do Brasileirão, também será enfrentado fora da Vila.",
+    "certo": "O jogo contra o Atlético-MG, na 2ª rodada do Brasileirão, também deve ser fora da Vila.",
+    "fonte": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html"
+   },
+   {
+    "trecho": "O Terra contabiliza que o Santos soma",
+    "certo": "O Santos soma",
+    "fonte": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html"
+   },
+   {
+    "trecho": "A troca do gramado começou em 7 de dezembro;",
+    "certo": "A troca do gramado começou em dezembro;",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "iniciada em 7 de dezembro de 2026.",
+    "certo": "iniciada em dezembro de 2026.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

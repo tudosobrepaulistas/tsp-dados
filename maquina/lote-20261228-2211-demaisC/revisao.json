@@ -1,0 +1,218 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Placares, datas, locais e autora do gol batem com a base (dados/jogos/fem_copa_paulista.json, fontes FPF e Gazeta Esportiva). Fecho afirmava que o Taubaté já conhece rivais da Copa Paulista 2027, sem fonte: removido.",
+  "conferidos": [
+   {
+    "fato": "Quartas: Taubaté 0x0 São José, pênaltis 5x4, Joaquinzão, 28/11 15h",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 7x0 Mauaense (Arena Inamar, Diadema) e Realidade Jovem 3x2 Mirassol (Bálsamo)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal: Corinthians 1x0 Taubaté, gol de Jaqueline, Fazendinha, 02/12 17h",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/corinthians-e-santos-vencem-semifinais-e-decidem-titulo-da-copa-paulista-feminina/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 3x2 Realidade Jovem e final Corinthians x Santos",
+    "fonte": "https://www.gazetaesportiva.com/futebol-feminino/corinthians-e-santos-vencem-semifinais-e-decidem-titulo-da-copa-paulista-feminina/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinalistas Taubaté, Santos, Realidade Jovem e Corinthians",
+    "fonte": "https://www.futebolinterior.com.br/copa-paulista-f-santos-taubate-e-realidade-jovem-avancam-a-semi/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A semifinal de 2026 fica como ponto de partida para o Taubaté Feminino, que já conhece parte dos rivais da Copa Paulista de 2027.",
+    "certo": "A semifinal de 2026 fica como o ponto mais alto da campanha do Taubaté Feminino na Copa Paulista Feminina.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "FPF e Gazeta fora do alcance do WebFetch na revisão; conferido pela base, que cita as duas fontes (Futebol Interior não abriu)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Jogos, datas, horários, estádio, ingresso gratuito com reserva no Sou da Liga e transmissão no canal do Paulistão batem com Life Informa, OVALE e api/copinha.json. Retirados: equivalência 'Atlético Guaratinguetá = AC Guaratinguetá do calendário da FPF' (nenhuma fonte aberta a confirma; as duas matérias dizem só Atlético Guaratinguetá) e 'sem divisão no Paulista profissional' (sem fonte).",
+  "conferidos": [
+   {
+    "fato": "Grupo 24 em Guaratinguetá: Atlético Guaratinguetá, São José, Vila Nova-GO e Rio Grande-RN; seis jogos de 4 a 10/01/2027",
+    "fonte": "https://informa.life/guaratingueta-recebe-seis-jogos-da-copinha-2027-com-entrada-gratuita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários: 4/1 12h45 e 15h; 7/1 12h45 e 15h; 10/1 8h45 e 11h",
+    "fonte": "https://sampi.net.br/ovale/noticias/3025651/esporte/2026/12/copinha-2027-sao-jose-taubate-e-guara-conhecem-tabela-de-jogos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Entrada gratuita com cadastro e reserva no Sou da Liga (fpf.soudaliga.com.br)",
+    "fonte": "https://informa.life/guaratingueta-recebe-seis-jogos-da-copinha-2027-com-entrada-gratuita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão no canal do Paulistão no YouTube, pela tabela da FPF",
+    "fonte": "https://informa.life/guaratingueta-recebe-seis-jogos-da-copinha-2027-com-entrada-gratuita/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Dois melhores do grupo avançam",
+    "fonte": "https://informa.life/guaratingueta-recebe-seis-jogos-da-copinha-2027-com-entrada-gratuita/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Atlético Guaratinguetá (o AC Guaratinguetá do calendário da FPF), o São José",
+    "certo": "o Atlético Guaratinguetá, o São José",
+    "fonte": "https://sampi.net.br/ovale/noticias/3025651/esporte/2026/12/copinha-2027-sao-jose-taubate-e-guara-conhecem-tabela-de-jogos"
+   },
+   {
+    "trecho": "Para um clube que hoje está sem divisão no Paulista profissional, a Copinha é a principal vitrine da base.",
+    "certo": "Para o clube da cidade, a Copinha é uma das principais vitrines da base.",
+    "fonte": "https://informa.life/guaratingueta-recebe-seis-jogos-da-copinha-2027-com-entrada-gratuita/"
+   }
+  ],
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Não foi possível provar que Atlético Guaratinguetá (nome nas fontes) é o AC Guaratinguetá do cadastro (slug ac-guaratingueta, tag 'AC Guaratinguetá'); Soccerway e ESPN sugerem o mesmo clube, sem confirmação. Thiago confirma o clube antes de publicar."
+   ],
+   "motivo": "Identidade do clube não confirmada em fonte."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Final confirmada em duas fontes: Corinthians 2x1 na ida (5/12, Parque São Jorge) e 1x1 em Bálsamo (12/12), agregado 3x2; também bate com a base. Classificação e números do recorte batem com resumo_2026.json. Título inédito: só o Portal R3 diz (primeiro título do Corinthians na categoria, disputada desde 2023); reescrito de forma precisa e atribuída.",
+  "conferidos": [
+   {
+    "fato": "Ida: Corinthians 2x1 Mirassol, 5/12, São Paulo",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/mirassol-corinthians-paulista-sub12-final-2026.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta: Mirassol 1x1 Corinthians, 12/12, Bálsamo; título do Corinthians",
+    "fonte": "https://www.portalr3.com.br/2026/12/13/paulista-sub-12-corinthians-segura-empate-com-mirassol-e-conquista-titulo-inedito",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro título do Corinthians no Sub-12 (categoria disputada desde 2023; campeões anteriores Santos 2023 e Palmeiras 2024 e 2025)",
+    "fonte": "https://www.portalr3.com.br/2026/12/13/paulista-sub-12-corinthians-segura-empate-com-mirassol-e-conquista-titulo-inedito",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Classificação (Palmeiras 58 pts, Mirassol e Corinthians 56, Santos 55, Referência 49) e recorte 608 jogos, 1.406 gols, 79 times, 234/153/221, 28/03 a 12/12",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Goleadas: Mirassol 11x0 Santa Fé (22/08); Palmeiras 10x0 AA Flamengo (11/04) e Juventus SAF (19/09)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A cobertura regional destacou o título como inédito para o clube na categoria.",
+    "certo": "O Portal R3 destacou que é o primeiro título do Corinthians na categoria, disputada desde 2023.",
+    "fonte": "https://www.portalr3.com.br/2026/12/13/paulista-sub-12-corinthians-segura-empate-com-mirassol-e-conquista-titulo-inedito"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base infantil (Sub-12): só placares de clubes, sem nome de atleta"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Placares 4x2 e 1x0 (agregado 5x2) e campeão confirmados pelo Portal R3 e pela base. 'Após nove anos' confirmado pelo Portal R3 (5º título; anteriores 2011, 2012, 2013 e 2017). Local das finais conflita: base põe a ida em Serrana (I9 mandante) e a volta em São Paulo; o Portal R3 diz que a partida de 5/12 foi em Serrana. Locais removidos do texto.",
+  "conferidos": [
+   {
+    "fato": "Corinthians campeão, 4x2 na ida e 1x0 na volta (5/12), agregado 5x2",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Título depois de nove anos (quinto título; último em 2017)",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Classificação (Corinthians 70 pts em 24 jogos, 103 GP, 7 GC; Palmeiras 60, 134 GP; Santos 56; I9 54; São Paulo 53) e recorte 664 jogos, 2.150 gols, 87 times, 292/117/255, 04/04 a 05/12",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Goleadas do Palmeiras: 13x0 AD Guarulhos (16/08), 13x0 Atlético Mogi (30/08), 12x0 Itaquaquecetuba (09/07)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "em 28 de novembro, em Serrana, e por 1 a 0 na volta, em 5 de dezembro, em São Paulo, fechando",
+    "certo": "em 28 de novembro, e por 1 a 0 na volta, em 5 de dezembro, fechando",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos"
+   },
+   {
+    "trecho": "O Corinthians construiu o título fora de casa: abriu vantagem de dois gols na ida, em Serrana, e administrou na volta com o 1 a 0.",
+    "certo": "O Corinthians abriu vantagem de dois gols na ida e administrou na volta com o 1 a 0.",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos"
+   },
+   {
+    "trecho": "Final teve 4 a 2 fora e 1 a 0 em casa, no agregado de 5 a 2",
+    "certo": "Final teve 4 a 2 na ida e 1 a 0 na volta, no agregado de 5 a 2",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos"
+   },
+   {
+    "trecho": "Em 28 de novembro (ida, em Serrana) e em 5 de dezembro (volta, em São Paulo).",
+    "certo": "Em 28 de novembro (ida) e em 5 de dezembro (volta).",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base infantil (Sub-13): só placares de clubes, sem nome de atleta",
+    "Locais das finais divergem entre base e Portal R3; removidos"
+   ],
+   "motivo": ""
+  }
+ }
+}

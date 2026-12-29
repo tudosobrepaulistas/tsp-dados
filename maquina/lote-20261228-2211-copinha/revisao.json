@@ -1,0 +1,466 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados de grupo, datas, horários, canais e histórico batem com a tabela da FPF. Cortei trecho de opinião sem fonte e o crédito repetido à tabela.",
+  "conferidos": [
+   {
+    "fato": "Grupo 8, Sorocaba, Estádio Walter Ribeiro",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 3/1 11h contra Cerrado; Tirol 6/1 21h; Real Soccer 9/1 10h",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canais: Record/R7/RecordPlus (estreia e Real Soccer), YouTube Paulistão e CazéTV (Tirol)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026: 3ª fase 2022/2023, campeão 2024, vice 2025, 2ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians 2026 em Jaú, 2ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2025 São Paulo 3x2 Corinthians; 11 títulos, maior campeão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "128 clubes, 32 grupos, final 25/1 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A diferença de horários é grande: um jogo no fim da noite e outro de manhã, com apenas dois dias de intervalo entre eles, o que costuma pedir atenção à recuperação dos jogadores.",
+    "certo": "Os horários são bem diferentes: um jogo às 21h e o seguinte às 10h, com dois dias de intervalo entre eles.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Na tabela da FPF, o recorte de 2022 a 2026 mostra o Corinthians na 3ª fase",
+    "certo": "De 2022 a 2026, o Corinthians chegou à 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Esse histórico recente explica por que o grupo de Sorocaba é visto com cuidado: o time é favorito pela tradição, mas a Copinha costuma premiar quem chega mais ajustado à rodada curta, e a margem de erro em três jogos é pequena.",
+    "certo": "Com 11 títulos e a campanha de 2024 ainda recente, o Corinthians chega cobrado a avançar. Em apenas três jogos de 1ª fase, porém, a margem de erro é pequena, e só os dois primeiros do grupo passam.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "O site já tem 'São Paulo inscreve atletas na pré-lista da Copinha 2027 e estreia em São Carlos contra o Quixadá' (28/12 01h33). Ângulo reescrito para o histórico (campeão 2025, vice 2026) e a sede São Carlos. Fato errado corrigido: o Grêmio São-Carlense jogou 2022, 2023, 2024 e 2026 (não só 2024 e 2026).",
+  "conferidos": [
+   {
+    "fato": "Grupo 15, São Carlos, Estádio Prof. Luiz Augusto de Oliveira",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 4/1 19h contra Quixadá; Capitão Poço 7/1 17h; Grêmio São-Carlense 10/1 11h",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026: semifinal, 3ª fase, oitavas, campeão 2025, vice 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Finais: 2025 São Paulo 3x2 Corinthians; 2026 Cruzeiro 2x1 São Paulo",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede São Carlos 2026: Grupo 16 liderado pelo Santos (9 pontos), eliminado nas oitavas",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio São-Carlense na Copinha em 2022 (1ª), 2023 (1ª), 2024 (2ª) e 2026 (1ª)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Copinha 2027: São Paulo, vice em 2026 e campeão em 2025, busca a 1ª vaga em São Carlos contra o Quixadá",
+    "certo": "Copinha 2027: São Paulo, campeão em 2025 e vice em 2026, volta a São Carlos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Finalista nas duas últimas edições, o São Paulo volta à Copinha 2027 com a pressão de quem sabe o que é chegar ao último jogo. Na tabela da FPF, o Tricolor está no Grupo 15, em São Carlos, e estreia",
+    "certo": "O São Paulo foi campeão da Copinha em 2025 e vice em 2026, e volta ao torneio com a pressão de quem sabe o que é chegar ao último jogo. O Tricolor está no Grupo 15, em São Carlos, e estreia",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "O recorte de 2022 a 2026 na tabela da FPF é um dos mais fortes do torneio: semifinal em 2022",
+    "certo": "De 2022 a 2026, o São Paulo teve semifinal em 2022",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Quem acompanha a base tricolor sabe que chegar à final duas vezes seguidas muda a expectativa do torcedor, e a primeira fase de São Carlos é o primeiro teste dessa cobrança.",
+    "certo": "São Carlos também tem história recente com o torneio. Em 2026, o grupo disputado no mesmo estádio teve o Santos como líder, com três vitórias, antes de a equipe parar nas oitavas de final. Chegar a duas finais seguidas muda a expectativa do torcedor, e a 1ª fase na cidade é o primeiro teste dessa cobrança.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "que joga diante da própria torcida e participou das edições de 2024 e 2026 segundo a tabela da FPF.",
+    "certo": "que joga diante da própria torcida. O clube esteve na Copinha em 2022, 2023, 2024 e 2026 e nunca passou da 2ª fase.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Erro: o Porto Vitória chegou à 2ª fase em 2023 (não 1ª fase como melhor campanha). Crédito repetido à FPF cortado.",
+  "conferidos": [
+   {
+    "fato": "Grupo 18, Araras, Estádio Dr. Hermínio Ometto",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 3/1 19h Olímpica de Itabaiana; 6/1 17h30 Porto Vitória; 9/1 19h União São João",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canais por jogo conforme tabela",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos: vice 2022, semi 2023, oitavas 2024, 3ª fase 2025, oitavas 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2022 Santos 0x4 Palmeiras",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "União São João único paulista do grupo (SP)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Olímpica 1ª fase 2023; Porto Vitória 2ª fase 2023, 1ª em 2024 e 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e a Olímpica de Itabaiana e o Porto Vitória aparecem com 1ª fase como melhor campanha em edições anteriores na tabela da FPF.",
+    "certo": "e a Olímpica de Itabaiana (1ª fase em 2023) e o Porto Vitória (2ª fase em 2023, 1ª fase em 2024 e 2025) têm campanhas curtas nas edições recentes.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Na tabela da FPF, o Santos foi vice-campeão em 2022",
+    "certo": "De 2022 a 2026, o Santos foi vice-campeão em 2022",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos conferem (Franca 2026: Cruzeiro 3 vitórias, 5 gols a 0; Francana 2ª; histórico da Ponte). Cortei crédito repetido à FPF e frase opinativa sem base.",
+  "conferidos": [
+   {
+    "fato": "Grupo 9, Franca, Estádio Dr. José Lancha Filho",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atlético-MG 2/1 19h; Francana 5/1 21h; União-TO 8/1 18h; canais",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Franca 2026 Grupo 13: Cruzeiro 9 pts, 5 gols pró, 0 contra, campeão; Francana 2ª",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atlético-MG 2ª fase 2026 e 3ª fase 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ponte Preta 3ª fase 2022/2024/2025/2026 e 1ª fase 2023",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e nenhum sofrido, segundo a tabela da FPF.",
+    "certo": "e nenhum sofrido.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "A lembrança serve de aviso: quem sai de um grupo de Franca com bom desempenho pode ir longe, e a Ponte Preta sabe",
+    "certo": "A lembrança serve de aviso: o grupo de Franca já passou um futuro campeão, e a Ponte Preta sabe",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados conferem. Cortei créditos repetidos à FPF e a frase sobre 'gramado e público' sem base.",
+  "conferidos": [
+   {
+    "fato": "Grupo 11, Jaú, Estádio Zézinho Magalhães",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia 4/1 21h; XV de Jaú 7/1 19h; Ji-Paraná 10/1 15h; canal Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novorizontino: oitavas 2022/2023, semi 2024, 2ª fase 2025/2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia 2ª fase 2026, oitavas 2025; XV de Jaú oitavas 2026, 2ª fase 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que na tabela da FPF aparece com 2ª fase em 2026",
+    "certo": "que chegou à 2ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "e sabe como o gramado e o público respondem.",
+    "certo": "e joga diante da própria torcida.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "No recorte de 2022 a 2026 da tabela da FPF, o Novorizontino",
+    "certo": "De 2022 a 2026, o Novorizontino",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "motivo": "Erro: a União ABC-MS também esteve em 2022 (1ª fase em 2022, 2023 e 2024). Afirmação comparativa ('poucos clubes cresceram tanto') sem fonte foi suavizada; frase vaga sobre surpresas trocada por fato (Novorizontino, semifinal 2024 em Cravinhos).",
+  "conferidos": [
+   {
+    "fato": "Grupo 14, Cravinhos, Estádio José Vessi",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Coritiba 3/1 16h45; I9 6/1 18h45; União ABC 9/1 16h45; canal Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-SP: 1ª fase 2022/2023, oitavas 2024, 2ª fase 2025, 3ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Coritiba 3ª fase 2025, 1ª fase 2026; I9 último no grupo de Cravinhos em 2026 com 1 ponto",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cravinhos sede em 2022-2026; 2026 Grupo 12: Guanabara City líder (quartas), Vasco 2º",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novorizontino semifinal 2024 saindo de Cravinhos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Poucos clubes paulistas cresceram tanto na Copinha nos últimos anos quanto o Botafogo-SP. Pela tabela da FPF, o time saiu",
+    "certo": "O Botafogo-SP vem em evolução na Copinha. De 2022 a 2026, o time saiu",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "A União ABC, do Mato Grosso do Sul, aparece nas edições de 2023 e 2024.",
+    "certo": "A União ABC, do Mato Grosso do Sul, caiu na 1ª fase em 2022, 2023 e 2024.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "O histórico mostra que o estádio costuma ter surpresas.",
+    "certo": "Em 2024, por exemplo, o Novorizontino saiu do grupo disputado ali e chegou à semifinal.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados conferem. Trocado 'desconhecidos do torcedor' (opinião sem base) e 'horário mais cedo da rodada' (8h45 é o mais cedo da tabela, repetido em vários jogos).",
+  "conferidos": [
+   {
+    "fato": "Grupo 20, Estádio Maria Felizarda, São Paulo",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Retrô 4/1 19h; Terceiro Milênio 7/1 16h45; Tailândia 10/1 8h45; canal Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Portuguesa: 3ª fase 2022/2024/2025, 1ª fase 2023, 2ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Retrô 2ª fase 2026, 1ª fase 2025; Terceiro Milênio e Tailândia sem histórico 2022-2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", ou seja, são desconhecidos do torcedor.",
+    "certo": ", ou seja, não há campanha anterior deles para comparar.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "o horário mais cedo da rodada.",
+    "certo": "o mais cedo da tabela do torneio.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ },
+ "08.json": {
+  "veredito": "corrigir",
+  "motivo": "Dados conferem. 'time de Guarulhos' para o Flamengo-SP não está na base: trocado por 'rival paulista' (UF SP confirmada).",
+  "conferidos": [
+   {
+    "fato": "Grupo 19, Guarulhos, Estádio Antônio Soares de Oliveira",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ceará 4/1 15h; Flamengo-SP 7/1 15h; Campo Grande-MS 10/1 12h45; canal Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV de Piracicaba: 2ª fase 2022-2025, 1ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ceará quartas 2026, 3ª fase 2025; Flamengo-SP 3ª fase 2026, oitavas 2025; Campo Grande sem histórico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o time de Guarulhos foi à 3ª fase em 2026",
+    "certo": "o rival paulista foi à 3ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Guia de grupo e jogos com dados da tabela oficial da FPF (api/copinha.json); sem tema sensível; foto_pendente."
+  }
+ }
+}

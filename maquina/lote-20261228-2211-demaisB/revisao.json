@@ -1,0 +1,283 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "motivo": "Data e hora divergem: base TSP (tabela básica da FPF) traz Inter x Ponte Preta em 14/03/2027 (domingo), 12h provisório; a matéria diz sábado 13/03 às 16h (A Cidade ON). Não consegui abrir a FPF nem a A Cidade ON (WebFetch bloqueado nesta sessão), então não há confirmação oficial. Título, lide, resumo, FAQ e meta giram em torno da data; sem ela a matéria perde o objeto. Também: 'Matheus Costa como técnico' é incerto (base cita que em 30/09 ele não tinha vínculo para a A2).",
+  "conferidos": [
+   {
+    "fato": "14ª rodada Inter x Ponte Preta na base: 14/03/2027, 12h provisório",
+    "fonte": "dados/jogos/paulistao_a2.json (tabela básica FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "13/03 às 16h, sábado",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/ponte-preta-no-paulistao-a2-2027-veja-a-tabela-completa/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Data/hora do jogo divergente (13/03 16h x 14/03 12h); sem confirmação oficial da FPF"
+   ],
+   "motivo": "Conferir na FPF antes de qualquer versão com data."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Jogos, grupo, estádio e horários batem com api/copinha.json (tabela FPF). Campanha 2026 (7 pts, invicto, 2ª fase, 3x1 em gols), técnico Diego Daniel e média de 16,8 anos constam na base com fonte (Band). Saem: 'melhor campanha desde 2007/oitavas', 'meta de repetir' e a fala do coordenador Renato Santiago, sem fonte conferível; 'Botafogo-RJ' vira 'Botafogo' como na fonte.",
+  "conferidos": [
+   {
+    "fato": "Grupo 24, Guaratinguetá: Vila Nova 4/1 15h, Atl. Guaratinguetá 7/1 15h, Rio Grande-RN 10/1 8h45",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 0x0 Juventude, 2x1 Atl. Guaratinguetá, 1x0 Nacional-AM, 7 pontos, 2ª fase",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json; base_copinha.json (Band)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "3x0 para o Botafogo na 2ª fase; técnico Diego Daniel; média 16,8 anos",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "São José campeão da Copa Paulista 2026",
+    "fonte": "dados/jogos/base_copinha.json (Band)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Base do São José volta à Copinha 2027 com a meta de repetir a 2ª fase de 2026, a melhor desde 2007",
+    "certo": "Base do São José volta à Copinha 2027 depois de chegar à 2ª fase em 2026",
+    "fonte": ""
+   },
+   {
+    "trecho": "perdeu de 3 a 0 para o Botafogo-RJ",
+    "certo": "perdeu de 3 a 0 para o Botafogo",
+    "fonte": ""
+   },
+   {
+    "trecho": "e foi à segunda fase, a melhor campanha do clube desde 2007, quando chegou às oitavas de final.",
+    "certo": "e foi à segunda fase.",
+    "fonte": ""
+   },
+   {
+    "trecho": "parou no Botafogo-RJ, que fez 3 a 0",
+    "certo": "parou no Botafogo, que fez 3 a 0",
+    "fonte": ""
+   },
+   {
+    "trecho": "Para o coordenador das categorias de base, Renato Santiago, a competição é importante para o desenvolvimento dos atletas e para a visibilidade deles. Na prática, a Copinha é",
+    "certo": "A Copinha é",
+    "fonte": ""
+   },
+   {
+    "trecho": "Em 2026 foi à 2ª fase, a melhor campanha desde 2007.",
+    "certo": "Em 2026 foi invicto na 1ª fase e chegou à 2ª fase.",
+    "fonte": ""
+   },
+   {
+    "trecho": "A 2ª fase em 2026, a melhor desde as oitavas de final de 2007.",
+    "certo": "A 2ª fase em 2026, com 7 pontos e sem perder na 1ª fase.",
+    "fonte": ""
+   },
+   {
+    "trecho": "após a 2ª fase em 2026, a melhor desde 2007.",
+    "certo": "após chegar à 2ª fase em 2026.",
+    "fonte": ""
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Calendário (7 casa/8 fora, 5 quartas, estreia 24/1, última 27/3 15h) bate com a base (tabela FPF). Parágrafo duplicado corrigido; saem 'venda da SAF para o Flamengo-SP', 'pior campanha desde o acesso', rebaixados/promovidos e 'Santo', sem fonte; saem especulação de transmissão e de ônibus/orçamento.",
+  "conferidos": [
+   {
+    "fato": "15 rodadas, 7 jogos em casa e 8 fora",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas: 3/2, 17/2, 24/2, 10/3, 17/3; 3 fora (17/2, 24/2, 17/3)",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 24/1 x XV de Jaú; última 27/3 15h fora, Rio Preto",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A3 com 16 clubes",
+    "fonte": "dados/jogos/paulistao_a3.json (120 jogos)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Santo terá cinco jogos",
+    "certo": "o clube terá cinco jogos",
+    "fonte": ""
+   },
+   {
+    "trecho": "Os horários e estádios ainda serão definidos pela federação, com exceção da última rodada, que terá todos os jogos às 15h.",
+    "certo": "O Catanduva estreia em casa contra o XV de Jaú, visita o Rio Claro em 31 de janeiro, recebe o Grêmio Prudente em 3 de fevereiro e visita o Inter de Bebedouro em 6 de fevereiro.",
+    "fonte": ""
+   },
+   {
+    "trecho": " A mudança mais provável é o ajuste de alguns jogos para transmissão.",
+    "certo": "",
+    "fonte": ""
+   },
+   {
+    "trecho": "Para um elenco de clube de interior, que costuma viajar de ônibus e com orçamento enxuto, é um desafio de logística e de recuperação.",
+    "certo": "É um desafio de logística e de recuperação para a comissão técnica.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O campeonato terá 16 clubes, e dois caíram da A2: Grêmio Prudente e São Bento, que passam a ser adversários diretos do Catanduva. Penapolense e Inter de Bebedouro subiram da A4 e também estão no caminho. A A3 de 2027 é, em outras palavras, uma mistura de clube grande vindo de cima e de clube em ascensão.",
+    "certo": "O campeonato terá 16 clubes. Entre os adversários do Catanduva estão Grêmio Prudente, São Bento, Penapolense e Inter de Bebedouro.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O clube mudou de comando neste fim de ano, com a venda da SAF para o Flamengo-SP, e vem de uma campanha em 2026 que o TSP classificou como a pior desde o acesso. Por isso, a abertura em casa contra o XV de Jaú e a sequência de sete jogos como mandante ao longo da fase terão peso para o Santo começar o ano com confiança.",
+    "certo": "A abertura em casa contra o XV de Jaú e os sete jogos como mandante ao longo da fase dão ao Catanduva a chance de começar o ano com confiança.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Quais clubes caíram da A2 e estão na A3?",
+    "certo": "Quantos jogos o Catanduva faz fora de casa?",
+    "fonte": ""
+   },
+   {
+    "trecho": "Grêmio Prudente e São Bento.",
+    "certo": "Oito, entre 31 de janeiro e 27 de março.",
+    "fonte": ""
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Grupo 2, datas, mandos e adversários batem com a base (tabela básica FPF): 7 em casa, 7 fora, 5 jogos de quarta. Regulamento (4 avançam, 2 acessos à A3 2028) vem da FPF e não consegui reabrir; mantido como atribuído. Saem 'lutou para se manter' e a regra de horários/Polícia Militar, sem fonte, e a opinião sobre o São Caetano.",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/2 fora x União Suzano; última 10/4 15h fora x Jacareí",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2: Desportivo Brasil, ECUS, Independente, Jabaquara, Jacareí, São Caetano, União Suzano",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos de fev/mar/abr citados no texto",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "4 primeiros avançam às quartas; semifinais/finais dão 2 acessos à A3 2028",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em regra, os domingos têm bola rolando às 16h em estádios com iluminação e às 15h nos demais, e as quartas, às 20h nos estádios iluminados. A programação pode mudar por causa de transmissão e de orientação da Polícia Militar.",
+    "certo": "Os demais horários e estádios serão definidos pela federação.",
+    "fonte": ""
+   },
+   {
+    "trecho": "Para o Colorado, que vem de uma temporada de 2026 em que lutou para se manter na divisão, o desenho do grupo é uma chance de começar o ano com sete rodadas em casa e cinco jogos de semana para trabalhar a regularidade.",
+    "certo": "Para o Colorado, o desenho do grupo traz sete jogos em casa e sete fora, com cinco partidas no meio de semana, o que exige regularidade.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O São Caetano, um dos nomes de maior camisa do grupo, aparece",
+    "certo": "O São Caetano aparece",
+    "fonte": ""
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "motivo": "Grupo 1, 14 jogos, mandos e datas batem com a base (tabela básica FPF); técnico Danilo Sacramento confirmado na base. Saem '11 reforços' e 'futebol de bola no chão', sem fonte; trocados pela meta de acesso à A3, que consta na base. Datas das quartas (18 e 25/4) vêm da FPF, atribuídas.",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/2 em casa x Comercial; 8ª rodada 17/3 fora",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 e sequência de 14 jogos, 7 em casa e 7 fora; última 10/4 15h x Vocem em casa",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Danilo Sacramento técnico do Lemense; meta de acesso à A3",
+    "fonte": "dados/pessoas.json (TSP Exclusiva #173)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Quartas em 18 e 25 de abril; 4 avançam; finalistas sobem à A3 2028",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para um elenco que já tem 11 reforços anunciados para 2027 e um técnico que defende o futebol de bola no chão, a estreia em Leme, na frente do torcedor, é a melhor forma de a ideia de jogo aparecer logo.",
+    "certo": "Para o time de Danilo Sacramento, que tem como meta o acesso à Série A3, a estreia em Leme, diante da torcida, é a melhor forma de a ideia de jogo aparecer logo.",
+    "fonte": ""
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
