@@ -1,0 +1,155 @@
+{
+  "01.json": {
+    "veredito": "aprovado",
+    "conferidos": [
+      {
+        "fato": "Estreia 9/1 fora contra o Capivariano; Palmeiras x Santos 13/1 19h30 Nubank Parque",
+        "fonte": "dados/jogos/paulistao_a1.json (FPF)",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Reapresentação do elenco principal na noite de 6/1, exames em 7/1; Abel com férias estendidas, volta na 2ª semana de janeiro",
+        "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Benedetti, Luis Pacheco, Fabiano e Heittor e Bruno Bertinato (contrato renovado) treinam desde 28/12",
+        "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Plano de usar jovens/time da Copinha nas rodadas iniciais",
+        "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-prepara-jovens-para-campeonato-paulista-e-deve-usar-time-da-copinha/",
+        "status": "ATRIBUIDO"
+      },
+      {
+        "fato": "Copinha: estreia 5/1 contra Pinheiro-MA na Arena Barueri",
+        "fonte": "https://www.lance.com.br/palmeiras/palmeiras-tera-desfalque-de-joia-na-copinha-e-aguarda-virada-para-definir-lista.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Supercopa contra o Flamengo em 24/1; Palmeiras campeão da Copa do Brasil 2026 (5x... 2x1 Grêmio) e da Libertadores 2026",
+        "fonte": "https://www.opovo.com.br/esportes/2026/12/22/amp/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia.html",
+        "status": "CONFIRMADO"
+      }
+    ],
+    "correcoes": [],
+    "motivo": "Fatos novos de 23 e 28/12 ainda atuais; trechos sem fonte cortados (já aplicado no JSON). Correções já aplicadas no JSON: laboratório / Paulistão deixou de ser prioridade / Abel escale pela pr -> Removidos: opinião e fatos sem fonte. Título e texto passam a dizer que o Palmeiras deve usar jovens da base (",
+    "compliance": {
+      "status": "APROVADO",
+      "originalidade": true,
+      "atribuicoes": true,
+      "aspas_conferidas": true,
+      "foto_direitos": true,
+      "data_correta": true,
+      "riscos": [],
+      "motivo": "Texto próprio, sem aspas, fatos de calendário conferidos na base e nas fontes."
+    }
+  },
+  "02.json": {
+    "veredito": "aprovado",
+    "conferidos": [
+      {
+        "fato": "Santos x Guarani 10/1 16h (1ª rodada); Santos x Juventus 16/1; Palmeiras x Santos 13/1",
+        "fonte": "dados/jogos/paulistao_a1.json (FPF)",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Martins Pereira em São José dos Campos como local da estreia; vistoria final da FPF pendente; São Bernardo não liberado por documentação; Vila Belmiro sem uso até meados de fevereiro; reapresentação adiada de 2 para 4/1 em Atibaia (~90 km)",
+        "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Capacidade de cerca de 16,5 mil (só Gazeta Esportiva, veículo aceito; atribuída no texto); obras no gramado da Vila e no CT Rei Pelé; Morumbis/Neo Química como alternativas; Cuca",
+        "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+        "status": "ATRIBUIDO"
+      }
+    ],
+    "correcoes": [],
+    "motivo": "Capacidade atribuída à Gazeta; crédito do Lance! em fato público removido. Correções já aplicadas no JSON: O Lance! registra que ainda falta o relatório final... que tem capacid -> Ainda falta o relatório final de vistoria da FPF... que, segundo a Gazeta Esportiva, tem capacidade para cerca",
+    "compliance": {
+      "status": "APROVADO",
+      "originalidade": true,
+      "atribuicoes": true,
+      "aspas_conferidas": true,
+      "foto_direitos": true,
+      "data_correta": true,
+      "riscos": [],
+      "motivo": "Texto próprio, sem aspas, fatos de calendário conferidos na base e nas fontes."
+    }
+  },
+  "03.json": {
+    "veredito": "aprovado",
+    "conferidos": [
+      {
+        "fato": "Estreia 9/1 (sábado) 16h contra o Novorizontino na Neo Química Arena (Band diz 8/1 e ABC diz 10/1: divergem; vale a base e a Gazeta)",
+        "fonte": "dados/jogos/paulistao_a1.json (FPF)",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Reapresentação em 2/1 no CT Joaquim Grava; Seedorf permanece",
+        "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Plano de volta em 26/12 por grupos descartado",
+        "fonte": "https://www.band.com.br/esportes/futebol/times/corinthians/corinthians-define-data-de-reapresentacao-do-elenco-para-2027",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Jogos: Noroeste 14/1, São Paulo 17/1, Capivariano 21/1, Santos 24/1 (Neo Química)",
+        "fonte": "dados/jogos/paulistao_a1.json (FPF)",
+        "status": "CONFIRMADO"
+      }
+    ],
+    "correcoes": [],
+    "motivo": "Data de estreia conferida na base da FPF; fontes Band (8/1) e ABC (10/1) estão erradas e não são usadas. Correções já aplicadas no JSON: São quatro jogos em 12 dias e dois clássicos antes de fechar janeiro. -> São cinco jogos até 24 de janeiro, com dois clássicos (São Paulo e Santos). (já aplicado; o texto antigo errav; entre o primeiro treino coletivo e o primeiro jogo -> entre a reapresentação e o primeiro jogo oficial (já aplicado)",
+    "compliance": {
+      "status": "APROVADO",
+      "originalidade": true,
+      "atribuicoes": true,
+      "aspas_conferidas": true,
+      "foto_direitos": true,
+      "data_correta": true,
+      "riscos": [],
+      "motivo": "Texto próprio, sem aspas, fatos de calendário conferidos na base e nas fontes."
+    }
+  },
+  "04.json": {
+    "veredito": "aprovado",
+    "conferidos": [
+      {
+        "fato": "Oito jogos da 1ª fase, datas e horários (Mirassol 10/1 20h30, Portuguesa 14/1 21h30, Corinthians 17/1 20h30, Santos 20/1 19h45, São Bernardo 23/1, Botafogo-SP 30/1, Palmeiras 6/2 16h, Novorizontino 14/2)",
+        "fonte": "dados/jogos/paulistao_a1.json (FPF)",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Portuguesa x São Paulo na Arena Inamar (Diadema), cedida pelo Água Santa durante obras do Canindé; última ida do São Paulo a Diadema em 28/2/2022, 2x1 no Água Santa",
+        "fonte": "https://abcdoabc.com.br/sao-paulo-volta-a-jogar-em-diadema-apos-quase/",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Arena Inamar cedida à Portuguesa em 2027",
+        "fonte": "https://www.dgabc.com.br/Noticia/4368329/agua-santa-cede-arena-inamar-para-a-portuguesa-em-2027",
+        "status": "CONFIRMADO"
+      },
+      {
+        "fato": "Reapresentação em 2/1",
+        "fonte": "https://abcdoabc.com.br/corinthians-detalha-programacao-para-pre-tempor/",
+        "status": "CONFIRMADO"
+      }
+    ],
+    "correcoes": [],
+    "motivo": "Calendário bate com a base; trechos sem fonte cortados. Correções já aplicadas no JSON: Será a segunda vez que o time masculino do São Paulo atua na cidade -> O São Paulo volta à cidade depois de quase cinco anos: a última vez foi em 28/2/2022 (já aplicado; a fonte não; deve ser usada para encaixar reforços... datas podem mudar conforme as -> Cortado por falta de fonte (já aplicado)",
+    "compliance": {
+      "status": "APROVADO",
+      "originalidade": true,
+      "atribuicoes": true,
+      "aspas_conferidas": true,
+      "foto_direitos": true,
+      "data_correta": true,
+      "riscos": [],
+      "motivo": "Texto próprio, sem aspas, fatos de calendário conferidos na base e nas fontes."
+    }
+  }
+}

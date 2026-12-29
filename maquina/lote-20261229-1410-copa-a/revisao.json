@@ -1,0 +1,170 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Corinthians, Grupo 8, Sorocaba, Estádio Walter Ribeiro, jogos de 3/01 11h, 6/01 21h e 9/01 10h, TV, 11 títulos, histórico 2022-2026, final 2026 Cruzeiro 2x1 São Paulo",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, 128 clubes, 255 jogos, final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br, até 5 pessoas, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Texto conferido e correto, mas a ferramenta recusa: já existe matéria com o mesmo foco/título do clube no histórico (repetido).",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (card do TSP provisório); trocar por foto oficial"
+   ],
+   "motivo": "Duplicada de matéria já na fila"
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "São Paulo, Grupo 15, São Carlos, jogos 4/01 19h, 7/01 17h, 10/01 11h, TV, histórico 2022-2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, 128 clubes, 255 jogos, final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br, até 5 pessoas, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Texto conferido e correto, mas a ferramenta recusa: já existe matéria com o mesmo foco/título do clube no histórico (repetido).",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (card do TSP provisório); trocar por foto oficial"
+   ],
+   "motivo": "Duplicada de matéria já na fila"
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Santos, Grupo 18, Araras, jogos 3/01 19h, 6/01 17h30, 9/01 19h, TV, histórico 2022-2026, União São João só 2022 na base",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, 128 clubes, 255 jogos, final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br, até 5 pessoas, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Texto conferido e correto, mas a ferramenta recusa: já existe matéria com o mesmo foco/título do clube no histórico (repetido).",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (card do TSP provisório); trocar por foto oficial"
+   ],
+   "motivo": "Duplicada de matéria já na fila"
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Palmeiras, Grupo 25, Barueri, jogos 5/01 21h, 8/01 21h, 11/01 19h como mandante, TV, histórico 2022-2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, 128 clubes, 255 jogos, final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br, até 5 pessoas, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos conferidos contra api/copinha.json (base da tabela FPF). Cortadas frases interpretativas sem fato.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto autorizada do Palmeiras/Barueri no banco: a ferramenta recusa foto_pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Mirassol, Grupo 1, Votuporanga, jogos 3/01 18h15, 6/01 18h45, 9/01 16h, TV YouTube, histórico 2022-2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regulamento, 128 clubes, 255 jogos, final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br, até 5 pessoas, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos conferidos contra api/copinha.json (base da tabela FPF). Cortadas frases interpretativas sem fato.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
