@@ -218,3 +218,10 @@ Leia isto no começo de uma conversa nova, junto com CLAUDE.md. Atualize ao fim 
 - Paulistão A4 2027 na base: 112 jogos da 1ª fase (Grupos 1 e 2, tabela básica oficial da FPF, notícia 33726, PDF lido no navegador). 12 clubes novos em dados/times.json. Regulamento: 4 de cada grupo às quartas (1ºG1 x 4ºG2...), último de cada grupo cai.
 - painel_comp.py: competição com `grupo` gera `grupos` (uma tabela por grupo). Tema 1.63.x: home da A4 com as 2 tabelas lado a lado e os 4 jogos de cada grupo embaixo (simulador por grupo); base com 8 matérias por aba; bloco "Vídeos · Os quatro grandes" abaixo dos grandes (vazio enquanto o feed RSS do YouTube der erro 503; volta sozinho). Diagnóstico dos blocos de vídeo no código da home (comentário `tsp-videos`, só administrador).
 - Nova tarefa agendada: "Blocos de vídeo da home: conferir e completar todos" (todo dia, 7h13).
+
+## 28/12/2026
+- Regra 46 (texto natural, só futebol) e 47 (Copinha 2027: 40 matérias/dia até 11/01, tudo em rascunho para o Thiago publicar).
+- TSP Relatório 1.14.0: redatores no máximo 15 matérias por dia (feitas + agendadas) e 5 agendadas.
+- Tema 1.63.3 a 1.65.0: blocos de vídeo só completos (1+4), abas da base do maior para o menor e só com clubes (seleções fora), abas da base feminina consertadas, conferência dos convites de WhatsApp em rodízio (10 por hora; antes o WhatsApp recusava o servidor), Copinha logo abaixo do Paulistão A1 com contagem regressiva.
+- Tarefa "Turno de matérias" com o bloco ★ Copinha (10 por turno) de 28/12 a 11/01; depois volta ao normal sozinha.
+- Pendente: contagem de membros dos grupos parada desde 22/12 (Chrome/WhatsApp Web do computador fora do ar às 23h37); propostas do TSP STATS sem resposta; tabelas da base 2027 quando a FPF publicar.
