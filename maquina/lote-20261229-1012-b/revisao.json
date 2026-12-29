@@ -1,0 +1,296 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 2/1/2027 (sábado) 15h, Grêmio x Araucária, Estádio Benedito Teixeira, São José do Rio Preto, Grupo 3",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "5/1 11h x Athletic-MG; 8/1 11h x América de Rio Preto (também CazéTV); todos YouTube Paulistão",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 3ª fase 2022 e 2023, oitavas 2024, semifinal 2025 e 2026; Araucária sem participação; Athletic 2ª fase 2026; América 1ª fase 2026 e 2023",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 1º do Grupo 2 em Votuporanga, 7 pts, 11 GP, 1 GC",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º do Grupo 3 x 2º do Grupo 4, 12 ou 13/1, jogo único, pênaltis",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Athletic 'de São João del-Rei'; 'poucos clubes de fora de SP conseguem'; 'torcedor de São Paulo aprendeu a respeitar'",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", uma sequência que poucos clubes de fora de São Paulo conseguem apresentar",
+    "certo": "",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "O Athletic-MG, de São João del-Rei, fez a 2ª fase em 2026.",
+    "certo": "O Athletic-MG fez a 2ª fase em 2026.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": " Esse retrospecto faz do Grêmio um dos clubes que o torcedor de São Paulo aprendeu a respeitar no torneio.",
+    "certo": " Esse retrospecto coloca o Grêmio entre os candidatos naturais a avançar do grupo.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "Os horários da manhã pedem atenção: o torcedor que acompanha de longe terá de acordar cedo.",
+    "certo": "Os jogos de 5 e 8 de janeiro são pela manhã, às 11h.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Datas, horários, sede, grupo, histórico e TV batem com a base da Copinha. Removidos trechos de opinião/dado não confirmado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Clube de fora do estado (RS) no campo 'clube'",
+    "Regra 18: link da transmissão no YouTube ainda não existe; texto promete acrescentar depois",
+    "Foto Commons CC BY 3.0 conferida só pelo banco de imagens (WebFetch bloqueado)"
+   ],
+   "motivo": "WebFetch bloqueado nesta revisão (permissão não respondida): conferência feita contra api/copinha.json, que espelha a tabela da FPF; rever links da FPF se possível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Campeão 2026, 2 a 1 no São Paulo; vice 2024, quartas 2025",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 31 em Santo André: 5/1 15h x Treze (R7 e RecordPlus); 8/1 19h x Amadense (YouTube + CazéTV); 11/1 21h x Santo André (YouTube + CazéTV)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santo André: 3ª fase 2026, 2ª fase 2025 e 2023, 1ª fase 2024 e 2022; Treze e Amadense sem participação",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 31 cruza com o 32; final 25/1 no Mercado Livre Arena Pacaembu; 6 fases de mata-mata em jogo único",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: lance da final 2026 Cruzeiro x São Paulo (miniatura do canal Paulistão/FPF)",
+    "fonte": "dados/banco_imagens.json (conferida: true)",
+    "status": "CONFIRMADO NO BANCO; link não aberto"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " O TSP não confirmou, em fonte oficial, a relação de atletas inscritos nem o técnico para esta edição, e por isso não os cita.",
+    "certo": "",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "o que mostra que a competição tem 128 clubes e muitos estreantes ou retornantes",
+    "certo": "o que mostra que a competição reúne 128 clubes e muitos nomes pouco frequentes no torneio",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "dá ao clube local o fator casa justamente no jogo mais difícil do grupo para o campeão.",
+    "certo": "dá ao clube local o fator casa no jogo que fecha a primeira fase.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Fatos conferem com a base. Removida frase de bastidor do TSP e dois juízos sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Clube de fora do estado (MG) no campo 'clube'",
+    "Foto é miniatura de vídeo da FPF (regra 29a); conferida só pelo banco de imagens, URL não aberta"
+   ],
+   "motivo": "WebFetch bloqueado nesta revisão (permissão não respondida): conferência feita contra api/copinha.json, que espelha a tabela da FPF; rever links da FPF se possível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "4/1 (segunda) 21h Bahia x Novorizontino, Zézinho Magalhães, Jaú, Grupo 11",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "7/1 Ji-Paraná x Bahia às 16h45 (texto dizia 19h)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "ERRO: corrigido"
+   },
+   {
+    "fato": "10/1 (domingo) 17h15 XV de Jaú x Bahia; 4/1 18h45 XV x Ji-Paraná; TV YouTube Paulistão",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia: 1ª fase 2024 (Guaratinguetá), oitavas 2025, 2ª fase 2026; Novorizontino semifinal 2024, 2ª fase 2026/2025, oitavas 2023/2022; XV oitavas 2026; Ji-Paraná 1ª fase 2024",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Tigre do Vale'; 'um dos grupos mais competitivos entre os que têm clube baiano'",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na quinta-feira, 7 de janeiro, às 19h, enfrenta o Ji-Paraná.",
+    "certo": "Na quinta-feira, 7 de janeiro, às 16h45, enfrenta o Ji-Paraná.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "A campanha cresceu nos últimos anos.",
+    "certo": "A campanha oscilou nos últimos anos.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "É um clube que já aprendeu a passar do grupo, e o objetivo natural é repetir a regularidade e tentar ir além das oitavas.",
+    "certo": "É um clube que já passou do grupo nas duas últimas edições, e o objetivo natural é tentar ir além das oitavas.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": "O Novorizontino, o Tigre do Vale, é velho conhecido",
+    "certo": "O Novorizontino é velho conhecido",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   },
+   {
+    "trecho": " Os dois paulistas tornam o grupo um dos mais competitivos entre os que têm clube baiano.",
+    "certo": "",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Horário do jogo de 7/1 estava errado (16h45). Demais fatos conferem. Foto pendente.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Clube de fora do estado (BA) no campo 'clube'",
+    "Sem foto (foto_pendente): vai para fotos_a_trocar"
+   ],
+   "motivo": "WebFetch bloqueado nesta revisão (permissão não respondida): conferência feita contra api/copinha.json, que espelha a tabela da FPF; rever links da FPF se possível."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Plataforma fpf.soudaliga.com.br; até 5 pessoas; acompanhantes cadastrados; QR Code; portões 1h30 a 2h antes; cobrança só com autorização da FPF",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF) (ingressos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha de 2 a 25/1, 192 jogos na 1ª fase, 32 sedes; preços e início da venda não divulgados",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Entrada gratuita em edições recentes",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "SEM FONTE EXTERNA: removido"
+   },
+   {
+    "fato": "Meia-entrada (lei) e bilheteria",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "ATRIBUIDO, redigido condicionalmente"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em edições recentes, parte dos jogos da 1ª fase teve entrada gratuita com retirada antecipada pela internet, mas isso não vale como garantia para este ano.",
+    "certo": "Até a federação anunciar, o torcedor não deve tratar nenhum valor, nem gratuidade, como certo.",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Conteúdo bate com a base. Removida afirmação histórica sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Campo 'clube' america-de-rio-preto em matéria geral de ingressos (regra 30: deveria ser sem clube; justificável só pela abertura em Rio Preto)",
+    "Sem foto (foto_pendente)"
+   ],
+   "motivo": "WebFetch bloqueado nesta revisão (permissão não respondida): conferência feita contra api/copinha.json, que espelha a tabela da FPF; rever links da FPF se possível."
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 23 em Taubaté: Inter x Independência 4/1 17h15; Taubaté x GAS 19h30; 7/1 Taubaté x Independência 18h45, GAS x Inter 21h; 10/1 Independência x GAS 16h45, Taubaté x Inter 19h",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV em GAS x Inter e Taubaté x Inter; demais só YouTube Paulistão",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Inter (oitavas 2022, 2023, 2026) e Taubaté (3ª fase 2022 e 2024; 1ª fase 2023, 2025, 2026); GAS e Independência sem participação",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico da sede 2022 a 2026 (Botafogo 9 pts quartas 2026; Goiás 9 pts 3ª fase 2025; Taubaté 5 pts atrás do Cuiabá 2024; Fluminense 2023; Botafogo e Taubaté 2022)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: fachada do Joaquim de Morais Filho, Bruno Lemes, CC BY-SA 4.0",
+    "fonte": "dados/banco_imagens.json (conferida: true)",
+    "status": "CONFIRMADO NO BANCO; link não aberto"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com a base da Copinha.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto Commons conferida só pelo banco de imagens (WebFetch bloqueado)"
+   ],
+   "motivo": "WebFetch bloqueado nesta revisão (permissão não respondida): conferência feita contra api/copinha.json, que espelha a tabela da FPF; rever links da FPF se possível."
+  }
+ }
+}

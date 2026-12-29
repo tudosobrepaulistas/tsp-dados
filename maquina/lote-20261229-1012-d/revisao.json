@@ -1,0 +1,261 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos do Colorado (datas, adversários, mandos), Grupo 2 com 8 clubes, 7 jogos em casa, fim em 10/4",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela FPF de 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas: 4 por grupo; finalistas sobem à A3 2028; 10/4 fim da fase de grupos",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Divulgação da tabela pela FPF em 21/12",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726",
+    "status": "CONFIRMADO NA BASE (link não abriu)"
+   },
+   {
+    "fato": "'depois do susto da última temporada'",
+    "fonte": "nenhuma",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para o Colorado, que chega à Série A4 de 2027 depois do susto da última temporada, começar bem",
+    "certo": "Para o Colorado, começar bem",
+    "fonte": "sem fonte para 'susto'"
+   }
+  ],
+  "motivo": "Link da FPF (Noticia=33726) não abriu para o Chefe (bloqueio de acesso); calendário conferido linha a linha na base (tabela FPF de 21/12) e, para o Grupo 1, no ACidade ON. Tirada a referência sem fonte à temporada passada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Link da FPF não conferido ao vivo; dados batem com a base."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Descompactação do solo, corte vertical, aeração, reforma dos bancos; sem data de conclusão",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 13 da Copinha no Palma Travassos (Comercial, Botafogo-RJ, Capivariano, QFC-RN), 3/6/9 de janeiro, Copinha de 2 a 25/1, possível 2ª fase; pré-temporada 4/1; A4 a partir da 2ª semana de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Comercial abre a A4 em 14/2 contra o Lemense (fora) e joga em casa em 17/2 contra o Barretos",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'momento de reconstrução' e 'projeto da SAF'",
+    "fonte": "nenhuma",
+    "status": "NÃO CONFIRMADO (fonte diz que a matéria não menciona SAF): removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Palma Travassos é o ativo mais visível do Comercial neste momento de reconstrução, com o projeto da SAF e a preparação para a Série A4 acontecendo ao mesmo tempo.",
+    "certo": "O Palma Travassos é o centro da preparação do Comercial para a Copinha e para a Série A4.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "SAF/reconstrução sem fonte removidos; restante confere. Divisão correta (Série A4).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos do Jabaquara (datas, adversários, mandos), 7 em casa e 7 fora, abertura 14/2 em casa contra o ECUS, fim 10/4 contra o União Suzano fora, Colorado em 17/2 (fora) e 21/3 (casa)",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela FPF de 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas 18 e 25/4, semis 2 e 9/5, finais 16 e 23/5; finalistas sobem à A3 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Samuel Maninho diretor de futebol do Jabaquara",
+    "fonte": "nenhuma na lista de fontes da matéria; busca não achou",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Jabaquara monta o elenco para essa disputa com Samuel Maninho como diretor de futebol, e os horários e estádios",
+    "certo": "Os horários e estádios",
+    "fonte": "sem fonte"
+   }
+  ],
+  "motivo": "Link da FPF (Noticia=33726) não abriu para o Chefe (bloqueio de acesso); calendário conferido linha a linha na base (tabela FPF de 21/12) e, para o Grupo 1, no ACidade ON. Removido o diretor de futebol, sem fonte listada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Link da FPF não conferido ao vivo; dados batem com a base."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos do Vocem, 7 em casa e 7 fora, Grupo 1 com 8 clubes, Comercial em 28/2 (fora) e 28/3 (casa), fim em 10/4",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela FPF de 21/12/2026); https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Paulinho McLaren e 'investido em estrutura e base'",
+    "fonte": "nenhuma",
+    "status": "NÃO CONFIRMADO: removido"
+   },
+   {
+    "fato": "Estádio 'Tonicão'",
+    "fonte": "nenhuma fonte listada",
+    "status": "NÃO CONFIRMADO: trocado por 'em casa'/'Assis'"
+   },
+   {
+    "fato": "Clubes mandantes podem sugerir datas e horários até 5/1/2027",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "joga duas vezes seguidas no Tonicão: recebe",
+    "certo": "joga duas vezes seguidas em casa: recebe",
+    "fonte": "sem fonte para o nome do estádio"
+   },
+   {
+    "trecho": "volta ao Tonicão contra o Lemense",
+    "certo": "volta a Assis contra o Lemense",
+    "fonte": "sem fonte"
+   },
+   {
+    "trecho": "o jogo contra o Comercial no Tonicão",
+    "certo": "o jogo contra o Comercial em Assis",
+    "fonte": "sem fonte"
+   },
+   {
+    "trecho": "A sequência de duas rodadas seguidas em Assis logo na largada pode ser decisiva para quem sabe que, em torneio curto, os primeiros pontos pesam: apenas",
+    "certo": "Em torneio curto os primeiros pontos pesam, e duas rodadas seguidas em Assis logo na largada ajudam: apenas",
+    "fonte": "redação"
+   },
+   {
+    "trecho": "O que muda para o Vocem em 2027?",
+    "certo": "Os horários e estádios já estão definidos?",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "A equipe volta a ser comandada por Paulinho McLaren, que retorna ao comando para a Série A4 de 2027, e o clube tem investido em estrutura e base. A primeira prova será logo em fevereiro, com horários e estádios de cada jogo ainda por definir pela Federação.",
+    "certo": "Ainda não. A tabela é básica: os clubes mandantes podem sugerir datas e horários até 5 de janeiro de 2027 e a Federação ainda pode ajustar jogos. A primeira prova será logo em fevereiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Link da FPF (Noticia=33726) não abriu para o Chefe (bloqueio de acesso); calendário conferido linha a linha na base (tabela FPF de 21/12) e, para o Grupo 1, no ACidade ON. Removidos técnico, investimento e nome do estádio, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Link da FPF não conferido ao vivo; dados batem com a base."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 no Palma Travassos; Capivariano x Botafogo-RJ 3/1 21h; x Comercial 6/1 16h45; x QFC-RN 9/1 12h45",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/ e api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copinha de 2 a 25/1",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 1ª fase 2022 e 2026; 2ª fase 2023, 2024 e 2025",
+    "fonte": "api/copinha.json (times.capivariano.hist)",
+    "status": "CONFIRMADO (recorte da base, já dito no texto)"
+   },
+   {
+    "fato": "Transmissão 'não confirmada'",
+    "fonte": "api/copinha.json (tabela oficial FPF)",
+    "status": "ERRADO: a tabela traz YouTube Paulistão e CazéTV (3/1) e YouTube Paulistão (6/1 e 9/1)"
+   },
+   {
+    "fato": "Vantagem da proximidade Capivari/Ribeirão",
+    "fonte": "nenhuma",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "As informações disponíveis até agora não trazem os canais de transmissão dos jogos do Grupo 13. Quando a Federação Paulista e as emissoras confirmarem, o TSP atualiza esta página.",
+    "certo": "Pela tabela da Federação Paulista, a estreia contra o Botafogo-RJ, em 3 de janeiro, passa no canal Paulistão no YouTube e na CazéTV. Os jogos contra o Comercial (6/1) e contra o QFC-RN (9/1) passam no canal Paulistão no YouTube. O link de cada transmissão entra aqui quando a Federação publicar o vídeo.",
+    "fonte": "api/copinha.json (tabela oficial FPF)"
+   },
+   {
+    "trecho": "A transmissão ainda não foi confirmada.",
+    "certo": "A estreia passa no YouTube do Paulistão e na CazéTV.",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "joga em casa e conhece bem o gramado, que passa por reforma para o torneio. Para o Capivariano, a vantagem é a proximidade, já que Capivari e Ribeirão Preto ficam no interior paulista.",
+    "certo": "joga em casa, em um estádio cujo gramado passa por reforma para o torneio.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   }
+  ],
+  "motivo": "Jogos de Copinha conferem com a base e o ACidade ON. Transmissão estava errada (a base tem os canais); link do vídeo no YouTube ainda não existe (youtube_fpf.py achar: sem vídeo), por isso fica 'entra quando publicar'. Fonte da transmissão é a tabela oficial da FPF na base, não consta na lista de fontes: o redator deve incluir a tabela da FPF/api/copinha.json se o programa exigir.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Transmissão vem da base (tabela FPF), sem link na lista de fontes.",
+    "Link do YouTube do jogo ainda não existe (regra 18)."
+   ],
+   "motivo": ""
+  }
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 5x0 (29/11, Bragança Paulista) e volta 2x0 (05/12, Arena Crefisa Barueri); agregado 7x0",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha: 28 jogos, 26 vitórias, 2 empates, 141 gols, 6 sofridos; 15º título",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/ e https://www.gazetaesportiva.com/times/palmeiras/palmeiras-volta-a-vencer-o-rb-bragantino-e-conquista-o-titulo-do-paulistao-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols da volta aos 22 e aos 33 minutos (a fonte não diz o tempo do 2º gol)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-volta-a-vencer-o-rb-bragantino-e-conquista-o-titulo-do-paulistao-sub-17/",
+    "status": "CONFIRMADO; 'antes do intervalo' removido"
+   },
+   {
+    "fato": "Bragantino: primeira final da competição; semifinal vs Ibrachina 4x0 e 3x1",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-confirma-classificacao-a-final-do-paulista-sub-17,e2da8da4a198eafb0700519295a03923irsniil8.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "93 clubes / 77 pontos em 27 jogos / 139 gols (recorte TSP)",
+    "fonte": "dados/ do TSP (sem arquivo do Paulista Sub-17)",
+    "status": "NÃO CONFIRMADO: removido"
+   },
+   {
+    "fato": "Copa Fictor e Nexperia Nijmegen Cup em 2026",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO (incluído)"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na volta, o Palmeiras abriu o placar ainda no primeiro tempo e ampliou pouco depois, o que deixou a decisão praticamente resolvida antes do intervalo.",
+    "certo": "Na volta, o Palmeiras abriu o placar aos 22 minutos do primeiro tempo e ampliou aos 33.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-volta-a-vencer-o-rb-bragantino-e-conquista-o-titulo-do-paulistao-sub-17/"
+   },
+   {
+    "trecho": "Num campeonato com 93 clubes nos dados da FPF registrados pelo TSP, chegar à decisão e vencer sem perder um jogo ajuda",
+    "certo": "Chegar à decisão e vencer sem perder um jogo ajuda",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/"
+   },
+   {
+    "trecho": "Também vale olhar para o recorte da fase de classificação registrada pelo TSP: antes das semifinais, o Palmeiras liderava a tabela com 77 pontos em 27 jogos, 25 vitórias e 139 gols marcados, a melhor campanha entre todos os participantes.",
+    "certo": "Em 2026, o grupo também levou a Copa Fictor e a Nexperia Nijmegen Cup, disputada na Holanda, segundo o site oficial do clube.",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/"
+   }
+  ],
+  "motivo": "Placares, datas, campanha e título conferem com site oficial e Gazeta. Removidos o recorte sem base própria (93 clubes, 77 pontos) e a afirmação de 2º gol antes do intervalo. Sem nome de atleta menor. Base/menor: vai ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base (atletas menores)",
+    "Foto ainda pendente: usar só foto oficial do Palmeiras"
+   ],
+   "motivo": "Texto conferido; tema de menores/título de base segue para análise humana (9-A)."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 2x0 em Bragança, volta 5x0 na Vila Belmiro em 06/12 (um gol contra); agregado 7x0",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 28 jogos, 24V 3E 1D, 104 gols, 7 sofridos; técnico Rafael Monzem; primeiro título de base",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html",
+    "status": "CONFIRMADO (fonte única confiável; site oficial abre sem texto)"
+   },
+   {
+    "fato": "Semifinal contra o Mirassol (ida 1x1 em 14/11; volta em 21/11)",
+    "fonte": "https://www.futebolinterior.com.br/paulista-sub-15-sao-paulo-santos-mirassol-bragantino/",
+    "status": "CONFIRMADO o confronto; resultado da volta não lido, texto só diz que chegou à final"
+   },
+   {
+    "fato": "Sub-17 chegou à primeira final da história e perdeu para o Palmeiras",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-confirma-classificacao-a-final-do-paulista-sub-17,e2da8da4a198eafb0700519295a03923irsniil8.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2º lugar com 70 pontos x Santos 73 (recorte TSP)",
+    "fonte": "dados/ do TSP (sem arquivo do Sub-15)",
+    "status": "NÃO CONFIRMADO: removido"
+   },
+   {
+    "fato": "Categorias de base em Atibaia",
+    "fonte": "nenhuma fonte",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "No recorte da fase de classificação registrada pelo TSP, o Bragantino terminou em segundo lugar, com 70 pontos em 27 jogos, atrás do Santos, que somou 73. Na fase final, o roteiro mudou: o time de Bragança Paulista passou pelo Mirassol na semifinal e chegou à decisão contra o próprio líder da primeira fase.",
+    "certo": "Na fase final, o time de Bragança Paulista enfrentou o Mirassol na semifinal (1 a 1 na ida, em 14 de novembro) e chegou à decisão contra o Santos.",
+    "fonte": "https://www.futebolinterior.com.br/paulista-sub-15-sao-paulo-santos-mirassol-bragantino/"
+   },
+   {
+    "trecho": "O Santos tinha a melhor campanha da primeira fase e a vantagem de decidir a volta em casa, mas não encontrou resposta.",
+    "certo": "O Santos decidia a volta em casa, mas não encontrou resposta.",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html"
+   },
+   {
+    "trecho": "Os dois resultados juntos sugerem um ciclo de formação que começa a aparecer na tabela. Para o torcedor, a notícia de dezembro é a de que o futuro do elenco profissional também passa por Atibaia, onde o clube trabalha as suas categorias de base.",
+    "certo": "Os dois resultados de 2026 colocam as categorias de base do Bragantino no mapa do Paulista. Para o torcedor, a taça mostra que o trabalho de formação do clube também rende resultado dentro de campo.",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html"
+   }
+  ],
+  "motivo": "Final e campanha conferem no Terra. Semifinal vs Mirassol confirmada em Futebol Interior (ida 1x1); removidos o recorte de pontos, 'melhor campanha' do Santos e Atibaia, sem fonte. Sem nome de atleta.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base Sub-15 (menores), primeiro título de base",
+    "Foto pendente: só do clube/oficial (Bruno Sousa/Red Bull Bragantino)",
+    "Resultado da volta Mirassol x Bragantino não lido; texto não afirma placar"
+   ],
+   "motivo": "Texto conferido; menores/título de base vão ao Thiago."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 12/12 no Canindé, Ferroviária 4x0 Fluminense",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/ e https://www.terra.com.br/esportes/fluminense/ferroviaria-goleia-o-fluminense-e-conquista-a-copinha-feminina,bd7d7711750ea8869930e958f32782d5pf2p1zpx.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: 1º tempo (4' ou 5') e gol contra (27' ou 32'): fontes divergem no minuto; 2º tempo dois gols, o 2º aos 33'",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/ e https://www.terra.com.br/esportes/fluminense/ferroviaria-goleia-o-fluminense-e-conquista-a-copinha-feminina,bd7d7711750ea8869930e958f32782d5pf2p1zpx.html",
+    "status": "CONFIRMADO só o que as duas dizem"
+   },
+   {
+    "fato": "'chute cruzado' no 1º gol e 'de cabeça' no último gol",
+    "fonte": "nenhuma das duas",
+    "status": "NÃO CONFIRMADO: removido"
+   },
+   {
+    "fato": "Expulsão da capitã no fim do 1º tempo (2º amarelo)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/ e https://www.terra.com.br/esportes/fluminense/ferroviaria-goleia-o-fluminense-e-conquista-a-copinha-feminina,bd7d7711750ea8869930e958f32782d5pf2p1zpx.html",
+    "status": "CONFIRMADO (incluída sem nome)"
+   },
+   {
+    "fato": "Atleta retirada de ambulância",
+    "fonte": "só Terra; dado de saúde de atleta, possível menor",
+    "status": "removido por cautela"
+   },
+   {
+    "fato": "Campeãs anteriores Flamengo 2023/2025 e Fluminense 2024; primeiro clube paulista; invicta",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "6 jogos, 5V 1E, 16 gols, 1 sofrido, 20 equipes (recorte TSP)",
+    "fonte": "sem arquivo da Copinha Feminina nos dados",
+    "status": "NÃO CONFIRMADO: removido"
+   },
+   {
+    "fato": "'impediu o bicampeonato do Fluminense'",
+    "fonte": "Fluminense foi campeão em 2024, não em 2025",
+    "status": "INCORRETO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Ferroviária abriu o placar logo no início, com um chute cruzado, e ampliou com um gol contra, depois de escanteio. No segundo tempo, Lara marcou duas vezes: a primeira numa finalização de fora da área que bateu no travessão antes de entrar, e a segunda de cabeça, após cruzamento.",
+    "certo": "A Ferroviária abriu o placar logo no início e ampliou com um gol contra ainda na etapa inicial. No segundo tempo, fez mais dois gols, o último aos 33 minutos.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "A partida também teve um momento de tensão perto do fim, quando uma atleta saiu de ambulância e o jogo ficou paralisado por alguns minutos até a chegada de outro atendimento. A bola voltou a rolar e a Ferroviária garantiu o título.",
+    "certo": "A Ferroviária ainda atuou com uma jogadora a menos desde o fim do primeiro tempo, quando a capitã recebeu o segundo cartão amarelo, e mesmo assim garantiu o título.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "O time terminou o torneio invicto. Nos seis jogos da competição registrados pelo TSP, de 24 de novembro a 12 de dezembro, foram 5 vitórias e 1 empate, 16 gols marcados e apenas 1 sofrido, a melhor campanha entre as 20 equipes que disputaram a edição.",
+    "certo": "O time terminou o torneio invicto e fechou a campanha com a goleada por 4 a 0 na decisão.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "A Ferroviária é o primeiro clube paulista a vencer a competição e, de quebra, impediu o bicampeonato do Fluminense.",
+    "certo": "A Ferroviária é o primeiro clube paulista a vencer a competição e encerrou a sequência de títulos cariocas.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "Para Araraquara, o título reforça uma identidade que já aparece em outras competições de base do clube. O título mostra que a formação de atletas feita pelo clube tem peso, e a Copinha Feminina, que reúne os melhores times Sub-20 do país, foi a vitrine para mostrar isso a todo o Brasil.",
+    "certo": "Para Araraquara, é o primeiro título da Copinha Feminina e um marco para o futebol feminino de base do clube.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "Guerreirinhas Grenás terminaram a competição invictas e encerraram",
+    "certo": "A equipe terminou a competição invicta e encerrou",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "A equipe terminou invicta, com 5 vitórias, 1 empate, 16 gols marcados e 1 sofrido nos jogos registrados pelo TSP.",
+    "certo": "A equipe terminou o torneio invicta.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   },
+   {
+    "trecho": "Não. Nos seis jogos registrados pelo TSP, foram 5 vitórias e 1 empate.",
+    "certo": "Não. A equipe terminou o torneio invicta.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/ferroviaria-goleia-o-fluminense-e-conquista-titulo-inedito-da-copinha-feminina/"
+   }
+  ],
+  "motivo": "Placar, local, data e títulos anteriores conferem. Minutos divergem entre Gazeta e Terra: mantido só o consenso. Removidos nome da atleta, detalhes de gol sem fonte, ambulância, recorte TSP sem base e 'bicampeonato' (incorreto).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base feminina Sub-20 (atletas possivelmente menores)",
+    "Fontes divergem em minutos dos gols; texto só usa o consenso",
+    "Foto pendente: só oficial/print FPF"
+   ],
+   "motivo": "Texto corrigido; base/menores vai ao Thiago."
+  }
+ },
+ "04.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Doce Mel 0x4 Taubaté, 2/8, 14ª rodada, Jequié",
+    "fonte": "https://www.portalr3.com.br/2026/08/03/ad-taubate-vence-doce-mel-ba-e-entra-no-g8-do-brasileirao-feminino-a2",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Taubaté 0x1 Itabirito em 08/08; 8º colocado; rebaixados Itacoatiara e UDA",
+    "fonte": "https://www.futebolinterior.com.br/brasileiro-feminino-a2-2/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas: Vasco 2x0 Taubaté (16/08, Joaquinzão) e 2x1 (22/08, São Januário); Taubaté eliminada (4x1) e Vasco sobe à Série A",
+    "fonte": "https://www.netvasco.com.br/n/390955/feminino-vasco-vence-o-taubate-por-2-a-1-em-sao-januario-e-esta-de-volta-a-serie-a",
+    "status": "CONFIRMADO (Vasco FC, fonte de clube)"
+   },
+   {
+    "fato": "Campanha na A2 até a 14ª rodada: 9º com 4V 1E 8D em 13 jogos",
+    "fonte": "nenhuma fonte lida confirma",
+    "status": "NÃO CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta defasada: texto fala em 'avança às quartas' mas a fase já acabou em agosto (eliminada pelo Vasco em 16 e 22/08, agregado 4x1). Publicar em 29/12 como notícia é errado. Insalvável como notícia atual; só serviria como retrospectiva de 2026 reescrita, o que é outra pauta.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Defasagem de mais de 4 meses",
+    "Título afirma avanço, mas o resultado das quartas (eliminação) é conhecido"
+   ],
+   "motivo": "Matéria desatualizada: não publicar como está."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Goleiro Gustavo, 37 anos, nascido em Campinas, 1,94 m, ex-Ponte Preta, Figueirense, Ituano, ABC, Mirassol, Mogi Mirim, Santo André, São José, Costa Rica-MS, Manaus",
+    "fonte": "https://jr.jor.br/2026/12/24/paulista-anuncia-goleiro-gustavo-para-a-serie-a3-de-2027/ e https://jornalopiniao.net/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3",
+    "status": "CONFIRMADO em 2 jornais regionais"
+   },
+   {
+    "fato": "Mixto-MT em 2026 sem jogar; 21 jogos pelo Manaus em 2025",
+    "fonte": "https://jornalopiniao.net/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3",
+    "status": "CONFIRMADO (fonte única confiável)"
+   },
+   {
+    "fato": "Técnico Ricardo Costa; estreia no fim de semana de 24/01 contra o Bandeirante, fora (Birigui)",
+    "fonte": "https://jornalopiniao.net/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3 e https://www.ianoticias.jor.br/2026/12/paulista-reforcos-serie-a3.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º jogo em casa na 2ª rodada, Jayme Cintra, contra a Penapolense",
+    "fonte": "https://www.ianoticias.jor.br/2026/12/paulista-reforcos-serie-a3.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cerca de 20 confirmados; goleiros João Victor e Gustavo; promovidos da base",
+    "fonte": "https://jornalopiniao.net/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3 e https://www.ianoticias.jor.br/2026/12/paulista-reforcos-serie-a3.html",
+    "status": "CONFIRMADO (18 a 20 conforme a data)"
+   },
+   {
+    "fato": "Hippólito é volante",
+    "fonte": "Opinião lista como meia-atacante",
+    "status": "INCORRETO: corrigido"
+   },
+   {
+    "fato": "16 equipes e 21 rodadas",
+    "fonte": "nenhuma das três fontes",
+    "status": "NÃO CONFIRMADO: removido"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A competição tem 16 equipes e 21 rodadas, e o Paulista já começa a campanha fora de casa.",
+    "certo": "O Paulista já começa a campanha fora de casa.",
+    "fonte": "https://www.ianoticias.jor.br/2026/12/paulista-reforcos-serie-a3.html"
+   },
+   {
+    "trecho": "ao lado de nomes como o volante Hippólito, e mostra",
+    "certo": "ao lado de nomes como o defensor Geninho e o ponta-direita Bruno Dentinho, e mostra",
+    "fonte": "https://jornalopiniao.net/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3 e https://www.ianoticias.jor.br/2026/12/paulista-reforcos-serie-a3.html"
+   }
+  ],
+  "motivo": "Dados do goleiro batem em dois jornais regionais. Corrigida a posição de Hippólito e removido formato da A3 sem fonte. Atleta adulto, transferência oficial do clube; sem tema sensível.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: usar só a divulgada pelo clube"
+   ],
+   "motivo": "Matéria atual (anúncio de 24/12) e fatos confirmados."
+  }
+ }
+}
