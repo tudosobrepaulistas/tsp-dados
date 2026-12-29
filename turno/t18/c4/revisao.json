@@ -1,0 +1,196 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Estreia 17/01/2027, Osasco Sporting x XV (XV visitante), 1ª rodada, horário e estádio a definir",
+    "fonte": "dados/jogos/paulistao_a2.json id 91000657 (tabela oficial FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Último jogo 24/01/2026, 1x1, Barão da Serra Negra, Lucas Alvim e Paulo Marcelo, gol anulado aos 37, Osasco invicto",
+    "fonte": "https://www.metropoles.com/esportes/paulistao-a2-xv-marca-no-fim-e-empata-com-osasco-sporting (via prejogo da base; link não abriu no WebFetch)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Osasco 7º com 22 pts, perdeu de virada por 2x1 para o Água Santa; XV 8º e último classificado; XV no quadrangular sem chegar à semifinal",
+    "fonte": "https://abcdoabc.com.br/paulistao-a2-chega-a-ultima-rodada/ e https://www.dgabc.com.br/Noticia/4289117/netuno-garante-melhor-campanha-com-virada-sobre-o-osasco-sporting (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Kinho Forgiarini, Dionísio Alves e Gabriel Baruffi no Osasco",
+    "fonte": "https://www.futebolinterior.com.br/saiba-quais-serao-os-treinadores-da-serie-a2-de-2027/ (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reforços e saídas do XV (Longuine, Keven, Dal Soler, Gustavo Cabral; Kuhn e Luiz Gustavo ao Marília)",
+    "fonte": "site oficial do XV e Futebol Interior (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Formato A2: 16 clubes, 15 rodadas, 8 às quartas, 2 caem, 2 finalistas sobem",
+    "fonte": "dados/jogos/paulistao_a2.json (prejogo)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Datas, mando e confronto batem com a base; portais não abriram no WebFetch (bloqueio), conferido pelo prejogo da base, que cita as mesmas fontes. Foto Commons CC BY 2.0 com autor, licença e legenda de acervo corretos (banco de imagens, conferida; página do Commons não abriu).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto de acervo (CC BY 2.0) conferida só pelo banco de imagens; página do Commons não abriu"
+   ],
+   "motivo": "Sem crédito de veículo no texto, voz própria, só futebol."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Estreia 17/01/2027, Santo André (mandante) x Votuporanguense, 1ª rodada",
+    "fonte": "dados/jogos/paulistao_a2.json id 91000654 (tabela oficial FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Votuporanguense 1x0, 21/01/2026, Arena Plínio Marin, Luiz Thiago aos 30 do 2º tempo",
+    "fonte": "https://www.dgabc.com.br/Noticia/4280815/santo-andre-volta-a-perder-no-paulista-a-2-e-liga-o-alerta e ABC do ABC (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Santo André 1x3 Votuporanguense, 29/01/2025, Bruno José Daniel; Nelsinho, Bala, Borech, Derick",
+    "fonte": "https://abcdoabc.com.br/santo-andre-e-surpreendido-e-perde-para-o-votuporanguense-pela-a2/ (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Santo André 12º com 15 pts; Douglas Leite, ex-América-MG, anunciado em outubro",
+    "fonte": "ABC do ABC e https://www.dgabc.com.br/Noticia/4351485/santo-andre-anuncia-douglas-leite-como-tecnico-para-2027 (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Votuporanguense 6º, semifinal perdida para a Juventus (0x0 na volta, 28/04), Marcus Viola saiu em junho, 15 reforços",
+    "fonte": "Gazeta Esportiva e Futebol Interior (via base)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Renan Areias, 28 anos, revelado pelo Corinthians, passagens por Figueirense, Confiança e Criciúma, acertado em novembro",
+    "fonte": "https://www.dgabc.com.br/Noticia/4368444/santo-andre-contrata-volante-com-experiencia-internacional (não aberta; fora da base)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo que a base registra bate. Único item fora da base é o perfil de Renan Areias (fonte única confiável, DGABC), que não abriu; aprovado pela regra da fonte única. Foto Commons CC BY-SA 4.0 com autor e licença.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Perfil de Renan Areias (idade e clubes) só pelo DGABC, não reaberto",
+    "Foto de acervo CC BY-SA 4.0 conferida pelo banco de imagens"
+   ],
+   "motivo": "Sem cópia, sem aspas, só futebol."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 24/01/2027 em casa x Grêmio Prudente; datas de cada rodada",
+    "fonte": "dados/jogos/paulistao_a3.json (tabela FPF, Noticia 33692)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "7 jogos em casa e 8 fora; 5 quartas-feiras (3/2, 17/2, 24/2, 10/3, 17/3); 2 viagens seguidas após a estreia; 3 últimas rodadas Francana, Rio Preto, Paulista",
+    "fonte": "dados/jogos/paulistao_a3.json (contagem conferida)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última rodada 27/03/2027 (sábado), 15h, Paulista x Inter, horário fixo",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela divulgada pela FPF em 09/12/2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692 (não abriu no WebFetch)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Tabela da FPF dá ao Lobo sete jogos em casa",
+    "certo": "Tabela da FPF dá à Inter sete jogos em casa",
+    "fonte": "apelido 'Lobo' não consta da tabela FPF nem de times.json; sai por falta de fonte (item 7)"
+   },
+   {
+    "trecho": "Em casa, o Lobo recebe Grêmio Prudente",
+    "certo": "Em casa, a Inter recebe Grêmio Prudente",
+    "fonte": "apelido 'Lobo' não consta da tabela FPF nem de times.json; sai por falta de fonte (item 7)"
+   },
+   {
+    "trecho": "O Lobo tem sete jogos em casa e oito fora.",
+    "certo": "A Inter tem sete jogos em casa e oito fora.",
+    "fonte": "apelido 'Lobo' não consta da tabela FPF nem de times.json; sai por falta de fonte (item 7)"
+   }
+  ],
+  "motivo": "Datas e contagens batem com a base. Só o apelido 'Lobo' não tem fonte e sai. Sem foto (foto_pendente): provisória autorizada do clube e fotos_a_trocar. Fonte única FPF oficial vale (regra 30/11).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definitiva: provisória do clube, trocar depois",
+    "FPF não abriu no WebFetch; datas conferidas pela base, que registra a mesma tabela"
+   ],
+   "motivo": "Texto objetivo, sem crédito de veículo, só futebol."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02/2027 no Lemense, 1ª rodada do Grupo 1; 17/02 Barretos em casa; 14 rodadas até 10/04 no Taquaritinga às 15h",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela FPF, Noticia 33726)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 com 8 clubes: Comercial, Lemense, Barretos, Tanabi, Vocem, América de Rio Preto, Grêmio São-Carlense, Taquaritinga",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sequência de mando e datas rodada a rodada, 5 quartas-feiras (17/2, 3/3, 17/3, 24/3, 31/3)",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palma Travassos: descompactação do solo, corte vertical, areação, reforma dos bancos; Copinha 2 a 25/01, Grupo 13 (Comercial, Botafogo-RJ, Capivariano, QFC-RN); A4 na 2ª semana de fevereiro; pré-temporada 4/01",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/ (WebFetch, matéria de 14/12/2026)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confirmado na base e na matéria do A Cidade ON. Sem foto (foto_pendente): sobe com foto provisória autorizada do clube e entra em fotos_a_trocar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definitiva: provisória do clube, trocar depois"
+   ],
+   "motivo": "Veículo citado só como fonte no rodapé, texto próprio."
+  }
+ }
+}

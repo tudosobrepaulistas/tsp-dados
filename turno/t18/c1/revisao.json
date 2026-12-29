@@ -1,0 +1,227 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 8, Estádio Walter Ribeiro, Sorocaba; jogos 3/1 11h Cerrado-GO, 6/1 21h Tirol-CE, 9/1 10h Real Soccer; TV de cada jogo",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "11 títulos; campeão 2024 (1x0 Cruzeiro), vice 2025 (2x3 São Paulo), 2ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingresso: plataforma fpf.soudaliga.com.br, cadastro, até 5 pessoas, portões 1h30 a 2h antes, preços 2027 não divulgados",
+    "fonte": "https://fpf.soudaliga.com.br/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Pela tabela da FPF, o Corinthians estreia",
+    "certo": "O Corinthians estreia",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Corte de crédito em fato público (tabela). Dados conferidos contra api/copinha.json (FPF); títulos de grupo, horários e estádios batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto autorizada"
+   ],
+   "motivo": "Fatos públicos da FPF (api/copinha.json); sem tema sensível, sem aspas, só futebol."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 25, Arena Crefisa Barueri; 5/1 21h Pinheiro-MA, 8/1 21h Cascavel-PR, 11/1 19h Santa Cruz-PE; TV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão 2022 (4x0 Santos) e 2023 (2x1 América-MG); 3ª fase 2024; quartas 2025 e 2026; melhor da sede Barueri 2024-2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2 primeiros avançam; 2ª fase 12 e 13/1; desempate por vitórias, saldo, gols",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Pela tabela da Federação Paulista, o Palmeiras joga",
+    "certo": "O Palmeiras joga",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Pelos registros da FPF, o Palmeiras foi campeão",
+    "certo": "O Palmeiras foi campeão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": ", conforme a tabela da FPF",
+    "certo": "",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Três créditos à FPF em fato público; cortados. Dados conferidos contra api/copinha.json (FPF); títulos de grupo, horários e estádios batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto autorizada"
+   ],
+   "motivo": "Fatos públicos da FPF (api/copinha.json); sem tema sensível, sem aspas, só futebol."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 15 em São Carlos (Estádio Prof. Luiz Augusto de Oliveira); 4/1 19h Quixadá-CE, 7/1 17h Capitão Poço-PA, 10/1 11h Grêmio São-Carlense; TV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal 2022, 3ª fase 2023, oitavas 2024, campeão 2025 (3x2 Corinthians), vice 2026 (1x2 Cruzeiro)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzeiro é o atual campeão",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Segundo os registros da FPF, o São Paulo foi semifinalista",
+    "certo": "O São Paulo foi semifinalista",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": ", segundo a tabela da FPF",
+    "certo": "",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Quem mede o que vem pela frente vê um time acostumado a chegar longe, mas que agora entra com a pressão do que foi feito.",
+    "certo": "O time está acostumado a chegar longe, mas agora entra com a pressão do que foi feito.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Corte de crédito em fato público e frase vaga. Dados conferidos contra api/copinha.json (FPF); títulos de grupo, horários e estádios batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto autorizada"
+   ],
+   "motivo": "Fatos públicos da FPF (api/copinha.json); sem tema sensível, sem aspas, só futebol."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 18 em Araras (Estádio Dr. Hermínio Ometto); 3/1 19h Olímpica de Itabaiana-SE, 6/1 17h30 Porto Vitória-ES, 9/1 19h União São João; TV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice 2022 (0x4 Palmeiras), semifinal 2023, oitavas 2024, 3ª fase 2025, oitavas 2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 18, adversários, datas e horários dos jogos do Santos na Copinha 2027",
+    "fonte": "api/copinha.json (FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Pela tabela da Federação Paulista, o Santos enfrenta",
+    "certo": "O Santos enfrenta",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Segundo o histórico da FPF, o Santos foi vice-campeão",
+    "certo": "O Santos foi vice-campeão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Corte de crédito em fato público. Dados conferidos contra api/copinha.json (FPF); títulos de grupo, horários e estádios batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto autorizada"
+   ],
+   "motivo": "Fatos públicos da FPF (api/copinha.json); sem tema sensível, sem aspas, só futebol."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 9 em Franca (Estádio Dr. José Lancha Filho); 2/1 19h Atlético-MG, 5/1 21h Francana, 8/1 18h União-TO; TV (estreia também CazéTV)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "3ª fase em 2022, 2024, 2025 e 2026; 1ª fase em 2023; melhor da sede Franca em 2022; Cruzeiro campeão passou por Franca em 2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingresso pela plataforma da FPF; preços 2027 não divulgados",
+    "fonte": "https://fpf.soudaliga.com.br/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Pelos registros da FPF, a Ponte Preta chegou",
+    "certo": "A Ponte Preta chegou",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Corte de crédito em fato público. Dados conferidos contra api/copinha.json (FPF); títulos de grupo, horários e estádios batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto autorizada"
+   ],
+   "motivo": "Fatos públicos da FPF (api/copinha.json); sem tema sensível, sem aspas, só futebol."
+  }
+ }
+}

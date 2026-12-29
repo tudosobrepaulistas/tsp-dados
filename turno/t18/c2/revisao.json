@@ -1,0 +1,261 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 12 em Tietê, Estádio José Ferreira Alves: Comercial de Tietê, Ituano, Macapá, Náutico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ituano x Náutico 03/01 15h; x Comercial de Tietê 06/01 12h45; x Macapá 09/01 12h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: oitavas 2026/2025/2024, quartas 2023, 2ª fase 2022",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G12 x 2º G11 e 2º G12 x 1º G11, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão YouTube Paulistão nos 3 jogos; final 25/01 no Pacaembu; desempate: vitórias, saldo, gols pró",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com um dado que o torcedor do Galo gosta de lembrar: nas três últimas edições",
+    "certo": "com uma sequência na bagagem: nas três últimas edições",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "É uma sequência de regularidade rara para um clube do interior: o Galo passou da primeira fase em todas elas.",
+    "certo": "Nas cinco edições registradas pela federação, o Galo passou da primeira fase em todas.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Dados batem com a FPF. Cortar a afirmação sem fonte sobre o gosto da torcida e a 'regularidade rara para clube do interior' (comparação não sustentada).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: trocar o card provisório por foto oficial"
+   ],
+   "motivo": "Dados da FPF (tabela e regulamento), sem aspas nem tema sensível; foto_pendente com card TSP provisório."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 em Votuporanga, Arena Dr. Plínio Marin: Fortaleza, Mirassol, Paulistano-MT, Votuporanguense",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Votuporanguense x Paulistano-MT 03/01 16h; x Mirassol 06/01 18h45; x Fortaleza 09/01 18h15",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026: Grêmio 7 pts, saldo +10, semifinal; Votuporanguense 7 pts, 2V 1E, 6 pró 2 contra, 2ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2025: Botafogo-RJ 3 vitórias; Votuporanguense 6 pts; 2022: 1º do grupo, 7 pts, 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fortaleza e Mirassol: 3ª fase em 2026 e 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G1 x 2º G2 e 2º G1 x 1º G2",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os números e horários conferem com a tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente"
+   ],
+   "motivo": "Dados da FPF (tabela e regulamento), sem aspas nem tema sensível; foto_pendente com card TSP provisório."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 22 em Itaquaquecetuba, Estádio Ildeu Silvestre do Carmo: América-MG, Ferroviária, Itaquaquecetuba, Sobradinho",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária x América-MG 04/01 15h; x Itaquaquecetuba 07/01 15h; x Sobradinho 10/01 (domingo) 8h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos: plataforma fpf.soudaliga.com.br, cadastro, 5 pessoas por cadastro, QR Code, portões 1h30 a 2h antes",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Preços e início da venda de 2027 não divulgados; 1ª fase com entrada gratuita em edições recentes",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária: 3ª fase em 2026, quartas em 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O time da Fera joga o Grupo 22",
+    "certo": "A Locomotiva joga o Grupo 22",
+    "fonte": "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
+   }
+  ],
+  "motivo": "Dados conferem. O apelido 'Fera' não se confirma para a Ferroviária (apelidos: Locomotiva, Ferrinha); trocar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente"
+   ],
+   "motivo": "Dados da FPF (tabela e regulamento), sem aspas nem tema sensível; foto_pendente com card TSP provisório."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 16 em Paulínia, Estádio Luiz Perissinotto: Avaí, Noroeste, Paulinense, São José-RS",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste x Avaí 03/01 15h; x Paulinense 06/01 12h45; x São José-RS 09/01 12h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Os 3 jogos no YouTube Paulistão (sem CazéTV/Record)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste parou na 1ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G16 x 2º G15 e 2º G16 x 1º G15; final 25/01 no Pacaembu",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Conferido com api/copinha.json e FPF. Link do jogo ainda não existe (regra 18): texto avisa corretamente.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente",
+    "Quando a FPF abrir a transmissão, acrescentar o link (regra 18)"
+   ],
+   "motivo": "Dados da FPF (tabela e regulamento), sem aspas nem tema sensível; foto_pendente com card TSP provisório."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 7 em Embu das Artes, Estádio Hermínio Espósito: América-RN, Monte Roraima, Referência, Sertãozinho",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sertãozinho x América-RN 03/01 17h15; x Referência 06/01 16h45; x Monte Roraima 09/01 15h",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América-RN: oitavas 2026, 2ª fase 2025; Monte Roraima: 2ª fase 2026; Referência: 2ª fase 2026 e 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G7 x 2º G8, 2º G7 x 1º G8; Grupo 8 em Sorocaba com Corinthians (11 títulos)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem campanha do Sertãozinho nas últimas cinco edições no registro da FPF",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido Touro (Touro dos Canaviais)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx / api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o que torna a estreia um capítulo novo para o clube nessa vitrine.",
+    "certo": "e o clube volta à vitrine sem histórico recente no registro da federação.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "O Referência, de São Paulo,",
+    "certo": "O Referência, também paulista,",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Dados conferem. 'Capítulo novo' sugere primeira participação, que a FPF não afirma (só mostra ausência nas últimas 5 edições); 'de São Paulo' é ambíguo (estado ou capital).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente"
+   ],
+   "motivo": "Dados da FPF (tabela e regulamento), sem aspas nem tema sensível; foto_pendente com card TSP provisório."
+  }
+ }
+}

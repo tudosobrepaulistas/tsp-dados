@@ -1,0 +1,294 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação parcial em 28/12 na Academia; Benedetti, Luis Pacheco, Fabiano, Heittor, Bertinato",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco se apresenta em 6/1, exames em 7/1; Abel fora dos primeiros jogos, volta na 2ª semana de janeiro; Supercopa x Flamengo em 24/1",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jovens ficaram fora da lista da Copinha",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-planeja-usar-5-jovens-do-sub-20-no-inicio-do-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capivariano x Palmeiras 9/1 20h30; Palmeiras x Santos 13/1 19h30; Primavera x Palmeiras 16/1 20h30",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É um cenário que combina com o discurso do clube de usar o Paulistão para testar peças e dar minutos a quem teve pouco espaço em 2026.",
+    "certo": "É um cenário que combina com o plano de dar espaço aos jovens da base no começo de 2027, preservando os principais atletas, segundo a Tribuna de Jundiaí.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-planeja-usar-5-jovens-do-sub-20-no-inicio-do-paulista/"
+   },
+   {
+    "trecho": "O treinador já confirmou que não estará à frente da equipe",
+    "certo": "O treinador tirou férias estendidas e não estará à frente da equipe",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html"
+   }
+  ],
+  "motivo": "Fatos batem; ajuste de frase sem fonte ('discurso do clube') e de 'confirmou'. Larson omitido por divergência (ok).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (card TSP): trocar por foto oficial"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Luiz Fernando 21 gols em 46 jogos no sub-20 em 2026; Gui Amorim 34 jogos, 5 gols; Caramico 22 gols em 33 jogos no sub-17",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia = Luiz Gustavo, volante; quatro jovens; Guilherme Nascimento (sub-17) convidado a auxiliar; Janikian toma posse em 4/1; Seedorf segue",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/corinthians-planeja-testar-4-jovens-da-base-no-paulistao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 2/1 no CT Joaquim Grava; estreia 9/1 16h x Novorizontino na Neo Química Arena",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Noroeste 14/1 19h30; São Paulo 17/1 20h30",
+    "fonte": "base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e também passou pelo sub-20, inclusive na Copinha",
+    "certo": "e é apontado pela imprensa entre os nomes da base para 2027",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html"
+   }
+  ],
+  "motivo": "Passagem de Caramico pelo sub-20/Copinha não consta em nenhuma fonte (Lance e Tribuna não trazem). Resto confere. Números são de 2026 do Lance, atribuídos.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Santos x Guarani 10/1 16h, Martins Pereira, São José dos Campos; FPF confirmou em 24/12; Primeiro de Maio vetado por documentação",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laudos do Corpo de Bombeiros; Morumbis e Neo Química em avaliação; Vila Belmiro na 2ª quinzena de fev.; Atibaia ~90 km",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação adiada de 2 para 4/1; HBO Max (Tribuna cita TNT e HBO Max, sem conflito)",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 13/1 19h30; Juventus 16/1 16h",
+    "fonte": "base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos conferem. Datas de 22 a 24/12 explícitas. Cuca como técnico consta nas fontes (renovou).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Portuguesa x São Paulo 14/1 21h30, Arena Inamar, 2ª rodada; Canindé em reforma; TNT e HBO Max",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-voltara-a-jogar-em-diadema-apos-5-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Segunda vez em Diadema; último jogo 28/02/2022, 2x1 Água Santa, 9ª rodada",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-voltara-a-jogar-em-diadema-apos-5-anos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo x Mirassol 10/1 20h30 (Morumbis); São Paulo x Corinthians 17/1 20h30",
+    "fonte": "base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Confere. Obs.: Tribuna lista HBO Max na tabela geral e TNT+HBO Max na matéria; texto segue a matéria.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Saída de Vic Albuquerque, Ana Morganti, Ariel Godoi e Carol Nogueira; contratos até fim de dezembro",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-anuncia-saida-de-quatro-jogadoras-do-futebol-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "134 gols, 63 assistências, 18 títulos (6 Brasileiros, 5 Libertadores, 4 Paulistas, 2 Supercopas, 1 Copa Paulista)",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-anuncia-saida-de-quatro-jogadoras-do-futebol-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última partida: final da Copa Paulista 5/12, 1x2 Santos; camisa 17 exposta na Neo Química Arena, primeira mulher",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-anuncia-saida-de-quatro-jogadoras-do-futebol-feminino.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Confere; data do anúncio (20/12) clara no texto (notícia com 9 dias). Texto presume 'não renovam' só para três; Vic também tem contrato até dezembro, sem erro.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Juventus x São Bernardo, 10/1, 15h",
+    "fonte": "base FPF (paulistao_a1.json); Gazeta confirma",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-SP x Juventus, 13/1, 20h",
+    "fonte": "base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Juventus, 16/1, 16h; Juventus x Ferroviária, 21/1, 20h30",
+    "fonte": "base FPF (paulistao_a1.json); Gazeta confirma 1ª e 3ª",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "HBO Max nos dois primeiros jogos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para o torcedor grená, o início será o termômetro de quanto o retorno à elite se converte em resultado em campo.",
+    "certo": "Para o torcedor grená, o início será o primeiro termômetro do time no Paulistão 2027.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/"
+   }
+  ],
+  "motivo": "'Retorno à elite' não consta em nenhuma fonte listada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ferroviária x Portuguesa, 9/1, 17h (HBO Max)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mirassol x Ferroviária, 14/1, 19h (TNT e HBO Max)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ferroviária x Noroeste, 17/1, 17h",
+    "fonte": "base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Juventus x Ferroviária, 21/1, 20h30",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/; base FPF (paulistao_a1.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para um time que se apresenta em pré-temporada no fim de dezembro, a sequência curta pesa: são quatro jogos em 13 dias, o que obriga a comissão técnica a usar o elenco inteiro.",
+    "certo": "A sequência é curta: são quatro jogos em 13 dias, o que deve obrigar a comissão técnica a usar o elenco inteiro.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/"
+   }
+  ],
+  "motivo": "Apresentação da Ferroviária no fim de dezembro não consta em fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória"
+   ],
+   "motivo": ""
+  }
+ }
+}
