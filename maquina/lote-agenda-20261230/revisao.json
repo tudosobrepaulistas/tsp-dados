@@ -1,0 +1,67 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "16h30 Coventry City x Brentford, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h30 Crystal Palace x Bournemouth, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h30 Fulham x Arsenal, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h30 Manchester United x Sunderland, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16h30 Newcastle x Nottingham Forest, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "17h15 Aston Villa x Liverpool, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "17h15 Ipswich Town x Chelsea, Campeonato Inglês (horário de Brasília)",
+    "fonte": "https://agenciach.com.br/jogos-programados-para-esta-quarta-feira-30-12-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ como canal de todos os 7 jogos",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   "Coluna 'Onde assistir': a página do Diário de Pernambuco não pôde ser aberta nesta revisão (bloqueio de permissão), então Disney+ não foi confirmado. Só manter 'Disney+' se o redator ou o Chefe abrir a fonte e ver a divisão de transmissões; senão trocar por 'a confirmar' (como já prevê a FAQ).",
+   "Coluna 'Competição': trocar o slug cru 'campeonato-ingles' por 'Premier League' (ou 'Campeonato Inglês') em todas as 7 linhas.",
+   "Nomes dos clubes: a fonte traz 'Coventry', 'Ipswich' e 'Nottm Forest'; as formas completas do texto são aceitáveis, desde que o time exista na Premier League 2026/27 (a fonte de agenda confirma os confrontos)."
+  ],
+  "motivo": "Jogos e horários batem integralmente com a Agência CH. O canal Disney+ não foi verificado (fonte do Diário de Pernambuco inacessível) e a competição aparece como slug técnico na tabela.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto (Villa Park/Holte End, Wikimedia Commons CC BY-SA 4.0, crédito Wademanuk) não pôde ser aberta nesta revisão: licença, autor e conteúdo não verificados.",
+    "Canal Disney+ não confirmado nesta revisão.",
+    "Slug 'campeonato-ingles' exposto na tabela."
+   ],
+   "motivo": "Texto próprio e sem aspas; datas corretas. Pendências de foto e canal exigem conferência humana antes de publicar."
+  }
+ }
+}
