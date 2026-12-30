@@ -1,0 +1,314 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Inter de Milão x Sassuolo: domingo (3), 8h30 (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Bologna x Juventus: domingo (3), 16h45 (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Parma x Napoli: domingo (3), 14h (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Udinese x Atalanta: domingo (3), 11h (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Leeds United x Everton: sexta-feira (1), 17h (Brasília), mandante/visitante e rodada 19",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Premier League 2026/27: 380 jogos no Disney+ (segundo a imprensa)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fontes de calendário/canal Premier não abriram no WebFetch (bloqueio de permissão): ATRIBUIDO.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Brentford x Crystal Palace: sábado (2), 12h (Brasília), mandante/visitante e rodada 19",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Premier League 2026/27: 380 jogos no Disney+ (segundo a imprensa)",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fontes de calendário/canal Premier não abriram no WebFetch (bloqueio de permissão): ATRIBUIDO.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "07.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Como x Lecce: domingo (3), 11h (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ },
+ "08.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Torino x Venezia: sábado (2), 11h (Brasília), mandante/visitante e rodada 17",
+    "fonte": "dados/ligas.json (data, hora, mandante, visitante conferem) + https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Serie A: ESPN e Disney+; 2 jogos por rodada com emissora parceira (SportyNet, TV fechada e YouTube); jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Probabilidades (V/E/D, gols esperados, 8 indicadores, placares, destaques) iguais à saída de probabilidades.py jogo; tabela 'Como chegamos' igual a api/jogos_prob.json",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números': campanha, ambos marcam, >1,5/2,5/3,5, médias e jogos sem sofrer gol recalculados da base e iguais; 1º tempo, escanteios e cartões 'Em atualização' (sem 100% dos dados, regra 40); recorte indicado (regra 16)",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, dia, horário e mandante/visitante batem com a base; probabilidades e tabela batem; sem termo proibido; recorte indicado. Fonte de calendário da Juventus não abriu (bloqueio): data/hora conferidas pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte de calendário/canal não aberta pelo Chefe (bloqueio do WebFetch): conferido só pela base"
+   ],
+   "motivo": "Card do jogo do TSP (Arte: TSP); texto com voz própria; sem aposta."
+  }
+ }
+}
