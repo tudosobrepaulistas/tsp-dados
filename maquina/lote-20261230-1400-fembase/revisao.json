@@ -1,0 +1,287 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "A1 14/2 a 3/10 com 20 clubes; A2 13/3 a 18/9; A3 20/3 a 4/9",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Supercopa em 30/1 e 6/2, Internacional x São Paulo (Corinthians fora)",
+    "fonte": "https://maquinadoesporte.com.br/futebol/cbf-divulga-calendario-do-futebol-feminino-de-2027-com-pausa-para-copa-do-mundo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa do Mundo Feminina 24/6 a 25/7 no Brasil; nenhuma competição nacional, incluindo base, joga no período",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CBF oficializou o calendário em 16/12/2026 (texto diz 'em dezembro')",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Libertadores Feminina 15 a 31/10/2027 no Paraguai; vagas: Cruzeiro, Corinthians e São Paulo",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/conmebol-divulga-datas-e-sede-da-libertadores-feminina-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cálculos: 12 dias entre 3/10 e 15/10; parada de 32 dias (24/6 a 25/7)",
+    "fonte": "conta sobre as datas da CBF",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para um time que tem muitas atletas na seleção, a pausa tem dois lados",
+    "certo": "Para qualquer time do Brasileirão, a pausa tem dois lados",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   },
+   {
+    "trecho": "nem as categorias de base.",
+    "certo": "nem as divisões de base.",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   }
+  ],
+  "motivo": "Datas todas batem com a CBF e a Conmebol. Só a frase sobre atletas na seleção não tem fonte. Título com 85 caracteres ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "frase sem fonte sobre atletas na seleção"
+   ],
+   "motivo": "Sem tema 9-A; data do fato 16/12 (CBF) e 2027 corretos."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estaduais femininos: janela protegida de 4/8 a 22/12 de 2027; cada federação define as datas",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A1 14/2 a 3/10; Copa do Mundo 24/6 a 25/7",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal: Bragantino 0x1 Ferroviária (9/12) e Ferroviária 2x0 Bragantino (12/12, Fonte Luminosa); final: 1x1 em Barueri (16/12) e Ferroviária 1x3 Palmeiras (20/12)",
+    "fonte": "dados/jogos/fem_paulistao.json (base TSP) + https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte de 4 jogos (9 a 20/12): 2V 1E 1D, 5 gols pró e 4 contra",
+    "fonte": "dados/jogos/fem_paulistao.json (conta conferida)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Federação Paulista ainda precisa divulgar a tabela e o formato do Paulistão Feminino, e a Ferroviária só terá datas de jogos depois disso.",
+    "certo": "O calendário da CBF não traz datas nem formato do Paulistão Feminino de 2027; cada federação define o seu.",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   },
+   {
+    "trecho": "Até a FPF publicar a tabela, o que existe de concreto é a janela da CBF.",
+    "certo": "O calendário da CBF não traz datas do estadual; o que existe de concreto é a janela.",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   },
+   {
+    "trecho": "Ainda não há datas: a FPF precisa divulgar a tabela do campeonato.",
+    "certo": "O calendário da CBF não traz as datas do Paulistão Feminino de 2027; cada federação define o seu.",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   },
+   {
+    "trecho": "Para a Ferroviária, ter a data do estadual só depois da parada do Mundial dá tempo de montar o elenco",
+    "certo": "Para a Ferroviária, a janela do estadual só começa em 4 de agosto, depois da parada do Mundial, o que dá tempo de montar o elenco",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   },
+   {
+    "trecho": "seguem em aberto, mas o padrão do segundo semestre continua.",
+    "certo": "seguem em aberto.",
+    "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+   }
+  ],
+  "motivo": "Afirmação de que a FPF não divulgou não foi confirmada: nada achado em 30/12 sobre o Paulistão Feminino 2027, mas ausência de busca não é prova. Números do recorte batem com a base (regra 16 cumprida). Título 74 caracteres ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "afirma ausência de divulgação da FPF sem confirmação"
+   ],
+   "motivo": "Sem tema 9-A; corrigir a afirmação sobre a FPF."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Final: ida 29/11 Bragantino 0x5 Palmeiras (Bragança Paulista), volta 5/12 Palmeiras 2x0 (Arena Crefisa Barueri); agregado 7x0",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols da ida: Thauan, Isaac Leocadio, Robert (2), Niakson",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta: Ruan Yago 22' (passe de Juan Ramos) e Ícaro 33' de longe",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-volta-a-vencer-o-rb-bragantino-e-conquista-o-titulo-do-paulistao-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "João Correia; 28 jogos, 26V 2E, 141 gols pró, 6 contra; Robert 35 gols; 15º título; Copa Fictor e Nexperia Nijmegen Cup",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bragantino 2º na classificação (69 pts); recorte 779 jogos encerrados, 2.542 gols, 93 clubes, 25/4 a 5/12; Palmeiras 14x0 AD Guarulhos em 8/8",
+    "fonte": "dados/fpf_base/resumo_2026.json (base TSP, recorte)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com o clube e a Gazeta Esportiva; recorte do TSP bate com a base. Nomes de menores só os que o clube publicou. Vai como revisão humana por tema 9-A (menor identificado). Observação: o site do clube registra que João Correia deixou o Sub-17 em 7/12; opcional citar. Título 94 caracteres.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "menor identificado (Sub-17)"
+   ],
+   "motivo": "Menor de idade identificado (9-A): revisão humana obrigatória, mesmo com nomes publicados pelo clube."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Volta 6/12: Santos 0x5 Bragantino na Vila Belmiro; ida 2x0 em Bragança; agregado 7x0",
+    "fonte": "https://www.redbullbragantino.com/br-pt/noticias/red-bull-bragantino-goleia-o-santos-e-conquista-o-paulista-sub-15-primeiro-titulo-oficial-da-base-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Carlinhos 11', gol contra 14', Dereck 17' e 29', Iarley no 2º tempo (o clube é inconsistente: texto diz etapa final, ficha diz 1T; o texto seguiu o corpo da matéria)",
+    "fonte": "https://www.redbullbragantino.com/br-pt/noticias/red-bull-bragantino-goleia-o-santos-e-conquista-o-paulista-sub-15-primeiro-titulo-oficial-da-base-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico Rafael Monzem; 28 jogos, 24V 3E 1D, 104 gols pró e 7 contra",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caminho: Grupo 9 invicto com 54 gols em 12 jogos; 6 vitórias na 2ª fase; Valinhos Hyper 7x1; Sfera (perdeu ida 1x0); Ibrachina; Mirassol 1x1 e 1x0 (Dereck)",
+    "fonte": "https://www.redbullbragantino.com/br-pt/noticias/red-bull-bragantino-goleia-o-santos-e-conquista-o-paulista-sub-15-primeiro-titulo-oficial-da-base-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro título oficial da base; vice em 2025; vice Sub-11 em 2022 (atribuído ao clube)",
+    "fonte": "https://www.redbullbragantino.com/br-pt/noticias/red-bull-bragantino-goleia-o-santos-e-conquista-o-paulista-sub-15-primeiro-titulo-oficial-da-base-2026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Recorte TSP: 779 encerrados, 2.479 gols, 93 clubes, 25/4 a 6/12",
+    "fonte": "dados/fpf_base/resumo_2026.json (base TSP, recorte)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem com o clube e o Terra. Nome do jogador do Santos no gol contra foi omitido (bom). Revisão humana por menor identificado (9-A). Título 98 caracteres.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "menor identificado (Sub-15)"
+   ],
+   "motivo": "Menor de idade identificado (9-A): revisão humana obrigatória, mesmo com nomes publicados pelo clube."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "22/11, 11h, Zezinho Magalhães, Jaú: São Paulo 4x2 Ferroviária, 0x2 no intervalo",
+    "fonte": "https://www.saopaulofc.net/de-virada-sao-paulo-vence-a-ferroviaria-e-e-campeao-do-paulista-f-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols SPFC: Cecília 10' (cabeça), Sofia Gamonal (2, a 2ª de fora da área), Gigi Pires 39'; técnico Vinas Santos; Yasmin Loren defendeu",
+    "fonte": "https://www.saopaulofc.net/de-virada-sao-paulo-vence-a-ferroviaria-e-e-campeao-do-paulista-f-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Camisas de treino amarelas e pretas e números a giz; clube alegou 'intercorrências logísticas' (texto já atribui ao clube)",
+    "fonte": "https://www.lance.com.br/futebol-feminino/sao-paulo-usa-camisas-de-treino-e-numeros-escritos-a-giz-em-final-do-paulista-feminino-sub-17.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Oitavo título em dez edições",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344691-futebol-feminino-sao-paulo-e-campeao-do-paulistao-f-petrobras-sub-17.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte TSP: 55 jogos, 200 gols, 14 clubes, 18/4 a 22/11; SPFC 24 pts, 11 jogos, 7V 3E 1D, 34-8; 10x0 Realidade Jovem em 13/9",
+    "fonte": "dados/fpf_base/resumo_2026.json (base TSP, recorte)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Ferroviária abriu 2 a 0 no primeiro tempo, com gols de Greise, aos 8 minutos, e Pozzer, aos 20.",
+    "certo": "Tirar os nomes das atletas da Ferroviária (menores): o site do São Paulo traz só os minutos 8 e 20 e os nomes vêm apenas de Lance!/imprensa, não do clube que publicou. Escrever 'A Ferroviária abriu 2 a 0, aos 8 e aos 20 minutos'.",
+    "fonte": "https://www.saopaulofc.net/de-virada-sao-paulo-vence-a-ferroviaria-e-e-campeao-do-paulista-f-sub-17/"
+   },
+   {
+    "trecho": "O técnico Vinas Santos ajustou o time depois do intervalo, e a virada se completou em cerca de 20 minutos.",
+    "certo": "Os gols saíram aos 10, 12/13 e 21 do 2º tempo: a virada levou cerca de 11 minutos. Tirar 'ajustou o time' (sem fonte).",
+    "fonte": "https://www.saopaulofc.net/de-virada-sao-paulo-vence-a-ferroviaria-e-e-campeao-do-paulista-f-sub-17/"
+   },
+   {
+    "trecho": "O Corinthians ficou logo atrás, com 23.",
+    "certo": "Corinthians e AD Centro Olímpico terminaram a classificação com 23 pontos cada, um atrás do São Paulo.",
+    "fonte": "dados/fpf_base/resumo_2026.json (base TSP)"
+   },
+   {
+    "trecho": "o que o mantém como maior campeão",
+    "certo": "Tirar ou atribuir: as fontes dizem 8 títulos em 10 edições, não dizem 'maior campeão'.",
+    "fonte": "https://acritica.net/noticias/sao-paulo-vira-sobre-ferroviaria-por-4-a-2-e-conquista-o-paulista-feminino-sub-17/"
+   }
+  ],
+  "motivo": "Camisas de treino e giz: fato curioso, não sensível, com fonte (Lance! atribuindo ao clube e ao ge); mantido atribuído, sem expor menor. Mas a seção tem tom de 'situação inusitada' que pode constranger as atletas; manter curto e atribuído. Menores identificadas: revisão humana (9-A). Título 85 caracteres.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "menor identificado (Sub-17 feminino)",
+    "nomes de atletas da Ferroviária sem fonte oficial do clube",
+    "irregularidade de uniforme: manter atribuído"
+   ],
+   "motivo": "Menor de idade identificado (9-A): revisão humana obrigatória, mesmo com nomes publicados pelo clube."
+  }
+ }
+}

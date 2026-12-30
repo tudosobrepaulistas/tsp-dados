@@ -1,0 +1,78 @@
+{
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia sábado 9/1/2027, 20h30, Capivariano x Palmeiras, fora de casa (1ª rodada)",
+    "fonte": "https://palmeiras.com.br/noticias/grupo-do-inicio-do-paulista-se-reapresenta-e-bertinato-celebra-renovacao-comprovacao-do-meu-trabalho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Carlos Colnaghi, em Capivari (cabeçalho do site do clube diz Arena Capivari)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 28/12: Bertinato, Larson, Luis Pacheco, Fabiano e Heittor; ativação na academia, físico em campo, goleiro com bola",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Benedetti entre os que iniciaram os trabalhos (só o Lance cita; texto já atribui ao Lance)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Restante do elenco na noite de 6/1 (quarta); exames médicos em 7/1",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Abel de férias estendidas, volta na 2ª semana de janeiro, já disse que não estará nos primeiros jogos",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Paulistão como laboratório; integrante da comissão (sem nome) pôs expectativas baixas",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Supercopa do Brasil em 24/1 contra o Flamengo, prioridade de janeiro",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", e vai usar o estadual para testar o elenco",
+    "certo": ", com foco em testar o elenco",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html"
+   },
+   {
+    "trecho": "É ali que os principais nomes devem ganhar ritmo de jogo e que Abel deve escalar, pela primeira vez no ano, uma equipe próxima da titular.",
+    "certo": "É ali que os principais nomes devem ganhar ritmo competitivo, e a tendência é Abel escalar um time próximo do titular.",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html"
+   },
+   {
+    "trecho": "e um integrante do grupo de trabalho admitiu que as expectativas são baixas",
+    "certo": "e, segundo o Lance!, um integrante do grupo de trabalho, não identificado, admitiu que as expectativas são baixas",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html"
+   }
+  ],
+  "motivo": "Data: fatos de 28/12 (Lance 11h37, Gazeta e site do Palmeiras), com a tabela da FPF de 29/12 confirmando jogo, dia e hora. Têm 2 dias, não 24h, mas nada mudou em 29-30/12 (nenhuma matéria nova achada); data ainda correta, desde que o lide diga 'reapresentação na segunda (28)'. Fatos batem; só 2 ajustes de atribuição/inferência. Título 108 caracteres: passa de 100, encurtar (ex.: 'Palmeiras estreia no Paulistão 2027 em 9 de janeiro, em Capivari, com foco em testar o elenco'). Texto natural, só futebol, sem aposta. foto_pendente honesta ('nenhuma foto vista').",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "título acima de 100 caracteres",
+    "inferência 'pela primeira vez no ano'"
+   ],
+   "motivo": "Sem tema 9-A. Fatos conferidos em Lance, Gazeta e site oficial; data defasada em 2 dias mas ainda correta."
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 em Ribeirão Preto, Palma Travassos: Botafogo-RJ, Capivariano, Comercial, QFC-RN",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 21h Botafogo; qua 6/1 16h45 Comercial; sáb 9/1 12h45 QFC (dias da semana batem)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Históricos: Botafogo quartas 2026/oitavas 2025; Comercial 1ª fase 2024-26; QFC 1ª fase 2026; Capivariano 1ª fase 2022 e 2026, 2ª fase 2023-25",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento: 1º G13 x 2º G14 e 2º G13 x 1º G14, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Botafogo na YouTube Paulistão e CazéTV; Comercial e QFC no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate: vitórias, saldo, gols marcados; 32 grupos de 4, 2 avançam",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos só pela fpf.soudaliga.com.br, preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o que o Capivariano precisa fazer no Grupo 13",
+    "certo": "o que o Capivariano precisa no Grupo 13",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "WebFetch bloqueado nas páginas da FPF; conferido pelo espelho oficial api/copinha.json (gerado da FPF em 30/12). Todos os fatos batem; único problema é o título com 103 caracteres.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente honesta): redator deve achar foto autorizada (regras 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem veículo citado, sem aspas, só futebol, sem termo de aposta."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 30 no Conde Rodolfo Crespi (Mooca, casa do Juventus): Canaã-DF, Criciúma, EC São Bernardo, Juventus",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 15h Criciúma; qua 6/1 11h Juventus; sáb 9/1 12h45 Canaã",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Criciúma semifinal 2025, 3ª fase 2024, 1ª fase 2026; Canaã 3ª fase 2026; Juventus 2ª fase 2026 e 3ª fase 2024",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "EC São Bernardo: 2ª fase 2022-24, 1ª fase 2025, sem 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento: 1º G30 x 2º G29 e 2º G30 x 1º G29; G29 = Nacional, Patriotas, São Bernardo, Sport",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: três jogos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(Nacional, Patriotas, São Bernardo ou Sport)",
+    "certo": "(Nacional, Patriotas, Sport e o São Bernardo, outro clube que não é o EC São Bernardo)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "; veja o adversário mais forte",
+    "certo": "; veja o rival mais forte",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "WebFetch bloqueado nas páginas da FPF; conferido pelo espelho oficial api/copinha.json (gerado da FPF em 30/12). EC São Bernardo (Grupo 30) e São Bernardo (Grupo 29, 2022 na 2ª fase) são clubes distintos na tabela; o texto cita 'São Bernardo' no G29 sem distinguir e confunde o leitor. Título com 105 caracteres. Resto bate.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente honesta): redator deve achar foto autorizada (regras 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir o link quando o canal publicar o vídeo.",
+    "Dois clubes parecidos (EC São Bernardo x São Bernardo): conferir a distinção no texto final."
+   ],
+   "motivo": "Dados da FPF, sem veículo citado, sem aspas."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 12 em Tietê, José Ferreira Alves: Comercial de Tietê, Ituano, Macapá, Náutico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 15h Náutico; qua 6/1 12h45 Comercial de Tietê; sáb 9/1 12h45 Macapá",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ituano: 2ª fase 2022, quartas 2023, oitavas 2024/25/26",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Náutico 1ª fase 2026, 2ª fase 2025/24/22; Comercial de Tietê 2ª fase 2026; Macapá 2ª fase 2024 (única)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento: 1º G12 x 2º G11 e 2º G12 x 1º G11; G11 = Bahia, Ji-Paraná, Novorizontino, XV de Jaú (confronto paulista possível)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: três jogos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Comercial de Tietê joga perto de casa",
+    "certo": "O Comercial de Tietê joga em casa",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "; veja o Grupo 12, jogos e onde assistir",
+    "certo": "; veja o Grupo 12 e onde assistir",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "WebFetch bloqueado nas páginas da FPF; conferido pelo espelho oficial api/copinha.json (gerado da FPF em 30/12). Fatos batem; ajustar 'perto de casa' (o clube é de Tietê, sede do grupo) e encurtar o título de 107 para 100 caracteres.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente honesta): redator deve achar foto autorizada (regras 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da FPF, sem veículo citado, sem aspas."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 31 no Bruno José Daniel, Santo André: Amadense-SE, Cruzeiro, Santo André, Treze-PB",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: ter 5/1 17h15 Amadense; sex 8/1 16h45 Treze; seg 11/1 21h Cruzeiro",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzeiro campeão 2026, vice 2024, quartas 2025; Amadense e Treze sem histórico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santo André: 1ª fase 2022/24, 2ª fase 2023/25, 3ª fase 2026; sede e 1º do grupo em 2023 e 2025, 2ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento: 1º G31 x 2º G32 e 2º G31 x 1º G32; G32 = Atlético-GO, Brasiliense, Ibrachina, Paysandu",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Amadense e Treze no YouTube Paulistão; Cruzeiro no YouTube Paulistão e CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O time só entra em campo no terceiro dia do grupo, depois de ver os rivais em ação, e decide a vaga em casa, à noite.",
+    "certo": "O time estreia já no primeiro dia do grupo, às 17h15 do dia 5, e decide a vaga em casa, à noite, na última rodada.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (G31: 5/1 Cruzeiro x Treze 15h e Santo André x Amadense 17h15)"
+   }
+  ],
+  "motivo": "WebFetch bloqueado nas páginas da FPF; conferido pelo espelho oficial api/copinha.json (gerado da FPF em 30/12). Erro de fato: o Santo André joga na 1ª rodada (5/1), não no 'terceiro dia'; também é o 2º jogo do dia, não depois de ver os rivais. Resto bate.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente honesta): redator deve achar foto autorizada (regras 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da FPF, sem veículo citado, sem aspas."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 23 em Taubaté, Joaquim de Morais Filho: GAS-RR, Independência-AC, Internacional, Taubaté",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 19h30 GAS; qui 7/1 18h45 Independência; dom 10/1 19h Internacional (CazéTV)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Internacional oitavas 2026/2023/2022; GAS e Independência sem histórico; Taubaté 3ª fase 2022/24, 1ª fase 2023/25/26",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento: 1º G23 x 2º G24 e 2º G23 x 1º G24; G24 = Guaratinguetá, Rio Grande-RN, São José, Vila Nova",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos: plataforma FPF com cadastro, até 5 pessoas, portões 1h30 a 2h antes, QR Code, preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Taubaté sede do grupo em 2022, 2023, 2024, 2025 e 2026 (hist das sedes)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Joaquinzão sediou o grupo do time nas edições de 2023 a 2026, e a classificação nem sempre ficou com a casa.",
+    "certo": "O Joaquinzão sediou o grupo do Taubaté em todas as edições de 2022 a 2026, e a classificação nem sempre ficou com a casa.",
+    "fonte": "api/copinha.json, sedes/taubate/hist"
+   },
+   {
+    "trecho": "Taubaté volta a ser sede da Copinha em 2027.",
+    "certo": "Taubaté é sede da Copinha mais uma vez em 2027.",
+    "fonte": "api/copinha.json, sedes/taubate/hist (sede em 2022-26)"
+   }
+  ],
+  "motivo": "WebFetch bloqueado nas páginas da FPF; conferido pelo espelho oficial api/copinha.json (gerado da FPF em 30/12). Número de edições como sede está incompleto (2022 a 2026, não 2023 a 2026) e 'volta a ser sede' sugere interrupção que não houve. Resto bate.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente honesta): redator deve achar foto autorizada (regras 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir o link quando o canal publicar o vídeo.",
+    "Aviso de ingressos: manter 'preços e venda ainda não divulgados'."
+   ],
+   "motivo": "Dados da FPF, sem veículo citado, sem aspas."
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 16 em Paulínia (Luiz Perissinotto): Avaí, Noroeste, Paulinense, São José-RS",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Avaí: dom 3/1 15h Noroeste; qua 6/1 15h São José-RS; sáb 9/1 15h Paulinense",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-25: 2ª fase, 3ª fase, 2ª fase, 1ª fase; sem 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G16 x 2º G15 (Capitão Poço, Grêmio São-Carlense, Quixadá, São Paulo), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A repetição do horário ajuda a comissão técnica a manter a rotina de descanso e alimentação, e deixa o torcedor com uma tarefa simples: reservar as três tardes.",
+    "certo": "O horário se repete nos três jogos, às 15h, o que deixa o torcedor com uma tarefa simples: reservar as três tardes.",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Fatos batem. Página da FPF bloqueada no WebFetch (permissão não respondida); conferido pelo api/copinha.json (gerado da FPF em 30/12/2026). Observação não obrigatória: a frase 'ajuda a comissão técnica a manter a rotina de descanso e alimentação' é opinião sem fonte; pode sair.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 17 em Cosmópolis (Thelmo de Almeida): Água Santa, Madureira, Remo, Sports",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Remo: seg 4/1 15h Água Santa; qui 7/1 15h Madureira; dom 10/1 11h Sports",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2023 3ª fase, 2024 1ª, 2026 1ª; sem 2025 (2022 também sem registro)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G17 x 2º G18 (Olímpica de Itabaiana, Porto Vitória, Santos, União São João)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube do Pará está no Grupo 17, aberto: o Remo precisa pontuar contra um paulista e dois adversários de fora do estado.",
+    "certo": "O clube do Pará está no Grupo 17, com dois paulistas, Água Santa e Sports, e o carioca Madureira.",
+    "fonte": "api/copinha.json (times.sports uf=SP; madureira uf=RJ)"
+   },
+   {
+    "trecho": "e por isso a estreia contra o Água Santa, único paulista do grupo, vale mais do que três pontos.",
+    "certo": "e por isso a estreia contra o Água Santa vale mais do que três pontos.",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "A decisão do grupo em horário de manhã, no domingo, é típica da Copinha: com todos os confrontos finais no mesmo dia, ninguém sabe o que precisa até o apito.",
+    "certo": "A rodada final é no domingo, e o Remo joga às 11h, depois de Água Santa x Madureira, marcado para as 8h45: o time já entra em campo sabendo o resultado do outro jogo.",
+    "fonte": "api/copinha.json (jogos do grupo 17, 10/01: 08:45 e 11:00)"
+   }
+  ],
+  "motivo": "Erros factuais: Sports é paulista (SP), então o Água Santa não é o 'único paulista' e não são 'dois adversários de fora do estado'; e os jogos da última rodada não são simultâneos (8h45 e 11h), então a frase de que 'ninguém sabe o que precisa até o apito' é falsa. Página da FPF bloqueada no WebFetch (permissão não respondida); conferido pelo api/copinha.json (gerado da FPF em 30/12/2026).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF; após as correções, sem risco."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 28 no Estádio CERET, São Paulo: Centro Olímpico, CRB, Portuguesa Santista, Sampaio Corrêa-RJ",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do CRB: seg 4/1 19h Portuguesa Santista; qui 7/1 18h45 Sampaio Corrêa-RJ; dom 10/1 17h15 Centro Olímpico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-25: 1ª fase, 1ª fase, oitavas, 2ª fase; sem 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G28 x 2º G27 (Batalhão, Fluminense, Nacional Fast Clube, Osasco Sporting)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "ao lado de dois times de fora do estado e de um anfitrião de sede, o Centro Olímpico.",
+    "certo": "ao lado de dois paulistas, Portuguesa Santista e o anfitrião Centro Olímpico, e do carioca Sampaio Corrêa-RJ.",
+    "fonte": "api/copinha.json (portuguesa-santista SP, centro-olimpico SP, sampaio-correa-rj RJ)"
+   },
+   {
+    "trecho": "A trajetória mostra evolução recente, e as oitavas de 2024 são o melhor ponto do recorte.",
+    "certo": "As oitavas de 2024 são o melhor ponto do recorte; em 2025 o time parou na 2ª fase.",
+    "fonte": "api/copinha.json (hist crb)"
+   },
+   {
+    "trecho": "Jogar a primeira fase em São Paulo, sem a torcida por perto, exige do CRB uma estreia segura",
+    "certo": "Jogar a primeira fase em São Paulo, longe de casa, exige do CRB uma estreia segura",
+    "fonte": "opinião sem fonte sobre torcida"
+   }
+  ],
+  "motivo": "Erros factuais: só o Sampaio Corrêa-RJ é de fora do estado (Portuguesa Santista é SP); 'evolução recente' é contradita pelo próprio histórico (oitavas em 2024, 2ª fase em 2025). Página da FPF bloqueada no WebFetch (permissão não respondida); conferido pelo api/copinha.json (gerado da FPF em 30/12/2026).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF; após as correções, sem risco."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 12 em Tietê (José Ferreira Alves): Comercial de Tietê, Ituano, Macapá, Náutico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Náutico: dom 3/1 15h Ituano; qua 6/1 15h Macapá; sáb 9/1 15h Comercial de Tietê",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: 2ª fase, 1ª, 2ª, 2ª, 1ª",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G12 x 2º G11 (Bahia, Ji-Paraná, Novorizontino, XV de Jaú)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Enfrentar o dono da casa na rodada final, como o Náutico fará, costuma significar um jogo decidido com a arquibancada contra, e por isso a estreia contra o Ituano pesa na conta.",
+    "certo": "O Náutico enfrenta o Comercial de Tietê, dono da casa, na rodada final, e por isso a estreia contra o Ituano pesa na conta.",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Fatos batem. Página da FPF bloqueada no WebFetch (permissão não respondida); conferido pelo api/copinha.json (gerado da FPF em 30/12/2026). Observação não obrigatória: 'arquibancada contra' é especulação (todos os jogos do grupo são em Tietê, inclusive os do Ituano); pode sair.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 25 na Arena Crefisa Barueri: Cascavel, Palmeiras, Pinheiro, Santa Cruz",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Santa Cruz: ter 5/1 18h45 Cascavel; sex 8/1 18h45 Pinheiro; seg 11/1 19h Palmeiras",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Palmeiras x Santa Cruz no YouTube Paulistão e CazéTV; demais no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: 2ª fase, 1ª, 1ª, 2ª, 1ª",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G25 x 2º G26 (Fluminense de Feira, Juventude, São Paulo-AP, Sfera)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Copinha 2027: Santa Cruz estreia contra o Cascavel em Barueri e pega o Palmeiras; veja grupo, jogos e onde assistir",
+    "certo": "Copinha 2027: Santa Cruz estreia contra o Cascavel e pega o Palmeiras em Barueri; veja grupo e jogos",
+    "fonte": "título original tem 115 caracteres (limite 100); novo tem 92"
+   }
+  ],
+  "motivo": "Fatos batem; único problema é o título com 115 caracteres (máx. 100). 'Dois adversários de fora do eixo' é vago mas verdadeiro (PR e MA). Página da FPF bloqueada no WebFetch (permissão não respondida); conferido pelo api/copinha.json (gerado da FPF em 30/12/2026).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ }
+}

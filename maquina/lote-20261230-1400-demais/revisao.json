@@ -1,0 +1,419 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos, datas, mandos (7 casa/7 fora), 14/02 domingo, 17/02 quarta, 10/04 sábado, horários gerais por dia e iluminação; calendário 2027 conferido (14/02 é domingo)",
+    "fonte": "ACidade ON Ribeirão Preto, 21/12/2026 (mando deduzido pela ordem do confronto)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas 18 e 25/04, semis 2 e 9/05, finais 16 e 23/05; dois finalistas sobem à A3 2028",
+    "fonte": "ACidade ON; AssisCity",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 e Grupo 2 (16 clubes, 8 por grupo, últimos de cada grupo caem)",
+    "fonte": "AssisCity, 07/10/2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada em 4 de janeiro e reforma do gramado/bancos do Palma Travassos para Copinha e início da A4",
+    "fonte": "ACidade ON, 14/12/2026",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", sob o técnico Valmir Israel",
+    "certo": "",
+    "fonte": "ACidade ON"
+   },
+   {
+    "trecho": "Valmir Israel",
+    "certo": "Pré-temporada",
+    "fonte": "ACidade ON"
+   },
+   {
+    "trecho": "justamente para receber a Copinha em janeiro e a Série A4 a partir de fevereiro. Se o campo chegar bem ao primeiro mando, o time ganha um trunfo em uma fase que tem os dois confrontos com o Barretos e os dois jogos contra o VOCEM.",
+    "certo": "com foco na Copinha e no início da temporada de 2027. Na tabela, o Comercial recebe o Barretos em 17 de fevereiro e visita o rival em 21 de março.",
+    "fonte": "ACidade ON"
+   },
+   {
+    "trecho": "nas quartas, 20h com iluminação e 15h sem.",
+    "certo": "nas quartas, 20h com iluminação e 15h sem. Segundo o ACidade ON, os clubes ainda podem sugerir mudanças à FPF até 5 de janeiro, e a TV e a Polícia Militar também podem alterar datas e horários.",
+    "fonte": "ACidade ON"
+   }
+  ],
+  "motivo": "Datas e dias da semana corretos; tabela de 14 jogos confere. Problemas: técnico sem fonte e estádio/mando do Palma Travassos afirmado sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Nome de técnico sem fonte (corrigir)",
+    "Datas e horários podem mudar até 5/1"
+   ],
+   "motivo": "Aprovado após as correções; sem acusação, menor ou aposta."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "13 a 14 pré-contratos; meta de 25 atletas até a pré-temporada de 4/1; acesso à A3 como objetivo; Nailson 33 anos, ex-Portuguesa Santista, '99,9% fechado'; 2 a 3 jogos-treino sem data; seletiva de 12/12 com ~20 observados e ~15 sub-20; preocupação com cotas",
+    "fonte": "CBN Vale, 16/12/2026 (entrevista de 15/12, terça)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sérgio Vinícius, 34 anos, vindo da Itapirense (sub-17, sub-20, auxiliar, interino nas rodadas finais da A3); substitui Augusto Ambrogi, hoje no Taquaritinga; Jacareí caiu nas quartas de 2026",
+    "fonte": "CBN Vale; Jogando Juntos, 04/12/2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Presidente Manoel Monteiro: ~6 atletas com contrato e 4 a 5 do sub-20 via Lista B",
+    "fonte": "CBN Vale, 19/11/2026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Grupo 2 (Colorado Caieiras, Desportivo Brasil, ECUS, Jabaquara, Independente, São Caetano, União Suzano), estreia 14/02, decisão 23/05",
+    "fonte": "CBN Vale; AssisCity",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'maior desafio da carreira', 'nosso torcedor pode esperar bastante entrega'",
+    "fonte": "CBN Vale",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "segundo ele, o clube \"precisa desse up\" para crescer.",
+    "certo": "o objetivo do ano é o acesso à Série A3.",
+    "fonte": "CBN Vale"
+   },
+   {
+    "trecho": "Em entrevista, definiu",
+    "certo": "Em entrevista ao CBN Vale Esportes, em 15 de dezembro, definiu",
+    "fonte": "CBN Vale"
+   }
+  ],
+  "motivo": "Data da entrevista confirmada (15/12). Única pendência: uma aspa ('up') não achada na fonte; retirar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspa 'up' sem confirmação (retirar)"
+   ],
+   "motivo": "Aprovado após retirar a aspa não confirmada."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02 (domingo) contra o Barretos no Estádio Antônio Gomes Martins ('Fortaleza'), 388 km; apresentação 2/1 em Assis",
+    "fonte": "Jornal da Segunda",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Grupo 1 com 8 clubes; 4 avançam; finalistas sobem à A3 2028; decisão 23/05",
+    "fonte": "AssisCity, 07/10/2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fábio Manfio votou contra a regionalização; adversários 'de camisa pesada'; 'a dificuldade vai ser muito grande em todas as partidas'",
+    "fonte": "AssisCity",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "VOCEM 13º em 2026, perdeu para Tanabi, Comercial e Jacareí, fechou com 2x0 no São Caetano; Barretos caiu nas quartas de 2026 diante do Grêmio São-Carlense; Edson Paulista contratado para 2027",
+    "fonte": "Jornal da Segunda",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Comercial x VOCEM 28/02 (Comercial em casa) e VOCEM x Comercial 28/03 (VOCEM em casa, por dedução da ordem)",
+    "fonte": "ACidade ON",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Estamos montando um time dentro de nossa realidade'",
+    "fonte": "Jornal da Segunda",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Paulinho McLaren",
+    "certo": "Paulinho MacLaren",
+    "fonte": "Jornal da Segunda"
+   },
+   {
+    "trecho": "McLaren renovou e trabalha com realismo.",
+    "certo": "MacLaren trabalha com realismo.",
+    "fonte": "Jornal da Segunda"
+   },
+   {
+    "trecho": "que teve o contrato renovado.",
+    "certo": "técnico do clube.",
+    "fonte": "Jornal da Segunda"
+   },
+   {
+    "trecho": "mantém Paulinho MacLaren no comando",
+    "certo": "tem Paulinho MacLaren no comando",
+    "fonte": "Jornal da Segunda"
+   },
+   {
+    "trecho": "Com a tabela definida, o cenário se confirma: Comercial e Tanabi, por exemplo, venceram o VOCEM em 2026.",
+    "certo": "Em 2026, o VOCEM perdeu para Comercial e Tanabi, dois de seus rivais neste grupo.",
+    "fonte": "ACidade ON"
+   },
+   {
+    "trecho": "recebe o Comercial em 28 de março",
+    "certo": "tem o mando contra o Comercial em 28 de março, pela tabela do rival",
+    "fonte": "ACidade ON"
+   }
+  ],
+  "motivo": "Fatos principais conferem; falta confirmar renovação do técnico e corrigir a grafia do nome.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Renovação do técnico sem fonte (retirar)",
+    "Grafia do nome"
+   ],
+   "motivo": "Aprovado após as correções."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Treviso 3x1 Assisense em 17/11 no H-Farm, 5 graus, ~18h de viagem, gol de Isaac Zalen (camisa 7); legenda de foto da fonte diz 5 a 1, mas título e texto dizem 3 a 1",
+    "fonte": "AssisCity, 18/11/2026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Venezia 4x4 em 18/11 em Veneza; Nando marcou duas vezes",
+    "fonte": "AssisCity (matérias do Padova e do contrato)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Padova 3x1 em 21/11: Isaac Zalen, Kaike (fim do 1º tempo), Fabryzio aos 35 do 2º; intervalo 2x1; falta de João Paulo na trave; Padova da segunda divisão",
+    "fonte": "AssisCity",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Nando Rocha Madureira, 19 anos, zagueiro/volante, assinou com o Faetano (San Marino), oficializado em 14/12; falas 'Sonhava desde criança...' e 'Assis ficará marcado na minha história'",
+    "fonte": "AssisCity, 18/12/2026",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Atalanta demonstrou interesse em Isaac Zalen; sem contrato",
+    "fonte": "AssisCity, 18/11",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Delegação de 26 (20 atletas, 5 comissão, presidente Fábio Mello), partida em 15/11, Parma, 6 amistosos, 13 dias na Itália (15 com viagem)",
+    "fonte": "Futebol Interior, 16/11; AssisCity",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " O convite partiu de um agente da Fifa que faz a ponte entre atletas e clubes italianos. Antes de viajar, a base conquistou pela terceira vez a Copa União de Londrina, com 2 a 0 na Portuguesinha, sob o comando de Vitalino Nardi, o Vitão.",
+    "certo": "",
+    "fonte": "AssisCity"
+   },
+   {
+    "trecho": " O jogo foi muito físico, principalmente na etapa final.",
+    "certo": "",
+    "fonte": "AssisCity"
+   },
+   {
+    "trecho": "chamou atenção: observadores de clubes italianos elogiaram o time depois da estreia, e a Atalanta demonstrou interesse, mas não há contrato.",
+    "certo": "chamou atenção: a Atalanta demonstrou interesse, mas não há contrato.",
+    "fonte": "AssisCity"
+   },
+   {
+    "trecho": "Kaike colocou o time na frente no fim da etapa, de dentro da área.",
+    "certo": "Kaike colocou o time na frente.",
+    "fonte": "AssisCity"
+   },
+   {
+    "trecho": ", segundo o Assiscity.",
+    "certo": ". Os três placares da turnê vêm do AssisCity, portal regional de Assis.",
+    "fonte": "AssisCity"
+   }
+  ],
+  "motivo": "Placares e contrato do Nando batem com o AssisCity (fonte única regional); detalhes de agente da Fifa, Copa União/Vitão e narrativa 'jogo físico' sem fonte. Sub-20 pode incluir menor de 18: usar só nomes publicados pela fonte e sem dado pessoal.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única regional (AssisCity) para placares de base",
+    "Possíveis atletas menores de 18 (Zalen, Kaike, Fabryzio): só nomes já publicados, sem idade nem dado pessoal",
+    "Interesse da Atalanta só como interesse",
+    "Detalhes sem fonte devem sair"
+   ],
+   "motivo": "Redator deve validar fonte única regional e a presença de menores."
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Poty renova para 2027; marca nos calções, site, backdrop, telão e som no estádio, camisas, ingressos; família Franzotti (Trieste); CEO Cláudio Fiorito comenta; valores não divulgados",
+    "fonte": "MKT Esportivo, 07/12/2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tintas MC: acordo até o fim de 2027, tinta oficial, obras do Crespi, patrocinadora máster nos anos 1990, Wolff Sports; anunciado em 27/07/2026",
+    "fonte": "Máquina do Esporte, 27/07/2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia em 10/01 (domingo) contra o São Bernardo, 15h, Juventus mandante",
+    "fonte": "CNN Brasil (tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos verdadeiros, mas sem novidade: a renovação da Poty é de 07/12 (23 dias) e a Tintas MC é de 27/07 (5 meses). Juntar duas notícias antigas como 'dois acordos fechados' passa ideia de fato novo. Também omite que as obras da Arena Javari têm polêmica de legalidade e capacidade (~4 mil) abaixo da exigida pela FPF para a A1, o que um texto sobre patrocínio da obra deveria contextualizar. Barrar; se houver pauta, refazer como 'patrocinadores do Juventus para a volta à A1' com ângulo e data atuais.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Notícia antiga apresentada como atual",
+    "Contexto de polêmica das obras omitido"
+   ],
+   "motivo": "Barrar por falta de novidade; reaproveitar só com ângulo atual."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "SAF: 80% grupo investidor (Inter Holding, Ronaldo e Roberto Carlos; Enrico Ambrogini majoritário) e 20% associação; falta CNPJ e registros na FPF e na CBF",
+    "fonte": "CBN Campinas 30/12; Metrópoles 29/12; Agência Razão (ge) 29/12",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Danilo Barcelos, LE, 35 anos, ex-Ponte Preta, primeira contratação oficial; Luiz Fabiano, goleiro, 21 anos, 1,92 m, contrato até o fim do Paulistão 2028; Willian Farias, Marthã, Isaque e Kauã Jesus; renovações Getúlio, Miguel Bianconi e técnico Matheus Costa",
+    "fonte": "Agência Razão (ge); CBN Campinas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cristovam, zagueiro de 20 anos, formado no Internacional, vindo do Fortaleza (sub-20 e sub-23)",
+    "fonte": "Gazeta de Limeira, 29/12",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia na A2 em 16/01 (sábado) contra o Ituano, 16h, em Limeira",
+    "fonte": "Agência Razão (ge)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Até R$ 20 milhões nos 2 primeiros anos e aportes superiores a R$ 450 milhões em 10 anos; 'em até oito temporadas' para outro patamar",
+    "fonte": "BP Money",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "chegou ao fim da papelada da SAF. Os últimos documentos de constituição foram assinados na noite de 28 de dezembro,",
+    "certo": "avançou na papelada da SAF. Documentos de constituição foram assinados nos últimos dias,",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "conclui a papelada da SAF",
+    "certo": "assina documentos da SAF",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "conclui SAF e anuncia",
+    "certo": "assina SAF e anuncia",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "assinou os últimos documentos",
+    "certo": "assinou documentos da SAF",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "assina os últimos documentos da SAF",
+    "certo": "assina documentos da SAF",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "concluiu a assinatura dos documentos da SAF",
+    "certo": "assinou documentos da SAF",
+    "fonte": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf"
+   },
+   {
+    "trecho": "No dia anterior, a Gazeta de Limeira confirmou o zagueiro Cristovam",
+    "certo": "Outro reforço é o zagueiro Cristovam (Gazeta de Limeira, 29/12)",
+    "fonte": "https://www.gazetadelimeira.com.br/noticia/esportes/2026/12/inter-de-limeira-contrata-zagueiro-do-fortaleza/x3nx?preview="
+   },
+   {
+    "trecho": " O grupo também assume dívidas estimadas em cerca de R$ 8,5 milhões.",
+    "certo": "",
+    "fonte": "não confirmado"
+   },
+   {
+    "trecho": "chegar à Série A do Brasileiro em até oito temporadas",
+    "certo": "elevar o clube a outro patamar em até oito temporadas",
+    "fonte": "BP Money"
+   },
+   {
+    "trecho": "e projeção de mais de R$ 450 milhões em dez anos, ligada a metas e não como aporte garantido.",
+    "certo": "e aportes superiores a R$ 450 milhões em dez anos, segundo o projeto divulgado.",
+    "fonte": "BP Money"
+   },
+   {
+    "trecho": "passou por Fluminense, Atlético-MG, Vasco, Botafogo e Ponte Preta e se disse \"honrado e privilegiado\" ao chegar.",
+    "certo": "é ex-Ponte Preta.",
+    "fonte": "não confirmado"
+   },
+   {
+    "trecho": " e foi formado nas bases de Athletico-PR e Botafogo-RJ.",
+    "certo": ".",
+    "fonte": "não confirmado"
+   }
+  ],
+  "motivo": "Data da assinatura diverge entre as fontes e vários números e aspas não foram confirmados; texto deve ficar só no que é seguro.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": false,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Data da assinatura divergente",
+    "Números de investimento só em 1 fonte (atribuir)",
+    "Aspa não confirmada"
+   ],
+   "motivo": "Aprovado após as correções."
+  }
+ }
+}
