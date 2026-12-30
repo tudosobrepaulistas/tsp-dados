@@ -1,0 +1,435 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Chave P7/P8: 1º G8 x 2º G7 e 1º G7 x 2º G8, em 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 8 em Sorocaba (Walter Ribeiro): Corinthians, Cerrado-GO, Real Soccer, Tirol-CE",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 11h Cerrado; qua 6/1 21h Tirol; sáb 9/1 10h Real Soccer, todos em Sorocaba",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 7 (Embu): América-RN, Monte Roraima, Referência, Sertãozinho; históricos 2022-26 batem",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians 2022-26: 3ª fase, 3ª fase, campeão 2024 (1x0 Cruzeiro), vice 2025 (3x2 SPFC), 2ª fase 2026; 11 títulos (maior campeão)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/copinha-lista-campeoes-historia/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Cerrado e Real Soccer na Record/R7/RecordPlus; Tirol no YouTube Paulistão e CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os dados batem com a tabela oficial da FPF (api/copinha.json). Página da FPF não abriu no WebFetch (bloqueada); conferido pelo espelho oficial api/copinha.json.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): redator deve achar foto autorizada (regra 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão ainda sem link de transmissão (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Palmeiras líder do grupo em Barueri em 2024 (9 pts), 2025 (7) e 2026 (9)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 25 em Barueri (Arena Crefisa): Palmeiras, Pinheiro-MA, Cascavel-PR, Santa Cruz-PE",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: ter 5/1 21h Pinheiro; sex 8/1 21h Cascavel; seg 11/1 19h Santa Cruz",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G25 x 2º G26 (Fluminense de Feira, Juventude, São Paulo-AP, Sfera), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Históricos de Cascavel, Santa Cruz, Juventude e Palmeiras 2022-26 (2 títulos, 3ª fase 2024, quartas 2025 e 2026)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Finais: 2023 Palmeiras 2x1 América-MG; 2022 Santos 0x4 Palmeiras",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mata-mata em jogo único; empate vai direto aos pênaltis",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Pinheiro e Santa Cruz no YouTube Paulistão e CazéTV; Cascavel no R7/RecordPlus",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Verdão joga em casa e, se passar,",
+    "certo": "o Verdão joga em Barueri e, se passar,",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Palmeiras joga a Copinha 2027 em casa, em Barueri, e",
+    "certo": "Palmeiras joga a Copinha 2027 em Barueri e",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Barueri é só a sede do Grupo 25; a FPF não a define como a casa do Palmeiras (mandante). 'Em casa' não é confirmável: sai do subtítulo e da meta description. Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): redator deve achar foto autorizada (regra 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão ainda sem link de transmissão (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Chave: 1º G15 x 2º G16 e 1º G16 x 2º G15, em 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 15 em São Carlos (Est. Prof. Luiz Augusto de Oliveira): São Paulo, Quixadá-CE, Capitão Poço-PA, Grêmio São-Carlense",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 19h Quixadá; qui 7/1 17h Capitão Poço; dom 10/1 11h Grêmio São-Carlense",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 16 (Paulínia): Avaí, Noroeste, Paulinense, São José-RS; históricos batem",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo 2022-26: semi, 3ª fase, oitavas, campeão 2025 (3x2 Corinthians), vice 2026 (1x2 Cruzeiro)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2026 Cruzeiro 2x1 São Paulo (título do vídeo oficial do canal Paulistão)",
+    "fonte": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TxMCpizCnZs&format=json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Local da final de 2026: Pacaembu (CNN Brasil e Gazeta Esportiva, citadas no lote anterior)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/copinha-lista-campeoes-historia/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "TV: Quixadá YouTube+CazéTV; Capitão Poço R7/RecordPlus; Grêmio São-Carlense Record/R7/RecordPlus",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: miniatura do vídeo oficial do canal Paulistão (oEmbed confirma título e autor); imagem mostra lance Cruzeiro (azul) x São Paulo (branco)",
+    "fonte": "https://www.youtube.com/watch?v=TxMCpizCnZs",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Foto: Reprodução/YouTube Paulistão (FPF)",
+    "certo": "Foto: Reprodução / Paulistão (FPF)",
+    "fonte": "https://www.youtube.com/watch?v=TxMCpizCnZs"
+   }
+  ],
+  "motivo": "Tudo confere. Crédito ajustado ao padrão da regra 29.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é miniatura de vídeo da FPF (regra 29a): redator confirma que serve; link de transmissão do YouTube dos jogos ainda não existe (regra 18)."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Chave: 1º G18 x 2º G17 e 1º G17 x 2º G18, em 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 18 em Araras (Est. Dr. Hermínio Ometto): Santos, Olímpica de Itabaiana-SE, Porto Vitória-ES, União São João",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 19h Olímpica; qua 6/1 17h30 Porto Vitória; sáb 9/1 19h União São João",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 17 (Cosmópolis): Água Santa, Madureira-RJ, Remo-PA, Sports; históricos batem",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 2022-26: vice, semi, oitavas, 3ª fase, oitavas",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos campeão em 1984, 2013 e 2014",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/copinha-lista-campeoes-historia/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Olímpica e União SJ no YouTube+CazéTV; Porto Vitória R7/RecordPlus",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Sports, que estreia no recorte, caiu na 1ª fase em 2026",
+    "certo": "o Sports só tem a edição de 2026 no recorte, quando caiu na 1ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Para o Santos, evitar o Água Santa pode depender de quem ficar em primeiro em cada grupo.",
+    "certo": "O cruzamento só se define pela classificação final dos dois grupos.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "A campanha de 2022 a 2026 é boa, mas com sensação de que falta o último passo:",
+    "certo": "A campanha de 2022 a 2026 teve altos e baixos:",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Falta transformar regularidade em mata-mata longo.",
+    "certo": "Em 2027, o desafio é voltar a ir além das oitavas.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Sports consta na base com 1ª fase em 2026 (não 'estreia'); frase sobre evitar o Água Santa é especulação sem sentido (depende só da posição final); 'falta o último passo/falta transformar' é opinião negativa do TSP (regra 9).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): redator deve achar foto autorizada (regra 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão ainda sem link de transmissão (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Chave: 1º G19 x 2º G20, em 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 19 em Guarulhos (Est. Antônio Soares de Oliveira): Flamengo-SP, Campo Grande-MS, Ceará, XV de Piracicaba",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 12h45 Campo Grande; qui 7/1 15h XV; dom 10/1 15h Ceará",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Flamengo-SP em Guarulhos 2022-26: 2ª fase, 2ª fase, 1ª fase (3º), oitavas (1º, 7 pts), 3ª fase (1º, 7 pts)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 20 (Terceiro Milênio): Portuguesa, Retrô-PE, Tailândia-PA, Terceiro Milênio; históricos batem",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV 2ª fase de 2022 a 2025; Ceará quartas 2026; Campo Grande sem edição registrada",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: os três jogos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido 'Corvo' do Flamengo-SP: não consta na base nem em fonte aberta",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Corvo, de Guarulhos, enfrenta",
+    "certo": "Time da casa, em Guarulhos, enfrenta",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "Corvo",
+    "certo": "Estádio Antônio Soares de Oliveira",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "um clube que tem crescido jogando em casa.",
+    "certo": "um clube que passou do grupo em quatro das últimas cinco edições.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "A campanha subiu aos poucos:",
+    "certo": "A campanha oscilou:",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Apelido 'Corvo' não confirmável: sai do subtítulo e da tag. 'Crescido/subiu aos poucos' não bate: 2025 (oitavas) foi melhor que 2026 (3ª fase) e 2024 caiu na 1ª fase; a trajetória oscilou.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): redator deve achar foto autorizada (regra 25/29) antes de publicar.",
+    "Jogos no YouTube Paulistão ainda sem link de transmissão (regra 18): inserir o link quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Chave: 1º G31 x 2º G32 e 1º G32 x 2º G31, em 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 31 em Santo André (Est. Pref. Bruno José Daniel): Cruzeiro, Treze-PB, Amadense-SE, Santo André",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: ter 5/1 15h Treze; sex 8/1 19h Amadense; seg 11/1 21h Santo André",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santo André 3ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 32 (Ibrachina Arena, SP): Atlético-GO, Brasiliense, Ibrachina, Paysandu; Ibrachina semifinal em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzeiro 2023-26: oitavas, vice (0x1 Corinthians), quartas, campeão 2026 (2x1 São Paulo); duas finais",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2026 Cruzeiro 2x1 São Paulo (título do vídeo oficial do canal Paulistão)",
+    "fonte": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TxMCpizCnZs&format=json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Treze R7/RecordPlus; Amadense e Santo André YouTube+CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: miniatura do vídeo oficial da final no canal Paulistão",
+    "fonte": "https://www.youtube.com/watch?v=TxMCpizCnZs",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "que tem a zebra Ibrachina, semifinalista de 2026",
+    "certo": "que tem o Ibrachina, semifinalista de 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "O Ibrachina foi a surpresa de 2026, com semifinal.",
+    "certo": "O Ibrachina chegou à semifinal em 2026.",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   },
+   {
+    "trecho": "O histórico recente é de ascensão:",
+    "certo": "O histórico recente é de campanhas fortes:",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Fatos conferem. 'Zebra/surpresa' é rótulo opinativo; 'ascensão' não bate (vice em 2024, quartas em 2025, depois título).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é miniatura de vídeo da FPF (regra 29a); link de transmissão do YouTube ainda inexistente (regra 18)."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (api/copinha.json), sem tema sensível, sem aspas, sem veículo citado."
+  }
+ }
+}

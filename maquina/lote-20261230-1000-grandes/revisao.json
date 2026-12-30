@@ -1,0 +1,260 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Clubes acertaram novo empréstimo; falta Santos fechar com o jogador (O Tempo, Terra: 'acertaram')",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/29/saiba-detalhes-do-acordo-entre-cruzeiro-e-santos-por-novo-emprestimo-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos paga 100% (salário+luvas ~R$ 3 mi/mês); em 2026 dividido entre os clubes",
+    "fonte": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Compra obrigatória de 5 mi de euros (~R$ 30 mi) se atuar em 60% dos jogos em 2027",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/29/saiba-detalhes-do-acordo-entre-cruzeiro-e-santos-por-novo-emprestimo-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: Santos 65 jogos, Gabigol 53 (81,5%), 26 gols",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/29/saiba-detalhes-do-acordo-entre-cruzeiro-e-santos-por-novo-emprestimo-de-gabigol",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empréstimo atual termina em 31/12; reapresentação ao Cruzeiro em 2/1 sem acerto; contrato com o Cruzeiro até dez/2028",
+    "fonte": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/saiba-as-condicoes-do-novo-emprestimo-de-gabigol-ao-santos,d5b2bb0d00b826a478d809fe622205a018ni0p7q.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Everton (Chile), segunda fase, fevereiro (16 e 23/2)",
+    "fonte": "https://santistas.net/noticias-do-santos/santos-enfrenta-o-everton/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em 2026, a conta era dividida entre os dois clubes, com a maior parte no Cruzeiro.",
+    "certo": "Em 2026, a conta era dividida entre os dois clubes.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html"
+   },
+   {
+    "trecho": "aceitou emprestar sem receber compensação imediata e ainda deixa de arcar com a folha de um jogador que tem contrato até o fim de 2028.",
+    "certo": "mudou de posição e aceitou emprestar, deixando de arcar com a folha de um jogador que tem contrato até dezembro de 2028.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html"
+   },
+   {
+    "trecho": "Para Cuca, que começa a temporada com pouco tempo de trabalho antes da estreia no Paulistão, manter o artilheiro",
+    "certo": "Para Cuca, manter o artilheiro",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/29/saiba-detalhes-do-acordo-entre-cruzeiro-e-santos-por-novo-emprestimo-de-gabigol"
+   },
+   {
+    "trecho": "O Santos está perto de manter Gabigol em 2027.",
+    "certo": "O Santos está perto de manter Gabigol em 2027, segundo informações publicadas em 28 e 29 de dezembro.",
+    "fonte": "https://www.otempo.com.br/sports/cruzeiro/2026/12/29/saiba-detalhes-do-acordo-entre-cruzeiro-e-santos-por-novo-emprestimo-de-gabigol"
+   }
+  ],
+  "motivo": "Fatos centrais confirmados por O Tempo, Terra e Lance. Corrigidos: 'maior parte no Cruzeiro' e 'sem compensação imediata' (nenhuma fonte diz), pressão de tempo de Cuca (sem fonte) e data explícita (fato de 1 a 2 dias). Gabigol 26 gols é do O Tempo/Terra (NSC Total diz 25; atribuído ao O Tempo no texto, ok).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Gabigol: NSC Total cita 25 gols; O Tempo e Terra, 26.",
+    "Foto pendente: conferir que a id 452bc28ade mostra mesmo o Gabigol."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Aspas 'três meses positivos... felizes' e 'nunca joguei a Libertadores' (amistoso beneficente em 20/12)",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "11 jogos, 526 min, 2 gols, 1 assistência; chegou em setembro; sob Cuca; Libertadores volta após 6 anos",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Renovação até dez/2027, modelo de Neymar, sem anúncio, valores não divulgados",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/philippe-coutinho-aceita-proposta-e-vai-renovar-com-o-santos-ate-o-fim-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Amizade com Neymar, vaga na Libertadores e adaptação à cidade pesaram",
+    "fonte": "https://www.nsctotal.com.br/esportes/santos-encaminha-acerto-com-ex-vasco-e-avanca-por-ex-flamengo-para-libertadores-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos negocia Gabigol (empréstimo do Cruzeiro)",
+    "fonte": "https://www.nsctotal.com.br/esportes/santos-encaminha-acerto-com-ex-vasco-e-avanca-por-ex-flamengo-para-libertadores-2027",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o meia falou em zona mista e resumiu a passagem",
+    "certo": "o meia falou sobre a passagem e a resumiu",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html"
+   },
+   {
+    "trecho": "Não é um número de protagonista, mas a ideia do clube era manter o grupo que atravessou a reta final do ano, com Neymar à frente.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/santos/coutinho-declara-ter-tido-meses-felizes-no-santos-comenta-renovacao-e-libertadores.html"
+   },
+   {
+    "trecho": "O modelo seria o mesmo adotado com o camisa 10: extensão de um ano.",
+    "certo": "O modelo seria o mesmo adotado com Neymar: extensão de um ano.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/philippe-coutinho-aceita-proposta-e-vai-renovar-com-o-santos-ate-o-fim-de-2027/"
+   },
+   {
+    "trecho": "está encaminhada, e a possibilidade",
+    "certo": "está encaminhada, segundo reportagens de 23 e 28 de dezembro, e a possibilidade",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/philippe-coutinho-aceita-proposta-e-vai-renovar-com-o-santos-ate-o-fim-de-2027/"
+   }
+  ],
+  "motivo": "Aspas e números conferem. Corrigidos: 'zona mista' (a fonte fala em evento no instituto dele), frase de opinião sem fonte sobre a ideia do clube, 'camisa 10' (a fonte diz só Neymar) e data das reportagens (7 e 2 dias).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Redação deve conferir no dia se o Santos já anunciou a renovação.",
+    "A parte 'quem o representa conversava com o clube' não foi achada literal no trecho lido; vem do Lance! de 21/12."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Proposta até fim de 2027, corte de ~50%, prorrogação por metas (Meu Timão via Itatiaia)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-mostra-otimismo-para-renovar-com-andre-ramalho-entenda-o-cenario/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "96 jogos, 84 titular, 2 gols, 1 assistência; títulos 2025/2026; PSV, julho/2024; Seedorf em outubro; 3x1 Grêmio em 29/11",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Angileri, Vitinho e Kaio César na lista de Seedorf; Kaio César pertence ao Al-Hilal",
+    "fonte": "https://www.nsctotal.com.br/esportes/seedorf-pede-lista-com-quatro-jogadores-ao-corinthians-para-2027-mas-negociacoes-travam",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 2/1; estreia no Paulistão em 9/1 (sábado, 16h, Novorizontino, Neo Química Arena)",
+    "fonte": "https://www.brasileirao.com.br/corinthians-estreia-paulistao-2027-contratos + dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e a estreia no Paulistão é em 10 de janeiro.",
+    "certo": "e a estreia no Paulistão é em 9 de janeiro, contra o Novorizontino.",
+    "fonte": "https://www.brasileirao.com.br/corinthians-estreia-paulistao-2027-contratos"
+   },
+   {
+    "trecho": "A estreia é em 10 de janeiro. O elenco se reapresenta em 2 de janeiro.",
+    "certo": "A estreia é em 9 de janeiro, contra o Novorizontino. O elenco se reapresenta em 2 de janeiro.",
+    "fonte": "https://www.brasileirao.com.br/corinthians-estreia-paulistao-2027-contratos"
+   },
+   {
+    "trecho": "Kaio César, que é emprestado pelo Al-Hilal,",
+    "certo": "Kaio César, do Al-Hilal,",
+    "fonte": "https://www.nsctotal.com.br/esportes/seedorf-pede-lista-com-quatro-jogadores-ao-corinthians-para-2027-mas-negociacoes-travam"
+   },
+   {
+    "trecho": "Antes da chegada de Seedorf, em outubro, a expectativa era de que Ramalho deixasse o clube. Com o novo técnico,",
+    "certo": "Com a chegada de Seedorf, em outubro,",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html"
+   },
+   {
+    "trecho": " É considerado uma liderança do vestiário, característica que pesa em um ano de reformulação.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html"
+   },
+   {
+    "trecho": "A expectativa era de que as conversas avançassem nos dias seguintes, mas não há anúncio do clube.",
+    "certo": "Em 22 de dezembro, não havia anúncio do clube; reportagens de 23 de dezembro já tratavam o acordo como encaminhado.",
+    "fonte": "https://www.terra.com.br/esportes/corinthians/corinthians-renova-com-andre-ramalho-apos-corte-de-50-no-salario,341a6b61713c5b04ce2713dbef735ef21nyfcqxc.html"
+   },
+   {
+    "trecho": "O clube demonstra otimismo e trabalha",
+    "certo": "O clube demonstrou otimismo em 22 de dezembro e trabalha",
+    "fonte": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html"
+   }
+  ],
+  "motivo": "Erro de fato: estreia é 9/1 contra o Novorizontino (base e Lance/brasileirao.com.br), não 10/1. Cortados 'emprestado', expectativa anterior de saída e 'liderança do vestiário' (nenhuma fonte). Fontes têm 8 dias: datas explicitadas. Há reportagens de 23/12 (Terra, Tudo Timão) dizendo que renovou; uma delas fala em anúncio oficial, não confirmado em fonte da lista. Humano deve conferir o estado atual antes de publicar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Possível anúncio oficial já feito (Tudo Timão, 23/12, diz que o clube anunciou; Terra diz só 'encaminhou'). Conferir no site do Corinthians antes de publicar; se renovou, a matéria vira notícia velha.",
+    "Fonte principal tem 8 dias."
+   ],
+   "motivo": "Conflito entre fontes sobre o estado da renovação e fato com 8 dias."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Cícero Souza conduz conversa; reunião no Natal sem acordo; decisão em janeiro (Itatiaia); presidente eleito Marcelo Portugal Gouvêa aprova com redução de vencimentos",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-e-lucas-moura-permanecem-sem-acordo-sobre-renovacao-de-contrato/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reunião no CT da Barra Funda marcada para 25/12; família adaptada; disposição em outubro de reduzir salário; sondagens de MLS e Monterrey; 24 jogos, 4 gols, 1 assistência",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-reuniao-lucas-renovacao-contrato/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato até 31/12/2026; Guanaes técnico em 2027",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-marca-reuniao-para-definir-futuro-de-lucas-moura.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 2/1; estreia contra o Mirassol em 10/1 no Morumbis",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-data-reapresentacao-elenco-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A Itatiaia apurou que a decisão final deve ficar para janeiro.",
+    "certo": "A Itatiaia apurou, em 28 de dezembro, que a decisão final deve ficar para janeiro.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-e-lucas-moura-permanecem-sem-acordo-sobre-renovacao-de-contrato/"
+   }
+  ],
+  "motivo": "Conferido. Corte: títulos desde 2023 não estão em nenhuma fonte. Data da apuração explicitada (2 dias). Observação: 'pré-contrato com qualquer clube' é regra geral, sem fonte na lista; mantido por ser norma do futebol.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Conferir no dia se houve acordo, pois o contrato vence amanhã."
+   ],
+   "motivo": ""
+  }
+ }
+}

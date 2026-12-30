@@ -1,0 +1,74 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final em 18/10/2026 (domingo), Tietê: 1x1 (jogo 2), pênaltis 5x4; jogo 1 1x1; gols Wendell 23' (cabeça, escanteio de Gustavinho) e Igor Pires 48' do 2º tempo",
+    "fonte": "https://www.band.com.br/esportes/taubate-vence-comercial-tiete-e-conquista-titulo-do-paulista-sub-20",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Acesso dos dois finalistas à Série A 2027",
+    "fonte": "https://www.band.com.br/esportes/taubate-vence-comercial-tiete-e-conquista-titulo-do-paulista-sub-20",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Taubaté 0x0 (Americana) e 3x2 no Joaquinzão sobre o Rio Branco; Ratão 8', Caio Matheus, pênalti, goleiro expulso; Comercial 5x1 Brasilis no agregado",
+    "fonte": "https://www.band.com.br/esportes/ec-taubate-vence-rio-branco-e-garante-acesso-a-elite-do-paulista-sub-20",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte TSP: 234 jogos, 597 gols, 45 clubes, 04/06 a 18/10; Comercial 44 pts (18j, 13V, 5E); Taubaté 3º com 34 pts (9V 7E 2D, 33x14)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alberto Félix comandou o Taubaté em 2025 e voltou (30/09/2026) para o A2 2027",
+    "fonte": "dados/mercado.json (Futebol Interior)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Taubaté tem um título na base em 2026. O Sub-20 do Taubaté foi campeão",
+    "certo": "Na retrospectiva da base paulista de 2026, o Taubaté tem um título para guardar. O Sub-20 do Taubaté foi campeão",
+    "fonte": "https://www.band.com.br/esportes/taubate-vence-comercial-tiete-e-conquista-titulo-do-paulista-sub-20"
+   },
+   {
+    "trecho": "Na semifinal, o Taubaté tinha empatado por 0 a 0 com o Rio Branco, em Americana, e precisava vencer em casa.",
+    "certo": "Na fase que antecedeu a final, o Taubaté tinha empatado por 0 a 0 com o Rio Branco, em Americana, e decidiu em casa.",
+    "fonte": "https://www.band.com.br/esportes/ec-taubate-vence-rio-branco-e-garante-acesso-a-elite-do-paulista-sub-20"
+   },
+   {
+    "trecho": "na outra semifinal",
+    "certo": "na outra chave",
+    "fonte": "https://www.band.com.br/esportes/ec-taubate-vence-rio-branco-e-garante-acesso-a-elite-do-paulista-sub-20"
+   },
+   {
+    "trecho": "Na temporada passada, o Taubaté chegou às semifinais da Série A2 com Alberto Félix, técnico que está de volta ao comando para 2027.",
+    "certo": "O técnico Alberto Félix, que comandou o Taubaté em 2025, voltou ao clube em setembro de 2026 e comanda a equipe no Paulistão A2 de 2027.",
+    "fonte": "https://www.futebolinterior.com.br/saiba-quais-serao-os-treinadores-da-serie-a2-de-2027/"
+   },
+   {
+    "trecho": "Taubaté é campeão paulista Sub-20 da Série B: 5 a 4 nos pênaltis sobre o Comercial de Tietê",
+    "certo": "Retrospectiva 2026: Taubaté foi campeão paulista Sub-20 da Série B, com 5 a 4 nos pênaltis sobre o Comercial de Tietê",
+    "fonte": "https://www.band.com.br/esportes/taubate-vence-comercial-tiete-e-conquista-titulo-do-paulista-sub-20"
+   }
+  ],
+  "motivo": "Fatos e números do jogo e da base batem com a Band e com a base do TSP. Problema: o fato tem 73 dias e o texto o apresenta como notícia. Aprovado só como retrospectiva: título e lide corrigidos para deixar isso claro; data de 18 de outubro já explícita. Cortada a afirmação de semifinais da A2 (sem fonte) e 'semifinal' (a Band não usa o termo). Redação deve incluir a fonte Futebol Interior (treinadores da A2 2027) na lista de fontes. Se o redator não aceitar o enquadramento de retrospectiva, barrar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato de 18/10 (73 dias): só vale como retrospectiva.",
+    "As duas fontes são da Band; 'segunda fonte' é a base do TSP.",
+    "Atletas Sub-20, alguns menores: só fatos de jogo, sem dado pessoal."
+   ],
+   "motivo": "Fato antigo publicado como retrospectiva; já é rascunho."
+  }
+ }
+}
