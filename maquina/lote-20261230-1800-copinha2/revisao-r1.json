@@ -1,0 +1,382 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 19 em Guarulhos (Estádio Antônio Soares de Oliveira): XV de Piracicaba, Ceará, Flamengo-SP, Campo Grande",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 15h Ceará x XV; qui 7/1 15h Flamengo-SP x XV; dom 10/1 12h45 XV x Campo Grande (XV mandante na tabela)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2ª fase em 2022, 2023, 2024 e 2025; 1ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G19 x 2º G20 (Portuguesa, Retrô, Tailândia, Terceiro Milênio), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate da 1ª fase começa por vitórias, depois saldo de gols",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos três jogos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Nhô-Quim está no Grupo 19",
+    "certo": "O XV está no Grupo 19",
+    "fonte": "api/copinha.json (apelido não consta na tabela oficial)"
+   },
+   {
+    "trecho": "É uma estreia em dia útil e longe de Piracicaba, o que muda a conta para quem pretende acompanhar o time de perto.",
+    "certo": "É uma estreia em dia útil, em Guarulhos, o que muda a conta para quem pretende acompanhar o time de perto.",
+    "fonte": "api/copinha.json (espelho da tabela oficial da FPF, gerado em 30/12/2026)"
+   },
+   {
+    "trecho": "Dois jogos às 15h em dias de semana e um domingo no meio da manhã:",
+    "certo": "Dois jogos às 15h em dias de semana e um domingo às 12h45:",
+    "fonte": "api/copinha.json (jogo do dia 10/01 às 12:45)"
+   },
+   {
+    "trecho": "É o retrato de um time que costuma passar do grupo, mas ainda não encontrou o caminho para as oitavas de final.",
+    "certo": "Nas edições registradas, o time costuma passar do grupo, mas não foi além da 2ª fase.",
+    "fonte": "api/copinha.json (times.xv-de-piracicaba.hist)"
+   }
+  ],
+  "motivo": "Datas, dias da semana, horários, estádio, grupo, histórico, chave e TV batem com api/copinha.json. Corrigidos: apelido sem fonte, 'longe de Piracicaba' (sem fonte), 12h45 descrito como 'meio da manhã' (erro) e conclusão opinativa sobre o histórico. Título cumpre a promessa (jogos, grupo e onde assistir estão no corpo). foto_pendente não descreve foto não vista.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem aposta, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 em Votuporanga (Arena Dr. Plínio Marin): Mirassol, Fortaleza, Votuporanguense, Paulistano-MT",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 18h15 Fortaleza x Mirassol; qua 6/1 18h45 Votuporanguense x Mirassol; sáb 9/1 16h Mirassol x Paulistano-MT (Mirassol mandante)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 quartas, 2023 oitavas, 2024 2ª fase, 2025 e 2026 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G1 x 2º G2 (América-RJ, Guarani, José Bonifácio, Olímpico-SE), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos três jogos; ingressos fpf.soudaliga.com.br, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Copinha 2027: Mirassol quer repetir a 3ª fase em Votuporanga; veja grupo, jogos e onde assistir",
+    "certo": "Copinha 2027: Mirassol, 3ª fase nas duas últimas edições, joga em Votuporanga; veja grupo, jogos e onde assistir",
+    "fonte": "api/copinha.json (times.mirassol.hist); 'quer repetir' é intenção sem fonte"
+   },
+   {
+    "trecho": "O Mirassol chega à Copinha 2027 com a meta de manter o nível das duas últimas edições, em que parou na 3ª fase.",
+    "certo": "O Mirassol chega à Copinha 2027 depois de parar na 3ª fase nas duas últimas edições.",
+    "fonte": "api/copinha.json (times.mirassol.hist); 'meta' não tem fonte"
+   },
+   {
+    "trecho": "É uma trajetória de clube que quase sempre vence ao menos um mata-mata, sinal de base organizada e de um torneio em que o grupo costuma ser superado.",
+    "certo": "Em todas as edições registradas, o Mirassol passou do grupo.",
+    "fonte": "api/copinha.json (times.mirassol.hist: nenhuma 1ª fase)"
+   },
+   {
+    "trecho": "O Votuporanguense é o anfitrião da sede, e isso tende a levar público ao estádio.",
+    "certo": "A sede do grupo é Votuporanga, na Arena Dr. Plínio Marin.",
+    "fonte": "api/copinha.json (grupos[1])"
+   },
+   {
+    "trecho": ", jogo que promete ser o mais movimentado do grupo.",
+    "certo": ".",
+    "fonte": "sem fonte (previsão do redator)"
+   },
+   {
+    "trecho": "Dois jogos no fim da tarde e noite e um sábado à tarde: o calendário favorece quem quer ir ao estádio depois do trabalho.",
+    "certo": "Os dois primeiros jogos começam às 18h15 e 18h45, e o terceiro, num sábado, às 16h.",
+    "fonte": "api/copinha.json (jogos do grupo 1)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo, histórico, chave e TV batem. Saem: 'meta'/'quer repetir' (intenção sem fonte), 'base organizada', 'anfitrião da sede' do Votuporanguense (não consta na tabela), previsão 'o mais movimentado' e conclusão opinativa sobre o calendário. Título corrigido para cumprir a promessa com fato.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem aposta, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 14 em Cravinhos (Estádio José Vessi): Botafogo-SP, Coritiba, I9, União ABC",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 16h45 Coritiba x Botafogo-SP; qua 6/1 18h45 I9 x Botafogo-SP; sáb 9/1 16h45 Botafogo-SP x União ABC (mandante)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 e 2023 1ª fase, 2024 oitavas, 2025 2ª fase, 2026 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G14 x 2º G13 (Botafogo-RJ, Capivariano, Comercial, QFC-RN), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão no YouTube nos três jogos; ingressos fpf.soudaliga.com.br, preços não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "vai encontrar a equipe sub-20 do clube de Ribeirão Preto, que estreia",
+    "certo": "vai encontrar a equipe sub-20 do clube, que estreia",
+    "fonte": "api/copinha.json (cidade-sede do clube não consta na tabela)"
+   },
+   {
+    "trecho": "com o time de Ribeirão Preto como mandante na tabela.",
+    "certo": "com o Botafogo-SP como mandante na tabela.",
+    "fonte": "api/copinha.json (jogo 9/1: botafogo-sp x uniao-abc)"
+   },
+   {
+    "trecho": "A curva é de crescimento, e a base busca consolidar esse patamar.",
+    "certo": "O melhor resultado do período foram as oitavas de final, em 2024.",
+    "fonte": "api/copinha.json (times.botafogo-sp.hist); 2024 > 2025, logo não há curva de crescimento"
+   },
+   {
+    "trecho": "segundo do Grupo 13 (Botafogo, Capivariano, Comercial ou QFC)",
+    "certo": "segundo do Grupo 13 (Botafogo-RJ, Capivariano, Comercial ou QFC-RN)",
+    "fonte": "api/copinha.json (times: botafogo uf RJ; qfc uf RN)"
+   },
+   {
+    "trecho": "que pode ser um rival de Ribeirão Preto ou da região.",
+    "certo": "que joga em Ribeirão Preto.",
+    "fonte": "api/copinha.json (grupos[13].sede)"
+   },
+   {
+    "trecho": "1º lugar pega o 2º do Grupo 13, que tem Botafogo, Capivariano, Comercial e QFC",
+    "certo": "1º lugar pega o 2º do Grupo 13, que tem Botafogo-RJ, Capivariano, Comercial e QFC-RN",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo, histórico, chave e TV batem. Saem: 'clube de Ribeirão Preto' (não consta), 'time de Ribeirão Preto' como mandante, 'curva de crescimento' (o histórico não cresce: 2024 oitavas, 2025 2ª fase) e especulação sobre rival. 'Botafogo' do Grupo 13 é o carioca e precisa ser distinguido do Botafogo-SP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem aposta, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 3 em São José do Rio Preto (Estádio Benedito Teixeira): Grêmio, América de Rio Preto, Athletic-MG, Araucária",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: sáb 2/1 15h Grêmio x Araucária; ter 5/1 11h Athletic-MG x Grêmio; sex 8/1 11h América de Rio Preto x Grêmio",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 e 2023 3ª fase, 2024 oitavas, 2025 e 2026 semifinal",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G3 x 2º G4 (Goiás, Juventude Samas, Olímpia, Red Bull Bragantino), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: jogo de 8/1 no YouTube Paulistão e CazéTV; os outros dois só no canal Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio é do RS (times.gremio.uf)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Tricolor gaúcho está no Grupo 3",
+    "certo": "O Grêmio (RS) está no Grupo 3",
+    "fonte": "api/copinha.json (times.gremio.uf=RS; apelido não consta)"
+   },
+   {
+    "trecho": "O Grêmio volta à Copinha 2027 como um dos nomes de peso entre os clubes de fora de São Paulo.",
+    "certo": "O Grêmio volta à Copinha 2027 depois de duas semifinais seguidas.",
+    "fonte": "api/copinha.json (times.gremio.hist)"
+   },
+   {
+    "trecho": "em São José do Rio Preto, no interior paulista.",
+    "certo": "em São José do Rio Preto.",
+    "fonte": "api/copinha.json (grupos[3])"
+   },
+   {
+    "trecho": "Duas semifinais seguidas colocam o clube entre os mais constantes do torneio nesse período.",
+    "certo": "Nas cinco edições registradas, o clube chegou ao menos à 3ª fase em todas.",
+    "fonte": "api/copinha.json (times.gremio.hist)"
+   },
+   {
+    "trecho": ", o dono da casa.",
+    "certo": ".",
+    "fonte": "sem fonte ('anfitrião' não consta na tabela)"
+   },
+   {
+    "trecho": "O ponto de atenção é o horário das 11h, no meio da semana: para o torcedor do Rio Grande do Sul é o mesmo horário de Brasília, mas jogo cedo e calor do interior paulista costumam testar as equipes.",
+    "certo": "Os dois jogos seguintes são às 11h, em dias de semana: terça-feira, 5, e sexta-feira, 8.",
+    "fonte": "api/copinha.json (jogos do grupo 3)"
+   }
+  ],
+  "motivo": "Datas, dias, horários, estádio, grupo, histórico, chave e TV (CazéTV só no jogo de 8/1) batem. Saem: 'interior paulista' e 'dono da casa' (não constam), 'nome de peso/mais constantes' (juízo sem fonte), e a conclusão sobre calor/horário (especulação). 'gaúcho' mantido via UF=RS no espelho, em forma neutra.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem aposta, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 21 em Mogi das Cruzes (Estádio Pref. Francisco Ribeiro Nogueira): Vasco, Camaçariense, Barra-SC, Mogi das Cruzes",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 11h Vasco x Camaçariense (Vasco mandante, Record/R7/RecordPlus); qua 6/1 15h Barra-SC x Vasco; sáb 9/1 10h30 Mogi das Cruzes x Vasco (YouTube Paulistão e CazéTV)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2023 2ª fase, 2024 2ª fase, 2025 quartas, 2026 2ª fase; sem 2022",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G21 x 2º G22 (América-MG, Ferroviária, Itaquaquecetuba, Sobradinho), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Gigante da Colina está no Grupo 21",
+    "certo": "O Vasco está no Grupo 21",
+    "fonte": "api/copinha.json (apelido não consta)"
+   },
+   {
+    "trecho": "Mogi das Cruzes, que é o anfitrião da sede.",
+    "certo": "Mogi das Cruzes.",
+    "fonte": "api/copinha.json ('anfitrião' não consta na tabela)"
+   },
+   {
+    "trecho": "e o Vasco entra com o Camaçariense como mandante na tabela, embora todos os jogos aconteçam no mesmo estádio.",
+    "certo": "e o Vasco é o mandante na tabela da estreia, embora todos os jogos aconteçam no mesmo estádio.",
+    "fonte": "api/copinha.json (jogo 3/1: c=vasco, f=camacariense)"
+   },
+   {
+    "trecho": "O torcedor de fora de São Paulo deve prestar atenção ao horário de Brasília e ao fato de que sábado cedo, às 10h30, é a hora do jogo mais decisivo do grupo, contra o time da casa.",
+    "certo": "O jogo da rodada final, contra o Mogi das Cruzes, é no sábado, às 10h30, horário de Brasília.",
+    "fonte": "api/copinha.json (jogo 9/1)"
+   },
+   {
+    "trecho": " O desafio é consolidar a campanha de 2025.",
+    "certo": "",
+    "fonte": "sem fonte (juízo do redator)"
+   }
+  ],
+  "motivo": "Datas, dias, horários, estádio, grupo, histórico, chave e TV batem. Erro de fato: o Vasco é o mandante da estreia (a matéria dizia o Camaçariense). Saem: 'anfitrião da sede', 'jogo mais decisivo contra o time da casa', apelido e 'desafio' sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem aposta, sem veículo citado; texto aprovado depois das correções."
+  }
+ }
+}

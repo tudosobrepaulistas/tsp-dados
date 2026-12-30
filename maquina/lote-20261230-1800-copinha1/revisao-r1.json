@@ -1,0 +1,296 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 2 em José Bonifácio (Estádio Antônio Pereira Braga): America-RJ, Guarani, José Bonifácio, Olímpico-SE",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 15h America-RJ; qua 6/1 8h45 José Bonifácio; sáb 9/1 12h45 Olímpico-SE (Guarani listado como mandante)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: 2ª fase (2022, 2023, 2024), oitavas (2025), 3ª fase (2026)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G2 x 2º G1 (Fortaleza, Mirassol, Paulistano-MT, Votuporanguense), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e fecha a primeira fase em casa, no sábado, 9",
+    "certo": "e fecha a primeira fase como mandante no papel, no sábado, 9",
+    "fonte": "api/copinha.json (jogo G2 de 09/01 lista o Guarani como mandante, mas o estádio é o de José Bonifácio)"
+   },
+   {
+    "trecho": "A trajetória mostra um clube que passou a ir mais longe nas duas últimas campanhas, e é essa curva que o torcedor leva para 2027.",
+    "certo": "A melhor campanha do período foi a das oitavas de final, em 2025; em 2026 o clube parou na 3ª fase, uma etapa antes das oitavas, e é com esse retrato que o torcedor chega a 2027.",
+    "fonte": "api/copinha.json (hist guarani; fases_mata: 3ª fase vem antes das oitavas)"
+   },
+   {
+    "trecho": "um horário que exige rotina de madrugada para a delegação",
+    "certo": "um horário de manhã cedo",
+    "fonte": "api/copinha.json (jogo 06/01 08:45; opinião sem fonte)"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, chave e TV batem com a tabela. Erro de análise: 3ª fase vem ANTES das oitavas, então 2026 foi pior que 2025; o texto dizia que o clube foi mais longe nas duas últimas campanhas. Também 'em casa' no subtítulo é enganoso (jogo em José Bonifácio).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente, nenhuma foto descrita como vista): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (espelho api/copinha.json), sem tema sensível, sem aspas, sem veículo citado, sem aposta."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 9 em Franca (Estádio Dr. José Lancha Filho): Atlético-MG, Francana, Ponte Preta, União-TO",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: sáb 2/1 19h Atlético-MG; ter 5/1 21h Francana; sex 8/1 18h União-TO (Ponte mandante só contra União-TO)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 3ª fase 2022, 2024, 2025, 2026; 1ª fase 2023",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G9 x 2º G10 (Coimbra, CSE, Cuiabá, Meia-Noite), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: estreia no YouTube Paulistão e CazéTV; demais no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "um sinal de regularidade que poucos clubes têm",
+    "certo": "um sinal de regularidade no período",
+    "fonte": "api/copinha.json (comparação com outros clubes não conferida)"
+   },
+   {
+    "trecho": "É a estreia mais cedo no calendário entre os clubes campineiros e a única do grupo com transmissão também na CazéTV.",
+    "certo": "É a primeira estreia entre os clubes de Campinas na tabela (o Guarani abre em 3 de janeiro) e o único jogo do grupo com transmissão também na CazéTV.",
+    "fonte": "api/copinha.json (Ponte 02/01; Guarani 03/01; tv)"
+   }
+  ],
+  "motivo": "Fatos de calendário, grupo, histórico, chave e TV batem. Correções de redação: 'mais cedo' era ambíguo (é data, não hora) e 'poucos clubes' é comparação sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente, nenhuma foto descrita como vista): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (espelho api/copinha.json), sem tema sensível, sem aspas, sem veículo citado, sem aposta."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 11 em Jaú (Estádio Zézinho Magalhães): Bahia, Ji-Paraná, Novorizontino, XV de Jaú",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 21h Bahia; qui 7/1 19h XV de Jaú; dom 10/1 15h Ji-Paraná",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: oitavas 2022 e 2023, semifinal 2024, 2ª fase 2025 e 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G11 x 2º G12 (Comercial de Tietê, Ituano, Macapá, Náutico), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os fatos batem com a tabela da FPF (espelho api/copinha.json). Frases de opinião leves (ambiente, horário amigável) são aceitáveis.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente, nenhuma foto descrita como vista): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (espelho api/copinha.json), sem tema sensível, sem aspas, sem veículo citado, sem aposta."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 20 em São Paulo (Estádio Maria Felizarda): Portuguesa, Retrô, Tailândia, Terceiro Milênio",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: seg 4/1 19h Retrô; qui 7/1 16h45 Terceiro Milênio; dom 10/1 8h45 Tailândia",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 3ª fase 2022, 2024, 2025; 1ª fase 2023; 2ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G20 x 2º G19 (Campo Grande, Ceará, Flamengo-SP, XV de Piracicaba), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Grupo 20 joga todo na capital, na sede do Terceiro Milênio, e a Lusa tem a vantagem de disputar a primeira fase dentro da própria cidade.",
+    "certo": "O Grupo 20 joga todo na capital, no Estádio Maria Felizarda, e a Lusa disputa a primeira fase dentro da própria cidade.",
+    "fonte": "api/copinha.json (grupo 20: sede São Paulo, estádio Maria Felizarda; mando do Terceiro Milênio não consta)"
+   },
+   {
+    "trecho": "quem terminar em segundo pode cruzar com um dos times fortes do Grupo 19.",
+    "certo": "quem terminar em segundo enfrenta o líder do Grupo 19, enquanto o primeiro pega o segundo colocado.",
+    "fonte": "api/copinha.json (chave p19 e p20)"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, histórico, chave e TV batem. 'Sede do Terceiro Milênio' não está na tabela (o estádio é o Maria Felizarda) e 'times fortes' é juízo sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente, nenhuma foto descrita como vista): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (espelho api/copinha.json), sem tema sensível, sem aspas, sem veículo citado, sem aposta."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 4 em Olímpia (Estádio Municipal Maria Tereza Breda): Goiás, Juventude Samas, Olímpia, Red Bull Bragantino",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 20h Goiás; qua 6/1 19h Olímpia; sáb 9/1 18h45 Juventude Samas",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2ª fase 2022 e 2024; oitavas 2023, 2025 e 2026 (3 oitavas nas últimas 4 edições)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase: 1º G4 x 2º G3 (América de Rio Preto, Araucária, Athletic, Grêmio), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: todos no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma fpf.soudaliga.com.br; preços 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É o horário mais tardio da estreia entre os clubes paulistas do interior, e o time bragantino terá de encarar a noite com bola rolando longe de Bragança.",
+    "certo": "É uma estreia noturna, e o time bragantino joga longe de Bragança.",
+    "fonte": "api/copinha.json (Novorizontino, também do interior, estreia às 21h em 04/01)"
+   }
+  ],
+  "motivo": "Fatos de calendário batem, mas a afirmação 'horário mais tardio entre os paulistas do interior' é falsa: o Novorizontino estreia às 21h.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente, nenhuma foto descrita como vista): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF (espelho api/copinha.json), sem tema sensível, sem aspas, sem veículo citado, sem aposta."
+  }
+ }
+}

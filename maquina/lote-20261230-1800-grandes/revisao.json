@@ -1,0 +1,113 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovações de Natascha e Laís Estevam anunciadas na segunda-feira, 28/12/2026",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Natascha: 29 anos, chegou em 2023, 37 jogos, tricampeã paulista 2024-26, Copa do Brasil 2025, Supercopa 2026, Brasil Ladies Cup 2025 e 2026",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal contra o São Paulo: Natascha defendeu a 3ª cobrança do São Paulo, converteu a sua; 4 a 3 nos pênaltis na Arena Crefisa Barueri",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Natascha: longo afastamento por lesão e volta em alto nível",
+    "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-renova-com-goleira-natascha-craque-do-paulistao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laís: 26 anos, janeiro de 2023 vinda do Grêmio, 80 jogos, 22 gols (9, 8 e 5), 7 jogos pela Seleção, sem jogar em 2026 por lesão ligamentar no joelho, expectativa de voltar em 2027",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laís: chegou como atacante e atua também de volante e meia",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laís: gols em jogos decisivos, incluindo a virada por 2 a 1 no Derby do Brasileirão 2025 no Parque São Jorge (a fonte não diz que foi o gol da virada)",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "defendeu a terceira cobrança de pênalti, converteu a sua",
+    "certo": "defendeu a terceira cobrança do São Paulo, converteu a sua",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/"
+   },
+   {
+    "trecho": "Começou como atacante e foi recuada, passando a atuar de volante e de meia,",
+    "certo": "Chegou como atacante e passou a atuar também de volante e de meia,",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/ ('recuada' é interpretação do redator)"
+   },
+   {
+    "trecho": "Entre os gols dela com a camisa verde, um dos mais lembrados é o da virada por 2 a 1 no Derby do Brasileirão de 2025, no Parque São Jorge.",
+    "certo": "Ela também marcou na virada por 2 a 1 no Derby do Brasileirão de 2025, no Parque São Jorge.",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/ (cita gol dela nessa partida, sem dizer que foi o da virada nem 'o mais lembrado')"
+   },
+   {
+    "trecho": "Renovar antes de o calendário apertar é uma forma de blindar o grupo contra o assédio do mercado, justamente no momento em que o futebol feminino brasileiro vê atletas saírem para o exterior.",
+    "certo": "As duas renovações valem para a temporada de 2027.",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/ ; https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/ (a leitura sobre assédio do mercado não tem fonte)"
+   }
+  ],
+  "motivo": "Fatos do clube, do Lance! e da Gazeta conferidos. Corrigidos: pênalti defendido era a terceira cobrança do São Paulo; 'foi recuada' e 'gol mais lembrado' eram interpretação sem fonte; retirada a leitura de 'blindar contra o assédio do mercado'. Observação sobre o título: 'mantém a base do time feminino' é generalização para duas renovações (aceitável como chamada, mas o texto trata só de duas atletas e diz que o elenco ainda será completado).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): entra em fotos_a_trocar; só foto oficial do clube ou embed oficial (regras 25/29).",
+    "Lesão no joelho de Laís é fato do comunicado oficial; sem tema sensível."
+   ],
+   "motivo": "Fatos do comunicado oficial do clube e de Lance!/Gazeta; sem aspas; notícia de 28/12 com data explícita no texto."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Jogos do São Paulo no Paulistão 2027: Mirassol 10/1 20h30 (casa); Portuguesa 14/1 21h30 (fora); Corinthians 17/1 20h30 (casa); Santos 20/1 19h45 (fora); São Bernardo 23/1 20h30 (fora); Botafogo-SP 30/1 20h30 (casa); Palmeiras 6/2 16h (casa); Novorizontino 14/2 20h30 (fora)",
+    "fonte": "dados/jogos/paulistao_a1.json (tabela detalhada da FPF) e https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Título e subtítulo: 3 clássicos antes de 7/2 (Corinthians 17/1, Santos 20/1, três dias depois; Palmeiras 6/2 em casa); 4 em casa e 4 fora",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafael Guanaes técnico do São Paulo em 2027 e ex-Mirassol; Lance! de 25/12: reforços negociados, nenhum confirmado, ao menos nove saídas",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título verdadeiro e cumprido: as oito rodadas estão listadas com data e horário, e as datas dos três clássicos batem com a base e as fontes. A troca de 'segundo/conforme' não alterou o sentido; sem opinião negativa.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): só foto oficial do clube/FPF ou card do jogo (regras 25/29).",
+    "Horários podem mudar pela FPF; texto cita a tabela divulgada em dezembro."
+   ],
+   "motivo": "Calendário oficial divulgado pela FPF, sem tema sensível, sem aspas."
+  }
+ }
+}

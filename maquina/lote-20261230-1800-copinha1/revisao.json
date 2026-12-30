@@ -1,0 +1,68 @@
+{
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título e subtítulo: Grupo 20 (Portuguesa, Retrô, Tailândia, Terceiro Milênio), estreia seg 4/1 19h contra o Retrô, última rodada dom 10/1 8h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 7/1 16h45 (Terceiro Milênio é o mandante na tabela) e 10/1 8h45 (Portuguesa mandante); todos no Estádio Maria Felizarda; YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G20 x 2º G19 e 2º G20 x 1º G19 (G19: Campo Grande, Ceará, Flamengo-SP, XV de Piracicaba), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: 3ª fase (2022, 2024, 2025), 1ª fase (2023), 2ª fase (2026)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "em jogo com o time da casa como mandante",
+    "certo": "em jogo em que o Terceiro Milênio é o mandante na tabela",
+    "fonte": "api/copinha.json (jogo 7/01: c=terceiro-milenio, f=portuguesa)"
+   },
+   {
+    "trecho": "O horário da manhã é o mais cedo do grupo e pede atenção a quem for ao estádio.",
+    "certo": "É o jogo mais cedo do grupo.",
+    "fonte": "api/copinha.json (jogos do grupo 20); 'pede atenção' é opinião sem fonte"
+   },
+   {
+    "trecho": "A diferença entre liderar e ficar na vice-liderança, portanto, vale mais do que só o título de líder.",
+    "certo": "Nos dois casos, o adversário vem do Grupo 19.",
+    "fonte": "api/copinha.json (chave p19 e p20); frase era opinião sem fonte"
+   },
+   {
+    "trecho": "É um histórico de equipe que costuma passar do grupo, mas oscila de um ano para o outro, e 2027 será o teste de voltar ao nível das melhores campanhas.",
+    "certo": "Nas edições registradas, a Portuguesa passou do grupo em quatro das cinco e não foi além da 3ª fase.",
+    "fonte": "api/copinha.json (times.portuguesa.hist)"
+   }
+  ],
+  "motivo": "Título e datas verdadeiros e cumpridos pelo texto (datas, horários, grupo, chave e histórico batem com a tabela da FPF). Corrigido o trecho que dava a entender que a Portuguesa era mandante em 7/1 (o mandante é o Terceiro Milênio) e retiradas três frases de opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ }
+}

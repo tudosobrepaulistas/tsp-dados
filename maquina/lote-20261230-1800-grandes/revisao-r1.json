@@ -1,0 +1,329 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovações anunciadas na segunda-feira, 28/12/2026",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Natascha: 29 anos, chegou em 2023, 37 jogos",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinal do Paulistão Feminino contra o São Paulo: defendeu a 3ª cobrança, converteu a sua, Palmeiras 4x3 nos pênaltis, Arena Crefisa (Barueri)",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos: Paulistão 2024/25/26, Copa do Brasil 2025, Supercopa 2026, Brasil Ladies Cup 2025 e 2026 (7)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-acerta-a-renovacao-de-contrato-com-a-goleira-natascha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Frase 'segurança no gol das Palestrinas está garantida'",
+    "fonte": "https://palmeiras.com.br/futebol/decisiva-sob-as-traves-em-2026-natascha-renova-contrato-com-palmeiras/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laís: 26 anos, janeiro de 2023 vinda do Grêmio, 80 jogos, 22 gols (9/8/5), 7 jogos pela Seleção",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Laís: lesão ligamentar no joelho, não jogou em 2026; chegou como atacante e atuou de volante e meia",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gol na virada por 2 a 1 no Derby do Brasileirão 2025, no Parque São Jorge",
+    "fonte": "https://palmeiras.com.br/noticias/palmeiras-garante-permanencia-da-polivalente-lais-estevam-para-temporada-de-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato de Natascha: 'mais uma temporada' (2027); clube não detalha prazo",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-acerta-a-renovacao-de-contrato-com-a-goleira-natascha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lance! e Palmeiras concordam em idade, jogos e pênaltis",
+    "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-renova-com-goleira-natascha-craque-do-paulistao.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e não informou a duração dos novos contratos.",
+    "certo": "e não detalhou o prazo dos novos contratos além da temporada de 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-acerta-a-renovacao-de-contrato-com-a-goleira-natascha/"
+   },
+   {
+    "trecho": "A duração do contrato não foi divulgada.",
+    "certo": "O clube não detalhou o prazo além da temporada de 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-acerta-a-renovacao-de-contrato-com-a-goleira-natascha/"
+   },
+   {
+    "trecho": "O clube não divulgou a duração dos contratos;",
+    "certo": "O clube não detalhou o prazo dos contratos além de 2027;",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-acerta-a-renovacao-de-contrato-com-a-goleira-natascha/"
+   }
+  ],
+  "motivo": "Fatos batem com o clube, Lance! e Gazeta. Único ajuste: a Gazeta Esportiva diz renovação por 'mais uma temporada', então 'duração não informada' é impreciso. Observação não obrigatória: o parágrafo sobre 'blindar o grupo contra o assédio do mercado' é leitura do redator, sem fonte; pode sair.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): entra em fotos_a_trocar; a foto de Paloma Cassiano/Palmeiras não foi vista, só embed oficial ou foto do site do clube (regras 25/29).",
+    "Lesão no ligamento do joelho de Laís é fato do comunicado oficial, lesão esportiva comum; sem tema sensível."
+   ],
+   "motivo": "Fatos do comunicado oficial do clube e de Lance!/Gazeta; sem aspas; notícia de 28/12 com data explícita no texto."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Posse de Janikian em 4/1/2027, triênio 2027-2029",
+    "fonte": "https://www.folhape.com.br/esportes/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian/531420/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Posse do Conselho Deliberativo no fim de janeiro (dia não informado)",
+    "fonte": "https://www.folhape.com.br/esportes/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian/531420/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação do elenco em 2/1 (sábado), estreia 9/1 às 16h contra o Novorizontino",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário do Corinthians no Paulistão: Noroeste fora 14/1, São Paulo 17/1, Capivariano, Santos, Palmeiras, Primavera, Botafogo-SP",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Janikian disse à Rádio Bandeirantes que Seedorf e Julio Cesar ficam em 2027 (entrevista de 6/12/2026)",
+    "fonte": "https://www.gazetaesportiva.com/?p=3899751",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Mudanças no futebol anunciadas em 28/12; Ricardinho contratado para comandar a área e fez reunião com funcionários no CT",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Majestoso em 17/1 às 20h30",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Afastar da zona de rebaixamento no fim da temporada': nenhuma fonte listada diz isso (Folha PE mostra só a 9ª posição, 29 pts, em legenda)",
+    "fonte": "https://www.folhape.com.br/esportes/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian/531420/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "dois dias antes da troca de comando,.",
+    "certo": "dois dias antes da troca de comando.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/"
+   },
+   {
+    "trecho": "Ainda em dezembro, em entrevista à Rádio Bandeirantes, o então presidente eleito disse que",
+    "certo": "Em 6 de dezembro, em entrevista à Rádio Bandeirantes, o presidente eleito disse que",
+    "fonte": "https://www.gazetaesportiva.com/?p=3899751"
+   },
+   {
+    "trecho": "o departamento de futebol passou por uma reformulação nos últimos dias e o executivo Ricardinho já conversou com os funcionários.",
+    "certo": "o clube anunciou mudanças no departamento de futebol na segunda-feira (28), e Ricardinho, contratado para comandar a área, fez a primeira reunião com os funcionários no CT Joaquim Grava, ainda sob a diretoria atual.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/"
+   },
+   {
+    "trecho": "Isso significa que a comissão que levou o time a se afastar da zona de rebaixamento no fim da temporada segue à frente do trabalho, mas com um desenho novo em volta.",
+    "certo": "Isso significa que a comissão técnica de Seedorf segue à frente do trabalho, mas com um desenho novo em volta.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-2027-reuniao-ricardinho/"
+   },
+   {
+    "trecho": "Sim. Janikian afirmou em dezembro, à Rádio Bandeirantes, que Seedorf e o diretor Julio Cesar seguem em 2027.",
+    "certo": "Segundo Janikian, em entrevista à Rádio Bandeirantes em 6 de dezembro, Seedorf e o diretor Julio Cesar seguem em 2027. Ele ainda não decidiu mudanças na estrutura do departamento de futebol.",
+    "fonte": "https://www.gazetaesportiva.com/?p=3899751"
+   }
+  ],
+  "motivo": "Datas, jogos e a fala de Janikian batem. Corrigidos: vírgula/ponto solto; 'então presidente eleito' (ele segue eleito até a posse); a 'reformulação' foi feita pela diretoria atual, não pela nova; a frase sobre zona de rebaixamento não tem fonte; Seedorf/Julio Cesar 'Sim' sem atribuição. Atenção: a Folha PE (Estadão Conteúdo, 23/12) informa que a posse chegou a ser suspensa por exigência de perícia no processo eleitoral/denúncias de irregularidades e que a Justiça deu efeito suspensivo, e que Janikian responde a ação criminal tributária no TJ-SC (julgamento adiado para fev/2027). A matéria não toca nisso (correto, sem finanças/Justiça), mas o tema eleitoral/judicial do clube vai ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tema político/eleitoral do Corinthians: posse contestada e suspensa antes na Justiça (Folha PE/Estadão Conteúdo); a matéria só cita a data da posse e não menciona a disputa. Thiago decide se deve ou não contextualizar.",
+    "Não acrescentar o processo criminal tributário de Janikian (TJ-SC): fora do escopo e tema de Justiça.",
+    "A fala sobre Seedorf/Julio Cesar é de 6/12 (24 dias); Janikian disse não ter decidido mudanças na estrutura do futebol, então 'mantidos' vale só para o que ele afirmou.",
+    "Sem foto (foto_pendente): foto da Folha PE/Estadão/Gazeta é de agência/portal e não pode ser usada; só foto oficial do clube ou embed (regras 25/29).",
+    "Ricardinho: fonte (Gazeta 28/12) não está na lista original; o aplicador acrescenta o link."
+   ],
+   "motivo": "Fatos conferidos e corrigidos, mas tema político/eleitoral do clube com contexto judicial omitido: análise humana."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Calendário do São Paulo: Mirassol 10/1 20h30 (casa), Portuguesa 14/1 21h30 (fora), Corinthians 17/1 20h30 (casa), Santos 20/1 19h45 (fora), São Bernardo 23/1 20h30 (fora), Botafogo-SP 30/1 20h30 (casa), Palmeiras 6/2 16h (casa), Novorizontino 14/2 20h30 (fora)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmas datas e horários (CNN Brasil e Lance!)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "4 jogos em casa e 4 fora",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafael Guanaes comandará o São Paulo em 2027; ex-Mirassol",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Intervalo Corinthians (17/1) e Santos (20/1) = 3 dias; 4 jogos entre 10 e 20/1 (o texto diz 'em dez dias': são 11 dias contando as pontas)",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Reforços já encaminhados': Lance! (25/12) diz que nenhum reforço está confirmado, só alvos, e que se esperam ao menos nove saídas",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em dez dias, o São Paulo faz quatro partidas, e três delas em jogos de peso: Portuguesa fora, Corinthians em casa e Santos fora.",
+    "certo": "Entre 10 e 20 de janeiro, o São Paulo faz quatro partidas: Mirassol em casa, Portuguesa fora, Corinthians em casa e Santos fora.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/"
+   },
+   {
+    "trecho": "O elenco se reapresenta com reforços já encaminhados e uma lista de saídas a resolver.",
+    "certo": "O elenco ainda está em montagem: segundo o Lance! de 25 de dezembro, o clube negocia reforços, nenhum confirmado, e espera ao menos nove saídas.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html"
+   }
+  ],
+  "motivo": "Tabela batida em 3 veículos. Corrigidos o 'em dez dias' (10 a 20/1) e a afirmação de reforços encaminhados, que contraria o Lance!.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): só foto oficial do clube/FPF ou card do jogo (regras 25/29).",
+    "Horários podem mudar pela FPF; texto cita a tabela divulgada em dezembro."
+   ],
+   "motivo": "Calendário oficial divulgado pela FPF, sem tema sensível, sem aspas."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Renovação até o fim de 2028, anunciada em quarta-feira, 23/12/2026 (noite)",
+    "fonte": "https://www.lance.com.br/santos/santos-anuncia-renovacao-de-contrato-de-arthur.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Arthur: 30 anos, 11 jogos, 1 assistência, camisa 6",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nascido em Goiânia; clubes: Grêmio, Barcelona, Juventus, Fiorentina, Liverpool, Girona",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-acerta-a-renovacao-de-arthur-melo-ate-o-fim-de-2028/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Neymar renovou até o fim de 2027 e Cebolinha até 2029",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos em 7º no Brasileirão 2026 (56 pts), vaga na fase preliminar da Libertadores 2027",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada em Atibaia; estreia fora da Vila Belmiro (troca do gramado), em São José dos Campos",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cinco nomes perdidos ao fim de empréstimos; Thaciano e Zé Ivaldo com negociações abertas: nenhuma fonte listada confirma",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Comunicado 'rapidamente agregou qualidade técnica e experiência': não aparece nas fontes abertas (Band: 'peça importante na arrancada rumo à Libertadores')",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Chegada ao Santos em 2026 (voltou ao Grêmio em ago/2025 antes do Santos)",
+    "fonte": "https://www.correiobraziliense.com.br/esportes/2026/12/7559232-santos-oficializa-renovacao-de-arthur-e-garante-permanencia-ate-2028.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e fecha o meio-campo para a Libertadores 2027",
+    "certo": "e mantém o volante para a Libertadores 2027",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028"
+   },
+   {
+    "trecho": "um elenco que perdeu cinco nomes ao fim de empréstimos.",
+    "certo": "um elenco que se prepara para a Libertadores de 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/"
+   },
+   {
+    "trecho": "e destacou que o jogador rapidamente agregou qualidade técnica e experiência ao meio de campo.",
+    "certo": "e, segundo a Band, Arthur foi peça importante na arrancada que levou o Santos à Libertadores.",
+    "fonte": "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028"
+   },
+   {
+    "trecho": "a renovação não resolve as saídas e as negociações ainda abertas, como as de Thaciano e Zé Ivaldo.",
+    "certo": "a renovação não resolve a montagem do restante do elenco para 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/"
+   },
+   {
+    "trecho": "de acordo com o clube.",
+    "certo": "segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-acerta-a-renovacao-de-arthur-melo-ate-o-fim-de-2028/"
+   }
+  ],
+  "motivo": "Contrato, idade, números, camisa e clubes batem. Saem afirmações sem fonte (cinco empréstimos, Thaciano e Zé Ivaldo, qualidade do comunicado) e o título 'fecha o meio-campo', exagero para um jogador. Notícia de 23/12: a data está explícita no texto. Observação não obrigatória: 'é o tipo de jogador que o Santos buscou...' é opinião do redator.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto (foto_pendente): Raul Baretta/Santos não foi visto; usar só foto do clube ou embed oficial (regras 25/29).",
+    "Notícia de 7 dias: data de 23/12 está clara no texto."
+   ],
+   "motivo": "Contratação anunciada pelo clube e confirmada por 4 veículos; sem tema sensível."
+  }
+ }
+}

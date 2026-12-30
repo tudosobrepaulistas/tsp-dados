@@ -1,0 +1,224 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Quinto lugar na 1ª fase da A3 2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "25 pontos, 7V 4E 4D em 15 jogos",
+    "fonte": "https://jauclick.com/xv-de-jau/paulista-a3-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio Claro 3x1 União Suzano, sáb 21/03, Augusto Schmidt, 15ª rodada, uma das três últimas vagas",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas: Rio Claro 0x1 XV de Jaú (28/03, Schmidt)",
+    "fonte": "https://www.futebolinterior.com.br/rio-claro-0-x-1-xv-de-jau-galo-da-comarca-fica-perto-da-semi-do-paulistao-a3/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta: XV de Jaú 2x0 Rio Claro (05/04, Jaú); agregado 3x0",
+    "fonte": "https://www.futebolinterior.com.br/xv-de-jau-2-x-0-rio-claro-galo-liquida-azulao-e-vai-as-semifinais/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Theo Lanza: atacante, 10 gols em 2026 por Jacareí, Patrocinense e Nova Lavras; Vitor Braga: volante, ex-XV de Piracicaba e Bragantino",
+    "fonte": "https://www.futebolinterior.com.br/rio-claro-reforcando-elenco-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A3 2027 começa 24/01, 16 clubes, turno único, 8 às quartas, 2 caem, 2 finalistas sobem; estreia Penapolense x Rio Claro; 1º jogo em casa contra o Catanduva (31/01)",
+    "fonte": "dados/competicoes.json e dados/jogos/paulistao_a3.json (tabela FPF, notícia 33717)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "As contratações têm um alvo claro: ganhar poder de decisão no último terço do campo.",
+    "certo": "O clube segue reforçando o elenco para a Série A3 de 2027.",
+    "fonte": "https://www.futebolinterior.com.br/rio-claro-reforcando-elenco-para-2027/"
+   }
+  ],
+  "motivo": "Fatos e placares conferidos. Uma frase era interpretação sem fonte sobre o objetivo das contratações e foi trocada pelo que a fonte diz. Página jornalcidade.net não abriu (bloqueio); calendário conferido na base do TSP. Posição (5º) vem do DGABC; pontos e V/E/D vêm do Jauclick (site regional), coerentes com a soma (7x3+4=25).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Pontos e V/E/D da 1ª fase vêm de um site regional (Jauclick); posição confirmada pelo DGABC."
+   ],
+   "motivo": "Fatos conferidos nas fontes; sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "12ª rodada, 21/03: São Caetano 2x0 Barretos no Anacleto Campanella; Barretos 4º com 22 pontos; 15 rodadas, 8 às quartas",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291239/sao-caetano-e-inter-de-bebedouro-garantem-classificacao-antecipada",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida: sex 10/04, 20h, Antônio Gomes Martins (Fortaleza), Barretos; VAR nas quartas decidido em 07/04; volta dom 19/04, 10h, São Carlos",
+    "fonte": "https://www.futebolinterior.com.br/quartas-de-final-paulistao-a4-definidas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida terminou 1x1",
+    "fonte": "https://barretosec.com.br/barretos-empata-com-o-sao-carlense-no-jogo-de-ida-das-quartas-no-estadio-fortaleza/ e https://www.futebolinterior.com.br/barretos-1-x-1-sao-carlense-tudo-igual-na-abertura-do-mata-mata-do-paulistao-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta: São-Carlense 1x0 Barretos, gol aos 41' do 2º tempo; semifinal contra o Inter de Bebedouro",
+    "fonte": "https://www.futebolinterior.com.br/sao-carlense-vence-barretos-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Edson Paulista anunciado técnico para a A4 2027 (20/10)",
+    "fonte": "https://www.futebolinterior.com.br/edson-paulista-oficializado-barretos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A4 2027 começa 14/02; Barretos no Grupo 1",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela FPF, notícia 33726)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "entre os melhores da chave",
+    "certo": "entre os oito melhores da tabela",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291239/sao-caetano-e-inter-de-bebedouro-garantem-classificacao-antecipada"
+   },
+   {
+    "trecho": "e o time vem anunciando reforços desde outubro",
+    "certo": "em 20 de outubro, com Alan Kardek como auxiliar técnico",
+    "fonte": "https://www.futebolinterior.com.br/edson-paulista-oficializado-barretos/"
+   }
+  ],
+  "motivo": "Placares, datas e locais batem. A A4 não tem chaves na 1ª fase (tabela única) e a fonte do técnico fala só da comissão técnica, não de reforços de atletas: ambos corrigidos. Página FPF 33726 bloqueada no WebFetch; 14/02 e Grupo 1 conferidos na base. O texto não cita autor do gol da volta (a fonte diverge na autoria).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29)."
+   ],
+   "motivo": "Fatos conferidos nas fontes; sem tema sensível."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Guarani Sub-14: 4º na geral, 54 pts, 22 jogos, 17V 3E 2D, 56 GP, 9 GC (saldo 47)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Só Palmeiras (6) e Bragantino (8) sofreram menos entre os oito primeiros; São Paulo também 9",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pontos: São Paulo 65, Santos 59, Mirassol 55, Bragantino 50, Corinthians 48, Palmeiras 47",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-14: 664 jogos, 1.983 gols, 87 clubes, de 04/04 a 06/12; final São Paulo 2x1 Santos (28/11, Cotia) e 2x0 (06/12, Vila Belmiro), agregado 4x1",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani Sub-13: 46 pts, 18 jogos, 15V 1E 2D, 50 GP, 11 GC, 7º; Corinthians campeão sobre o I9 (4x2 fora, 1x0 em casa)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os números batem com o resumo da FPF no TSP e o texto trata como recorte (regra 16). Fonte 'home da FPF' aceita porque os números conferem com o resumo_2026.json. Não há data de 14/02 nem técnico no texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Categoria de base (menores): só resultados e clubes, sem nome de atleta; segue como rascunho."
+   ],
+   "motivo": "Fatos conferidos nas fontes; sem tema sensível."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final Sub-15 feminino: ida 11/10 Arena da Fonte Luminosa, Araraquara, Ferroviária 1x0; volta sáb 17/10, 10h, Gabriel Marques da Silva, Santana de Parnaíba, São Paulo 2x0; agregado 2x1",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html e dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV Brasil transmite os dois jogos; parceria prevê 41 jogos em 2026-2027",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2025: São Paulo campeão nos pênaltis (3x2) após 0x0 em Santo André; bicampeonato em 2026",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "63 jogos, 198 gols, 15 clubes, 16/05 a 17/10; goleada AD Centro Olímpico 9x0 Clube Vital (30/05); pontos Ferroviária 31, São Paulo 29, AD Centro Olímpico 22, Corinthians 21",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo campeão Sub-17 2026: final 22/11, Ferroviária 2x4 São Paulo",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-17, fase FINAL)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "estádio Bruno José Daniel, em Santo André",
+    "certo": "estádio de Santo André",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html"
+   },
+   {
+    "trecho": "O regulamento deu ao São Paulo o mando da volta, e o mando pesou: dois gols sem resposta bastaram para o título.",
+    "certo": "Por ter a melhor campanha, o São Paulo foi o mandante da volta, e dois gols bastaram para o título.",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html"
+   }
+  ],
+  "motivo": "Final, datas, locais, TV Brasil e números batem. O nome do estádio de 2025 não consta na fonte (removido) e o mando é por melhor campanha. 'Também levantou o Sub-17' confirmado pelo resumo da FPF no TSP (final de 22/11, 4x2 para o São Paulo). Os jogos vêm do O Povo (prévia de 09/10) e os placares do resumo da FPF; home da FPF aceita porque os números batem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Base feminina (menores): vai para Categorias de base, não para o feminino profissional (regra 19)."
+   ],
+   "motivo": "Fatos conferidos nas fontes; sem tema sensível."
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título: estreia do XV contra o Ceará em Guarulhos, seg 4/1 15h, Estádio Antônio Soares de Oliveira; Grupo 19 com Ceará, Flamengo-SP e Campo Grande",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "7/1 15h Flamengo-SP x XV; 10/1 12h45 XV (mandante) x Campo Grande; mesmo estádio; YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G19 x 2º G20; 2º G19 x 1º G20 (Portuguesa, Retrô, Tailândia, Terceiro Milênio), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2ª fase em 2022-2025 e 1ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Com apenas três jogos, qualquer tropeço na estreia pesa muito, e o desempate começa",
+    "certo": "São apenas três jogos, e o desempate começa",
+    "fonte": "api/copinha.json (regulamento); 'pesa muito' é opinião"
+   },
+   {
+    "trecho": ": o torcedor que trabalha vai precisar escolher, e a transmissão vira a alternativa para quem não consegue ir.",
+    "certo": ".",
+    "fonte": "sem fonte (juízo do redator)"
+   }
+  ],
+  "motivo": "Título verdadeiro (estreia contra o Ceará em Guarulhos, grupo e chave conferidos). Retiradas duas frases de opinião sem fonte; o restante bate com a tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Título: Mirassol joga em Votuporanga (Arena Dr. Plínio Marin), Grupo 1 com Fortaleza, Votuporanguense e Paulistano-MT",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Subtítulo e lide: 3ª fase nas duas últimas edições (2025 e 2026)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: dom 3/1 18h15 Fortaleza; qua 6/1 18h45 Votuporanguense; sáb 9/1 16h Paulistano-MT (Mirassol mandante na tabela); YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G1 x 2º G2 (América-RJ, Guarani, José Bonifácio, Olímpico-SE), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: quartas, oitavas, 2ª fase, 3ª fase, 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título e subtítulo verdadeiros e cumpridos pelo texto; datas, horários, grupo, chave, TV e histórico batem com api/copinha.json. Sem opinião restante.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Título: Grêmio semifinalista em 2025 e 2026 (hist gremio: semifinal 2026, semifinal 2025)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 3 em Rio Preto (Estádio Benedito Teixeira): América de Rio Preto, Athletic-MG, Araucária, Grêmio",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: sáb 2/1 15h Araucária; ter 5/1 11h Athletic-MG; sex 8/1 11h América de Rio Preto (YouTube Paulistão e CazéTV; os outros dois no Paulistão)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G3 x 2º G4 (Goiás, Juventude Samas, Olímpia, Red Bull Bragantino), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-26: 3ª fase, 3ª fase, oitavas, semifinal, semifinal",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Quem estiver em São Paulo e quiser ir ao estádio deve usar",
+    "certo": "Quem quiser ir ao estádio deve usar",
+    "fonte": "api/copinha.json (ingressos); o jogo é em São José do Rio Preto, não na capital"
+   }
+  ],
+  "motivo": "Título verdadeiro (duas semifinais seguidas, 2025 e 2026) e cumprido pelo texto; jogos, horários, TV e chave conferem. Ajustada a frase que sugeria que o estádio fica na capital.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Título: Vasco estreia na Record contra o Camaçariense em Mogi das Cruzes (dom 3/1 11h; Record, R7 e RecordPlus; Vasco é mandante na tabela)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 21: Vasco, Camaçariense, Barra-SC e Mogi das Cruzes; Estádio Pref. Francisco Ribeiro Nogueira",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: qua 6/1 15h Barra-SC x Vasco e sáb 9/1 10h30 Mogi das Cruzes x Vasco, ambos YouTube Paulistão e CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G21 x 2º G22 (América-MG, Ferroviária, Itaquaquecetuba, Sobradinho), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2023-26: 2ª fase, 2ª fase, quartas, 2ª fase; sem 2022 no recorte",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Título e subtítulo verdadeiros e cumpridos pelo texto; todos os dados batem com api/copinha.json. Sem opinião restante.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado."
+  }
+ }
+}

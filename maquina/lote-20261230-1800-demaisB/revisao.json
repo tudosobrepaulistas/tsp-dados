@@ -1,0 +1,68 @@
+{
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ida: domingo 11/10, Arena da Fonte Luminosa, Araraquara, TV Brasil",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta: sábado 17/10, 10h, Estádio Gabriel Marques da Silva, Santana de Parnaíba, TV Brasil; São Paulo mandante por ter a melhor campanha",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Parceria TV Brasil e FPF: 41 jogos de competições femininas entre 2026 e 2027",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Placares: Ferroviária 1x0 São Paulo (11/10) e São Paulo 2x0 Ferroviária (17/10); agregado 2 a 1 (título de 2026)",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-15)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2025: São Paulo campeão nos pênaltis por 3 a 2 após 0 a 0 em Santo André; título de 2026 é o segundo seguido",
+    "fonte": "https://www.opovo.com.br/esportes/2026/10/09/decisao-do-paulista-f-sub-15-inicia-parceria-entre-tv-brasil-e-fpf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Números do TSP: 63 jogos encerrados, 198 gols, 15 clubes, 16/05 a 17/10; goleada 9x0 do AD Centro Olímpico sobre o Clube Vital em 30/05; pontos Ferroviária 31, São Paulo 29, AD Centro Olímpico 22, Corinthians 21",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-15)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Paulo também campeão do Paulista Feminino Sub-17 de 2026 (final de 22/11, 4 a 2 sobre a Ferroviária)",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-15)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e o clube vive um bom momento na formação: no Sub-17, também levantou a taça de 2026. Para a torcida tricolor, a mensagem é de continuidade no trabalho das meninas desde a base.",
+    "certo": "e o São Paulo também levantou a taça do Sub-17 em 2026.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-15) (frase final era opinião sem fonte)"
+   },
+   {
+    "trecho": "O dado reforça o equilíbrio de uma final que só se resolveu no segundo jogo.",
+    "certo": "Os dois clubes decidiram o título.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-15) (Ferroviária e São Paulo na final; 'reforça o equilíbrio' é interpretação)"
+   }
+  ],
+  "motivo": "Título verdadeiro: o São Paulo é campeão com 2 a 0 na volta e 2 a 1 no agregado; ida, estádio, horário, TV, mando e números do TSP batem com O Povo e com o resumo da FPF no TSP. Retiradas duas frases de interpretação sem fonte. Fonte única (O Povo) aceita pela regra de fonte confiável; os placares vêm do resumo da FPF. Atletas menores: só resultado esportivo, sem nomes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base feminina (menores): só resultado do jogo, sem nomes de atletas.",
+    "Sem foto (foto_pendente): só foto oficial do clube/FPF ou print do lance da transmissão (regras 25/29)."
+   ],
+   "motivo": "Fonte jornalística da lista (O Povo) e números do TSP conferidos; sem aspas; sem tema sensível além de categoria de base."
+  }
+ }
+}
