@@ -74,3 +74,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 ## Rotina de 29/12/2026
 - Nada gravado. Premier League r17 (26 e 27/12): as buscas só trouxeram Al Jazeera, Goal, NST/Citizen (reprodução de agência) e Sana; nenhuma fonte da lista (BBC, Sky, Guardian, ge, ESPN, site oficial). Sem placar confirmado, não registrado (Man City venceu o Newcastle e Liverpool empatou com o Hull, mas sem placar aceito). r18 começa hoje (29/12). Próxima rotina: buscar r17 e r18 em BBC/Sky/premierleague.com.
 - Outras ligas sem rodada nova (recesso); Portugal, Espanha, Itália, Alemanha e França seguem 100% das rodadas jogadas.
+
+## Rotina de 30/12/2026
+- Premier League r17 completa (10 jogos): Villa 2x0 Leeds (intervalo 2x0, cartões 3x2, leedsunited.com), Hull 1x1 Liverpool (int. 0x1) e Newcastle 1x2 Man City (int. 1x2) com site do clube + Sky, Man United 2x0 Forest (int. 0x0, Sky), Chelsea 3x1 Coventry e Palace 1x1 Arsenal (Sky), Fulham 0x4 Brighton (premierleague.com + Folha PE), Tottenham 1x0 Bournemouth e Everton 0x2 Sunderland (Folha PE + Sky), Ipswich 0x0 Brentford (só Folha PE). Intervalo de Fulham e Chelsea ficou de fora (as fontes não trazem o placar do intervalo direto).
+- r18 (29/12) e r19: nenhuma fonte aceita com placar achada nesta busca; não registrado. Outras ligas em recesso; Portugal 100% das jornadas jogadas.
