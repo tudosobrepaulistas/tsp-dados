@@ -1,0 +1,172 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Jogos, horários, estádio e Grupo 1 (3/1 18h15 Mirassol; 6/1 21h; 9/1 18h15)",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "22 relacionados, técnico Gabriel Dutra, 11 do Sub-17, César Rodrigues goleiro/capitão 2006, staff 12, 24ª participação, lista de 28/12",
+    "fonte": "https://fortaleza1918.com.br/com-elenco-jovem-fortaleza-divulga-lista-de-relacionados-para-a-disputa-da-copinha-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026 e cruzamento 1º G1 x 2º G2, 12 ou 13/1",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente): só usar foto autorizada (print FPF, Divulgação do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Jogos Grupo 19 em Guarulhos (4/1 15h; 7/1 12h45; 10/1 15h), adversários e cruzamento com 2º G20",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "40 inscritos, três jogadores de 15 anos, nascidos entre 2006 e 2011",
+    "fonte": "https://diariodonordeste.verdesmares.com.br/jogada/com-kayck-para-ceara-inscreve-40-jogadores-para-a-copinha-de-2027-1.3810889",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Ceará, XV de Piracicaba e Flamengo-SP 2022-2026",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido direto: removida a regra de 30 inscritos/7 estrangeiros/6 substituições (contradizia os 40 inscritos; DN não a traz); '15 anos' virou 'três garotos de 15 anos'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente): só usar foto autorizada (print FPF, Divulgação do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 3 no Teixeirão: 2/1 15h Araucária; 5/1 11h Athletic-MG; 8/1 11h América de Rio Preto (também CazéTV)",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Grêmio 2022-2026 e 2026: 7 pts, 2V 1E, 11 gols, 1 sofrido, 1º do Grupo 2 em Votuporanga",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras campeão 2023 após grupo em Rio Preto; cruzamento 1º G3 x 2º G4; jogo único e pênaltis",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido direto: removida a comparação 'um dos poucos clubes de fora de SP' / 'mais regulares de fora' (sem fonte).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente): só usar foto autorizada (print FPF, Divulgação do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 9 em Franca: 2/1 19h Ponte Preta (CazéTV); 5/1 18h45 União-TO; 8/1 20h15 Francana; cruzamento com 2º G10",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Atlético-MG e Ponte Preta 2022-2026",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Franca 2025, Grupo 5: Atlético-MG 6 pts, 5 gols pró, 2 contra, atrás do Guarani no saldo",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente): só usar foto autorizada (print FPF, Divulgação do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 14 em Cravinhos: 3/1 16h45 Botafogo-SP; 6/1 21h União ABC-MS; 9/1 19h I9; cruzamento com 2º G13",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Coritiba (2024-2026), Botafogo-SP, União ABC, I9",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cravinhos 2026: Guanabara City-GO 1º e quartas, Vasco 2º",
+    "fonte": "api/copinha.json (fonte FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido direto: 'I9 estreia no recorte' trocado por 'aparece no recorte só em 2026'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente): só usar foto autorizada (print FPF, Divulgação do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ }
+}

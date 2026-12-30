@@ -1,0 +1,191 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Caian Oliveira, sócio da Alliance; auditoria 90-95%; 90%/10%; até R$300 mi em 10 anos; dívida ~R$42 mi; Wesley Hills presidente; Valmir Israel técnico A4; orçamento R$350 mil/mês; base exceto Sub-20; matéria de 26/12",
+    "fonte": "https://cbnribeirao.com.br/comercial-preve-formalizar-saf-em-janeiro-e-projeta-mudancas-dentro-e-fora-de-campo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Detalhes de abril/2026 (auditoria ao Conselho) e 30/set (Conselho)",
+    "fonte": "https://www.agenciarazao.com.br/noticia/6884/esporte/socio-da-alliance-projeta-saf-do-comercial-constituida-em-janeiro.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos conferidos na CBN Ribeirão (veículo regional, vale como fonte única). Texto já usa projeção e atribuição. Tema dívida/SAF é o assunto do título: seção 9-A (crise financeira) exige Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Crise financeira/dívida (R$ 42 mi, recuperação judicial) é o assunto do título (9-A)",
+    "Fontes: CBN Ribeirão (regional) e Agência Razão; datas de abril e 30/9 só na Razão",
+    "Foto pendente (Palma Travassos): conferir licença"
+   ],
+   "motivo": "Tema 9-A: dívida e possível recuperação judicial"
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02/2027 (dom) em casa contra ECUS, id 91001398",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª rodada 17/02 visita Colorado Caieiras; 14 rodadas; datas e mandos de todas as rodadas; fim 10/04 sáb",
+    "fonte": "dados/jogos/paulistao_a4.json (tabela básica FPF 21/12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 2 com 8 clubes",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro primeiros às quartas; finalistas sobem à A3 2028",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33726",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Calendário confere 100% com a base (datas, mandos, grupo, card pre-j91001398 = Jabaquara x ECUS 14/02). Página da FPF não abriu para mim; critério de classificação/acesso (4 por grupo, 2 finalistas sobem) não foi reconferido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Regra de classificação e acesso da A4 não reconferida na página da FPF",
+    "Card TSP como foto provisória (arte própria)"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Anúncio 26/11/2026; Centro Olímpico 2010 (~3,5 anos); Audax, Grêmio Osasco (Sub-15/Sub-20; técnico aos 24 na A3), Osasco FC; São Paulo ~5,5 anos; auxiliar de Jardine no Sub-20; Palmeiras Sub-15/18, aux. Sub-20; Licença PRO; contrato não informado",
+    "fonte": "https://www.lance.com.br/futebol-feminino/corinthians-anuncia-lucas-macorin-como-novo-tecnico-da-equipe-feminina.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido direto no JSON: removidos 'sem títulos há dez anos', 'vaga na Libertadores no Paraguai' e 'reformulação do elenco e da direção' (a fonte não traz); tag Libertadores removida. Fonte única Lance! vale.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do Corinthians"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Nath Pitbull: contratada maio/2024, +70 jogos, 6 gols, 17 jogos em 2026, até dez/2027, 'privilégio', 4ª temporada; lista Carol Baiana, Letícia, Rafa Andrade (04/11)",
+    "fonte": "https://www.terra.com.br/esportes/futebol/futebol-feminino/santos-blinda-peca-importante-do-elenco-feminino-ate-2027,87f8f9b9a63fd886a1db6bdd3bffa4bfvoj5bbhf.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Letícia Santos: lateral-direita, camisa 18, 2ª passagem em 2026, até dez/2027, Copa 2019, Olimpíadas 2021, Copa América 2022, clubes; Carol Baiana renovada (21/09)",
+    "fonte": "https://www.diariodopeixe.com.br/noticias/sereias-da-vila-anunciam-a-renovacao-da-lateral-leticia-santos/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido: removido 'título da Copa Paulista Feminina sobre o Corinthians' (não está nas fontes nem na base: a final não está registrada) e a frase de mercado sem fonte. Datas antigas (set/nov) estão explícitas no texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Notícia de 21/09 e 04/11; matéria deixa as datas claras"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Final Sub-11: 0x0 (5/12, Bragança) e 5x1 (13/12, Barueri); gols Joaquim, Bernardo, Thiago, Arthur Vicente (2); 24 jogos, 22V 2E, 83 gols, Bernardo 10",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "5x1, Barueri, 0x0 na ida, vice 2022/2023, terceira final",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-sofre-goleada-na-decisao-do-paulista-sub-11,39cea56b56fe75022b7b7a1f3c550a07f45k6vcv.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte 608 jogos, 1.599 gols, classificação, goleadas",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos e recorte conferem. Minimização de menores (R47): 'Arthur Vicente' virou 'Arthur'. Menor identificado = revisão humana.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menores identificados pelo primeiro nome (Joaquim, Bernardo, Thiago, Arthur), nomes vindos do site oficial do clube",
+    "Foto pendente: nada que identifique rosto de criança sem fonte oficial"
+   ],
+   "motivo": "Menor de idade identificado (9-A)"
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final Sub-13: 4x2 (28/11, Serrana) e 1x0 (5/12); 5º título (2011/12/13/17); gol no 2º tempo de fora da área",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 70 pts, 24 jogos, 23V 1E 0D, 103 gols/7 sofridos, I9 4º, 664 jogos, 2.150 gols, goleadas do Palmeiras",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Corrigido: removida a fonte Central do Timão (site independente de torcida, não vale) e o nome do menor (João Marcelo). Portal R3 (regional, com dados da FPF) fica como fonte jornalística; números de campanha vêm da base do TSP, rotulados como recorte.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menor identificado removido do texto; categoria de base envolve menores (9-A)",
+    "Fonte única regional (Portal R3); invicto/campanha só na base do TSP (recorte)"
+   ],
+   "motivo": "Categoria de base com menores (9-A)"
+  }
+ }
+}

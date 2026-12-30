@@ -1,0 +1,187 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos históricos conferem; removidos 'voltou a ser campeão' (sem fonte) e Copa do Brasil 2027 (sem base).",
+  "conferidos": [
+   {
+    "fato": "Fundação 12/10/1918, fundadores, apelido, estádio Carlos Colnaghi, 1942, 1958, licença 1964-75, Alfredo Metidieri 1976",
+    "fonte": "https://www.capivarianofc.com.br/historia/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2014 3x1 Itapirense; A3 2023 3x0 no São José após 0x1; acessos 2011/2012; A1 2015/2016; origem do apelido",
+    "fonte": "https://www.jornalosemanario.com.br/do-passado-vitorioso-ao-futuro-promissor-os-106-anos-do-capivariano-futebol-clube/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio das Capivaras, mascote leão, A2 2025, A1 2026",
+    "fonte": "https://www.gazetasp.com.br/esportes/do-rio-das-capivaras-para-os-holofotes-de-sp-o-sucesso-historico-do/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão 2027: Capivariano x Palmeiras (R1) e Portuguesa x Capivariano (R8); Élio Sizenando de volta (mercado 27/10/2026)",
+    "fonte": "base TSP dados/jogos/paulistao_a1.json e dados/mercado.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (foto_pendente): trocar por foto oficial ou Commons antes de publicar"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos conferem; removido técnico Thiago Carvalho em 2027 (permanência não confirmada); adicionada fonte dos 19 anos.",
+  "conferidos": [
+   {
+    "fato": "Fundação 1924, nome 1930, apelido por Thomaz Mazzoni após 2x1 no Corinthians, títulos, centenário",
+    "fonte": "https://www.gazetaesportiva.com/?p=3495618",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio 1919, 1941, 1967, Conpresp, 4 mil/15 mil, Pelé 02/08/1959",
+    "fonte": "https://www.gazetasp.com.br/esportes/conheca-o-estadio-mais-tradicional-de-sao-paulo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia 2027: Juventus x São Bernardo em 10/01; volta à elite após 19 anos",
+    "fonte": "base TSP dados/jogos/paulistao_a1.json; https://www.band.com.br/nacional/brasil/video/mooca-celebra-juventus-de-volta-a-elite-do-paulistao-apos-19-anos",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (foto_pendente): trocar por foto oficial ou Commons antes de publicar"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "motivo": "Final, gols, campanha e bastidores confirmados na Gazeta Esportiva; 'quartas' trocado por 'primeira fase do mata-mata' como na fonte.",
+  "conferidos": [
+   {
+    "fato": "Finais 10 e 13/08/1978, 1x0 nos dois, Zenon (pênalti) e Careca, expulsão de Leão, árbitro, FPF/Morumbi/Chuffi/CBD, Taça das Bolinhas",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 32 jogos 20V 8E 4D, 74 times, artilharia, Sport e Vasco, Carlos Alberto Silva",
+    "fonte": "https://www.gazetaesportiva.com/especiais/quando-o-brasil-se-curvou-ao-guarani/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final de 13/08/1978 no Brinco, Careca, 1x0",
+    "fonte": "https://www.lance.com.br/todos-esportes/guarani-brinco-vale-ouro.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani em 2027: Paulista, Copa do Brasil e Série C",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/343641-bugre-encaminha-13-reforcos-para-a-proxima-temporada.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (foto_pendente): trocar por foto oficial ou Commons antes de publicar"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Datas de janeiro (23/01 17h) não confirmadas e base TSP diz 24/01 com horário a definir: texto agora diz 'fim de janeiro'. 'pagantes' trocado por 'presentes'. 27/02 da Ponte Preta confirmado no A Cidade ON.",
+  "conferidos": [
+   {
+    "fato": "Inauguração 04/09/1965, 0x0 com Palmeiras (15.674), 3x1 Comercial, capacidade 18.799, 100x67, nome, complexo",
+    "fonte": "https://www.radiopiracicaba.com.br/post/73069/barao-da-serra-negra-59-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final Copa Paulista 2025: ida perdida em Campinas, 2x0 na volta, Barão lotado com mais de 14 mil, Série D",
+    "fonte": "https://www.gazetaesportiva.com/times/xv-de-piracicaba/funcionario-do-xv-de-piracicaba-ha-18-anos-celebra-titulo-com-a-torcida-no-barao-lotado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Almir Luan 23 anos, gol nos acréscimos, tri, opção Série D x Copa do Brasil",
+    "fonte": "https://www.gazetaesportiva.com/times/xv-de-piracicaba/almir-luan-se-emociona-com-tri-do-xv-de-piracicaba-na-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027: 8 jogos em casa; Ponte Preta 27/02; Inter de Limeira 10/03",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/ponte-preta-no-paulistao-a2-2027-veja-a-tabela-completa/ e base TSP paulistao_a2.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (foto_pendente): trocar por foto oficial ou Commons antes de publicar"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos conferem; corrigido 'grandes da capital' (fonte cita clubes do Rio-São Paulo) e a vantagem de 4 pontos (citada na penúltima rodada).",
+  "conferidos": [
+   {
+    "fato": "2002: título 12/05, gol de Silvinho aos 40 do 2º tempo, Lelo, Ademir Fonseca no lugar de Ruy Scarpino, Vinícius, 12 times, 4º da A2 2001",
+    "fonte": "https://trivela.com.br/brasil/o-dia-em-que-o-galo-cantou-o-titulo-paulista-do-ituano-em-2002/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2014: 1x0 ida (Cristian, Cícero perde pênalti), Cícero de pênalti na volta, 7x6 nos pênaltis, 13/04/2014, Doriva, Botafogo-SP e Palmeiras",
+    "fonte": "https://www.gazetaesportiva.com/?p=2853211",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027: Inter de Limeira x Ituano (R1), Ituano x Ponte Preta (R5), Fausto Dias (oficial 09/11/2026)",
+    "fonte": "base TSP paulistao_a2.json e dados/mercado.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (foto_pendente): trocar por foto oficial ou Commons antes de publicar"
+   ],
+   "motivo": ""
+  }
+ }
+}

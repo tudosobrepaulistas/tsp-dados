@@ -1,0 +1,126 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Vitória no Grupo 5 em Assis com CSA, Fluminense-PI e Vocem; top 2 avançam",
+    "fonte": "https://atarde.com.br/esportes/saiba-quem-serao-os-adversarios-de-bahia-e-vitoria-na-copinha-2027-1410630",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas, horários (3/1 16h, 6/1 18h45, 9/1 18h15), estádio e transmissão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026 de Vitória, CSA, Vocem e Fluminense-PI",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O recado é que o Vitória costuma passar do grupo, mas ainda não encontrou o caminho para as fases decisivas.",
+    "certo": "Nas cinco edições registradas, o Vitória passou do grupo em três."
+   }
+  ],
+  "motivo": "Opinião negativa sobre o clube (regra 9) trocada por dado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "foto pendente a trocar",
+    "clube de fora de SP: pedido=true no JSON"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Goiás no Grupo 4 em Olímpia; 3/1 20h x Bragantino, 6/1 16h45, 9/1 21h",
+    "fonte": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-vila-atletico-cerrado-conhecem-tabela-detalhada-copinha-2027-veja-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Maria Tereza Breda, transmissão e histórico",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico de Goiás, Bragantino e Juventude Samas (2022-2026); Olímpia sem participação",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É o jogo mais tarde do clube na fase de grupos e coloca o Esmeraldino diante do time de melhor histórico recente da chave.",
+    "certo": "É a estreia do Esmeraldino, contra o time de melhor histórico recente da chave: o Bragantino foi às oitavas em três das últimas cinco edições."
+   },
+   {
+    "trecho": "Dois dos três jogos terminam à noite",
+    "certo": "Dois dos três jogos começam à noite"
+   }
+  ],
+  "motivo": "Erro: o jogo das 20h não é o mais tarde (o de 9/1 é às 21h); 'terminam' trocado por 'começam'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "foto pendente a trocar",
+    "clube de fora de SP: pedido=true no JSON"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "4 jogos de 2/1: horários, grupos, estádios (Benedito Teixeira; Dr. José Lancha Filho)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão: YouTube Paulistão em todos; CazéTV em conjunto no Atlético-MG x Ponte Preta",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase 12 e 13/1; final 25/1 no Pacaembu; ingressos fpf.soudaliga.com.br",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Quais são os jogos da Copinha neste sábado, 2 de janeiro?",
+    "certo": "Quais são os jogos da Copinha em 2 de janeiro, sábado?"
+   }
+  ],
+  "motivo": "Tirado 'neste sábado' (depende do dia do publish). Links de vídeo ainda inexistentes (youtube_fpf: nenhum vídeo): texto já avisa que o TSP acrescenta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "acrescentar links do YouTube quando a FPF publicar (regra 18)",
+    "foto pendente a trocar"
+   ],
+   "motivo": ""
+  }
+ }
+}
