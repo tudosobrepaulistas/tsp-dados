@@ -1150,7 +1150,9 @@ def checar_jogo_mundo(it):
 
 
 def escrever_indice():
-    arqs = sorted(f.name for f in FILA.glob("*.json") if f.name != "indice.json")[-60:]
+    # 31/12/2026: antes eram os 60 últimos pelo nome; rascunhos agendados para 2027 empurravam as matérias de hoje para fora do índice
+    corte = (agora() - timedelta(days=3)).strftime("%Y%m%d")
+    arqs = sorted(f.name for f in FILA.glob("*.json") if f.name != "indice.json" and f.name[:8] >= corte)[-400:]
     gravar(FILA / "indice.json", {"gerado": agora().isoformat(timespec="minutes"), "arquivos": arqs})
 
 
