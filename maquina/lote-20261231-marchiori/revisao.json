@@ -1,0 +1,35 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "revisor": "Conferência própria da Máquina",
+  "correcoes": [],
+  "motivo": "Entrevista exclusiva do TSP; aspas da transcrição enviada pelo Thiago; placar e campanha informados pelo Thiago (apuração própria). Publicação direta autorizada pelo Thiago.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  },
+  "conferidos": [
+   {
+    "fato": "Aspas de Marchiori (reinventando, antecedência, 40-50 dias, base/alicerce)",
+    "fonte": "https://www.youtube.com/watch?v=_3S9nMxrE7M",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV 1x0 Rio Claro em jogo-treino em 30/12/2026",
+    "fonte": "Apuração própria do TSP (Thiago Barbalho)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada: 4 vitórias e 1 derrota em 5 jogos",
+    "fonte": "Apuração própria do TSP (Thiago Barbalho)",
+    "status": "CONFIRMADO"
+   }
+  ]
+ }
+}
