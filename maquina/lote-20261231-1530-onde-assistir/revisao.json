@@ -1,0 +1,182 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Lens x Paris Saint-Germain: data, hora de Brasília e mandante/visitante (15ª rodada)",
+    "fonte": "dados/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 de graça no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recontada (jogos em casa do mandante e fora do visitante, só com placar): campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) já aplicada em 01.json: FAQ de probabilidade cortada ('...para' sem fim, começando em minúscula)",
+    "certo": "Lens tem 24% de probabilidade de vitória, o empate tem 17% e Paris Saint-Germain tem 59%. Os gols esperados são 1,15 para o Lens e 2,13 para o Paris Saint-Germain.",
+    "fonte": "ferramentas/probabilidades.py"
+   }
+  ],
+  "motivo": "Datas, horários, mandantes, transmissão, probabilidades e tabelas conferidos sem divergência. Única falha: resposta da FAQ de probabilidade cortada no fim e começando em minúscula; corrigida no 0X.json. Sem palavra de aposta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, fonte de transmissão confiável (Trivela) e programação oficial da Ligue 1."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Le Mans x Lyon: data, hora de Brasília e mandante/visitante (15ª rodada)",
+    "fonte": "dados/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 de graça no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recontada (jogos em casa do mandante e fora do visitante, só com placar): campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) já aplicada em 02.json: FAQ de probabilidade cortada ('...para' sem fim, começando em minúscula)",
+    "certo": "Le Mans tem 38% de probabilidade de vitória, o empate tem 25% e Lyon tem 37%. Os gols esperados são 1,12 para o Le Mans e 1,32 para o Lyon.",
+    "fonte": "ferramentas/probabilidades.py"
+   }
+  ],
+  "motivo": "Datas, horários, mandantes, transmissão, probabilidades e tabelas conferidos sem divergência. Única falha: resposta da FAQ de probabilidade cortada no fim e começando em minúscula; corrigida no 0X.json. Sem palavra de aposta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, fonte de transmissão confiável (Trivela) e programação oficial da Ligue 1."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Lille x Strasbourg: data, hora de Brasília e mandante/visitante (15ª rodada)",
+    "fonte": "dados/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 de graça no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recontada (jogos em casa do mandante e fora do visitante, só com placar): campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) já aplicada em 03.json: FAQ de probabilidade cortada ('...para' sem fim, começando em minúscula)",
+    "certo": "Lille tem 54% de probabilidade de vitória, o empate tem 20% e Strasbourg tem 26%. Os gols esperados são 1,47 para o Lille e 0,93 para o Strasbourg.",
+    "fonte": "ferramentas/probabilidades.py"
+   }
+  ],
+  "motivo": "Datas, horários, mandantes, transmissão, probabilidades e tabelas conferidos sem divergência. Única falha: resposta da FAQ de probabilidade cortada no fim e começando em minúscula; corrigida no 0X.json. Sem palavra de aposta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, fonte de transmissão confiável (Trivela) e programação oficial da Ligue 1."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Troyes x Rennes: data, hora de Brasília e mandante/visitante (15ª rodada)",
+    "fonte": "dados/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 de graça no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recontada (jogos em casa do mandante e fora do visitante, só com placar): campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos",
+    "fonte": "dados/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) já aplicada em 04.json: FAQ de probabilidade cortada ('...para' sem fim, começando em minúscula)",
+    "certo": "Troyes tem 40% de probabilidade de vitória, o empate tem 16% e Rennes tem 45%. Os gols esperados são 1,76 para o Troyes e 2,37 para o Rennes.",
+    "fonte": "ferramentas/probabilidades.py"
+   }
+  ],
+  "motivo": "Datas, horários, mandantes, transmissão, probabilidades e tabelas conferidos sem divergência. Única falha: resposta da FAQ de probabilidade cortada no fim e começando em minúscula; corrigida no 0X.json. Sem palavra de aposta.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, fonte de transmissão confiável (Trivela) e programação oficial da Ligue 1."
+  }
+ }
+}
