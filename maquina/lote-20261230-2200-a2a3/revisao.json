@@ -1,0 +1,138 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final de volta em 30/6/2004, Maracanã, Santo André 2x0 Flamengo, gols de Sandro Gaúcho e Élvis, mais de 70 mil",
+    "fonte": "https://www.abcdoabc.com.br/ec-santo-andre-comemora-20-anos-do-titulo-da-copa-do-brasil-com-homenagens/ ; https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "71.988 pagantes; Sandro Gaúcho aos 7 e Élvis aos 23 do 2º tempo; Abel Braga e Júlio César no Flamengo; ida 2x2",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santo André na Série B em 2004",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Caminho: Novo Horizonte (1ª fase), Atlético-MG (2ª fase, 3x2 agregado), Guarani (oitavas), Palmeiras (3x3 e 4x4, gol fora), 15 de Novembro (semi)",
+    "fonte": "https://www.futebolinterior.com.br/especial-santo-andre-campeao/ ; https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/ (Palmeiras e Atlético)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo montado a partir de 2003 com atletas da Copa São Paulo; homenagens de 2024 a Dirceu, Alex Bruno, Ramalho, Da Guia e Makanaki",
+    "fonte": "https://www.abcdoabc.com.br/ec-santo-andre-comemora-20-anos-do-titulo-da-copa-do-brasil-com-homenagens/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia na A2 em 17/1/2027 em casa contra o Votuporanguense (horário e estádio a definir)",
+    "fonte": "dados/jogos/paulistao_a2.json (tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "num dos resultados mais marcantes do futebol paulista do século",
+    "certo": "num dos títulos mais marcantes da história do clube",
+    "fonte": "era opinião sem fonte"
+   },
+   {
+    "trecho": "O Santo André foi ao Rio de Janeiro com a decisão aberta.",
+    "certo": "O Santo André foi ao Rio de Janeiro com a decisão aberta, depois do 2 a 2 na ida, em São Paulo.",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/"
+   },
+   {
+    "trecho": "O título foi inédito e teve um sabor extra. O Santo André disputava a Série B do Brasileiro e repetiu o feito do Criciúma, campeão da Copa do Brasil em 1991 também vindo da segunda divisão.",
+    "certo": "O título foi inédito e teve um sabor extra, porque o Santo André disputava a Série B do Brasileiro.",
+    "fonte": "https://trivela.com.br/brasil/copa-do-brasil/santo-andre-campeao-copa-do-brasil-2004-flamengo/ (a fonte não deixa claro o caso do Criciúma em 1991)"
+   },
+   {
+    "trecho": "A campanha passou por Novo Horizonte-GO, Guarani, 15 de Novembro-RS e Atlético-MG, que caiu na segunda fase por 3 a 2 no agregado. Nas quartas de final, veio o Palmeiras: empates por 3 a 3 em casa e 4 a 4 fora, com o Santo André avançando pelo critério do gol marcado fora de casa.",
+    "certo": "A campanha passou por Novo Horizonte, na 1ª fase, e pelo Atlético-MG, na segunda, por 3 a 2 no agregado. Nas oitavas, eliminou o Guarani, e nas quartas veio o Palmeiras: empates por 3 a 3 em Santo André e 4 a 4 no Palestra Itália, com o Santo André avançando pelo gol marcado fora de casa. Na semifinal, passou pelo 15 de Novembro, de Campo Bom (RS).",
+    "fonte": "https://www.futebolinterior.com.br/especial-santo-andre-campeao/ ; https://imirante.com/esporte/brasil/2004/05/21/santo-andre-empata-no-fim-e-elimina-palmeiras (a ordem do texto estava errada e 'Novo Horizonte-GO' não está confirmado)"
+   },
+   {
+    "trecho": "este nos critérios de gol fora de casa",
+    "certo": "este pelo gol marcado fora de casa",
+    "fonte": "https://www.futebolinterior.com.br/especial-santo-andre-campeao/"
+   }
+  ],
+  "motivo": "Final, gols, minutos, público e homenagens batem. Ordem das fases estava errada (Atlético-MG vem antes do Guarani), UF do Novo Horizonte não confirmada, a frase do Criciúma não se confirma e havia opinião sem fonte. Fontes extras usadas (Futebol Interior, Imirante) devem entrar na lista de fontes. Foto: nada visto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Gol fora no Palmeiras e Guarani vêm só do Futebol Interior; Trivela confirma apenas a classificação",
+    "Estreia da A2 vem da base do TSP (FPF), sem link nas fontes"
+   ],
+   "motivo": "Texto próprio sobre fato histórico, aspas ausentes."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "15 jogos, 7 em casa e 8 fora, de 24/1 a 27/3, estreia em casa contra a União Barbarense e fim no Rio Claro",
+    "fonte": "dados/jogos/paulistao_a3.json (tabela FPF; a página da FPF não abriu na conferência)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Todas as 15 datas e adversários e mandos conferem com a base",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dias da semana: 8 domingos, 5 quartas e 2 sábados (calendário de 2027 conferido)",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Duas sequências de 2 jogos fora (r4-5 e r12-13)",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários e estádios a definir pela FPF",
+    "fonte": "dados/jogos/paulistao_a3.json (obs)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anderson Márcio, técnico da Itapirense em 2027",
+    "fonte": "dados/mercado.json (anúncio do clube, Futebol Interior)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "algo que a comissão técnica de Anderson Márcio terá de administrar numa competição de calendário apertado.",
+    "certo": "algo que a comissão técnica de Anderson Márcio terá de administrar.",
+    "fonte": "'calendário apertado' era opinião sem fonte"
+   },
+   {
+    "trecho": "mas o fechamento fora de casa deixa a última rodada com peso: quem ainda sonhar com a classificação ou com a permanência terá de decidir longe de Itapira.",
+    "certo": "mas o fechamento fora de casa significa que a última rodada da 1ª fase será longe de Itapira, contra o Rio Claro.",
+    "fonte": "especulação sobre classificação/permanência sem fonte"
+   }
+  ],
+  "motivo": "Datas, adversários, mandos e contagens batem com a base (fonte FPF). Saíram opinião e especulação. Atenção: a página da FPF não abriu nem para o redator nem para o Chefe; a base mostra horário provisório (12h) e só a rodada 15 traz 15h, por isso o texto corretamente não cita horário. Foto: nada visto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte oficial da FPF não foi aberta; conferência feita contra a base do TSP"
+   ],
+   "motivo": "Calendário confere com a base, sem horário nem estádio inventado."
+  }
+ }
+}

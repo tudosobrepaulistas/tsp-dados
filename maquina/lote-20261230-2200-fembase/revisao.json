@@ -1,0 +1,177 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia do Mirassol no Paulistão F: Palmeiras 5x0 Mirassol, 1ª rodada, quarta-feira 6 de maio de 2026, 18h, Arena Barueri (Portal da Cidade e Gazeta Esportiva, ambas publicadas em 06/05, dizem 'quarta (6)'; 5/5/2026 foi terça, então o 'quarta (5)' do Bolavip está errado; o Lance cita 7/5 20h, calendário anterior)",
+    "fonte": "https://mirassol.portaldacidade.com/noticias/esportes/leoas-do-mirassol-estreiam-no-paulistao-feminino-contra-o-palmeiras-nesta-quarta-2632 ; https://www.gazetaesportiva.com/times/palmeiras/palmeiras-atropela-mirassol-e-estreia-com-o-pe-direito-no-paulistao-f/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafaela Esteves executiva (janeiro), Carine Bosetti primeira técnica (fevereiro), Leoas Paulistas, CT 2, time do zero sem parceria, CLT, exigência Conmebol/Libertadores, foco na base, primeiras atletas (Ágatha Basílio, Emelli, Vitória Kaissa, Raquel Santiago, Duda Batista, Gabrielle, Amanda)",
+    "fonte": "https://www.metropoles.com/esportes/do-zero-tecnica-do-mirassol-detalha-projeto-inedito-de-time-feminino",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Elenco na estreia: 3 goleiras, 4 laterais, 3 zagueiras, 5 meias, 6 atacantes; Paulistão F com 8 equipes; coletiva de Carine em 4/5",
+    "fonte": "https://mirassol.portaldacidade.com/noticias/esportes/leoas-do-mirassol-estreiam-no-paulistao-feminino-contra-o-palmeiras-nesta-quarta-2632 ; https://www.lance.com.br/futebol-feminino/paulistao-feminino-2026-tabela-formato-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas de Carine Bosetti: 'preparado para essa estreia, bem focado e com objetivo de ser competitivo' (igual ao Portal da Cidade)",
+    "fonte": "https://mirassol.portaldacidade.com/noticias/esportes/leoas-do-mirassol-estreiam-no-paulistao-feminino-contra-o-palmeiras-nesta-quarta-2632",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa Paulista F, quartas, 28/11: Mirassol 2x3 Realidade Jovem em Bálsamo (base do TSP com FPF notícia 33641 e Futebol Interior)",
+    "fonte": "dados/jogos/fem_copa_paulista.json ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e que o modelo de jogo seria consolidado ao longo do tempo",
+    "certo": "e que a identidade da equipe seria consolidada ao longo do tempo",
+    "fonte": "Portal da Cidade (fala em 'identidade' consolidada ao longo do tempo, não em modelo de jogo)"
+   },
+   {
+    "trecho": "Em coletiva, o clube informou que as jogadoras teriam",
+    "certo": "Segundo o Metrópoles, o projeto prevê que as jogadoras terão",
+    "fonte": "https://www.metropoles.com/esportes/do-zero-tecnica-do-mirassol-detalha-projeto-inedito-de-time-feminino"
+   },
+   {
+    "trecho": "e o Mirassol foi a principal novidade da disputa.",
+    "certo": "e o Mirassol era o clube estreante na elite estadual.",
+    "fonte": "Portal da Cidade/Metrópoles (clube sem time feminino até 2026); 'principal novidade' era juízo sem fonte"
+   }
+  ],
+  "motivo": "Data da estreia confirmada: 6 de maio (quarta). O 5 do Bolavip e o 7 do Lance divergem, mas Portal da Cidade e Gazeta Esportiva, ambos do dia do jogo, batem em 6/5 e o dia da semana fecha; tire o Bolavip da lista de fontes ao publicar. Três ajustes de precisão no texto (identidade x modelo de jogo, atribuição ao Metrópoles, juízo de valor).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto: foto_pendente (usar foto oficial do Mirassol ou Commons)",
+    "Remover o Bolavip das fontes (data 5/5 errada)"
+   ],
+   "motivo": "Texto próprio, aspas conferidas, data confirmada em duas fontes. Sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Guarani Sub-17: 24 jogos, 19V 1E 4D, 58 pontos, 58 GP, 15 GC, saldo 43, 4º em pontos",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-17, k 33_18) ; https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Oito primeiros: Palmeiras 77, Bragantino 69, Ibrachina 60, Guarani 58, São Paulo 56, Corinthians 51, Sfera 51, Mirassol 49; gols sofridos Palmeiras 6, Mirassol 13, Sfera 14; gols marcados Palmeiras 139, Bragantino 87, SP 75, Ibrachina 72, Corinthians 72, Mirassol 70",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani Sub-15: 57 pontos em 24 jogos; Sub-14: 54 pontos em 22; 93 clubes; dados até 05/12/2026",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Guarani Sub-17 soma 19 vitórias em 24 jogos no Paulista Sub-17 de 2026 e fica no top 4 em pontos",
+    "certo": "Guarani Sub-17 tem 19 vitórias em 24 jogos registrados pelo TSP no Paulista Sub-17 de 2026",
+    "fonte": "CLAUDE.md regra 16 (recorte explícito no título)"
+   },
+   {
+    "trecho": "É o tipo de campanha que alimenta o Guarani Sub-20 e, mais à frente, o profissional. O mesmo clube",
+    "certo": "O mesmo clube",
+    "fonte": "afirmação sem fonte sobre o caminho da base ao profissional"
+   },
+   {
+    "trecho": "A base do Guarani fechou 2026 com uma campanha forte no Paulista Sub-17.",
+    "certo": "A base do Guarani teve uma campanha forte no Paulista Sub-17 de 2026.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Todos os números batem com a base (resumo_2026.json) e a matéria já diz que é recorte do TSP até 05/12. Ajustes: título sem a palavra recorte (regra 16), frase de projeção sem fonte, e 'fechou' trocado por neutro, pois o resumo ainda não traz o jogo da final de 05/12.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menores (Sub-17) só com dado esportivo coletivo, sem nome de atleta",
+    "Sem foto: foto_pendente",
+    "Fonte única é a tabela da FPF registrada na base"
+   ],
+   "motivo": "Dados de competição de base sem nome de menor; sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Audax Sub-17 F: 8 jogos, 3V 2E 3D, 11 pontos, 14 GP, 10 GC, saldo 4; 6º entre 14 clubes",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-17, k 161_38)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pontos: São Paulo 24, Corinthians 23, AD Centro Olímpico 23, Ferroviária 22, Santo André 14, Audax 11, Sfera 10, Teal Rising 10; 55 jogos e 200 gols",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final em 22/11/2026 em Jaú (Zezinho Magalhães): São Paulo 4x2 Ferroviária (Ferroviária abriu 2x0)",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344691-futebol-feminino-sao-paulo-e-campeao-do-paulistao-f-petrobras-sub-17.html (Agência Brasil/EBC) ; https://acritica.net/noticias/sao-paulo-vira-sobre-ferroviaria-por-4-a-2-e-conquista-o-paulista-feminino-sub-17/ ; base TSP",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Audax Sub-20: 18 pontos em 13 jogos; Sub-15: 12 pontos em 9 jogos",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Audax encerrou 2026 com uma campanha equilibrada no Paulista Feminino Sub-17.",
+    "certo": "O Audax disputou o Paulista Feminino Sub-17 de 2026.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": ", o que mostra um time que competiu de igual para igual na maioria das partidas",
+    "certo": "",
+    "fonte": "opinião sem fonte"
+   },
+   {
+    "trecho": " Para o clube de Osasco, o Sub-17 é uma etapa de formação em que a prioridade é dar rodagem às atletas e prepará-las para o Sub-20 e para o futebol profissional.",
+    "certo": "",
+    "fonte": "afirmação sem fonte sobre a prioridade do clube"
+   },
+   {
+    "trecho": "e a competição teve 55 partidas registradas pelo TSP, com 200 gols.",
+    "certo": "e a competição teve 55 partidas registradas pelo TSP, com 200 gols.",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344691-futebol-feminino-sao-paulo-e-campeao-do-paulistao-f-petrobras-sub-17.html"
+   }
+  ],
+  "motivo": "Placar da final (4x2) confirmado por Agência Brasil (via Acessa) e A Crítica, data e Jaú batem: pode ficar. Acrescente esses dois links em fontes. Números do Audax batem com a base e estão como recorte. Cortadas duas frases de opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menores (Sub-17 feminino) só com dado coletivo",
+    "Sem foto: foto_pendente (base feminina vai para Categorias de base, regra 19)",
+    "Adicionar as 2 fontes da final em fontes"
+   ],
+   "motivo": "Sem nome de atleta menor; sem tema sensível."
+  }
+ }
+}

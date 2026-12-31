@@ -1,0 +1,317 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 10 (Cuiabá, Coimbra, CSE, Meia-Noite); estreia dom 3/1 15h contra o Coimbra no Estádio Galileu de Andrade Lopes, Patrocínio Paulista",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Meia-Noite x CSE 3/1 12h45; Cuiabá x CSE 6/1 15h; Meia-Noite x Coimbra 6/1 12h45; Meia-Noite x Cuiabá 9/1 15h; Coimbra x CSE 9/1 12h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico do Cuiabá: 2023 3ª fase, 2024 2ª, 2025 1ª, 2026 2ª (4 edições; passou do grupo em 3)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G10 x 2º G9 e 2º G10 x 1º G9, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026: Ponte Preta (3ª fase) e Meia Noite SAF classificados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: YouTube Paulistão nos três jogos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Meia-Noite, único paulista da chave, joga em casa e abre a rodada",
+    "certo": "O Meia-Noite, único paulista da chave, abre a rodada",
+    "fonte": "api/copinha.json (Patrocínio Paulista é a sede do grupo; não há fonte de que o Meia-Noite seja de lá)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo, chave, histórico e TV batem com a tabela da FPF. Retirado 'joga em casa', que não tem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: nenhuma foto vista; redator escolhe foto autorizada"
+   ],
+   "motivo": "Dados de tabela e histórico de fonte oficial; sem tema sensível; só futebol; foto_pendente não descreve foto não vista."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 8 (Real Soccer, Corinthians, Cerrado, Tirol); estreia dom 3/1 8h45 contra o Tirol no Estádio Walter Ribeiro, Sorocaba",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Real Soccer x Cerrado 6/1 18h45; Real Soccer x Corinthians 9/1 10h na Record, R7 e RecordPlus; demais no YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Real Soccer: só 2026, 1ª fase; Corinthians campeão 2024 e vice 2025",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G8 x 2º G7 e 2º G8 x 1º G7, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026 em Sorocaba: São Paulo (vice) e Independente (AP) classificados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "quando o grupo pode estar definido ou ainda em aberto. Por isso, os pontos contra Tirol e Cerrado pesam mais.",
+    "certo": "na última rodada do grupo.",
+    "fonte": "opinião sem fonte"
+   },
+   {
+    "trecho": "Sorocaba também tem recorde recente.",
+    "certo": "A sede também tem contexto.",
+    "fonte": "api/copinha.json (sedes.sorocaba.hist)"
+   }
+  ],
+  "motivo": "Fatos batem com a tabela da FPF. Corrigidas duas frases: opinião sem fonte e 'recorde', que não descreve o dado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: nenhuma foto vista; redator escolhe foto autorizada"
+   ],
+   "motivo": "Dados de tabela e histórico de fonte oficial; sem tema sensível; só futebol; foto_pendente não descreve foto não vista."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 7 (América-RN, Monte Roraima, Referência, Sertãozinho); estreia dom 3/1 17h15 contra o Sertãozinho no Estádio Hermínio Espósito, Embu das Artes",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Referência x Monte Roraima 3/1 15h; Monte Roraima x América-RN 6/1 19h; Referência x América-RN 9/1 17h15 (Referência mandante)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico América-RN: 2024 1ª fase, 2025 2ª fase, 2026 oitavas; Referência 2ª fase em 2025 e 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G7 x 2º G8 e 2º G7 x 1º G8, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026: Ituano SAF (oitavas) e Referência classificados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: YouTube Paulistão nos três jogos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os dois clubes paulistas jogam perto de casa, e o Referência",
+    "certo": "O Referência",
+    "fonte": "sem fonte de que os clubes sejam da região"
+   },
+   {
+    "trecho": "A trajetória é de crescimento nas três últimas edições, que o torcedor leva para a nova campanha.",
+    "certo": "A trajetória é de crescimento nas três edições registradas.",
+    "fonte": "api/copinha.json (times.america-rn.hist)"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, chave e histórico batem com a tabela. Retirada afirmação de proximidade sem fonte e frase de enchimento.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: nenhuma foto vista; redator escolhe foto autorizada"
+   ],
+   "motivo": "Dados de tabela e histórico de fonte oficial; sem tema sensível; só futebol; foto_pendente não descreve foto não vista."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 5 (Fluminense-PI, Vitória, CSA, Vocem); estreia dom 3/1 18h15 contra o Vocem no Estádio Antônio Viana da Silva, Assis",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vitória x CSA 3/1 16h; Fluminense-PI x Vitória 6/1 18h45; CSA x Fluminense-PI 9/1 16h",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fluminense-PI: 1ª fase em 2022 e 2023; Vitória 2ª fase em 2025 e 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G5 x 2º G6 e 2º G5 x 1º G6, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026: Athletic Club SAF (MG) e Guarani (3ª fase); 2023: América FC SAF (MG) vice-campeão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: YouTube Paulistão nos três jogos",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e busca a primeira vaga de grupo nas edições registradas",
+    "certo": "e tenta passar do grupo pela primeira vez nas edições registradas",
+    "fonte": "api/copinha.json (times.fluminense-pi.hist)"
+   },
+   {
+    "trecho": "O jogo contra o Vitória é o mais pesado da chave: o clube baiano chegou à 2ª fase em 2025 e 2026.",
+    "certo": "O Vitória, o clube baiano, chegou à 2ª fase em 2025 e 2026.",
+    "fonte": "api/copinha.json (times.vitoria.hist); 'mais pesado' é opinião"
+   }
+  ],
+  "motivo": "Fatos batem com a tabela da FPF. Ajustados trecho confuso ('vaga de grupo') e opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: nenhuma foto vista; redator escolhe foto autorizada"
+   ],
+   "motivo": "Dados de tabela e histórico de fonte oficial; sem tema sensível; só futebol; foto_pendente não descreve foto não vista."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 3 (Araucária, Grêmio, América de Rio Preto, Athletic-MG); estreia sáb 2/1 15h contra o Grêmio no Estádio Benedito Teixeira, São José do Rio Preto",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América RP x Athletic 2/1 12h45 (abertura); América RP x Araucária 5/1 8h45; Araucária x Athletic 8/1 8h45",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio semifinal em 2025 e 2026; Araucária sem edição registrada 2022-26",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G3 x 2º G4 e 2º G3 x 1º G4, 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sede 2026: Bahia SAF e Inter de Limeira classificados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: YouTube Paulistão nos três jogos do Araucária",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o que indica que a participação em 2027 pode ser a primeira nesse recorte",
+    "certo": "então 2027 é a primeira participação desse recorte",
+    "fonte": "api/copinha.json (times.araucaria.hist vazio)"
+   },
+   {
+    "trecho": "Para o Araucária, cada ponto contra os dois outros rivais pode pesar mais.",
+    "certo": "Os outros dois jogos são contra América de Rio Preto e Athletic-MG.",
+    "fonte": "opinião sem fonte; api/copinha.json (jogos do grupo 3)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo, chave e histórico batem com a tabela. Retirada especulação e opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: nenhuma foto vista; redator escolhe foto autorizada"
+   ],
+   "motivo": "Dados de tabela e histórico de fonte oficial; sem tema sensível; só futebol; foto_pendente não descreve foto não vista."
+  }
+ }
+}

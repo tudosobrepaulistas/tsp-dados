@@ -1,0 +1,287 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 32 (Atlético-GO, Brasiliense, Paysandu, Ibrachina), Ibrachina Arena, São Paulo",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: 4/1 13h15 Brasiliense; 7/1 10h Paysandu; 10/1 11h Ibrachina; todos YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 3ª fase, 2023 2ª fase, 2024 3ª fase, 2025 1ª fase, sem 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G32 x 2º G31 e 2º G32 x 1º G31 (Amadense, Cruzeiro, Santo André, Treze), 12 ou 13/01; Cruzeiro campeão 2026 (2x1 no São Paulo)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados; grade pode mudar a pedido das emissoras",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em um torneio de três rodadas em seis dias, a recuperação entre os jogos conta tanto quanto a bola rolando.",
+    "certo": "São três jogos em seis dias, de 4 a 10 de janeiro.",
+    "fonte": "api/copinha.json (jogos do grupo 32); frase era opinião sem fonte"
+   },
+   {
+    "trecho": "É um histórico de quem costuma passar do grupo, e a campanha de 2025 mostra que isso não é garantido.",
+    "certo": "Nas edições registradas, o clube passou do grupo em três das quatro participações.",
+    "fonte": "api/copinha.json (times.atletico-go.hist)"
+   },
+   {
+    "trecho": "A posição final no grupo define só quem o Dragão enfrenta.",
+    "certo": "Em qualquer das duas posições, o adversário vem do Grupo 31.",
+    "fonte": "api/copinha.json (chave p31 e p32)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo, chave e histórico batem com a tabela da FPF. Retiradas frases de opinião sem fonte e reescrito o trecho do histórico como fato do recorte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 32 na Ibrachina Arena; jogos 4/1 13h15 Atlético-GO, 7/1 13h15 Ibrachina, 10/1 8h45 Paysandu (mais cedo do grupo)",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 1ª fase em 2025 e 2026; sem edição anterior na base",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G32 x 2º G31 e 2º G32 x 1º G31 (Amadense, Cruzeiro, Santo André, Treze), 12 ou 13/01; desempate por vitórias, saldo, gols marcados",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados; grade pode mudar a pedido das emissoras",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A manhã de domingo pode ser o ponto decisivo. Se a vaga ainda estiver aberta, o Brasiliense entra em campo cedo e com pouco tempo de descanso depois do jogo de quinta.",
+    "certo": "O jogo de domingo, às 8h45, é o último da primeira fase e vem três dias depois do jogo de quinta.",
+    "fonte": "api/copinha.json (jogos do grupo 32); frase era opinião sem fonte"
+   },
+   {
+    "trecho": "É um histórico curto, e a campanha de 2027 vale como chance de virar essa página.",
+    "certo": "É um histórico curto no recorte do TSP.",
+    "fonte": "api/copinha.json (times.brasiliense.hist)"
+   },
+   {
+    "trecho": "Com apenas três jogos, uma vitória na estreia contra o Atlético-GO muda o cenário e deixa o Brasiliense olhando para a rodada final com mais tranquilidade.",
+    "certo": "São apenas três jogos: a estreia contra o Atlético-GO é seguida por Ibrachina e Paysandu.",
+    "fonte": "api/copinha.json; frase era opinião sem fonte"
+   }
+  ],
+  "motivo": "Dados batem com a tabela da FPF. Retiradas frases de opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 29 no Nicolau Alayon (Nacional-SP anfitrião, Patriotas, São Bernardo, Sport); jogos 4/1 8h45 Patriotas, 7/1 12h45 São Bernardo, 10/1 15h Sport",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 2022 1ª fase, 2023 2ª fase, 2024 e 2025 1ª fase, 2026 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: Nacional passou do grupo com 7 pontos (2V 1E), 5 gols pró e 0 contra, no mesmo estádio, e saiu na 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G29 x 2º G30 e 2º G29 x 1º G30 (Canaã, Criciúma, EC São Bernardo, Juventus), 12 ou 13/01, pênaltis",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados; grade pode mudar a pedido das emissoras",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Ferrinho da Barra Funda, que chegou",
+    "certo": "Time paulistano, que chegou",
+    "fonte": "apelido 'Ferrinho' sem fonte na base ou na FPF"
+   },
+   {
+    "trecho": "O Ferrinho da Barra Funda é anfitrião",
+    "certo": "O Nacional é anfitrião",
+    "fonte": "apelido sem fonte"
+   },
+   {
+    "trecho": "Para o torcedor do bairro, a vantagem é ver o time perto de casa; para os jogadores, é uma estreia que exige rotina de manhã bem cedo.",
+    "certo": "O Nacional joga os três jogos em casa, na Barra Funda.",
+    "fonte": "api/copinha.json (sede do grupo 29); frase era opinião sem fonte"
+   },
+   {
+    "trecho": "A campanha de 2026 mostra que o Nicolau Alayon pode ser uma força, e o Nacional vai tentar repetir em 2027 a regularidade em casa.",
+    "certo": "Em 2026, o Nacional não sofreu gols na 1ª fase.",
+    "fonte": "api/copinha.json (sedes, 2026, grupo 32)"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, chave e histórico batem com a tabela da FPF. Retirado o apelido 'Ferrinho da Barra Funda' (sem fonte) e frases de opinião.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 28 no CERET; jogos 4/1 16h45 Centro Olímpico, 7/1 18h45 CRB, 10/1 15h Portuguesa Santista",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem edição do Sampaio Corrêa-RJ na base 2022-26; CRB 2ª fase 2025 e oitavas 2024; Portuguesa Santista 1ª fase em 2022, 2024, 2025 e 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G28 x 2º G27 e 2º G28 x 1º G27 (Batalhão, Fluminense, Nacional FAST Clube, Osasco Sporting), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados; grade pode mudar a pedido das emissoras",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Dois dos três jogos são no fim da tarde ou à noite, e o domingo, 10, é às 15h. Para o clube carioca, o desafio é montar a rotina em outra cidade.",
+    "certo": "Dois dos três jogos são no fim da tarde ou à noite; o de domingo, 10, é às 15h.",
+    "fonte": "api/copinha.json (jogos do grupo 28); frase era opinião sem fonte"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, chave e histórico batem com a tabela da FPF. Retirada a frase de opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 6 no Paulo Constantino, Presidente Prudente; jogos 3/1 15h Bangu, 6/1 21h Rio Branco-ES, 9/1 17h15 Grêmio Prudente",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Chapecoense: 2023 3ª fase, 2024 2ª fase, 2026 3ª fase; sem 2022 e 2025; Bangu 1ª fase 2024 e 2026; Rio Branco-ES 1ª fase 2025 e 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio Prudente venceu os 3 jogos do Grupo 6 em 2026 (9 pontos) e chegou à 3ª fase",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G6 x 2º G5 e 2º G6 x 1º G5 (CSA, Fluminense-PI, Vitória, Vocem), 12 ou 13/01",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos em fpf.soudaliga.com.br com cadastro; preços de 2027 não divulgados; grade pode mudar a pedido das emissoras",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717 (espelho api/copinha.json)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O jogo contra o Grêmio Prudente, na última rodada, tende a ser o mais pesado do grupo. Na Copinha 2026, o time da casa venceu",
+    "certo": "O último jogo é contra o Grêmio Prudente, dono da casa. Na Copinha 2026, o time da casa venceu",
+    "fonte": "api/copinha.json (sedes, 2026, grupo 6); 'mais pesado' era opinião sem fonte"
+   },
+   {
+    "trecho": "Para a torcida de Chapecó, o histórico recente anima: duas campanhas até a 3ª fase em três participações registradas. O desafio é manter a regularidade em um grupo em que a vitória na estreia pesa muito.",
+    "certo": "No recorte do TSP, são duas campanhas até a 3ª fase em três participações registradas.",
+    "fonte": "api/copinha.json (times.chapecoense.hist)"
+   }
+  ],
+  "motivo": "Datas, horários, grupo, chave e histórico batem com a tabela da FPF. Retiradas frases de opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto escolhida (foto_pendente): entra em fotos_a_trocar até haver foto autorizada (regras 25/29).",
+    "Jogos no YouTube Paulistão sem link de transmissão ainda (regra 18): inserir quando o canal publicar o vídeo."
+   ],
+   "motivo": "Dados da tabela oficial da FPF, sem tema sensível, sem aspas, sem veículo citado; texto aprovado depois das correções."
+  }
+ }
+}

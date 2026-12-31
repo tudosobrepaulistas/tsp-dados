@@ -1,0 +1,150 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Receita R$ 789,3 mi, despesa R$ 867,4 mi, déficit R$ 78,1 mi, 217 votos e 2 abstenções, dívida ~R$ 1,165 bi, futebol R$ 545 mi",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/ ; https://www.lance.com.br/sao-paulo/sao-paulo-aprova-orcamento-de-2027-com-deficit-previsto-veja-valores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Empréstimos Bradesco/Daycoval/BMG R$ 106,8 mi, líquido R$ 102,4 mi, R$ 115,5 mi até dez/2027, ~R$ 69 mi até maio",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-aprova-orcamento-de-2027-com-deficit-previsto-veja-valores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Metas 2027 (semi do Paulistão, quartas Sul-Americana e Copa do Brasil, 8º no Brasileirão), meta 2026 de R$ 180 mi, Mondelez termina em janeiro, MP e Superbet, Gouvêa assume 1/1 com termo digital",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Venda de jogadores: Gazeta ~R$ 123 mi, Lance ~R$ 125 mi, Futebol Interior R$ 120-125 mi",
+    "fonte": "Gazeta; Lance",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Orçamento de Massis ajustado pela transição de Gouvêa; ressalvas do Conselho de Administração",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/ ; https://www.lance.com.br/sao-paulo/sao-paulo-aprova-orcamento-de-2027-com-deficit-previsto-veja-valores.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Diretoria eleita pode revisar o orçamento (segundo o canal Papo em 3 Cores)",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Votação na terça-feira, 29/12",
+    "fonte": "https://www.futebolinterior.com.br/sao-paulo-aprova-emprestimos-de-r-107-milhoes-e-preve-rombo-milionario-em-2027/ (Lance: 'vota hoje'; Gazeta: mandato de Massis acaba quinta 31/12)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "estimadas em pouco mais de R$ 120 milhões",
+    "certo": "estimadas entre R$ 120 milhões e R$ 125 milhões",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/ ; https://www.lance.com.br/sao-paulo/sao-paulo-aprova-orcamento-de-2027-com-deficit-previsto-veja-valores.html"
+   },
+   {
+    "trecho": "A aprovação veio com ressalvas do Conselho de Administração, e a nova diretoria ainda pode revisar o documento.",
+    "certo": "A aprovação veio com ressalvas do Conselho de Administração e, segundo o canal Papo em 3 Cores citado pela Gazeta Esportiva, a nova diretoria pode revisar o documento nos próximos meses.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/"
+   },
+   {
+    "trecho": "A nova diretoria participou das negociações e conseguiu reduzir a taxa de juros.",
+    "certo": "Os empréstimos foram pedidos pela gestão de Harry Massis e precisaram do aval da diretoria eleita.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/ (nenhuma fonte fala em redução de juros)"
+   },
+   {
+    "trecho": "O São Paulo entra em 2027 com reformulação do elenco, novo presidente, técnico novo e pouco espaço para gastar.",
+    "certo": "O São Paulo entra em 2027 com novo presidente e pouco espaço para gastar.",
+    "fonte": "reformulação do elenco e técnico novo não constam das fontes"
+   }
+  ],
+  "motivo": "Números batem com Gazeta e Lance. Saíram a redução de juros e 'reformulação/técnico novo' (sem fonte), a venda de jogadores ficou como faixa (fontes dizem 123 e 125) e a revisão pela nova diretoria foi atribuída. Foto: nada visto, só sugestão de foto oficial/Commons.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Venda de jogadores aparece como faixa porque Gazeta (123) e Lance (125) divergem",
+    "Data da votação (29/12) veio do Futebol Interior e do contexto, fora das 2 fontes listadas"
+   ],
+   "motivo": "Texto próprio, fontes concordam nos números; sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Projeção de ao menos R$ 39,6 mi com vendas até a posse; posse de Janikian em 4/1/2027 (segunda-feira)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/ ; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "André ao Napoli: 11 mi de euros (R$ 66,6 mi), clube com 50%, fica com 5,5 mi de euros (R$ 33,3 mi); parcelas em 3 anos e possível antecipação",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/ (CNN traz os mesmos números, mas os atribui por engano a Duda no texto)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Duda Sampaio ao Kansas City: 1,05 mi de euros (R$ 6,3 mi), recorde no futebol feminino brasileiro",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/ ; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Armando Mendonça, presidente em exercício, quer fechar a venda de André antes do Ano Novo",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/ ; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Yuri Alberto: contrato encurtado, vale até 4/1, venda remota, depois fica livre",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/ ; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cinco meses de direitos de imagem ao elenco masculino, férias e bonificações; dois transfer bans; valores em aberto com o feminino",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/ ; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistão A1 2027 começa em janeiro (10/1)",
+    "fonte": "dados/competicoes.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "quer fechar a venda do meio-campista ao Napoli",
+    "certo": "quer fechar a venda de André ao Napoli",
+    "fonte": "posição de André não consta nas fontes"
+   },
+   {
+    "trecho": "a parte do clube na venda do meio-campista André ao Napoli",
+    "certo": "a parte do clube na venda de André ao Napoli",
+    "fonte": "idem"
+   },
+   {
+    "trecho": "O Napoli ofereceria 11 milhões de euros (cerca de R$ 66,6 milhões) por André, mas",
+    "certo": "Segundo a Itatiaia, o negócio de André com o Napoli é de 11 milhões de euros (cerca de R$ 66,6 milhões), mas",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-posse-de-janikian/"
+   }
+  ],
+  "motivo": "Divergência de fontes: no texto da CNN os números de André (11 mi de euros, 50%, 5,5 mi de euros) aparecem ligados a Duda e há outro trecho com 1,05 mi para Duda; a Itatiaia traz tudo separado e a soma (R$ 33,3 mi + R$ 6,3 mi = R$ 39,6 mi) fecha. O texto segue a Itatiaia, agora atribuída. Posição 'meio-campista' não confirmada, tirada. Tema de crise de salário: vai ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes divergem na atribuição dos valores (CNN mistura André e Duda)",
+    "Negócio de André ainda não concluído; texto mantém 'quer fechar'",
+    "Atrasos de direitos de imagem e bonificações (crise de salário)"
+   ],
+   "motivo": "Crise financeira com atraso de direitos de imagem e salários: tema sensível vai ao Thiago. Valores de André dependem da Itatiaia; a CNN traz os mesmos números mas rotula errado."
+  }
+ }
+}
