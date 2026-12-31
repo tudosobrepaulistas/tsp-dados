@@ -1,0 +1,207 @@
+{
+ "04.json": {
+  "veredito": "corrigir",
+  "motivo": "Tirados 'mais de 20 contratados', 'primeira fase fecha diante da Portuguesa', 'clube não divulgou previsão' e especulações (não confirmados).",
+  "conferidos": [
+   {
+    "fato": "Daniel Baianinho, 27 anos, LCA joelho direito em jogo-treino contra Pouso Alegre, cirurgia",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-sem-atacante-ex-ponte-preta/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão da A2 2025 pelo Capivariano, Ponte Preta e Floresta-CE em 2026, 2 gols em 8 jogos no Paulistão 2026 até as quartas",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-sem-atacante-ex-ponte-preta/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos-treino Santo André, União São João, Pouso Alegre 1x1; estreia 9/1 20h30 vs Palmeiras; Sizenando 5ª temporada",
+    "fonte": "https://www.futebolinterior.com.br/capivariano-sem-atacante-ex-ponte-preta/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rompeu ligamento cruzado do joelho direito, cirurgia, deve perder boa parte da próxima temporada; estreia 9/1 20h30 contra o Palmeiras",
+    "fonte": "https://jornalopiniao.net/atacante-do-capivariano-sofre-lesao-durante-pre-temporada-e-passara-por-cirurgia-no-joelho",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube não divulgou previsão de retorno.",
+    "certo": "Não há prazo oficial de retorno, mas o jogador deve perder boa parte da temporada, segundo o Jornal Opinião."
+   },
+   {
+    "trecho": " Era, portanto, um jogador conhecido do grupo e das ideias do técnico Élio Sizenando.",
+    "certo": ""
+   },
+   {
+    "trecho": "A pré-temporada teve três jogos-treino, contra Santo André, União São João e Pouso Alegre, este último um empate por 1 a 1,",
+    "certo": "Nos jogos-treino da pré-temporada, o time enfrentou Santo André, União São João e Pouso Alegre, este último um empate por 1 a 1,"
+   },
+   {
+    "trecho": "O Capivariano chegou à Série A1 depois de uma temporada de reforços que passou dos 20 contratados para 2027, o que dá algum material para a reposição. Ainda assim, uma lesão grave",
+    "certo": "Uma lesão grave"
+   },
+   {
+    "trecho": "O clube não falou sobre isso até aqui.",
+    "certo": "Até aqui, as fontes não citam contratação de reposição."
+   },
+   {
+    "trecho": "A primeira fase fecha diante da Portuguesa, e o calendário aperta entre uma ponta e outra. Para Daniel,",
+    "certo": "Para Daniel,"
+   },
+   {
+    "trecho": "e o clube não informou previsão de retorno.",
+    "certo": "e não há prazo de retorno divulgado."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Lesão de atleta (saúde): fatos só da fonte, sem diagnóstico próprio",
+    "Foto pendente (sem foto autorizada)"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "motivo": "Tirados 'Mooca', 'usou o grupo inteiro', 'emprestado pelo Operário-PR', 'reforços de dezembro' e posição do Pedrinho (não confirmados).",
+  "conferidos": [
+   {
+    "fato": "Juventus 3x1 São José, quarta 30/12, Rua Javari, três períodos de 40 min, gols de Pedrinho, Henrique, Zuluaga; Matheus Felipe descontou; Thiago Carvalho e Wilson Júnior; sem escalações; estreia 10/1 contra São Bernardo; volta à elite após 19 anos",
+    "fonte": "https://www.futebolinterior.com.br/juventus-vence-sao-jose-por-3x1-amistoso/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo fechado, quarto amistoso do São José, Wilson Júnior",
+    "fonte": "https://jogandojuntos.com.br/sao-jose-visita-o-juventus-no-ultimo-jogo-treino-do-ano/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pedrinho volta ao clube onde começou (Athletico-PR, Bragantino, América-MG, Lokomotiv, São Paulo, Santos, Cuiabá); Zuluaga volante colombiano (América de Cali, Deportivo Pereira, Santa Fe); título da A2 2026",
+    "fonte": "https://www.futebolinterior.com.br/juventus-reforca-elenco-campeao-serie-c/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na Rua Javari, na Mooca.",
+    "certo": "na Rua Javari."
+   },
+   {
+    "trecho": "marcaram na Mooca;",
+    "certo": "marcaram na Rua Javari;"
+   },
+   {
+    "trecho": "O amistoso foi disputado em três períodos de 40 minutos, e o técnico Thiago Carvalho aproveitou para usar o grupo inteiro. Em jogo fechado e sem divulgação de escalações, o objetivo era dar ritmo e minutos a um elenco que foi reformulado em dezembro, com vários reforços para a Série A1.",
+    "certo": "O amistoso foi disputado em três períodos de 40 minutos, fechado e sem divulgação de escalações. Era a chance de dar ritmo ao elenco do técnico Thiago Carvalho, reforçado para a Série A1."
+   },
+   {
+    "trecho": "Pedrinho, atacante que voltou",
+    "certo": "Pedrinho, que voltou"
+   },
+   {
+    "trecho": "é um dos reforços de dezembro.",
+    "certo": "é um dos reforços para a temporada."
+   },
+   {
+    "trecho": "volante colombiano emprestado pelo Operário-PR, também chegou para este ano.",
+    "certo": "volante colombiano com passagens por América de Cali, Deportivo Pereira e Santa Fe, também é reforço."
+   },
+   {
+    "trecho": "com reforços já marcando e com o treinador testando todo o grupo antes da estreia",
+    "certo": "com reforços já marcando antes da estreia"
+   },
+   {
+    "trecho": "e Thiago Carvalho usou todo o elenco.",
+    "certo": "e as escalações não foram divulgadas."
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (sem foto autorizada)"
+   ],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "barrar",
+  "motivo": "Erro de fato: Cláudio Tencati é técnico do Botafogo-SP, não do Sertãozinho. Tirados Luketa, títulos da A3, 'sequência protegida pelo calendário', Ribeirão Preto e 'assumiu para a A2' (não confirmados). Fonte única, veículo regional fora da lista (cita o ge). Sem esses trechos o texto fica com 4 parágrafos e a fonte única não é de veículo da lista: sem pauta.",
+  "conferidos": [
+   {
+    "fato": "Botafogo-SP 3x0 Sertãozinho, quarta 23/12, campo de apoio do Santa Cruz/Arena Nicnet; Derek (2) e Morelli",
+    "fonte": "https://jornalopiniao.net/botafogo-sp-vence-sertaozinho-em-jogo-treino-preparatorio-para-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Cláudio Tencati é técnico do Botafogo-SP e usou 25 atletas; segunda vitória do Botafogo-SP (1ª: 3x0 no sub-20 do Tricolor); Luciano Dias técnico do Sertãozinho",
+    "fonte": "https://jornalopiniao.net/botafogo-sp-vence-sertaozinho-em-jogo-treino-preparatorio-para-2027",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sertãozinho estreia na A2 em 16/1 às 15h contra o Taubaté fora; Botafogo-SP estreia 10/1 às 17h contra o Primavera em Indaiatuba",
+    "fonte": "https://jornalopiniao.net/botafogo-sp-vence-sertaozinho-em-jogo-treino-preparatorio-para-2027",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Foi a segunda vitória do time de Cláudio Tencati na pré-temporada, e o treinador usou 25 jogadores ao longo da partida.",
+    "certo": "Foi a segunda vitória do Botafogo-SP, treinado por Cláudio Tencati, na pré-temporada, e o treinador usou 25 jogadores."
+   },
+   {
+    "trecho": "campo de apoio do estádio Santa Cruz, em Ribeirão Preto.",
+    "certo": "campo de apoio do estádio Santa Cruz."
+   },
+   {
+    "trecho": "O técnico Luciano Dias, que assumiu o comando para a Série A2, ainda monta o time para uma temporada que o Touro começa sem o artilheiro Luketa.",
+    "certo": "O técnico Luciano Dias ainda monta o time para a Série A2."
+   },
+   {
+    "trecho": " É o início de uma sequência que o próprio calendário protege: o Sertãozinho não joga duas vezes seguidas fora na primeira fase.",
+    "certo": ""
+   },
+   {
+    "trecho": "Para o torcedor do Touro, que celebra os quatro títulos da Série A3 (1971, 2004, 2016 e 2025), o objetivo em 2027 é consolidar o clube na segunda divisão estadual. O jogo-treino ajuda a mostrar onde o time ainda precisa crescer antes de 16 de janeiro.",
+    "certo": "O jogo-treino ajuda a mostrar onde o time ainda precisa crescer antes da estreia, em 16 de janeiro."
+   },
+   {
+    "trecho": "o Touro serviu como",
+    "certo": "o Sertãozinho serviu como"
+   },
+   {
+    "trecho": "Touro abre o campeonato",
+    "certo": "Sertãozinho abre o campeonato"
+   },
+   {
+    "trecho": "O Touro é treinado",
+    "certo": "O Sertãozinho é treinado"
+   }
+  ],
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (Jornal Opinião, veículo regional fora da lista; repassa o ge): segunda fonte não encontrada",
+    "Jogo de 23/12 (8 dias)",
+    "Foto pendente"
+   ],
+   "motivo": "Fonte única fora da lista de veículos."
+  }
+ }
+}

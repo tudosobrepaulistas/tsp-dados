@@ -1,0 +1,255 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "128 clubes, 32 grupos de 4; 2 primeiros avançam; mata-mata em jogo único, empate vai aos pênaltis",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Fluminense no Grupo 27: 4/1 21h Nacional Fast-AM; 7/1 19h Batalhão-TO; 10/1 11h Osasco Sporting; Estádio Pref. José Liberatti; dias da semana e TV (Paulistão+CazéTV nos 2 primeiros, Record/R7/RecordPlus no último)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate: vitórias, saldo, gols marcados, vermelhos, amarelos, confronto direto, sorteio",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento P27/P28 em 12 ou 13/01; Grupo 28 (Centro Olímpico, CRB-AL, Portuguesa Santista, Sampaio Corrêa-RJ) com sede em São Paulo (Centro Olímpico)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico do Fluminense 2022-2026 e das chaves de Osasco (Audax 2022/2025/2026, Flamengo semifinal 2024, Hercílio Luz 3ª fase 2023, Osasco Sporting passou da 1ª fase nas 5 edições)",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto do Liberatti (Marcos Rudies, CC BY-SA 4.0)",
+    "fonte": "dados/banco_imagens.json (marcada conferida; página do Commons não reaberta)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Ou seja: terminar em primeiro muda o rival e, de acordo com a ordem da chave, pode mudar também o caminho até as oitavas.",
+    "certo": " Ou seja: terminar em primeiro muda o rival da 2ª fase."
+   }
+  ],
+  "motivo": "Tirada a projeção até as oitavas, que não está nas fontes. A página da FPF (Noticia=33717) não pôde ser aberta pelo WebFetch (permissão negada); a conferência foi feita contra api/copinha.json, gerado da tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Página da FPF não aberta diretamente; base é api/copinha.json",
+    "Licença da foto conferida só no banco de imagens"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Jogos do Vasco no Grupo 21: 3/1 11h Camaçariense-BA (Record/R7/RecordPlus); 6/1 15h Barra-SC (Paulistão+CazéTV); 9/1 10h30 Mogi das Cruzes (Paulistão+CazéTV); Estádio Pref. Francisco Ribeiro Nogueira",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos: plataforma fpf.soudaliga.com.br, cadastro, até 5 pessoas, QR Code, portões 1h30 a 2h antes, cobrança só com autorização da FPF, preços 2027 não divulgados",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF), aba ingressos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico do Vasco 2023-2026: 2ª fase (2023, 2024, 2026), quartas (2025)",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Em rodadas com dois jogos no mesmo estádio, a fila costuma se formar antes, então vale chegar cedo.",
+    "certo": ""
+   }
+  ],
+  "motivo": "Tirada a afirmação sobre fila, sem fonte. Matéria sem foto: entra como foto_pendente. A página da FPF (Noticia=33717) não pôde ser aberta pelo WebFetch (permissão negada); a conferência foi feita contra api/copinha.json, gerado da tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto autorizada ainda: fica em fotos_a_trocar",
+    "Página da FPF não aberta diretamente"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Jogos do Grêmio no Grupo 3: 2/1 15h Araucária-PR; 5/1 11h Athletic-MG; 8/1 11h América de Rio Preto; Teixeirão; TV só Paulistão, último também CazéTV",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento P3/P4 (1º G3 x 2º G4); Grupo 4 em Olímpia com Goiás, Juventude Samas-MA, Olímpia e Red Bull Bragantino",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio: semifinal 2025 e 2026, oitavas 2024, 3ª fase 2022 e 2023; 2026 Grupo 2 em Votuporanga, 1º, 7 pts, 2V 1E, 11 gols pró e 1 contra",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Adversários: Athletic-MG 2ª fase 2026; América de Rio Preto 1ª fase em 2026 e 2023; Araucária sem registro",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto do Teixeirão (Renato Patinhas, CC BY 3.0)",
+    "fonte": "dados/banco_imagens.json (marcada conferida; página do Commons não reaberta)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com api/copinha.json. A página da FPF (Noticia=33717) não pôde ser aberta pelo WebFetch (permissão negada); a conferência foi feita contra api/copinha.json, gerado da tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Página da FPF não aberta diretamente",
+    "Licença da foto conferida só no banco de imagens"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Jogos do Internacional no Grupo 23: 4/1 17h15 Independência-AC (só Paulistão); 7/1 21h GAS-RR (+CazéTV); 10/1 19h Taubaté (+CazéTV); Estádio Joaquim de Morais Filho",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Taubaté: 3ª fase 2022 e 2024; 1ª fase 2023, 2025, 2026. Independência-AC e GAS-RR sem registro 2022-2026",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Internacional: oitavas 2022, 2023, 2026; 2ª fase 2024; 1ª fase 2025; em 2022 grupo em Mogi das Cruzes e oitavas",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Melhores da sede Taubaté: Botafogo 2022 e 2026 (quartas), Fluminense 2023, Taubaté 2024, Goiás 2025 (3ª fase)",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento P23/P24 (Grupo 24) em 12 ou 13/01; desempate",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto do Joaquim de Morais Filho (Bruno Lemes, CC BY-SA 4.0)",
+    "fonte": "dados/banco_imagens.json (marcada conferida; página do Commons não reaberta)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com api/copinha.json. A página da FPF (Noticia=33717) não pôde ser aberta pelo WebFetch (permissão negada); a conferência foi feita contra api/copinha.json, gerado da tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Página da FPF não aberta diretamente",
+    "Licença da foto conferida só no banco de imagens"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Jogos do Bahia no Grupo 11: 4/1 21h Novorizontino; 7/1 16h45 Ji-Paraná-RO; 10/1 17h15 XV de Jaú; Estádio Zézinho Magalhães; todos no canal Paulistão",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novorizontino: oitavas 2022/2023, semifinal 2024, 2ª fase 2025/2026; XV de Jaú: oitavas 2026, 2ª fase 2024/2025, 1ª fase 2022/2023; Ji-Paraná 1ª fase 2024; Bahia 2026 2ª fase, 2025 oitavas, 2024 1ª fase; Bahia 1º do Grupo 9 em 2026 (Rio Preto)",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gustavo Almeida, novo técnico do sub-20 do Bahia (matéria de 18/12/2026, cita a Copinha)",
+    "fonte": "https://www.bahianoticias.com.br/esportes/bahia/34385-quem-quer-oportunidade-precisa-estar-aqui-diz-gustavo-almeida-novo-tecnico-do-sub-20-do-bahia",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Bahia x Novorizontino NÃO abre o grupo: o 1º jogo da rodada é XV de Jaú x Ji-Paraná, às 18h45",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Em Jaú, melhor de 2026 foi XV de Jaú por fase, mas o Corinthians liderou a tabela do grupo; 'melhor do grupo' era impreciso",
+    "fonte": "api/copinha.json, histórico 2022-2026 (tabelas da FPF registradas pelo TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Bahia x Novorizontino abre o Grupo 11 em Jaú; veja",
+    "certo": "Bahia estreia contra o Novorizontino no Grupo 11, em Jaú; veja"
+   },
+   {
+    "trecho": "Copinha 2027: Bahia x Novorizontino abre o Grupo 11, em Jaú",
+    "certo": "Copinha 2027: Bahia estreia contra o Novorizontino no Grupo 11, em Jaú"
+   },
+   {
+    "trecho": "abre o Grupo 11, que ainda tem",
+    "certo": "integra o Grupo 11, que ainda tem"
+   },
+   {
+    "trecho": "O estádio onde joga também foi palco do campeão São Paulo, em 2025, e do XV de Jaú, melhor do grupo, em 2026 e 2024, no recorte do TSP.",
+    "certo": "Nos grupos disputados em Jaú, o melhor colocado na competição foi o Grêmio em 2022, o Floresta em 2023, o XV de Jaú em 2024 e 2026 e o São Paulo, campeão, em 2025, no recorte do TSP."
+   }
+  ],
+  "motivo": "Título dizia que o jogo abre o grupo (não abre) e o trecho do estádio era impreciso. A página da FPF (Noticia=33717) não pôde ser aberta pelo WebFetch (permissão negada); a conferência foi feita contra api/copinha.json, gerado da tabela da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto autorizada ainda: fica em fotos_a_trocar",
+    "Técnico do sub-20 só pelo Bahia Notícias (atribuído no texto)",
+    "Página da FPF não aberta diretamente"
+   ],
+   "motivo": ""
+  }
+ }
+}

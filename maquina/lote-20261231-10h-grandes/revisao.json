@@ -1,0 +1,119 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Valores divergem entre as fontes; datas de posse/reapresentação, Seedorf/Yuri Alberto, motivo 'minutos' e 'formado no clube' sem fonte.",
+  "conferidos": [
+   {
+    "fato": "Erzurumspor (Turquia) negocia Gui Negão; venda definitiva priorizada",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Proposta inicial: empréstimo de 6 meses com opção de 3,5 mi de euros; contraproposta pelos 80% dos direitos",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Valores em reais entre R$ 18 mi e R$ 22 mi (moeda diverge entre fontes)",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Internacional e Novorizontino conversaram com o clube",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Armando Mendonça, presidente em exercício",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "48 jogos, 23 titular, 7 gols, 2 assistências",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transfer bans da Fifa e atrasos nos direitos de imagem; Duda Sampaio também gera receita",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "UOL antecipou a informação",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Atacante da base pediu para sair em busca de minutos, o clube",
+    "certo": "Atacante pediu para sair, o clube",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "O atacante formado no clube pediu para deixar o Timão na janela para ter mais minutos em campo em 2027, e a diretoria, que antes descartava a saída, agora enxerga na venda definitiva uma forma de reforçar o caixa.",
+    "certo": "O atacante pediu para deixar o clube, e a diretoria, que antes descartava a saída por empréstimo, agora prioriza a venda definitiva como forma de reforçar o caixa.",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "Pelos números que circulam, o negócio gira em torno de 3 a 4 milhões de euros, o que equivale a algo entre R$ 18 milhões e R$ 22 milhões na cotação usada pelos veículos.",
+    "certo": "O negócio gira em torno de R$ 18 milhões a R$ 22 milhões, com divergência entre os veículos na moeda e no valor exato.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/"
+   },
+   {
+    "trecho": "pagar atrasos com o elenco, e a saída de Duda Sampaio, do futebol feminino, entra na mesma conta. Quem antecipou o pedido do jogador foi o UOL.",
+    "certo": "quitar atrasos nos direitos de imagem do elenco, e a saída de Duda Sampaio também entra na conta. Quem antecipou a informação foi o UOL.",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": ", mas essas conversas perderam força diante da oferta do Erzurumspor. A negociação está sob comando do presidente em exercício, Armando Mendonça, até o fim desta quinta-feira (31); Sérgio Janikian toma posse em 4 de janeiro.",
+    "certo": ". A negociação é conduzida pelo presidente em exercício, Armando Mendonça.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/"
+   },
+   {
+    "trecho": "Depois da saída de Yuri Alberto, a ideia era mantê-lo como opção no ataque de Clarence Seedorf. O pedido de saída e a urgência financeira mudaram o plano, e o ataque que se reapresenta em 2 de janeiro pode começar o ano sem um dos jovens que vinham sendo aproveitados.",
+    "certo": "O pedido de saída e a urgência financeira mudam o cenário, e o ataque pode começar 2027 sem um nome que vinha sendo utilizado.",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "O atacante pediu para sair em busca de mais minutos e o clube quer",
+    "certo": "O atacante pediu para sair e o clube quer",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "Internacional e Novorizontino conversaram pelo jogador, mas perderam força.",
+    "certo": "Internacional e Novorizontino também conversaram pelo jogador.",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "Os valores citados ficam entre 3 e 4 milhões de euros, algo entre R$ 18 milhões e R$ 22 milhões, referentes aos 80% dos direitos que o clube detém.",
+    "certo": "Os veículos citam algo entre R$ 18 milhões e R$ 22 milhões, referentes aos 80% dos direitos que o clube detém, com divergência na moeda e no valor exato.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-muda-negocio-e-pode-vender-gui-negao-a-clube-turco-veja-detalhes/"
+   },
+   {
+    "trecho": "Ele pediu para sair para ter mais minutos em campo na próxima temporada.",
+    "certo": "Ele pediu para deixar o clube, que quer o dinheiro da venda para aliviar o caixa.",
+    "fonte": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html"
+   },
+   {
+    "trecho": "Seedorf",
+    "certo": "transferências",
+    "fonte": ""
+   }
+  ],
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Valores da negociação divergem entre Lance! e Gazeta (moeda/valor)",
+    "Tema de crise financeira (transfer bans, atrasos de direitos de imagem)",
+    "Negociação, nada oficializado"
+   ],
+   "motivo": "Texto corrigido; tema financeiro sensível vai ao Thiago."
+  }
+ }
+}

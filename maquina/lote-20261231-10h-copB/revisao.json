@@ -1,0 +1,236 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 8, Sorocaba, Walter Ribeiro; jogos 3/1 11h Cerrado, 6/1 21h Tirol, 9/1 10h Real Soccer",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: Record/R7/RecordPlus (Cerrado, Real Soccer); YouTube Paulistão e CazéTV (Tirol)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-26: 3ª, 3ª, campeão, vice, 2ª fase; finais 1x0 Cruzeiro e 3x2 São Paulo; 11 títulos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico de Cerrado (nenhum), Tirol (1ª fase 2025), Real Soccer (1ª fase 2026)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com api/copinha.json.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou print da FPF",
+    "Página da FPF não pôde ser aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Conferir sobreposição com matérias de 29-30/12 do mesmo clube"
+   ],
+   "motivo": "Dados de calendário, grupos, TV e campanhas batem com api/copinha.json; sem aspas, sem tema sensível."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 25, Barueri; 5/1 21h Pinheiro, 8/1 21h Cascavel, 11/1 19h Santa Cruz",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV por jogo",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-26: campeão, campeão, 3ª fase, quartas, quartas; finais 4x0 Santos e 2x1 América-MG",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico dos adversários (Pinheiro nenhum; Cascavel 1ª fase 2025/26; Santa Cruz 2ª fase 2022/25, 1ª nos demais)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Barueri; veja horários e TV",
+    "certo": "Barueri; horários e TV",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Título encurtado (limite de 100 caracteres); fatos batem com api/copinha.json.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou print da FPF",
+    "Página da FPF não pôde ser aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Conferir sobreposição com matérias de 29-30/12 do mesmo clube"
+   ],
+   "motivo": "Dados de calendário, grupos, TV e campanhas batem com api/copinha.json; sem aspas, sem tema sensível."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 15, São Carlos; 4/1 19h Quixadá, 7/1 17h Capitão Poço, 10/1 11h Grêmio São-Carlense",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV por jogo",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-26 e finais 3x2 Corinthians e 2x1 Cruzeiro",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico dos adversários",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O último jogo é contra o time da casa, o que deve levar movimento ao estádio na manhã de domingo.",
+    "certo": "O último jogo é contra o time da casa.",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)"
+   },
+   {
+    "trecho": "Duas finais seguidas dão ao grupo o peso de favorito, mas o torneio é de jogo único a partir da 2ª fase, em 12 e 13 de janeiro.",
+    "certo": "Foram duas finais seguidas; a partir da 2ª fase, em 12 e 13 de janeiro, o torneio é de jogo único.",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)"
+   }
+  ],
+  "motivo": "Retiradas especulação (movimento no estádio) e rótulo de favorito, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou print da FPF",
+    "Página da FPF não pôde ser aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Conferir sobreposição com matérias de 29-30/12 do mesmo clube"
+   ],
+   "motivo": "Dados de calendário, grupos, TV e campanhas batem com api/copinha.json; sem aspas, sem tema sensível."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 18, Araras; 3/1 19h Olímpica, 6/1 17h30 Porto Vitória, 9/1 19h União São João",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV por jogo",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-26; final 4x0 Palmeiras",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico dos adversários",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "time reencontra Araras e estreia",
+    "certo": "time joga em Araras e estreia",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)"
+   },
+   {
+    "trecho": "passou da 1ª fase em 2023 (parou na 2ª) e caiu na 1ª fase em 2024 e 2025",
+    "certo": "parou na 2ª fase em 2023 e caiu na 1ª fase em 2024 e 2025",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)"
+   }
+  ],
+  "motivo": "'Reencontra Araras' não tem fonte; frase do Porto Vitória simplificada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou print da FPF",
+    "Página da FPF não pôde ser aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Conferir sobreposição com matérias de 29-30/12 do mesmo clube"
+   ],
+   "motivo": "Dados de calendário, grupos, TV e campanhas batem com api/copinha.json; sem aspas, sem tema sensível."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 2, José Bonifácio; 3/1 15h America-RJ, 6/1 8h45 José Bonifácio, 9/1 12h45 Olímpico-SE; todos YouTube Paulistão",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave da 2ª fase: 1º G2 x 2º G1 e 2º G2 x 1º G1, 12 ou 13/01",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-26 do Guarani e histórico do Grupo 1 e adversários",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A tendência é de subida, ainda que sem passar da 3ª fase no período.",
+    "certo": "O melhor resultado foi nas oitavas de final, em 2025; em 2026, parou na 3ª fase.",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)"
+   }
+  ],
+  "motivo": "Frase original errada: oitavas de final vêm depois da 3ª fase e 2026 foi pior que 2025.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou print da FPF",
+    "Página da FPF não pôde ser aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Conferir sobreposição com matérias de 29-30/12 do mesmo clube"
+   ],
+   "motivo": "Dados de calendário, grupos, TV e campanhas batem com api/copinha.json; sem aspas, sem tema sensível."
+  }
+ }
+}
