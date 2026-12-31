@@ -1,0 +1,131 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 5 em Assis, jogos 3/1 16h, 6/1 18h45, 9/1 18h15, só canal Paulistão, cruzamento com Grupo 6, histórico 2022-2026, histórico da sede",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: em 30/12 02:33 já saiu 'Copinha 2027: Vitória estreia contra o CSA em Assis e tem Vocem, dona da casa, no grupo' (mesmo clube, mesmo grupo, mesma estreia). Os fatos do texto conferem, mas a pauta é duplicada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de pauta (regra de título único)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 21 em Mogi das Cruzes, jogos 3/1 11h (Record, R7, RecordPlus), 6/1 15h e 9/1 10h30 (Paulistão e CazéTV), cruzamento com Grupo 22 em Itaquaquecetuba, histórico do Vasco 2023-2026, histórico da sede 2022/24/25/26",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o líder do grupo em Mogi sempre chegou ao menos à 3ª fase, exceto em 2022, quando o Internacional, com 9 pontos, caiu nas oitavas de final.",
+    "certo": "o líder do grupo em Mogi sempre chegou ao menos à 3ª fase: em 2022, o Internacional, com 9 pontos, foi até as oitavas de final.",
+    "fonte": "api/copinha.json (sedes, Mogi das Cruzes 2022)"
+   }
+  ],
+  "motivo": "Erro lógico: oitavas é fase além da 3ª, então não há exceção em 2022. Resto confere; pauta inédita no site.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 27 em Osasco, jogos 4/1 21h, 7/1 19h, 10/1 11h (Record), canais, cruzamento com Grupo 28 no CERET, histórico do Fluminense 2022-2026, histórico da sede 2022-2026",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o time da casa, o Audax, foi líder do grupo em 2025 e 2026",
+    "certo": "o Audax, clube da cidade, foi líder do grupo em 2025 e 2026",
+    "fonte": "api/copinha.json (sedes, Osasco; em 2027 a dona da casa é o Osasco Sporting)"
+   },
+   {
+    "trecho": "o Vasco passou pela 2ª fase com 9 pontos",
+    "certo": "o Vasco chegou à 2ª fase com 9 pontos",
+    "fonte": "api/copinha.json (Vasco 2023: eliminado na 2ª fase)"
+   }
+  ],
+  "motivo": "Dois ajustes de precisão (Audax não é o mandante de 2027; Vasco 2023 parou na 2ª fase, não 'passou' por ela). Resto confere; pauta inédita.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 23 em Taubaté, jogos 4/1 17h15, 7/1 21h (CazéTV), 10/1 19h (CazéTV), cruzamento com Grupo 24 em Guaratinguetá, histórico do Internacional 2022-2026, líderes da sede 2022-2026",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a tabela da FPF; pauta inédita.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 em Ribeirão Preto, jogos 3/1 21h, 6/1 19h, 9/1 10h (Record), canais, cruzamento com Grupo 14 em Cravinhos, histórico do Botafogo 2023-2026, grupo 22 de Taubaté em 2026, sede Ribeirão 2026",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere; a matéria do Comercial sobre o gramado é outro assunto, não duplica.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

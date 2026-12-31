@@ -1,0 +1,348 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "15 jogos com datas, horários e locais da Ponte (estreia Marília 15/1 19h30; última Monte Azul 20/3 15h; 8 em casa)",
+    "fonte": "https://www.brasileirao.com.br/ponte-preta-paulistao-a2-2027-tabela",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos 15 jogos, datas e horários",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/ponte-preta-no-paulistao-a2-2027-veja-a-tabela-completa/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 16 clubes, turno único, 15 rodadas, 8 às quartas, ida e volta, 2 finalistas sobem, 2 últimos caem",
+    "fonte": "https://carlosbatista.com.br/novo/ponte-preta-diretoria-participa-de-definicao-do-paulistao-a2-de-2027-que-tera-mata-mata/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ponte x XV: as fontes da Ponte dizem 27/2 e o site do XV diz 28/2 (discordam; data sai do texto, regra 8)",
+    "fonte": "https://xvpiracicaba.com.br/noticias/xv-estreara-fora-de-casa-diante-do-osasco-sporting-no-paulistao-a2-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Há ainda o duelo com o XV de Piracicaba, no fim de fevereiro, em Piracicaba; a data exata deve ser conferida, porque as tabelas divulgadas por fontes diferentes trazem 27 e 28 de fevereiro.",
+    "certo": "Há ainda o duelo com o XV de Piracicaba, em Piracicaba, no fim de fevereiro."
+   },
+   {
+    "trecho": "Quais são as viagens mais longas da Ponte?",
+    "certo": "Onde a Ponte Preta joga fora de casa?"
+   },
+   {
+    "trecho": "É um mando que ajuda quem precisa de pontos corridos para chegar entre os oito primeiros.",
+    "certo": "Em um campeonato de pontos corridos, o mando pesa na briga por uma vaga entre os oito primeiros."
+   }
+  ],
+  "motivo": "Tabela da Ponte confere em duas fontes. Data do jogo contra o XV diverge (27 x 28/2): fato sai. Heading 'viagens mais longas' sem base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória de estádio (Commons CC BY-SA, banco); trocar por oficial",
+    "Data do jogo Ponte x XV removida por divergência"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Capacidade 26.528, 6.570 cadeiras cativas, FPF usa 18 mil, Bairro Alto e ruas, torres, placar eletrônico, cabines",
+    "fonte": "https://piracicaba.sp.gov.br/servicos/estadio-municipal-barao-da-serra-negra/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras na inauguração, renda Cr$ 19.825.000, público 15.674 (a fonte não diz 'pagantes'), lei de 1953, obra autorizada 1960 e iniciada 1961, apelido, 50 anos em set/2015; ano 1965 é inferido de '50 anos' em 2015",
+    "fonte": "https://piracicaba.sp.gov.br/noticias/estadio-barao-da-serra-negra-completou-50-anos-de-historia/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "8 jogos em casa e adversários (Santo André, Linense, Velo, Marília, Taubaté, Inter, Ponte, Portuguesa Santista); estreia fora contra o Osasco Sporting. Data da estreia: matéria diz 17/1 e chamada da mesma página diz 16/1 (sai)",
+    "fonte": "https://xvpiracicaba.com.br/noticias/xv-estreara-fora-de-casa-diante-do-osasco-sporting-no-paulistao-a2-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto aérea do Barão da Serra Negra, mishmoshimoshi, CC BY 2.0 (banco de imagens, conferida)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Estádio_XV.jpg",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "no dia da inauguração, em 1965, com o time alvinegro recebendo o Palmeiras",
+    "certo": "ao ser inaugurado, em 1965, com o time alvinegro recebendo o Palmeiras"
+   },
+   {
+    "trecho": "foram 15.674 pagantes e uma renda recorde",
+    "certo": "o público foi de 15.674 pessoas e a renda foi recorde"
+   },
+   {
+    "trecho": "com 15.674 pagantes.",
+    "certo": "com público de 15.674 pessoas."
+   },
+   {
+    "trecho": ", dentro do Conjunto Esportivo Municipal",
+    "certo": ""
+   },
+   {
+    "trecho": "No Bairro Alto, em Piracicaba, no Conjunto Esportivo Municipal.",
+    "certo": "No Bairro Alto, em Piracicaba."
+   },
+   {
+    "trecho": " O site do clube indica 16 de janeiro; uma matéria do mesmo site, de dezembro, trazia 17, então vale conferir o horário final antes de ir ao jogo.",
+    "certo": ""
+   },
+   {
+    "trecho": "cabines de imprensa, e recebe também eventos da cidade.",
+    "certo": "cabines de imprensa."
+   }
+  ],
+  "motivo": "Fatos do estádio conferem na prefeitura. Sai: 'pagantes' (fonte diz público), 'Conjunto Esportivo Municipal' e 'eventos da cidade' (não confirmados) e a data da estreia (16 x 17/1, a própria fonte discorda). Sem pauta repetida.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Ano 1965 inferido de '50 anos' em 2015"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Rodadas 1 a 8 com data, hora, local e mandos; 4 jogos na Arena Inamar (Água Santa cedeu); Canindé em obras",
+    "fonte": "https://www.brasileirao.com.br/portuguesa-sao-paulo-inamar-paulistao",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ferroviária x Portuguesa, sábado 9/1 às 17h, Fonte Luminosa, Araraquara",
+    "fonte": "https://portalmorada.com.br/ferroviaria-conhece-datas-e-horarios-dos-jogos-do-paulistao-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Placar só confirma estreia 9/1 em Araraquara; NÃO traz jogo-treino com o Santo André nem os reforços Echaporã, Eduardo Person e Guilherme Aquino (fato sai; Placar também não está na lista da regra 3)",
+    "fonte": "https://placar.com.br/brasil/salomao-avalia-pre-temporada-da-portuguesa-para-2027/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Como está a preparação para a estreia?",
+    "certo": "Quando a Portuguesa visita o Santos?"
+   },
+   {
+    "trecho": "A equipe fez jogos-treino na pré-temporada, e o último, contra o Santo André, terminou com vitória da Portuguesa. Nas últimas semanas, o clube também anunciou reforços para a temporada, entre eles o atacante Echaporã, o meio-campista Eduardo Person e o zagueiro Guilherme Aquino.",
+    "certo": "Na 7ª rodada, a Portuguesa visita o Santos no domingo, 7 de fevereiro, às 16h, e na 8ª recebe o Capivariano, em Diadema, em 14 de fevereiro, às 20h30."
+   },
+   {
+    "trecho": ", oficialmente Estádio Municipal José Batista Pereira Fernandes",
+    "certo": ""
+   },
+   {
+    "trecho": "O clássico contra o São Paulo, na quinta-feira, 14 de janeiro, é o principal chamariz da série.",
+    "certo": "O jogo contra o São Paulo, na quinta-feira, 14 de janeiro, às 21h30, é o segundo da Lusa no campeonato e o primeiro em Diadema."
+   },
+   {
+    "trecho": "A Portuguesa confirmou Diadema como casa na temporada de 2027, e a tabela pode mudar por causa dos contratos de transmissão.",
+    "certo": "A tabela pode mudar por decisão da Federação Paulista."
+   },
+   {
+    "trecho": "(fontes) remover a fonte Placar (não sustenta nenhum fato do texto e não está na lista da regra 3)",
+    "certo": ""
+   }
+  ],
+  "motivo": "Calendário confere (fonte única brasileirao.com.br para rodadas 2 a 8, que replica a tabela da FPF; estreia confirmada por 2). Sai o parágrafo de pré-temporada/reforços, que a fonte citada não traz, e o nome oficial do estádio, sem fonte. Há matéria de hoje 16:58 sobre Diadema (ângulo diferente: aqui é o calendário).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Rodadas 2 a 8 vêm de uma única fonte (brasileirao.com.br, fora da lista); conferir com a tabela da FPF",
+    "Matéria de hoje 16:58 'Portuguesa confirma Diadema como casa' toca no mesmo assunto",
+    "Foto: estádio errado no banco; usar oficial/Divulgação"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Obras: novas arquibancadas atrás dos gols e nas laterais, imprensa/transmissão, acessos; adequação às exigências da FPF",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-acelera-obras-no-estadio-para-o-inicio-do-campeonato-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primavera x Botafogo-SP domingo 10/1 às 17h; Palmeiras, Capivariano e Guarani também em casa",
+    "fonte": "https://comandonoticia.com.br/primavera-saf-acelera-obras-no-estadio-para-o-inicio-do-campeonato-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos fatos; 2027 marca os 100 anos do clube (centenário)",
+    "fonte": "https://www.futebolinterior.com.br/primavera-prepara-estadio-na-temporada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", o que torna a obra uma das prioridades da SAF antes da estreia",
+    "certo": ""
+   },
+   {
+    "trecho": "e é essa a lacuna que a obra tenta fechar antes da estreia no estádio.",
+    "certo": "e a obra de adequação busca atender a essas exigências."
+   },
+   {
+    "trecho": "para a elite do futebol estadual",
+    "certo": "para o campeonato"
+   }
+  ],
+  "motivo": "Fatos confirmados por duas fontes (local Indaiatuba e Futebol Interior). Saem a 'prioridade da SAF' e a 'lacuna' (inferência do redator).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória (escudo); trocar por foto oficial do estádio"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 4x2, volta 1x0 (sábado 5/12, Serrana), agregado 5x2, gol de João Marcelo aos 11 do 2º tempo, chute de fora da área",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmos placares, gol e títulos anteriores (2011, 2012, 2013, 2017); 5º título",
+    "fonte": "https://www.agorasudoeste.com.br/noticias/brumado/com-golaco-do-brumadense-joao-marcelo-corinthians-vence-o-i9-e-conquista-o-paulista-sub-13-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha de 70 pontos, 24 jogos, 103 gols e 7 sofridos, data da ida (28/11): nenhuma fonte traz; FPF só a página inicial, não acessada (sai)",
+    "fonte": "https://futebolpaulista.com.br",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Paulista Sub-13: Corinthians é pentacampeão com campanha invicta e mais de 100 gols marcados",
+    "certo": "Paulista Sub-13: Corinthians vence o I9 na final e é pentacampeão após nove anos"
+   },
+   {
+    "trecho": "Na ida, em 28 de novembro, o Corinthians venceu o I9 por 4 a 2. Na volta, em 5 de dezembro, o Corinthians ganhou por 1 a 0",
+    "certo": "Na ida, o Corinthians venceu o I9 por 4 a 2. Na volta, em 5 de dezembro, em Serrana, o Corinthians ganhou por 1 a 0"
+   },
+   {
+    "trecho": "Como foi a campanha do Corinthians no Sub-13?",
+    "certo": "Qual foi o saldo da decisão?"
+   },
+   {
+    "trecho": "Pelos dados da Federação Paulista de Futebol lidos pelo TSP, o Corinthians somou 70 pontos em 24 jogos na primeira etapa, com 23 vitórias, 1 empate e nenhuma derrota, 103 gols marcados e 7 sofridos. Os números são do calendário da competição até a final e não incluem a decisão.",
+    "certo": "Somando os dois jogos, o Corinthians fez 5 a 2 sobre o I9 e confirmou o título dentro de campo, na decisão de ida e volta."
+   },
+   {
+    "trecho": "A espera de nove anos termina com um time que fechou o campeonato sem perder.",
+    "certo": "A espera de nove anos chegou ao fim com o título de 2026."
+   },
+   {
+    "trecho": "O time somou 23 vitórias e 1 empate em 24 jogos, com 103 gols marcados.",
+    "certo": "O título encerra uma espera de nove anos."
+   },
+   {
+    "trecho": "Corinthians Sub-13 é pentacampeão paulista com campanha invicta",
+    "certo": "Corinthians Sub-13 é pentacampeão paulista após nove anos"
+   }
+  ],
+  "motivo": "Final e títulos confirmados por duas fontes regionais. Campanha invicta/103 gols/70 pontos e a data da ida não estão em nenhuma fonte aberta: saem (título, texto, resumo, meta). Atleta Sub-13 (menor) nomeado: vai para análise humana.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menor identificável: João Marcelo, atleta Sub-13, nomeado com gol e detalhe",
+    "Fonte da FPF era só a página inicial: remover a fonte ou trocar por comunicado",
+    "Fato de 5/12 (26 dias); o texto informa a data",
+    "Fontes são portais regionais (Portal R3, Agora Sudoeste)"
+   ],
+   "motivo": "Menor de idade identificado pelo nome; decisão do Thiago."
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 12/12 no Canindé, Ferroviária 4x0 Fluminense; Tainá 4' 1ºT, Adriely contra 32' 1ºT, Lara 15' e 33' 2ºT (Nogueira); Ana Elisa expulsa 49' 1ºT; caminho (Grêmio, Aliança-GO, Centro Olímpico, São Paulo 3x0, Flamengo 0x0 e 5x4 nos pênaltis)",
+    "fonte": "https://portalmorada.com.br/ferroviaria-goleia-o-fluminense-e-e-campea-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mesmo placar, autores, minutos, expulsão e título inédito",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/13/futebol-feminino/1283617-ferroviaria-goleia-fluminense-e-conquista-titulo-inedito-da-copinha-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 16 pontos, 6 jogos, 5V 1E, 16 gols, 1 sofrido: bate com 4V 1E 12 gols e 1 sofrido antes da final + 4x0",
+    "fonte": "https://portalmorada.com.br/ferroviaria-goleia-o-fluminense-e-e-campea-da-copinha-feminina",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Quarta edição' e 'Fluminense campeão de 2024' só aparecem na VAVEL (fora da lista; sai)",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/13/futebol-feminino/1283617-ferroviaria-goleia-fluminense-e-conquista-titulo-inedito-da-copinha-feminina.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", que chegou à quarta edição",
+    "certo": ""
+   },
+   {
+    "trecho": "O Fluminense era o campeão de 2024 e buscava o bicampeonato, mas parou na Ferroviária. Para o clube de Araraquara, conhecido pelo trabalho com o futebol feminino, o troféu reforça a ideia de que a formação de atletas na base sustenta o time profissional.",
+    "certo": "O Fluminense ficou com o vice. Para o clube de Araraquara, o troféu é o primeiro da história na Copinha Feminina Sub-20."
+   }
+  ],
+  "motivo": "Final, gols, minutos e expulsão confirmados por duas fontes. Saem 'quarta edição' e o campeão de 2024 (só na VAVEL) e a frase opinativa sobre a base. Texto deixa clara a data de 12/12.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base feminina (Copinha F Sub-20): categoria Categorias de base, não feminino profissional",
+    "Atletas citadas só pelo primeiro nome; Sub-20 pode ter menores (expulsão de Ana Elisa)",
+    "Fato de 12/12 (19 dias); texto informa a data",
+    "Foto provisória de estádio de Araraquara; trocar por foto oficial (Jonatan Dutra/Ferroviária)"
+   ],
+   "motivo": ""
+  }
+ }
+}

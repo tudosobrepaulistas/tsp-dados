@@ -1,0 +1,167 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "2/1/2027 é sábado, 1/1 sexta sem jogo; 4 jogos em 2/1 (Rio Preto G3 12h45 e 15h; Franca G9 19h e 21h15), 30 em 3/1 em 15 cidades",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Erro: os 4 jogos de 2/1 passam no canal Paulistão (só Atlético-MG x Ponte Preta tem também CazéTV); texto diz 'três dos quatro' e chama o jogo de 'clássico mineiro contra a Ponte Preta'",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Erro: 15 grupos estreiam em 3/1 (não 'a maior parte'); 2 em 2/1, 13 em 4/1, 2 em 5/1",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: já está no ar 'Copinha 2027: jogos de 2 de janeiro, com Ponte Preta e Francana; horários e onde assistir' (ja-tem/histórico). Além disso há erros de canal e de contagem de grupos (se o editor quiser reaproveitar, corrigir os dois trechos).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Pauta repetida (jogos de 2/1)",
+    "Erro de canal: 'Três dos quatro jogos passam no canal Paulistão' (são os quatro)",
+    "Clube 'saopaulo' indevido (regra 30)"
+   ],
+   "motivo": "Repetição de pauta e erros factuais."
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Plataforma fpf.soudaliga.com.br, cadastro, até 5 pessoas, portões 1h30 a 2h antes, preços 2027 não divulgados, QR Code, meia-entrada",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: já existem 'Ingressos da Copinha 2027: como foi a entrada grátis do Palmeiras em Barueri e o preço da final' e 'Ingresso da Copinha 2027: como retirar para a abertura do América de Rio Preto', além de matérias de ingresso por clube. Fatos corretos, mas sem novidade.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Pauta repetida (ingressos)",
+    "Clube 'saopaulo' indevido (regra 30)"
+   ],
+   "motivo": "Repetição de pauta."
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "182 jogos no canal Paulistão (164 só + 18 com CazéTV), 10 Record (6 TV aberta + 4 só R7/RecordPlus); lista dos 10 jogos e dos 6 primeiros da CazéTV",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: já existe 'Onde assistir à Copinha 2027: Record, XSports, CazéTV e YouTube; Corinthians busca o 12º título'. Fatos batem com a base, mas é o mesmo assunto.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Pauta repetida (onde assistir geral)",
+    "Clube 'saopaulo' indevido (regra 30)",
+    "Foto: miniatura maxres2 do vídeo oficial da final 2026 (oEmbed confirma Cruzeiro 2x1 São Paulo, canal Paulistão); conferir se não há patrocinador"
+   ],
+   "motivo": "Repetição de pauta."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "30 jogos em 3/1, das 8h45 às 21h15, em 15 cidades; 9 de manhã, 15 à tarde, 6 à noite",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Todos os confrontos, horários e cidades de cada jogo (conferido jogo a jogo)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Record (Corinthians x Cerrado e Vasco x Camaçariense, 11h) e CazéTV (Santos x Olímpica 19h e Botafogo x Capivariano 21h); demais no canal Paulistão",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "6/1/2027 é quarta-feira e tem 30 jogos; desempate da 1ª fase e 2 classificados por grupo",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nomes dos clubes (Red Bull Bragantino, Meia-Noite, CSE, QFC, Vocem etc.)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Na primeira rodada, cada grupo joga duas partidas entre quatro clubes, e o resultado já desenha quem chega com a vantagem da vitória para a rodada de quarta-feira, 6 de janeiro, dia em que também há 30 jogos.",
+    "certo": "Domingo é a estreia de 15 dos 32 grupos: em cada um, dois jogos entre quatro clubes na 1ª rodada. Esses resultados já desenham quem chega embalado para quarta-feira, 6 de janeiro, dia em que também há 30 jogos.",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Fatos conferidos; pauta de domingo (3/1) não existe no histórico (só 'jogos de 2 de janeiro'). Corrigida a frase que sugeria que todos os grupos jogam no domingo. Campo clube trocado de saopaulo (que nem joga no domingo) para corinthians, como no lote 14h.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: só foto oficial da FPF/clube, Commons livre ou print da transmissão FPF",
+    "Rodada com vários clubes; clube 'corinthians' marcado por ser o jogo de maior apelo do dia (regra 30, como no lote 14h)",
+    "Parcial proximidade com matérias de clube de estreia em 3/1 (Mirassol, Vasco, Botafogo etc.), mas é o guia do dia"
+   ],
+   "motivo": "Dados batem com a base oficial da FPF; sem aspas, sem tema sensível, sem aposta."
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "32 sedes, 28 cidades, estádio de cada grupo, grupos de Corinthians (8), Palmeiras (25), Santos (18), São Paulo (15), abertura e final",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: já existe 'Sedes da Copinha 2027: as 28 cidades dos 32 grupos e onde jogam Corinthians, Palmeiras e Santos' e 'Clubes paulistas na Copinha 2027: grupos e sedes'. Fatos corretos. Foto Commons do Bruno José Daniel não pôde ser verificada (API do Commons bloqueada).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Pauta repetida (sedes)",
+    "Clube 'saopaulo' indevido (regra 30)",
+    "Licença/autor da foto do Commons não verificados"
+   ],
+   "motivo": "Repetição de pauta."
+  }
+ }
+}

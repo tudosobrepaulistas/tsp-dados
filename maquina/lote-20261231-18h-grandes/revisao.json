@@ -1,0 +1,275 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Seedorf pediu Ramalho, Angileri, Vitinho e Kaio César; Angileri com sondagem de 4 clubes; Kaio César: opção de compra de 50% por 6 milhões de euros (R$ 36,9 mi) perdida; Janikian",
+    "fonte": "https://www.nsctotal.com.br/esportes/seedorf-pede-lista-com-quatro-jogadores-ao-corinthians-para-2027-mas-negociacoes-travam",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Kaio César pertence ao Al-Hilal, emprestado em 2026; reapresentação em 2/1",
+    "fonte": "https://www.tupi.fm/esportes/seedorf-pede-renovacao-de-quatro-jogadores-no-corinthians-e-coloca-kaio-cesar-entre-as-prioridades-para-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: ja-tem acusa matéria do site de hoje (12:14) 'Corinthians tem nove jogadores em fim de contrato; veja quem pode permanecer em 2027', com os mesmos jogadores. As duas fontes são de 22/12 (9 dias) e o fato não é novo. Além disso, o título 'só o zagueiro está perto de ficar' é leitura do redator (NSC diz que a chance de Kaio César continuar é baixa e que Vitinho prefere o Corinthians). Barrar; se houver fato novo, escrever em outro ângulo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Duplicata de pauta com matéria de hoje 12:14",
+    "Fontes de 22/12 (data)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Gui Amorim: meia, sub-20, 5 gols, Itaim Paulista, chegou aos 11 anos, contrato até dez/2028 com opção de 2 temporadas, multa de 100 milhões de euros para o exterior",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lucca Caramico: 22 gols no sub-17 em 2026 e Mundial Sub-17 pela Seleção",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Iago Machado: zagueiro, estreou com Fernando Diniz, 2 jogos e 135 minutos no Brasileirão, contrato até abril de 2028, Mundial Sub-17",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação em 2 de janeiro",
+    "fonte": "https://www.tupi.fm/esportes/seedorf-pede-renovacao-de-quatro-jogadores-no-corinthians-e-coloca-kaio-cesar-entre-as-prioridades-para-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Transfer bans', 'crise financeira', 'sem dinheiro', Caramico meia, Iago 'começou ainda criança': ausentes da Gazeta e do Lance",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Base do Corinthians: Gui Amorim, Caramico e Iago Machado são as apostas para 2027 em meio à crise financeira",
+    "certo": "Base do Corinthians: Gui Amorim, Caramico e Iago Machado são as apostas para 2027",
+    "fonte": "https://www.lance.com.br/corinthians/joias-do-corinthians-quatro-nomes-da-base-para-ficar-de-olho-em-2027.html"
+   },
+   {
+    "trecho": "Com transfer bans e orçamento apertado, o clube olha para as categorias de base; veja quem são os jovens e o que já fizeram",
+    "certo": "O Corinthians olha para as categorias de base; veja quem são os jovens e o que já fizeram",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   },
+   {
+    "trecho": "Sem dinheiro para reforçar o time de Clarence Seedorf como gostaria, o Corinthians volta os olhos para casa.",
+    "certo": "Com o time de Clarence Seedorf em formação para 2027, o Corinthians volta os olhos para casa.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   },
+   {
+    "trecho": "O meia Lucca Caramico marcou",
+    "certo": "Lucca Caramico marcou",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   },
+   {
+    "trecho": "Começou no clube ainda criança e é um dos poucos jovens",
+    "certo": "É um dos poucos jovens",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   },
+   {
+    "trecho": "O Corinthians olha para a base em 2027 em meio a transfer bans e dificuldades financeiras.",
+    "certo": "O Corinthians olha para a base em 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   },
+   {
+    "trecho": "Com crise financeira, o Corinthians aposta na base em 2027.",
+    "certo": "O Corinthians olha para a base em 2027.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-promessas-base-oportunidades-2027/"
+   }
+  ],
+  "motivo": "Números e contratos conferem com Gazeta (29/12) e Lance (24/12). Saíram 'transfer bans', 'crise financeira', 'sem dinheiro' e 'ainda criança', que nenhuma das fontes traz. Contagem do título (3 nomes) bate. Lance cita quatro nomes; o texto escolheu três, o que é aceitável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial do clube ou Commons"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Contrato termina em 31/12 (quinta-feira); reunião virtual na noite de Natal sem acordo; Cícero Souza; corte de cerca de 50%; nova conversa no início de janeiro; 34 anos; 24 jogos, 4 gols, 1 assistência em 2026; tendão de Aquiles em maio, 160 dias, volta em 10/10; 116 jogos, 26 gols e 12 assistências desde 2023",
+    "fonte": "https://www.band.com.br/esportes/futebol/sao-paulo-e-lucas-moura-seguem-sem-acordo-apos-reuniao-no-natal",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dívida de cerca de R$ 10 milhões (direitos de imagem e premiações), parcelamento; livre sem custo se não renovar",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-nao-chegam-a-acordo-e-jogador-deve-entrar-em-2027-livre-no-mercado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Aspas 'Não tem nada decidido, está sendo conversado' do presidente eleito em evento da CBF (18/12); reapresentação 2/1",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Situação continua válida em 31/12: busca não achou renovação anunciada; matérias de 26 a 28/12 e bnews de 19/12 (Lucas já se despediu do elenco) não contradizem",
+    "fonte": "https://abcdoabc.com.br/lucas-deve-entrar-em-2027-sem-contrato-entenda",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes 'já entrou em contato'; 'novo teto'; títulos Copa do Brasil e Supercopa: ausentes das fontes abertas",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-nao-chegam-a-acordo-e-jogador-deve-entrar-em-2027-livre-no-mercado/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e o técnico Rafael Guanaes já entrou em contato para dizer que quer contar com o atacante",
+    "certo": "e o técnico Rafael Guanaes quer contar com o atacante",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-nao-chegam-a-acordo-e-jogador-deve-entrar-em-2027-livre-no-mercado/"
+   },
+   {
+    "trecho": ", além dos títulos da Copa do Brasil e da Supercopa do Brasil",
+    "certo": "",
+    "fonte": "https://www.band.com.br/esportes/futebol/sao-paulo-e-lucas-moura-seguem-sem-acordo-apos-reuniao-no-natal"
+   },
+   {
+    "trecho": "um salário menor dentro do novo teto",
+    "certo": "um salário menor",
+    "fonte": "https://www.band.com.br/esportes/futebol/sao-paulo-e-lucas-moura-seguem-sem-acordo-apos-reuniao-no-natal"
+   }
+  ],
+  "motivo": "'Termina nesta quinta-feira' é verdadeiro: 31/12/2026 é quinta e as fontes (até 28/12) e a busca de hoje não mostram renovação nem saída oficial. Pauta sem repetição no ja-tem. Mantém o 'o TSP acompanha'; sugerido, no publish, rechecar se houve anúncio antes de publicar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação salarial e dívida do clube com o jogador: tema de salário, texto neutro e atribuído",
+    "Fato do dia: rechecar anúncio de renovação/saída antes de publicar",
+    "Foto pendente: oficial ou Commons"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Flaco López: 67 jogos, 26 gols, 12 assistências; votação do Lance! (Flaco 67,87%, Gómez 14,48%, Carlos Miguel 8,49%, Arias 4,06%, Marlon Freitas 3,03%, Giay 2,07%)",
+    "fonte": "https://www.lance.com.br/palmeiras/confira-os-principais-destaques-do-palmeiras-em-2026.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mauricio 15 gols; Arias e Sosa 12 cada; Arias 8 assistências em 57 jogos, do Wolverhampton, gol na final da Copa do Brasil contra o Grêmio; Paulista, Libertadores e Copa do Brasil com Abel Ferreira",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/trio-de-reforcos-termina-2026-como-titular-no-palmeiras-veja-balanco/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Supercopa Rei contra o Flamengo em 24 de janeiro (acrescentar Band às fontes)",
+    "fonte": "https://www.band.com.br/esportes/futebol/supercopa-rei-2027-cbf-confirma-data-horario-e-local-da-decisao",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o que dá cerca de 40 participações diretas em gols",
+    "certo": "o que dá 38 participações diretas em gols",
+    "fonte": "https://www.lance.com.br/palmeiras/confira-os-principais-destaques-do-palmeiras-em-2026.html"
+   },
+   {
+    "trecho": "Para o torcedor, a diferença em relação a 2025, quando o clube ficou perto de títulos sem levantá-los, foi justamente a capacidade de decidir em jogos grandes.",
+    "certo": "Para o torcedor, o ano ficou marcado pela capacidade de decidir em jogos grandes.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/trio-de-reforcos-termina-2026-como-titular-no-palmeiras-veja-balanco/"
+   },
+   {
+    "trecho": "O Palmeiras entra em 2027 com prioridade para o Paulistão, a Supercopa contra o Flamengo em 24 de janeiro e a necessidade de manter o nível de gols. Ter o artilheiro em alta é uma vantagem, mas também desperta interesse do mercado, e o clube precisará decidir se segura o jogador.",
+    "certo": "O Palmeiras entra em 2027 com o Paulistão e a Supercopa contra o Flamengo, em 24 de janeiro, pela frente. Ter o artilheiro em alta é uma vantagem para quem precisa manter o nível de gols.",
+    "fonte": "https://www.band.com.br/esportes/futebol/supercopa-rei-2027-cbf-confirma-data-horario-e-local-da-decisao"
+   }
+  ],
+  "motivo": "Números conferem. Saíram a comparação com 2025, 'prioridade' e 'interesse do mercado', sem fonte. Citar a enquete como do Lance! (já está). Pauta nova no ja-tem.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: oficial ou Commons",
+    "Adicionar Band (Supercopa) à lista de fontes"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Nove reforços com posição, clube de origem e idades (Todinho 33, terceira passagem; Felipe Garcia 36)",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/guarani-chega-a-9-reforcos-para-2027-veja-a-lista//amp",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo-treino com a Inter de Limeira, escalação com três zagueiros, mais um meia com Vagalume como opção, Fabrício Dias, estreia contra o Santos em 10/1 às 16h fora, Copa do Brasil e Série C",
+    "fonte": "https://www.band.com.br/esportes/guarani-testa-tres-zagueiros-e-ve-volta-de-fabricio-dias-para-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Guarani em 10/01/2027 16h (Paulistão A1)",
+    "fonte": "dados/jogos/paulistao_a1.json (calendário da base)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alysson, Rodrigo Souza e João Galdino 'aguardam anúncio'; 'folha menor'; Fabrício Dias 'voltou' e 'agrada': ausentes das fontes",
+    "fonte": "https://www.band.com.br/esportes/guarani-testa-tres-zagueiros-e-ve-volta-de-fabricio-dias-para-2027",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Também há jogadores em pré-temporada, como Alysson, Rodrigo Souza e João Galdino, que ainda aguardam anúncio oficial. O volante Fabrício Dias, que voltou ao Guarani depois de disputar a Série C pela Inter de Limeira, agrada à comissão técnica.",
+    "certo": "O volante Fabrício Dias, que disputou a Série C pela Inter de Limeira, tem a volta ao Guarani em avaliação para 2027, segundo a Band.",
+    "fonte": "https://www.band.com.br/esportes/guarani-testa-tres-zagueiros-e-ve-volta-de-fabricio-dias-para-2027"
+   },
+   {
+    "trecho": "Com folha menor e muitos nomes de perfil experiente, o Guarani monta um time que tenta equilibrar pouco dinheiro e rapidez para formar um grupo competitivo.",
+    "certo": "Com muitos nomes de perfil experiente, como Todinho (33 anos) e Felipe Garcia (36), o Guarani monta o grupo que vai a campo no Paulistão.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/guarani-chega-a-9-reforcos-para-2027-veja-a-lista//amp"
+   }
+  ],
+  "motivo": "Lista de nove reforços e escalação conferem (A Cidade ON de 29/12 e Band de 28/12). O ja-tem só acusou matéria da Inter de Limeira, outro assunto. Saíram afirmações sem fonte sobre folha e sobre Alysson, Rodrigo Souza e João Galdino.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: oficial ou Commons"
+   ],
+   "motivo": ""
+  }
+ }
+}
