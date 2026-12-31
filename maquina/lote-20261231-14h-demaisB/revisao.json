@@ -1,0 +1,265 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Inauguração em 15/03/1970; 56 anos em 2026; City Tour gratuito (Central 156)",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Concessão de 25 anos à Gros Participações (Grupo Oscar); academia, departamento médico, sala de imprensa, ala administrativa",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras 2026: grama sintética atrás dos gols, novo banco, retirada das grades do fosso, tratamento do gramado",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Visita a campo, vestiário, academia, sala de imprensa, camarotes e placa; fotos e vídeos liberados; primeira saída em 14/03",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "chegam num ano em que o Águia foi campeão da Copa Paulista e se prepara para a Série A2 de 2027.",
+    "certo": "chegam num ano em que o São José se prepara para a estreia na Série A2 de 2027, contra o Monte Azul.",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2"
+   },
+   {
+    "trecho": "O clube terá oito jogos no Martins Pereira na primeira fase da A2, e é ali que vai tentar transformar a boa fase recente em acesso.",
+    "certo": "É ali que o clube vai mandar seus jogos na A2 de 2027 e buscar o acesso.",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-ec-enfrenta-monte-azul-na-primeira-rodada-do-paulistao-a2"
+   },
+   {
+    "trecho": "A primeira saída foi em março, com inscrição pela Central 156",
+    "certo": "A primeira saída foi em 14 de março, com inscrição pela Central 156",
+    "fonte": "https://www.sjc.sp.gov.br/noticias/2026/marco/09/martins-pereira-faz-56-anos-e-entra-no-roteiro-do-city-tour/"
+   }
+  ],
+  "motivo": "Inauguração, concessão, estrutura, obras e City Tour conferem com a página oficial da Prefeitura (fonte oficial vale sozinha, regra 2). Cortados o título de campeão da Copa Paulista e os oito jogos em casa, que nenhuma fonte da matéria traz (a Band lista só 10 rodadas, com 5 em casa). Só futebol, sem citação de veículo no texto, foto Commons CC0 com crédito correto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Estádio e obras tiveram só a Prefeitura como fonte (oficial)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Comercial x Barretos em 17/02 (2ª rodada, Ribeirão Preto) e Barretos x Comercial em 21/03 (9ª rodada)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 com América, Barretos, Comercial, Taquaritinga, Grêmio São-Carlense, Lemense, Tanabi e VOCEM; 14 jogos; 4 avançam; quartas 18 e 25/04; 2 finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários podem mudar por TV ou pedido da PM",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "SAF do Comercial, comissão técnica nova, oito reforços do Barretos",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "NAO_CONSTA_NA_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o Touro visita Ribeirão Preto em 17/02 e recebe o rival em 21/03",
+    "certo": "o Barretos visita o Comercial em Ribeirão Preto em 17/02 e recebe o rival em 21/03",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Para o Comercial, que viverá a primeira temporada sob o projeto da SAF e com comissão técnica nova, abrir o campeonato com um mandante tradicional da região logo na 2ª rodada é um teste cedo. Para o Barretos, que já anunciou oito reforços, o jogo de volta em casa, a três rodadas do fim, pode valer vaga nas quartas. Com apenas oito vagas, cada confronto direto no grupo vale quase o dobro.",
+    "certo": "Num grupo de oito times em que só os quatro primeiros avançam, o confronto direto pesa na briga por vaga. O primeiro jogo vem logo na 2ª rodada, em Ribeirão Preto; o segundo, na 9ª, em Barretos, ainda com cinco rodadas pela frente.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Fonte única: tabela da FPF publicada pelo A Cidade ON (jornal regional, lista da regra 3; vale pela regra de fonte única confiável e por ser calendário que cita o comunicado da FPF). Datas, grupo e formato conferem. Cortados SAF, comissão nova, oito reforços (não constam), apelido 'Touro' e a conta de 'três rodadas do fim' (a 9ª rodada tem 5 pela frente). Não duplica a 03: esta é o confronto, a 03 é a tabela do Comercial; manter, mas sem repetir texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (jornal regional com a tabela da FPF)",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "14 jogos do Comercial na 1ª fase (datas, adversários e mando)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1, 4 avançam, quartas 18 e 25/04, semis 2 e 9/05, final 16 e 23/05, dois finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia em 14/02 é sábado (não domingo)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CORRIGIDO"
+   },
+   {
+    "fato": "SAF do Comercial, 'reconstrução', apelido Colorado",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "NAO_CONSTA_NA_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "domingo, 14 de fevereiro",
+    "certo": "sábado, 14 de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Tabela da FPF coloca o Colorado no Grupo 1",
+    "certo": "Tabela da FPF coloca o Comercial no Grupo 1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "É a janela que o clube de Ribeirão Preto, em reconstrução com a SAF, tem para voltar a subir de divisão.",
+    "certo": "É a janela que o clube de Ribeirão Preto tem para chegar à Série A3 em 2028.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Fonte única confiável (A Cidade ON com a tabela da FPF), aceita. Datas e mandos conferem jogo a jogo; erro de dia da semana corrigido; cortados SAF/reconstrução e apelido sem fonte. Sobreposição com a 02 só nas datas do confronto; textos e ângulos distintos, ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte única (jornal regional com a tabela da FPF)",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Mirassol Sub-12: 2º, 56 pts, 24 j, 17V 5E 2D, 64x8",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 58 pts em 22 jogos; Corinthians 56 pts",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Maior goleada: Mirassol 11x0 Santa Fé FC, 22/08",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final: 05/12 Corinthians 2x1 Mirassol (São Paulo); 12/12 Mirassol 1x1 Corinthians (Bálsamo); soma 3x2 Corinthians",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians campeão / Mirassol vice; Mirassol foi a categoria que chegou mais longe; mais consolidado no profissional e feminino",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Mirassol Sub-12 vice no Paulista de 2026: 17 vitórias em 24 jogos, só 8 gols sofridos e final contra o Corinthians",
+    "certo": "Mirassol Sub-12 no Paulista de 2026: 17 vitórias em 24 jogos, só 8 gols sofridos e final contra o Corinthians",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)"
+   },
+   {
+    "trecho": "Entre as categorias de base do Mirassol, o Sub-12 foi a que chegou mais longe em 2026: terminou a classificação do Paulista em segundo lugar e foi à final contra o Corinthians.",
+    "certo": "O Mirassol Sub-12 terminou a classificação do Paulista de 2026 em segundo lugar e chegou à final contra o Corinthians.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)"
+   },
+   {
+    "trecho": "resultado que deu o título ao Corinthians no agregado, por 3 a 2.",
+    "certo": "somando os dois jogos, o Corinthians teve 3 a 2. A base da FPF registrada pelo TSP não traz o campeão oficial.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)"
+   },
+   {
+    "trecho": "Ainda assim, ter uma defesa com oito gols sofridos em 24 partidas, numa idade em que o jogo é formativo, diz muito sobre o trabalho de organização do clube.",
+    "certo": "Ainda assim, uma defesa com oito gols sofridos em 24 partidas é o número que mais chama atenção na campanha.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)"
+   },
+   {
+    "trecho": "O clube que acaba de consolidar o profissional e o feminino mostra que a base também compete entre os grandes. Resta ver quantos desses meninos serão mantidos e como o Sub-13 será montado a partir de janeiro.",
+    "certo": "Para 2027, o próximo passo é acompanhar como o clube monta o Sub-13 a partir de janeiro.",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-12)"
+   }
+  ],
+  "motivo": "Números de classificação e jogos da final conferem com a base da FPF (resumo_2026.json). 'Vice', 'título' e 'chegou mais longe' eram dedução: a base não traz o campeão nem as finais das outras categorias do clube. Resumo e FAQ: trocar 'Perdeu a final' por 'Enfrentou o Corinthians na final: 2 a 1 e 1 a 1' e 'vice-campeão' por 'finalista'; meta_title e meta_desc sem 'vice'/'perdeu a final'. Dado é recorte (regra 16), já dito no texto. Menores: nenhum nome citado. Foto pendente.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base (menores), sem nomes",
+    "Fonte genérica da FPF; sem link por jogo"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Estreia inédita; 8 clubes; decisão em dezembro; estádios Maião e Manoel Francisco Ferreira (Bálsamo); Carine Bosetti como treinadora",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-disputara-paulistao-feminino-pela-primeira-vez.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Projeto de 2025 sem parceria, Rafaela Esteves (gestora), Carine vinda do Avaí/Kindermann, elenco de 25 a 28 CLT, Sub-15 da Letícia Fernanda (19 anos), 40 inscritas, CT do Bolão",
+    "fonte": "https://trivela.com.br/futebol-feminino/mirassol-inicio-nova-era-rafaela-esteves-carinne-bosetti/",
+    "status": "NAO_CONFIRMADO_EM_FONTE_ACEITA"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Trivela não está na lista de fontes aceitas (regra 3) e o Lance, única aceita, só confirma estádios, 8 clubes, estreia inédita, decisão em dezembro e Carine como treinadora. Gestora, histórico, elenco, Sub-15, seletiva e CT, o miolo da matéria, ficam sem fonte aceita. Cortar deixaria uma nota vazia. Sem-pauta; refazer só com comunicado do Mirassol (site oficial) ou veículo da lista que traga esses dados.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte não aceita (Trivela)",
+    "Cita atleta de base Sub-15 pelo nome"
+   ],
+   "motivo": "Fonte principal fora da lista; barrar."
+  }
+ }
+}

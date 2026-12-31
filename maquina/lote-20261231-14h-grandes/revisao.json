@@ -1,0 +1,155 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "motivo": "Fatos centrais conferem (Terra e Lance); saem 'terceiro reforço/Patrick e Kanu' (Terra diz só encaminhados), CT da Barra Funda, assinatura de papelada, estreia em 10/01 e linha da diretoria, sem fonte.",
+  "conferidos": [
+   {
+    "fato": "Empréstimo de Adson, 26 anos, do Vasco até dezembro de 2027",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-acerta-emprestimo-de-adson-e-define-valores-para-2027,eb3d0b02847e125872b0d862cb7a56d7y32bavm2.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Opção de compra de 2,5 mi de euros (cerca de R$ 15,1 mi)",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Salário dividido entre os clubes (Terra: São Paulo 60%, Vasco 40%)",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apresentação/reapresentação em 2 de janeiro; volta ao Vasco se não concluir até 5 de janeiro",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Artur volta ao Botafogo e Adson ocupa a vaga",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-acerta-emprestimo-de-adson-e-define-valores-para-2027,eb3d0b02847e125872b0d862cb7a56d7y32bavm2.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2026: 39 jogos, 1.779 min, 5 gols, 4 assistências, todos os gols na Sul-Americana",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desde janeiro de 2024: 89 jogos, 9 gols, 5 assistências no Vasco; revelado pelo Corinthians; passou pelo Nantes",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Terceiro reforço para a temporada tem opção de compra de 2,5 milhões de euros e apresentação prevista para 2 de janeiro, mas o anúncio oficial ainda não saiu",
+    "certo": "Atacante de 26 anos tem opção de compra de 2,5 milhões de euros e apresentação prevista para 2 de janeiro, mas o anúncio oficial ainda não saiu",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-acerta-emprestimo-de-adson-e-define-valores-para-2027,eb3d0b02847e125872b0d862cb7a56d7y32bavm2.html"
+   },
+   {
+    "trecho": "O jogador deve ser o terceiro reforço tricolor para a temporada, depois de Patrick e Kanu, e chega para ocupar a vaga aberta pela volta de Artur ao Botafogo. O clube ainda não fez o anúncio oficial, e a papelada precisa ser assinada.",
+    "certo": "Ele chega para ocupar a vaga aberta pela volta de Artur ao Botafogo. O clube ainda não fez o anúncio oficial.",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-acerta-emprestimo-de-adson-e-define-valores-para-2027,eb3d0b02847e125872b0d862cb7a56d7y32bavm2.html"
+   },
+   {
+    "trecho": "A apresentação no CT da Barra Funda está prevista para 2 de janeiro, dia em que o elenco se reapresenta.",
+    "certo": "A apresentação está prevista para 2 de janeiro, quando o elenco inicia a preparação.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html"
+   },
+   {
+    "trecho": "A chegada do atacante responde a uma necessidade clara do elenco: com a saída de Artur, o setor ofensivo perdia uma peça de velocidade pelos lados. O empréstimo com opção de compra também combina com a linha adotada pela diretoria nesta janela, de reforçar o time sem fechar compras altas de imediato.",
+    "certo": "Com a saída de Artur, o São Paulo abre uma vaga pelos lados do campo, e Adson chega para ocupá-la. O empréstimo com opção de compra permite ao clube avaliar o jogador antes de decidir se paga os 2,5 milhões de euros.",
+    "fonte": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-acerta-emprestimo-de-adson-e-define-valores-para-2027,eb3d0b02847e125872b0d862cb7a56d7y32bavm2.html"
+   },
+   {
+    "trecho": "Os números modestos de gols mostram que o atacante não chega como artilheiro, e sim como opção de profundidade e dribles. O Paulistão, que o São Paulo estreia em 10 de janeiro, será a primeira vitrine para saber se a aposta se paga e se vale exercer a compra no fim do vínculo.",
+    "certo": "Os cinco gols em 2026, todos na Sul-Americana, mostram que o atacante chega mais como opção pelos lados do que como goleador. O início da temporada de 2027 será a primeira vitrine para saber se vale exercer a compra no fim do vínculo.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html"
+   },
+   {
+    "trecho": "A apresentação está prevista para 2 de janeiro, no CT da Barra Funda.",
+    "certo": "A apresentação está prevista para 2 de janeiro, quando o elenco inicia a preparação.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-chega-a-acordo-com-vasco-por-adson-veja-detalhes.html"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Negociação ainda sem anúncio oficial do clube"
+   ],
+   "motivo": "Mercado da bola, sem tema sensível; foto provisória do banco de imagens (Wikimedia CC BY-SA)."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "motivo": "Votos, 250 jornalistas, 16 países, 41ª edição e os seis nomes conferem (Gazeta; Metrópoles confirma votos e 250/16). 'Tríplice coroa' não consta e as fontes divergem sobre o número de títulos (não citar). Saem Abel fora do Paulistão, 3 títulos em disputa, reforços e regularidade nos mata-matas, sem fonte.",
+  "conferidos": [
+   {
+    "fato": "Abel 74%, Arruabarrena 8,4%, Scaloni 7,6%",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "250 jornalistas de 16 países",
+    "fonte": "https://www.metropoles.com/esportes/rei-da-america-abel-ferreira-e-eleito-melhor-tecnico-do-continente-em-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "41ª edição; jornal uruguaio El País",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis do Palmeiras no time ideal: Carlos Miguel, Giay, Gómez, Marlon Freitas, Arias, Flaco López",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gómez capitão e mais votado do time ideal",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Abel conquistou a Libertadores com o Palmeiras em 2026",
+    "fonte": "https://www.metropoles.com/esportes/rei-da-america-abel-ferreira-e-eleito-melhor-tecnico-do-continente-em-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Resultado publicado em 31/12/2026",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e coroa uma temporada que o clube fechou com a tríplice coroa e o título da Libertadores.",
+    "certo": "e reconhece uma temporada em que o Palmeiras foi campeão da Libertadores.",
+    "fonte": "https://www.metropoles.com/esportes/rei-da-america-abel-ferreira-e-eleito-melhor-tecnico-do-continente-em-2026"
+   },
+   {
+    "trecho": "A escolha de Abel e de seis atletas do mesmo elenco reforça a imagem de um grupo que ganhou força pela regularidade nos mata-matas, e não só por nomes individuais. É um ativo para o início de 2027, em que o treinador não estará à beira do campo nas primeiras rodadas do Paulistão, e a base do time campeão chega ao ano com o reconhecimento do continente.",
+    "certo": "A escolha de Abel e de seis atletas do mesmo elenco mostra que o reconhecimento do continente foi para o grupo, e não só para nomes individuais. É um ativo para o início de 2027: a base do time campeão da Libertadores chega ao ano com o respaldo dos jornalistas que votaram.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/"
+   },
+   {
+    "trecho": "O desafio agora é transformar esse prestígio em continuidade. O Palmeiras tem três títulos em disputa nos dois primeiros meses da temporada, e o calendário vai testar se o time ideal de 2026 sustenta o nível em um ano em que o clube também planeja reforçar o elenco.",
+    "certo": "O desafio agora é transformar esse prestígio em continuidade, e o calendário de 2027 vai testar se o time ideal de 2026 sustenta o nível.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/"
+   }
+  ],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Prêmio de jornal uruguaio atribuído; sem tema sensível; foto provisória oficial do clube com crédito de Divulgação."
+  }
+ }
+}

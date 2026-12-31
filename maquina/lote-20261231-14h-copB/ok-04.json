@@ -1,0 +1,145 @@
+{
+ "tipo": "noticia",
+ "so_rascunho": true,
+ "fontes": [
+  {
+   "nome": "FPF: Copa São Paulo de Futebol Júnior 2027, tabela e informações",
+   "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+  },
+  {
+   "nome": "FPF: tabela da Copa São Paulo de Futebol Júnior",
+   "url": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+  },
+  {
+   "nome": "FPF: documento oficial da Copinha 2027 (PDF)",
+   "url": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf"
+  }
+ ],
+ "clube": "corinthians",
+ "clube_nome": "Corinthians",
+ "titulo": "Copinha 2027: maiores campeões e atual campeão; Corinthians tem 11 títulos e Cruzeiro defende a taça",
+ "subtitulo": "Palmeiras, Corinthians, São Paulo e Cruzeiro dividiram as últimas cinco taças; a final de 2027 é em 25 de janeiro",
+ "corpo": [
+  {
+   "p": "O Corinthians é o maior campeão da Copa São Paulo de Futebol Júnior, com 11 títulos, mas quem chega à Copinha 2027 com a faixa de atual campeão é o Cruzeiro, que bateu o São Paulo por 2 a 1 na final de 2026. Nos últimos cinco anos, o título passou por quatro clubes diferentes, o que mostra como o torneio é imprevisível."
+  },
+  {
+   "h2": "Quem foram os campeões da Copinha de 2022 a 2026?"
+  },
+  {
+   "p": "2026: Cruzeiro, 2 a 1 sobre o São Paulo. 2025: São Paulo, 3 a 2 sobre o Corinthians. 2024: Corinthians, 1 a 0 sobre o Cruzeiro. 2023: Palmeiras, 2 a 1 sobre o América-MG. 2022: Palmeiras, 4 a 0 sobre o Santos. Nesse recorte de cinco edições, o Palmeiras levou duas, e Corinthians, São Paulo e Cruzeiro uma cada."
+  },
+  {
+   "h2": "Quem é o maior campeão da Copinha?"
+  },
+  {
+   "p": "O Corinthians, com 11 títulos. O clube chega a 2027 com a chance de buscar o 12º e joga o Grupo 8, em Sorocaba, com Cerrado-GO, Real Soccer e Tirol-CE."
+  },
+  {
+   "h2": "Onde estão os últimos campeões na Copinha 2027?"
+  },
+  {
+   "p": "O Cruzeiro, atual campeão, está no Grupo 31, em Santo André. O São Paulo, campeão de 2025 e vice em 2026, joga o Grupo 15, em São Carlos. O Palmeiras, bicampeão em 2022 e 2023, está no Grupo 25, em Barueri. Todos precisam ficar entre os dois primeiros do grupo para seguir vivos."
+  },
+  {
+   "h2": "Quando e onde será a final de 2027?"
+  },
+  {
+   "p": "Em 25 de janeiro de 2027, no Mercado Livre Arena Pacaembu, em São Paulo, data do aniversário da cidade. A decisão é em jogo único, como todo o mata-mata."
+  },
+  {
+   "h2": "Onde assistir?"
+  },
+  {
+   "p": "A transmissão da maior parte dos jogos é do canal Paulistão no YouTube, de graça, com jogos também na CazéTV e na Record. O link da transmissão sai quando a FPF publicar o vídeo de cada jogo."
+  }
+ ],
+ "resumo": [
+  "O Corinthians é o maior campeão da Copinha, com 11 títulos.",
+  "O Cruzeiro é o atual campeão: 2 a 1 sobre o São Paulo em 2026.",
+  "De 2022 a 2026: Palmeiras (2), Corinthians, São Paulo e Cruzeiro."
+ ],
+ "faq": [
+  [
+   "Quem é o maior campeão da Copinha?",
+   "O Corinthians, com 11 títulos."
+  ],
+  [
+   "Quem é o atual campeão da Copinha?",
+   "O Cruzeiro, que venceu o São Paulo por 2 a 1 na final de 2026."
+  ],
+  [
+   "Quem ganhou a Copinha em 2025?",
+   "O São Paulo, 3 a 2 sobre o Corinthians."
+  ],
+  [
+   "Onde será a final da Copinha 2027?",
+   "No Mercado Livre Arena Pacaembu, em 25 de janeiro de 2027."
+  ]
+ ],
+ "foco": "Copinha 2027 maiores campeões atual campeão",
+ "meta_title": "Copinha 2027: maiores campeões e atual campeão",
+ "meta_desc": "Corinthians é o maior campeão da Copinha, com 11 títulos, e o Cruzeiro defende a taça em 2027. Veja os últimos campeões e onde estão no torneio.",
+ "tags": [
+  "Copinha 2027",
+  "Campeões",
+  "Corinthians",
+  "Cruzeiro",
+  "Copa São Paulo"
+ ],
+ "foto": {
+  "url": "https://i.ytimg.com/vi/TxMCpizCnZs/maxres2.jpg",
+  "fonte": "https://www.youtube.com/watch?v=TxMCpizCnZs",
+  "credito": "Foto: Reprodução/YouTube Paulistão (FPF)",
+  "mostra": "Lance de jogo da final da Copinha 2026, Cruzeiro x São Paulo",
+  "alt": "Lance da final da Copinha 2026 entre Cruzeiro e São Paulo, no Pacaembu"
+ },
+ "revisao": {
+  "veredito": "aprovado",
+  "revisor": "Chefe de Redação",
+  "conferidos": [
+   {
+    "fato": "Corinthians maior campeão, 11 títulos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeões 2022-26 e finais: 2026 Cruzeiro 2x1 São Paulo; 2025 São Paulo 3x2 Corinthians; 2024 Corinthians 1x0 Cruzeiro; 2023 Palmeiras 2x1 América-MG; 2022 Palmeiras 4x0 Santos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians G8 Sorocaba com Cerrado, Real Soccer e Tirol; Cruzeiro G31 Santo André; São Paulo G15 São Carlos; Palmeiras G25 Barueri",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final em 25/1/2027 no Mercado Livre Arena Pacaembu, jogo único, aniversário da cidade",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro clubes diferentes nas cinco edições; Palmeiras 2, os demais 1",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: miniatura de vídeo do canal Paulistão (FPF), crédito Reprodução/YouTube Paulistão (FPF); redator conferir que a miniatura é a do lance, sem arte de patrocinador, e que o vídeo é da final 2026",
+    "Título no limite de 100 caracteres",
+    "Categoria Corinthians por ser o maior campeão (regra 30)",
+    "Parcial proximidade com 'Corinthians: 11 títulos, as cinco últimas campanhas' (10h de hoje)"
+   ],
+   "motivo": "Dados batem com api/copinha.json; foto dentro da regra 29(a); sem aspas, sem tema sensível."
+  },
+  "hash": "c059a1498d75df4d"
+ }
+}

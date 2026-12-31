@@ -1,0 +1,258 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "128 clubes, 32 grupos, 28 cidades, 192 jogos na 1ª fase, 255 no total",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Composição dos 32 grupos e sede de cada um (conferido grupo a grupo)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupos 3 e 9 abrem em 2/1 (os demais em 3, 4 ou 5/1); 1ª fase termina em 11/1",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mata-mata: 2ª fase 12 e 13/1, 3ª 14 e 15, oitavas 16 e 17, quartas 18 e 19, semis 21 e 22, final 25/1 no Mercado Livre Arena Pacaembu",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Abertura América de Rio Preto x Athletic-MG, 2/1, 12h45, Rio Preto",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV: canal Paulistão (182 jogos), CazéTV (18); Record/R7/RecordPlus em 10 jogos (6 com Record na TV aberta e 4 só no R7/RecordPlus)",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os Grupos 3, 9 abrem em 2 de janeiro",
+    "certo": "Os Grupos 3 e 9 abrem em 2 de janeiro",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "alguns jogos também passam na CazéTV e 10 na Record, com R7 e RecordPlus",
+    "certo": "alguns jogos também passam na CazéTV, e 10 jogos são do grupo Record (6 na TV aberta, com R7 e RecordPlus, e 4 só no R7 e RecordPlus)",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Grupo 20 (São Paulo (Terceiro Milênio))",
+    "certo": "Grupo 20 (São Paulo, Terceiro Milênio)",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Grupo 28 (São Paulo (Centro Olímpico))",
+    "certo": "Grupo 28 (São Paulo, Centro Olímpico)",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Grupo 29 (São Paulo (Nacional))",
+    "certo": "Grupo 29 (São Paulo, Nacional)",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Grupo 30 (São Paulo (Juventus))",
+    "certo": "Grupo 30 (São Paulo, Juventus)",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Grupo 32 (São Paulo (Ibrachina))",
+    "certo": "Grupo 32 (São Paulo, Ibrachina)",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Fatos batem com api/copinha.json; corrigidos o erro de digitação (Grupos 3 e 9), a contagem de TV da Record e os parênteses duplos. Guia completo de tabela/grupos/datas, sem repetir pauta anterior (sedes de 30/11 e números de 07/12 são outros ângulos).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: usar só foto oficial da FPF/clube, Commons livre ou print da transmissão FPF",
+    "Categoria geral: clube São Paulo marcado só como pauta de tabela (regra 30); redator pode trocar para categoria Copinha/geral",
+    "Página da FPF não aberta pelo Chefe; fatos conferidos em api/copinha.json (gerado da FPF)",
+    "Parcial sobreposição com 'Sedes da Copinha 2027' (30/11) e 'Copinha em números' (07/12)"
+   ],
+   "motivo": "Dados de grupos, datas, TV e mata-mata batem com api/copinha.json; sem aspas, sem tema sensível, sem aposta."
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "53 times paulistas dos 128; lista por sede/grupo confere",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quantos grupos têm time paulista: o texto diz 31 de 32; a base mostra 32 de 32",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "ERRO"
+   },
+   {
+    "fato": "Corinthians G8 Sorocaba, São Paulo G15 São Carlos, Santos G18 Araras, Palmeiras G25 Barueri",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Eles estão espalhados por 31 dos 32 grupos",
+    "certo": "Eles estão presentes nos 32 grupos",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Canibaliza pautas já publicadas: 'Clubes paulistas na Copinha 2027: grupos e sedes de Corinthians, Palmeiras, Santos e mais' (29/11), 'Sedes da Copinha 2027' (30/11) e 'Copinha em números... 53 times de São Paulo' (07/12). Além disso tem erro (31 de 32 grupos; são 32). Sem-pauta.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Repete pauta já no histórico (29/11, 30/11, 07/12)",
+    "Erro factual: 31 dos 32 grupos"
+   ],
+   "motivo": "Repetição de pauta e erro de contagem."
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "1ª fase: 32 grupos de 4, 3 rodadas, 2 primeiros avançam",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate: vitórias, saldo, gols marcados, menos vermelhos, menos amarelos, confronto direto, sorteio",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mata-mata em jogo único, pênaltis direto; 30 atletas, 7 estrangeiros, 6 substituições em 3 paradas",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas das fases e 255 jogos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos corretos, mas canibaliza 'Regulamento da Copinha 2027: idade, fórmula e mata-mata; Corinthians busca o 12º título' (30/11), que cobre a mesma pauta e já está no ar. Sem-pauta.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Repete pauta do regulamento (30/11)",
+    "Foto pendente"
+   ],
+   "motivo": "Repetição de pauta já publicada."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Corinthians maior campeão, 11 títulos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeões 2022-26 e finais: 2026 Cruzeiro 2x1 São Paulo; 2025 São Paulo 3x2 Corinthians; 2024 Corinthians 1x0 Cruzeiro; 2023 Palmeiras 2x1 América-MG; 2022 Palmeiras 4x0 Santos",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians G8 Sorocaba com Cerrado, Real Soccer e Tirol; Cruzeiro G31 Santo André; São Paulo G15 São Carlos; Palmeiras G25 Barueri",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final em 25/1/2027 no Mercado Livre Arena Pacaembu, jogo único, aniversário da cidade",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro clubes diferentes nas cinco edições; Palmeiras 2, os demais 1",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com api/copinha.json; recorte de 2022 a 2026 explicitado (regra 16); sem agência, sem aposta, só futebol. Pauta de campeões gerais não repete matéria anterior (históricas tratam de clube ou de campeões de fora de SP).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto: miniatura de vídeo do canal Paulistão (FPF), crédito Reprodução/YouTube Paulistão (FPF); redator conferir que a miniatura é a do lance, sem arte de patrocinador, e que o vídeo é da final 2026",
+    "Título no limite de 100 caracteres",
+    "Categoria Corinthians por ser o maior campeão (regra 30)",
+    "Parcial proximidade com 'Corinthians: 11 títulos, as cinco últimas campanhas' (10h de hoje)"
+   ],
+   "motivo": "Dados batem com api/copinha.json; foto dentro da regra 29(a); sem aspas, sem tema sensível."
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Abertura 2/1 12h45 América de Rio Preto x Athletic-MG, Estádio Benedito Teixeira (Teixeirão), Rio Preto; Grêmio x Araucária 15h",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Grupo 3: 5/1 8h45 e 11h; 8/1 8h45 e 11h (último com CazéTV); Atlético-MG x Ponte Preta 19h e Francana x União-TO 21h15 em Franca",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas: América-RP 1ª fase 2026 e 2023; Athletic 2ª fase 2026 (única); Araucária nenhuma; Grêmio semi 2025/26, oitavas 2024, 3ª fase 2022/23",
+    "fonte": "api/copinha.json (FPF, gerado 2026-12-30)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Teixeirão = Estádio Benedito Teixeira (api/copinha.json e dados/guia_clubes.json)",
+    "fonte": "dados/guia_clubes.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos e Teixeirão corretos e foto Commons CC BY 3.0 válida, mas canibaliza matérias já no ar: 'América de Rio Preto na Copinha 2027: abre contra o Athletic-MG; veja jogos' (28/12), 'Ingresso da Copinha 2027... abertura do América de Rio Preto' (29/12), 'recebe Grêmio, Araucária e Athletic no Teixeirão' (26/11) e 'Grêmio... joga em Rio Preto' (31/12). Meta title ainda chama o clube de 'América-SP', apelido inexistente. Sem-pauta.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": false,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Repete pauta de 28/12 e 29/12",
+    "meta_title com 'América-SP' incorreto"
+   ],
+   "motivo": "Repetição de pauta já publicada."
+  }
+ }
+}

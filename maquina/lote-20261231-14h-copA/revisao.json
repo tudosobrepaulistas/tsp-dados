@@ -1,0 +1,157 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 9 em Franca, jogos 2/1 19h, 5/1 18h45, 8/1 20h15, cruzamento com Grupo 10, histórico 2022-2026",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: em 29/12 22:31 já saiu 'Atlético-MG na Copinha 2027: tabela e horários dos três jogos em Franca' (mesmo clube, mesmo grupo, mesmos jogos e onde assistir), além das matérias da Ponte Preta e da Francana sobre o mesmo grupo. Erro de fato se fosse mantida: o jogo Francana x Atlético-MG tem só o canal Paulistão (a matéria dizia Paulistão e CazéTV). Resto confere.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de pauta (regra de título único)"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 14 em Cravinhos, jogos 3/1 16h45, 6/1 21h, 9/1 19h, canal Paulistão, histórico 2024-2026",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: em 29/12 22:31 já saiu 'Coritiba na Copinha 2027: onde assistir aos jogos do Grupo 14, em Cravinhos', e o Botafogo-SP também cobriu o grupo. Jogos, horários, canais e histórico conferem; a frase 'clube que costuma ir longe quando passa do grupo' era opinião sobre amostra de 3 edições e sairia.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de pauta (regra de título único)"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 31 em Santo André, jogos 5/1 15h, 8/1 19h, 11/1 21h, final de 2026 2x1 São Paulo, final de 2024 0x1 Corinthians, Franca 2026 9 pts 5x0",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida duas vezes: Cruzeiro já teve matéria em 29/12 10:33 e 30/12 10:36 (campeão, estreia contra o Treze, onde assistir) e o Santo André também cobriu o grupo em 30/12. Erros se fosse mantida: o jogo Cruzeiro x Treze está na tabela só com R7 e RecordPlus (sem Record de TV aberta), e 'bairro da Ibrachina' não está na fonte. A foto da miniatura do YouTube do Paulistão exigiria crédito padrão 'Foto: Reprodução / Paulistão (FPF)'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de pauta (regra de título único)",
+    "Foto: miniatura de vídeo do canal Paulistão; crédito fora do padrão"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Grupo 13 em Ribeirão Preto, jogos 3/1 21h, 6/1 19h, 9/1 10h, canais, histórico 2023-2026, Franca 2024 9 pts, tabela 2026 de Ribeirão",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Pauta repetida: em 29/12 14:42 já saiu 'Copinha 2027: Botafogo (RJ) estreia contra o Capivariano, em Ribeirão Preto; jogos e onde assistir'. Jogos, canais e histórico conferem; o intertítulo 'no ano passado' estava errado (a edição é a de 2026, deste ano).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de pauta (regra de título único)"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 8 em Sorocaba (Estádio Walter Ribeiro), 6 jogos com datas, horários e canais",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians 11 títulos; histórico 2022-2026; finais de 2024 (1x0 Cruzeiro) e 2025 (2x3 São Paulo)",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento Grupo 8 x Grupo 7 em 12 ou 13/01; Grupo 7 em Embu das Artes com América-RN, Monte Roraima, Referência e Sertãozinho",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sorocaba 2026 (Grupo 19): São Paulo 9 pts e 10 gols, Independente (AP) 4 pts, Real Soccer 1 pt",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos: fpf.soudaliga.com.br, até 5 pessoas, cadastro",
+    "fonte": "api/copinha.json (gerado da tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Copinha 2027: raio-x do Grupo 8, em Sorocaba, a sede do Corinthians, maior campeão da Copinha",
+    "certo": "Copinha 2027: raio-x do Grupo 8, em Sorocaba, com o Corinthians, maior campeão da Copinha"
+   },
+   {
+    "trecho": "O Real Soccer volta agora ao mesmo estádio.",
+    "certo": "O Real Soccer volta agora à mesma sede."
+   },
+   {
+    "trecho": "Em geral, a transmissão de TV aberta pode mudar a pedido da emissora.",
+    "certo": "As transmissões podem mudar a pedido das emissoras."
+   }
+  ],
+  "motivo": "Fatos conferem com api/copinha.json. Risco de repetição: o Corinthians já teve matérias de Grupo 8/estreia em 17/12, 25/12, 28/12 e 29/12, e o Real Soccer em 30/12; esta fica por ser o guia do grupo com o recorte de Sorocaba 2026, ângulo que não saiu. Página da FPF não aberta diretamente; base é api/copinha.json. Foto pendente (Commons/oficial/print FPF) segue a regra 29.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Página da FPF não aberta diretamente; base é api/copinha.json",
+    "Sobreposição com pautas do Corinthians e do Real Soccer; foto ainda pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}
