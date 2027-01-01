@@ -1,0 +1,1041 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Corinthians x Cerrado-GO, dom 3/1, 11h, Walter Ribeiro, Sorocaba, Record/R7/RecordPlus",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "6/1 21h Tirol-CE (CazéTV e canal Paulistão) e 9/1 10h Real Soccer-SP (Record)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas: campeão 2024, vice 2025, 2ª fase 2026, 3ª fase 2022 e 2023; 11 títulos; 57ª edição",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 25/1 no Mercado Livre Arena Pacaembu; 2 primeiros avançam; 30 atletas/7 estrangeiros/6 subs em 3 paradas; ingressos na plataforma FPF",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento G8 com G7 na 2ª fase, 12 e 13/1; rivais Tirol 2025 e Real Soccer 2026 na 1ª fase",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Time de Sorocaba enfrenta Cerrado, Tirol e Real Soccer no Walter Ribeiro",
+    "certo": "Corinthians enfrenta Cerrado, Tirol e Real Soccer no Walter Ribeiro, em Sorocaba",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "e a decisão de critério de desempate começa por número de vitórias, antes do saldo de gols",
+    "certo": "e o primeiro critério de desempate é o número de vitórias, antes do saldo de gols",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos batem com a base e a Gazeta. Erro: o subtítulo chama o Corinthians de 'time de Sorocaba'. Corrigido o subtítulo e a frase do desempate.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Palmeiras x Pinheiro-MA, ter 5/1, 21h, Arena Crefisa Barueri, CazéTV e canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "8/1 21h Cascavel-PR e 11/1 19h Santa Cruz-PE (CazéTV e Paulistão)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão 2022 e 2023, quartas 2025 e 2026, 3ª fase 2024; Barueri sede em 2022 a 2026",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santa Cruz 2ª fase em 2022 e 2025, 1ª nas outras; Cascavel 1ª fase 2025/2026; Pinheiro sem histórico; G25 cruza com G26",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão do jogo de 8/1: base FPF diz R7 e RecordPlus; Gazeta diz Record",
+    "fonte": "divergência entre api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch) e https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com transmissão em Record, R7 e RecordPlus",
+    "certo": "com transmissão pelo R7 e RecordPlus (a Gazeta Esportiva cita a Record)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "e Record na 2ª rodada",
+    "certo": "e R7/RecordPlus na 2ª rodada",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Palmeiras x Cascavel em 8/1, às 21h (Record, R7 e RecordPlus)",
+    "certo": "Palmeiras x Cascavel em 8/1, às 21h (R7 e RecordPlus)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Com tantos jogos em poucos dias, a 1ª rodada costuma definir o ritmo do grupo, e o Palmeiras começa contra o adversário de menos histórico no torneio.",
+    "certo": "O Palmeiras começa contra o adversário sem campanha recente registrada na base do TSP.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio e campanhas conferem. Ajuste da transmissão da 2ª rodada (divergência entre base e Gazeta) e corte de frase genérica.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "São Paulo x Quixadá-CE, seg 4/1, 19h, Prof. Luiz Augusto de Oliveira, São Carlos, CazéTV e Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "7/1 17h Capitão Poço-PA e 10/1 11h Grêmio São-Carlense (Record)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão 2025 (3x2 no Corinthians), vice 2026 (1x2 Cruzeiro), semifinal 2022, oitavas 2024, 3ª fase 2023",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rivais: Grêmio São-Carlense 2ª fase 2024 e 1ª em 2022/23/26; Quixadá 1ª fase 2026; Capitão Poço 1ª fase 2025; São Carlos sede 2022-2026",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido 'Luisão' do estádio",
+    "fonte": "não aparece na Gazeta nem na base",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Tricolor joga o Grupo 15 no Luisão, com",
+    "certo": "Tricolor joga o Grupo 15 em São Carlos, com",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Como o Grêmio São-Carlense atua na própria cidade, o clima de casa tende a ser dividido. ",
+    "certo": "",
+    "fonte": "especulação sem fonte"
+   },
+   {
+    "trecho": "em jogo transmitido pela Record, com R7 e RecordPlus",
+    "certo": "em jogo transmitido pelo R7 e RecordPlus (a Gazeta Esportiva cita a Record)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "(Record), e Grêmio São-Carlense x São Paulo em 10/1, às 11h (Record)",
+    "certo": "(R7 e RecordPlus), e Grêmio São-Carlense x São Paulo em 10/1, às 11h (Record, R7 e RecordPlus)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos principais conferem. Saem o apelido 'Luisão' (não confirmado), a especulação do clima de casa e ajusta-se a transmissão de 7/1.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos x Olímpica de Itabaiana-SE, dom 3/1, 19h, Dr. Hermínio Ometto, Araras, CazéTV e Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "6/1 17h30 Porto Vitória-ES; 9/1 19h União São João (CazéTV e Paulistão)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch); https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice 2022, semi 2023, oitavas 2024 e 2026, 3ª fase 2025; Araras sede só em 2022",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Porto Vitória 1ª fase 2024/25 e 2ª 2023; Olímpica 1ª fase 2023; União São João 1ª fase 2022; G18 cruza com G17",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão de 6/1: base diz R7 e RecordPlus; Gazeta diz Record",
+    "fonte": "divergência api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch) x https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/copinha-2027-datas-regulamento-onde-assistir-jogos-grandes-paulistas/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "os três jogos têm CazéTV ou Record",
+    "certo": "os três jogos passam na CazéTV, no canal Paulistão ou no R7/RecordPlus",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "em jogo da Record, com R7 e RecordPlus",
+    "certo": "em jogo transmitido pelo R7 e RecordPlus (a Gazeta Esportiva cita a Record)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Porto Vitória x Santos em 6/1, às 17h30 (Record)",
+    "certo": "Porto Vitória x Santos em 6/1, às 17h30 (R7 e RecordPlus)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Em 2026, a parada foi justamente nas oitavas, e a meta de 2027 é ir além disso.",
+    "certo": "Em 2026, a parada foi nas oitavas de final.",
+    "fonte": "'meta' sem fonte"
+   },
+   {
+    "trecho": "cidade que recebeu grupos da Copinha em 2022, na última vez registrada pela base do TSP",
+    "certo": "cidade que recebeu grupos da Copinha em 2022, única vez registrada pela base do TSP",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos conferem. Corrigidas a transmissão de 6/1, a 'meta de 2027' inventada e a frase sobre Araras.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "América-RJ x Guarani, dom 3/1, 15h, Antônio Pereira Braga, José Bonifácio, canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "6/1 8h45 José Bonifácio e 9/1 12h45 Olímpico-SE, mesmo estádio, canal Paulistão; Grupo 2 com 4 times",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos: plataforma fpf.soudaliga.com.br, cadastro, até 5 pessoas, impresso ou QR Code, portões 1h30 a 2h antes, preços não divulgados",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate e mata-mata de jogo único com pênaltis diretos; 2 primeiros avançam",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Dois jogos no mesmo estádio no dia 3/1 (12h45 e 15h)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Em dia de dois jogos no mesmo estádio, a fila se forma cedo, e os portões abrem",
+    "certo": "No dia da estreia há dois jogos no mesmo estádio, e os portões abrem",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Desconfie de perfis e sites que vendem entrada por fora: o canal oficial é um só.",
+    "certo": "Use apenas a plataforma oficial da FPF para retirar o ingresso.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "A FPF ainda não divulgou preços nem a data de início da venda de 2027.",
+    "certo": "A FPF ainda não divulgou os preços de 2027.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Datas, horários, estádio, grupo e regras de ingresso conferem. Saem 'fila se forma cedo' (especulação), o alerta sobre perfis (sem fonte) e 'data de início da venda' (não consta).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "06.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ponte Preta x Atlético-MG, sáb 2/1, 19h, Dr. José Lancha Filho, Franca, canal Paulistão e CazéTV",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "5/1 21h Francana; 8/1 18h União-TO; Grupo 9; Franca sede",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "18 jogos com transmissão conjunta Paulistão/CazéTV",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch) (tv.canais)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 3ª fase 2022, 2024, 2025, 2026; 1ª fase 2023",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Apelido 'Lanchão'",
+    "fonte": "não aparece na Gazeta nem na base",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "no Lanchão;",
+    "certo": "em Franca;",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "O jogo contra o anfitrião, à noite e dentro da cidade dele, tende a ser o mais quente do grupo para a torcida local.",
+    "certo": "A Francana, time da casa, joga o grupo na própria cidade.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "já começa contra um adversário de peso no Grupo 9",
+    "certo": "já começa contra o Atlético-MG, que esteve na 2ª ou 3ª fase nas últimas cinco edições",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "um tropeço no primeiro dia pode pesar nas rodadas seguintes",
+    "certo": "só dois times avançam",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos conferem. Saem apelido 'Lanchão' (sem fonte) e especulações sobre clima e favoritismo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "07.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Retrô x Portuguesa, seg 4/1, 19h; 7/1 16h45 Terceiro Milênio; 10/1 8h45 Tailândia; canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: 3ª fase 2022, 2024, 2025; 1ª fase 2023; 2ª fase 2026",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 20: Portuguesa, Retrô, Tailândia, Terceiro Milênio; Estádio Maria Felizarda, São Paulo",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'CDC Maria Felizarda'",
+    "fonte": "base registra 'Estádio Maria Felizarda'",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Tailândia e Terceiro Milênio sem campanha recente registrada; Retrô é de PE",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com sede no CDC Maria Felizarda, na capital paulista",
+    "certo": "com jogos no Estádio Maria Felizarda, na capital paulista",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "O Grupo 20 joga no CDC Maria Felizarda, na capital",
+    "certo": "O Grupo 20 joga no Estádio Maria Felizarda, na capital",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "O dado também mostra o tamanho do desafio: a terceira fase foi o teto recente, e a Portuguesa não aparece entre os times que chegaram às oitavas de final nesse período.",
+    "certo": "A terceira fase foi o ponto mais longe da Portuguesa nas últimas cinco edições.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "Como o grupo mistura a tradicional Lusa com estreantes e clubes de fora do eixo, o primeiro jogo contra o Retrô tende a definir o ritmo do grupo.",
+    "certo": "O Retrô, de Pernambuco, é o único rival com campanhas recentes registradas na base do TSP; Terceiro Milênio e Tailândia não têm.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "chega com histórico irregular nas últimas cinco edições",
+    "certo": "chega com quatro classificações em cinco edições",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos principais conferem. Corrigido 'CDC', removido 'estreantes' e afirmação sobre outros times nas oitavas (sem fonte) e adjetivo 'irregular'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "08.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Goiás x Bragantino, dom 3/1, 20h, Maria Tereza Breda, Olímpia; 6/1 19h Olímpia; 9/1 18h45 Juventude Samas-MA; canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Oitavas 2023, 2025, 2026; 2ª fase 2022 e 2024; nunca na 1ª fase",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 4: Goiás, Juventude Samas, Olímpia, Bragantino; Olímpia é o time da casa",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingressos pela plataforma FPF, preços não divulgados",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Jogar contra o anfitrião, na cidade dele, costuma ser o duelo de maior clima do grupo, e o Bragantino vai precisar administrar bem os dois primeiros jogos para chegar ao último com a vaga aberta.",
+    "certo": "O Olímpia, time da casa, é o segundo adversário; só os dois primeiros do grupo avançam.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Fatos conferem; só sai a especulação sobre clima do jogo.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "09.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fortaleza x Mirassol, dom 3/1, 18h15, Arena Dr. Plínio Marin, Votuporanga; 6/1 18h45 Votuporanguense; 9/1 16h Paulistano-MT; canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: quartas 2022, oitavas 2023, 2ª fase 2024, 3ª fase 2025 e 2026",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1: Fortaleza, Mirassol, Paulistano-MT, Votuporanguense (casa)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fortaleza (CE) no Grupo 1, citado como 'segundo o Diário do Nordeste'",
+    "fonte": "base FPF confirma; link do Diário do Nordeste não aberto (não verificado)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com quartas de final em 2022 e três terceiras fases nos últimos anos",
+    "certo": "com quartas de final em 2022 e duas terceiras fases, em 2025 e 2026",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   },
+   {
+    "trecho": "A trajetória, porém, é de descida gradual desde o pico de 2022, e a comissão sub-20 tem o desafio de interromper essa curva.",
+    "certo": "",
+    "fonte": "2025 e 2026 (3ª fase) superam 2024 (2ª fase); afirmação falsa e opinião negativa"
+   },
+   {
+    "trecho": "O Fortaleza, do Ceará, é o adversário da estreia e, segundo o Diário do Nordeste, está no mesmo grupo.",
+    "certo": "O Fortaleza, do Ceará, é o adversário da estreia.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF; futebolpaulista.com.br bloqueada/sem acesso ao WebFetch)"
+   }
+  ],
+  "motivo": "Erro no subtítulo (três terceiras fases; são duas) e 'descida gradual' contradiz o histórico. Saem a atribuição desnecessária ao Diário do Nordeste e a opinião.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "11.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tabela: 8 jogos (Capivariano f 9/1 20h30; Santos c 13/1 19h30; Primavera f 16/1; Guarani f 21/1; Ferroviária c 24/1 sem horário; Corinthians c 31/1 16h; São Paulo f 6/2 16h; Bragantino c 14/2 20h30)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão: Record+HBO Max na estreia; 5ª e 8ª só HBO Max; São Paulo TNT+HBO Max",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia no Estádio Carlos Colnaghi, Capivari, 9/1 20h30; reapresentação geral 6/1",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Datas batem com a base TSP (dados/jogos/paulistao_a1.json; Ferroviária 12h é marcador sem_hora, texto acerta ao dizer horário indefinido)",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contas do texto: 37 dias (9/1 a 14/2), 4 jogos fora (Capivari, Primavera, Campinas, SP), 3 clássicos entre 2ª e 7ª rodadas",
+    "fonte": "dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Trabalho desde 28/12 no campo do sub-20: fonte diz que quem voltou foram reservas e garotos da base, não os que terão sequência",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/",
+    "status": "DIVERGENTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Desde 28 de dezembro, jogadores que devem ter sequência nas primeiras rodadas fazem trabalho físico no campo usado pelo time sub-20, que se prepara para a Copinha.",
+    "certo": "Desde 28 de dezembro, um grupo de reservas e jovens da base faz trabalho físico no campo usado pelo time sub-20, que se prepara para a Copinha; o restante do elenco volta em 6 de janeiro.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/"
+   },
+   {
+    "trecho": "Parte do grupo, na verdade, já saiu das férias.",
+    "certo": "Parte do grupo já saiu das férias.",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/"
+   },
+   {
+    "trecho": "O grupo voltou aos poucos, e o calendário",
+    "certo": "O calendário",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/"
+   }
+  ],
+  "motivo": "Datas, horários, mandos e transmissão batem com Lance e com a base. Erro factual: quem treina desde 28/12 são reservas e garotos da base (Gazeta Esportiva), não os jogadores que devem ter sequência. Corrigir e o 'voltou aos poucos' do segundo bloco.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Confirmar a foto (oficial do clube) antes de publicar"
+   ],
+   "motivo": "Texto original; fontes Lance e Gazeta Esportiva; sem aspas; foto_pendente sem agência."
+  }
+ },
+ "13.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos x Guarani, dom. 10/1 16h, Martins Pereira (São José dos Campos), HBO Max; FPF oficializou em 24/12 após vistoria",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação adiada de 2 para 4/1, treinos em Atibaia",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Atibaia a cerca de 90 km de São José; Vila Belmiro e CT Rei Pelé em obras nos gramados; gramado híbrido; jogos na Vila na 2ª quinzena de fevereiro",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sequência: Palmeiras 13/1 19h30 (f); Juventus 16/1 16h (c); São Paulo 20/1 19h45 (c)",
+    "fonte": "https://www.lance.com.br/santos/fpf-desmembra-tabela-e-santos-conhece-datas-e-horarios-dos-jogos-no-paulistao-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ano de inauguração (1970) existe só na Wikipédia; capacidade de 16,5 mil não confirmada (Wikipédia traz 12.234 e números conflitantes)",
+    "fonte": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Martins_Pereira",
+    "status": "NAO_CONFIRMADO"
+   },
+   {
+    "fato": "Laudos do Corpo de Bombeiros como pendência: fonte diz só 'falta de documentação obrigatória'",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "por pendências na documentação, entre elas a renovação dos laudos do Corpo de Bombeiros.",
+    "certo": "por falta de documentação obrigatória.",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html"
+   },
+   {
+    "trecho": "O Martins Pereira, inaugurado em 1970 e reformado em 2014, comporta cerca de 16,5 mil torcedores. Isso significa que o Santos joga a primeira partida do ano, como mandante, num estádio bem menor do que o torcedor está acostumado a ver em dia de estreia, e longe da Baixada Santista.",
+    "certo": "O Martins Pereira fica a cerca de 90 km de Atibaia, o que reduz o deslocamento antes da estreia. Isso significa que o Santos joga a primeira partida do ano, como mandante, longe da Baixada Santista e sem a Vila Belmiro.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "Depois do jogo com o Guarani, a informação é de que o elenco passa a treinar no CT Meninos da Vila.",
+    "certo": "Segundo o Lance!, o Santos deve treinar no CT Meninos da Vila durante janeiro, enquanto o gramado do CT Rei Pelé passa por obras.",
+    "fonte": "https://www.lance.com.br/santos/santos-muda-planos-leva-estreia-do-paulistao-para-sao-jose-dos-campos-e-define-treinos-em-atibaia.html"
+   },
+   {
+    "trecho": "o time ainda vai se acostumar a jogar sem a Vila.",
+    "certo": "o time começa o ano sem a Vila Belmiro.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   }
+  ],
+  "motivo": "Datas, horários, mandos e transmissão conferem (Lance, Gazeta). Saem a capacidade e o ano do estádio (só achados na Wikipédia, com números conflitantes), os laudos dos Bombeiros e a afirmação de que o elenco treina no CT Meninos da Vila depois do jogo (Lance fala de janeiro, e também diz que os treinos ficam em Atibaia).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto do Martins Pereira só com licença livre ou oficial"
+   ],
+   "motivo": "Sem aspas; fatos atribuídos a Lance e Gazeta; após as correções o texto só tem dado de fonte."
+  }
+ },
+ "14.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Posse de Gouvêa e Eduardo Alfano Vieira em 1/1 sem cerimônia no Salão Nobre; termo assinado digitalmente; motivo financeiro; acordo com Fábio Mariz de Oliveira; coletiva no início de janeiro",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação 2/1 no CT da Barra Funda; Guanaes técnico; Cícero Souza executivo; Patrick (Novorizontino) negociado; zaga com Arboleda (quer sair) e Osório",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'Não tem nada decidido' sobre Lucas Moura",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação 'Estamos trabalhando na montagem do elenco...': a fala real é '...conversando com todos os jogadores do elenco para ver quem vai continuar'",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/",
+    "status": "DIVERGENTE"
+   },
+   {
+    "fato": "Nove saídas: Young, Jandrei, Matheus Belém (não renovados); Cauly (volta ao Bahia); Preis, Tolói, Lanza, Borduchi, Cauã Lucca (fora dos planos)",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-prepara-barca-e-deve-ter-ao-menos-nove-saidas-para-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Decisão tomada ainda em dezembro' e 'reforços integrados na apresentação': fontes não dizem isso nesses termos",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "\"Estamos trabalhando na montagem do elenco, conversando para ver quem vai continuar no São Paulo\"",
+    "certo": "\"Estamos trabalhando na montagem do elenco, conversando com todos os jogadores do elenco para ver quem vai continuar\"",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   },
+   {
+    "trecho": "A ideia é que os reforços já estejam integrados ao grupo na apresentação da pré-temporada, com o técnico Rafael Guanaes, o executivo de futebol Cícero Souza e a diretoria participando do planejamento esportivo desde a transição.",
+    "certo": "Segundo a Gazeta Esportiva, a reapresentação de 2 de janeiro será com os jogadores que ficam e com eventuais contratações necessárias. O técnico Rafael Guanaes e o executivo de futebol Cícero Souza, que tem a missão de reduzir a folha salarial, já estão no comando do futebol.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   },
+   {
+    "trecho": "A decisão de dispensar a cerimônia foi tomada ainda em dezembro, junto com o presidente",
+    "certo": "A decisão de dispensar a cerimônia foi tomada em acordo com o presidente",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   },
+   {
+    "trecho": "Naquele momento, não havia contratação confirmada. O clube negociava",
+    "certo": "O clube negociava",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   },
+   {
+    "trecho": "Sobre Lucas Moura, cujo contrato termina,",
+    "certo": "Sobre Lucas Moura, cujo contrato ia até 31 de dezembro,",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tem-chance-de-se-reapresentar-com-reforcos-diz-marcelo-portugal-gouvea/"
+   },
+   {
+    "trecho": "nos demais, o clube entendeu que estão fora dos planos.",
+    "certo": "Cauly volta ao Bahia, e os outros cinco estão fora dos planos, segundo o Lance!.",
+    "fonte": "https://www.lance.com.br/sao-paulo/sao-paulo-prepara-barca-e-deve-ter-ao-menos-nove-saidas-para-2027.html"
+   },
+   {
+    "trecho": "É um gesto pequeno, mas que diz muito sobre o discurso da nova gestão.",
+    "certo": "A diretoria eleita fala em controle rigoroso de despesas no momento financeiro delicado do clube.",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/nova-gestao-sao-paulo-nao-fara-cerimonia-posse/"
+   }
+  ],
+  "motivo": "Posse, cerimônia, reapresentação, cargos e lista de saídas conferem. Corrigir a aspas (não é literal), retirar 'reforços integrados', 'decisão em dezembro' e 'sem contratação confirmada' (não estão nas fontes), e a separação de Cauly na lista.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Aspas corrigidas para a fala literal; Tribuna de Jundiaí não conferida"
+   ],
+   "motivo": "Após as correções, aspas literais e atribuições ao Lance e à Gazeta."
+  }
+ },
+ "15.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 em Votuporanga (Arena Dr. Plínio Marin): Votuporanguense, Mirassol, Fortaleza, Paulistano-MT; 6 jogos de 3 a 9/1 (FPF bloqueou; conferido por api/copinha.json)",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos do Votuporanguense: 3/1 16h (Paulistano-MT), 6/1 18h45 (Mirassol), 9/1 18h15 (Fortaleza); demais: 3/1 18h15 Fortaleza x Mirassol, 6/1 21h Paulistano-MT x Fortaleza, 9/1 16h Mirassol x Paulistano-MT",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão canal Paulistão no YouTube em todos; ingressos só na plataforma oficial fpf.soudaliga.com.br, com cadastro",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026: Votuporanguense 2ª fase 2025 e 2026, 3ª fase 2022; Mirassol 3ª fase 2025/26, oitavas 2023, quartas 2022 (texto diz 'em 2022 a 2026' e 'recorte da base': ok); Fortaleza 3ª fase 2024-26; Paulistano-MT sem histórico",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "128 clubes em 32 grupos; Votuporanguense jogará a Série A2 em 2027",
+    "fonte": "api/copinha.json / dados/jogos/paulistao_a2.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo bate com api/copinha.json (fonte FPF); a página da FPF não foi aberta (bloqueio de acesso), portanto a conferência foi só pela base. Regra 18: o link do vídeo do YouTube ainda não existe (youtube_fpf.py achar retornou nada): incluir no lide quando a FPF publicar a transmissão. Recorte dito de forma correta (regra 16).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Regra 18: incluir o link da transmissão quando o vídeo for publicado",
+    "Conferido só pela base TSP (FPF indisponível)",
+    "Matéria de base: categoria 'Categorias de base'"
+   ],
+   "motivo": "Rascunho de Copinha; foto_pendente sem agência."
+  }
+ },
+ "17.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "15 jogos: 7 em casa (1,4,6,8,9,12,14) e 8 fora; estreia 24/1 Rio Branco x EC São Bernardo; final 27/3 Grêmio Prudente x Rio Branco 15h (conferido pela base, fonte FPF)",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sequências: fora 2ª-3ª (31/1 e 3/2) e 10ª-11ª (7/3 e 10/3); em casa 8ª-9ª (24/2 e 28/2); 8 domingos, 5 quartas, 2 sábados",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio Branco tem 20 jogadores; técnico Carlos Corrêa; gramado do Décio Vitta recuperado (matéria TSP 23/12, Agência Futebol Interior)",
+    "fonte": "maquina/lote-20261223-0400-acesso/05.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Divisão: Série A3",
+    "fonte": "dados/competicoes.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tabela e contagens batem com a base FPF. Página da FPF bloqueada; conferido pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Conferido só pela base TSP (FPF indisponível)"
+   ],
+   "motivo": "Tabela oficial, sem aspas nem tema sensível."
+  }
+ },
+ "18.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "15 jogos: 8 em casa (2,3,5,7,8,10,12,15) e 7 fora; estreia fora 24/1 Penapolense x Rio Claro; final 27/3 Rio Claro x Itapirense 15h",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sequências: casa 2ª-3ª, alternância até a 6ª, casa 7ª-8ª; fora 13ª-14ª (XV de Jaú 17/3, Rio Branco 21/3); 8 domingos, 5 quartas, 2 sábados",
+    "fonte": "dados/jogos/paulistao_a3.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marcos Campagnollo técnico do Rio Claro (contratação oficial 28/10)",
+    "fonte": "dados/mercado.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Divisão: Série A3",
+    "fonte": "dados/competicoes.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere com a base (fonte FPF). Página da FPF bloqueada; conferido pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Conferido só pela base TSP (FPF indisponível)"
+   ],
+   "motivo": "Tabela oficial, sem tema sensível."
+  }
+ },
+ "20.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Copinha, Grupo 13 no Palma Travassos: Comercial x QFC-RN 3/1 18h45; x Capivariano 6/1 16h45; x Botafogo-RJ 9/1 10h; transmissão YouTube Paulistão nos dois primeiros, Record/R7/RecordPlus no terceiro (base)",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários e adversários, A Cidade ON 16/12",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/copinha-2027-veja-datas-e-horarios-dos-jogos-de-comercial-e-botafogo/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gramado: descompactação com corte vertical e aeração; bancos de reservas; matéria de 14/12 diz que o gramado ESTÁ sendo reformado; pré-temporada do Comercial em 4/1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Série A4: estreia 14/2 fora contra o Lemense; Copinha de 2 a 25/1",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Comercial: 1ª fase em 2022, 2024, 2025, 2026; 2ª fase em 2023",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Copinha 2027 Comercial: Palma Travassos com gramado reformado recebe o grupo e a estreia no domingo",
+    "certo": "Copinha 2027 Comercial: Palma Travassos, com gramado em reforma, recebe o grupo e a estreia no domingo",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "estádio teve o solo descompactado e os bancos de reservas reformados",
+    "certo": "estádio passa por descompactação do solo e reforma dos bancos de reservas, segundo A Cidade ON",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "passou por reforma no gramado para receber as competições do início da temporada, e também teve os bancos de reservas renovados.",
+    "certo": "está em reforma no gramado para receber as competições do início da temporada, com os bancos de reservas também em renovação, segundo A Cidade ON em 14 de dezembro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A reforma dos bancos de reservas completa o trabalho.",
+    "certo": "A renovação dos bancos de reservas faz parte do trabalho.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "e dá ao clube a vantagem de jogar os três jogos em casa.",
+    "certo": "e o clube joga os três jogos em casa.",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Jogos, horários e transmissão conferem. O título e o texto dão como concluída uma obra que a fonte (14/12) descreve em andamento: corrigir para não afirmar o estado atual do gramado sem fonte mais nova. Página da FPF não aberta; conferido pela base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Regra 18: incluir o link do vídeo no lide quando o canal Paulistão publicar a transmissão dos 2 primeiros jogos",
+    "Estado atual do gramado não confirmado após 14/12",
+    "Foto: não usar a do jornal"
+   ],
+   "motivo": "Rascunho de Copinha; foto_pendente sem agência."
+  }
+ },
+ "26.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ida 29/11 (domingo) 10h, Bragantino 0x5 Palmeiras, Cícero de Souza Marques; gols Thauan 16' (pênalti), Isaac Leocadio 23', Robert (duas), Niakson no 2º tempo; 3 gols no 1º e 2 no 2º",
+    "fonte": "https://www.gazetaesportiva.com/?p=3896330",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Volta 5/12 na Arena Crefisa Barueri, Palmeiras 2x0 (Ruan Yago e Ícaro), agregado 7x0: CONFIRMADA em segunda fonte (Palmeiras e Gazeta Esportiva)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-volta-a-vencer-o-rb-bragantino-e-conquista-o-titulo-do-paulistao-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras: técnico João Correia, 15º título, 28 jogos sem derrota, 141 gols e 6 sofridos",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bragantino na base TSP: 27 jogos, 22V 3E 2D, 69 pts, 87 gols, 23 sofridos; 2º lugar atrás do Palmeiras (77); à frente de Guarani (58), São Paulo (56), Corinthians (51); 93 clubes",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Subtítulo 'como segundo melhor da tabela' sem dizer que é o quadro registrado pelo TSP (regra 16)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "DIVERGENTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O time de Bragança Paulista chegou à decisão como segundo melhor da tabela e perdeu por 7 a 0 no agregado",
+    "certo": "O time de Bragança Paulista chegou à decisão com a segunda melhor campanha no quadro registrado pelo TSP e perdeu por 7 a 0 no agregado",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Red Bull Bragantino chegou à decisão de 2026 entre os dois melhores da competição,",
+    "certo": "O Red Bull Bragantino chegou à decisão de 2026 com a segunda melhor campanha do quadro geral registrado pelo TSP,",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Bragantino não foi um finalista de sorte: teve ataque produtivo e ficou à frente",
+    "certo": "Nesse recorte, o Bragantino teve o segundo ataque mais produtivo entre os times listados e ficou à frente",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "A nova temporada da base traz a missão de transformar a regularidade de 2026 em título, e o caminho passa por encarar de novo o Palmeiras, que dominou a categoria neste ano.",
+    "certo": "A nova temporada da base começa com as tabelas ainda por divulgar; o Palmeiras foi campeão de 2026.",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/"
+   }
+  ],
+  "motivo": "Ida e volta conferem em duas fontes (Palmeiras e Gazeta Esportiva), incluindo a volta de 5/12 (2 a 0). Números do Bragantino batem com a base, mas devem ser ditos como recorte (regra 16), inclusive no subtítulo. A última frase é projeção sem fonte. Atletas de 15 a 17 anos aparecem identificados: o programa manda ao Thiago (9-A, menor identificado).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "texto_natural": true,
+   "so_futebol": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menor de idade identificado (atletas Sub-17 nomeados como autores de gols): 9-A manda ao Thiago",
+    "Foto de jogo Sub-17: só oficial do clube ou print da FPF"
+   ],
+   "motivo": "Conteúdo factual e correto; revisão humana automática pelo tema de menores."
+  }
+ }
+}
