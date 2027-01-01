@@ -1,0 +1,48 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Empréstimo termina em 31/12, ainda sem assinatura em 28/12",
+    "fonte": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Lance!: 53 jogos, 26 gols, 12 assistências; contrato com o Cruzeiro até dez/2028; Santos pagaria salário e luvas",
+    "fonte": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Itatiaia: 52 jogos, 26 gols, 11 assistências; 30 anos; sem compensação por ora; redução salarial é desejo; não assinado",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/cruzeiro-e-santos-se-aproximam-de-acordo-por-permanencia-de-gabigol-na-vila-belmiro/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Compra obrigatória de 5 milhões de euros se Gabigol jogar 60% das partidas (omitida no texto)",
+    "fonte": "https://www.tupi.fm/esportes/cruzeiro-encaminha-novo-emprestimo-de-gabigol-ao-santos-saiba-detalhes/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Reapresentação presencial do elenco em 4 de janeiro, em Atibaia (texto diz 2 de janeiro); estreia 10/01 contra o Guarani em São José dos Campos",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Barrar e reescrever. (1) O título diz 'novo empréstimo ao Cruzeiro': o certo é ao Santos. (2) A data da reapresentação está errada: 2 de janeiro não aparece em nenhuma fonte; Gazeta Esportiva e outros apontam 4 de janeiro em Atibaia (o próprio Itatiaia fala em Toca da Raposa, do Cruzeiro, no dia 2). (3) O fato andou em 28-30/12: ge, UOL, Tupi, ABC do ABC e Lance! relatam a compra obrigatória de 5 milhões de euros se Gabigol jogar 60% das partidas (cerca de R$ 30 milhões), ponto central que o texto omite, e dizem que o acordo é verbal, sem assinatura. Band, em 28/12, já titulava 'Santos renova com Gabriel Barbosa' sem comunicado oficial: fontes com versões diferentes. (4) '12 meses' não está no Lance!, só no Itatiaia. (5) Não saiu nota oficial até 31/12 nas buscas. Reescreva com a compra obrigatória, data da reapresentação e atribuição ao ge/Lance!, ainda como 'encaminhado, sem assinatura', ou aguarde a nota oficial.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": false,
+   "riscos": [
+    "Texto desatualizado: omite compra obrigatória (€ 5 mi) e erra a reapresentação",
+    "Título com clube errado (Cruzeiro em vez de Santos)",
+    "Fontes divergem: Band diz renovação acertada; demais dizem acordo verbal sem assinatura"
+   ],
+   "motivo": "Fato mudou depois de 28/12 e o texto tem erros; reescrever."
+  }
+ }
+}

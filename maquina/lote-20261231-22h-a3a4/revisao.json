@@ -1,0 +1,373 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 14/02 contra o Lemense fora; 2ª rodada 17/02 Comercial x Barretos",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 1 (8 clubes) e Grupo 2 (8 clubes) como listados",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos em casa: 17/02, 28/02, 14/03, 17/03, 24/03, 31/03, 04/04 (mandante citado primeiro na tabela)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Última rodada 10/04 (sábado) Taquaritinga x Comercial; quartas 18 e 25/04; semis 2 e 9/05; finais 16 e 23/05; 4 por grupo; 2 finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários padrão FPF (dom 16h/15h; qua 20h/15h); clubes podem sugerir mudanças até 5/01; tabela pode mudar",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras no gramado (descompactação, corte vertical, aeração) e bancos de reservas; Copinha 2 a 25/01 com Grupo 13 no Palma Travassos; A4 deve começar na 2ª semana de fevereiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Divisão: Série A4 = 4º nível, correta",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É um grupo só de clubes do interior, com viagens que tendem a ser mais curtas.",
+    "certo": "É um grupo só com clubes do interior paulista.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "A reportagem não traz os horários de cada partida, e por isso o TSP não os registra: a referência da federação é domingo às 16h em estádio com iluminação ou 15h sem ela, e quarta às 20h ou 15h, conforme o caso.",
+    "certo": "A tabela divulgada não traz os horários de cada partida: a referência da federação é domingo às 16h em estádio com iluminação ou 15h sem ela, e quarta às 20h ou 15h, conforme o caso. Os clubes mandantes podiam sugerir mudanças de data e horário até 5 de janeiro de 2027, então a programação ainda pode mudar.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "O estádio passa por obras desde meados de dezembro, segundo o ACidade ON.",
+    "certo": "O estádio passa por obras, segundo reportagem do ACidade ON de 14 de dezembro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "A intenção é ter o campo pronto para o Grupo 13 da Copinha, que tem o próprio Comercial, Botafogo-RJ, Capivariano e QFC-RN entre 2 e 25 de janeiro, e para a estreia em casa na Série A4, prevista para a segunda semana de fevereiro.",
+    "certo": "A intenção é ter o campo pronto para a Copinha, que vai de 2 a 25 de janeiro e terá no Palma Travassos o Grupo 13, com o próprio Comercial, Botafogo-RJ, Capivariano e QFC-RN, e para a Série A4, que deve começar na segunda semana de fevereiro.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/estadio-palma-travassos-passa-por-reformas-no-gramado/"
+   },
+   {
+    "trecho": "Para um clube que reconstrói o futebol profissional com projeto de SAF, ter 7 dos 14 jogos da 1ª fase no Palma Travassos, incluindo dois em sequência na segunda quinzena de março, pode ser o trunfo para uma campanha de acesso.",
+    "certo": "Ter 7 dos 14 jogos da 1ª fase no Palma Travassos, incluindo dois seguidos em meados de março (dias 14 e 17), pode ser um trunfo para uma campanha de acesso.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Fatos de tabela, grupos, datas e mata-mata batem com a matéria do ACidade ON (tabela da FPF). Saíram: 'projeto de SAF' (não está nas fontes), 'desde meados de dezembro' (a fonte não diz quando as obras começaram), 'viagens mais curtas' (inferência), Grupo 13 ligado às datas erradas e 'segunda quinzena de março' (14 e 17/03 são meados do mês). Acrescentado aviso de que a tabela pode mudar. Calendário via ACidade ON, que cita a FPF: aceito (regra 3, calendário por matéria que cita a federação).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (estádio/escudo autorizados)",
+    "Tabela pode mudar após 5/01"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estádio Adail Nunes da Silva (Taquarão), a 307 km da capital, erguido em três meses para o CAT disputar a 1ª divisão em 1983",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Marceneiro Bento Irineu Previdelli: três dias e três noites; coveiro do cemitério pediu para trabalhar",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "1983: venceu o Corinthians em casa, empatou com o Santos na Vila Belmiro, quase foi à 2ª fase; rebaixado no ano seguinte (1984 derivado); subiu em 1993, caiu em 1994",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Capacidade de 30 mil pessoas",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Taquaritinga no Grupo 1 da A4 2027; última rodada Taquaritinga x Comercial em 10/04; 4 por grupo; 2 sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e voltou agora ao Grupo 1 da Série A4 de 2027",
+    "certo": "e está no Grupo 1 da Série A4 de 2027",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "Não havia dinheiro sobrando, mas havia vontade de ver o CAT entre os grandes.",
+    "certo": "O objetivo era ver o CAT na primeira divisão estadual.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html"
+   },
+   {
+    "trecho": "sem voltar à primeira divisão desde então.",
+    "certo": "sem voltar à primeira divisão até a reportagem de 2016.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html"
+   },
+   {
+    "trecho": "Mais do que a lotação, o que ficou foi a lembrança de um estádio feito pelo povo, e a lição de que a casa do clube depende de cuidado contínuo para continuar recebendo jogos.",
+    "certo": "Mais do que a lotação, o que ficou foi a lembrança de um estádio feito pelo povo. A própria reportagem de 2016 já descrevia dificuldades para manter o estádio em uso; a situação atual do Taquarão não foi confirmada pelo TSP para esta matéria.",
+    "fonte": "https://www.lance.com.br/futebol-nacional/construido-pelo-povo-para-salvar-taquaritinga-estadio-virou-maldicao.html"
+   },
+   {
+    "trecho": "Para o torcedor, o caminho até lá passa por uma casa que já viu o time bater o Corinthians. A vontade de repetir o espírito de 1983, com a comunidade perto do time, é o melhor combustível que o CAT pode ter.",
+    "certo": "O CAT tem a tabela da Série A4 de 2027 para cumprir, e 1983 segue como referência de um clube do interior que enfrentou Corinthians e Santos na elite estadual.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "A história do Taquarão bate com o Lance! de 2016, corretamente datada no texto. Corrigido: 'voltou agora' (não há fonte de que tenha voltado), 'não havia dinheiro sobrando' (invenção), 'sem voltar desde então' (a fonte é de 2016) e o fecho que sugeria que o CAT joga 2027 no Taquarão, coisa que o TSP não confirmou (a reportagem de 2016 trazia o estádio com problemas de uso; tema judicial evitado de propósito). Foto de estádio/escudo (regra 20) ok quando houver.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte principal de 2016: situação atual do estádio não confirmada",
+    "Reportagem original trata de disputa política e interdição judicial do estádio, omitida de propósito"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Atlético Joseense virou Jacareí FC em anúncio de 20/01/2026, frase 'Hoje iniciamos um novo capítulo na nossa história', slogan 'O Jacaré do Vale'",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Em 2025 mandou jogos em Taubaté (Joaquim de Morais Filho); em 2026 acordo com o Du Cambusano (antigo Stavros Papadopoulos), local 'a definir' na tabela da FPF",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Sem ligação com o JAC, sem competições profissionais desde 2014",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Quartas da Série A-4 2026: São Caetano 1x0 Jacareí (ida 0x0), 18/04/2026",
+    "fonte": "https://www.dgabc.com.br/Noticia/4315293/sao-caetano-vence-jacarei-avanca-a-semifinal-e-fica-a-um-passo-do-acesso",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jacareí no Grupo 2 da A4 2027 com Colorado Caieiras, Desportivo Brasil, ECUS, Independente, Jabaquara, São Caetano e União Suzano",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "é um dos recém-chegados do futebol paulista: o clube que se chamava Clube Atlético Joseense trocou de nome e de cidade em janeiro de 2026 e ganhou uma torcida nova no Vale do Paraíba.",
+    "certo": "é um dos nomes mais novos do futebol paulista: o clube que se chamava Clube Atlético Joseense trocou de nome e de cidade em janeiro de 2026.",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857"
+   },
+   {
+    "trecho": "A mudança foi tratada pela diretoria como um novo ciclo, com o escudo e a identidade ligados à cidade de Jacareí.",
+    "certo": "Na mensagem, o clube falou em construir uma identidade ainda mais forte e fechou com o slogan “O Jacaré do Vale”.",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857"
+   }
+  ],
+  "motivo": "Nome, data, local dos jogos, JAC e eliminação nas quartas da A4 2026 conferem. Saíram 'torcida nova no Vale' e 'escudo ligado à cidade' (a fonte não fala disso). Band Vale não está na lista da regra 3, mas é telejornalismo de emissora nacional que reproduz o post oficial do clube: aceito como 'equivalente' e o fato é o comunicado do próprio clube. Temas de Justiça/recuperação judicial ficaram de fora.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Band Vale fora da lista literal da regra 3 (fato vem do post oficial do clube)",
+    "Foto pendente: escudo/estádio"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Flávio Conceição: nascido em Santa Maria da Serra em 12/06/1974; estreia 24/07/1993 (Palmeiras 1x3 Flamengo); 142 jogos e 7 gols",
+    "fonte": "https://www.palmeiras.com.br/craques/flavio-conceicao",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rio Branco de Americana foi uma das poucas equipes a somar pontos no Palestra Itália em 1993; a atuação consistente de Flávio chamou a atenção da diretoria, que o contratou no mesmo ano (a página não diz que foi 'nessa partida')",
+    "fonte": "https://www.palmeiras.com.br/craques/flavio-conceicao",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Marcos Assunção: Caieiras, 25/07/1976; 'formado na base do Rio Branco, de Americana'; aos 18 anos foi ao Santos (três temporadas); Flamengo; Roma",
+    "fonte": "https://www.palmeiras.com.br/craques/marcos-assuncao/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Centenário: 100 anos em domingo 4/8/2013 (texto de 01/08/2013); autor Chico Sardelli, ex-presidente (1989-91) e deputado; acesso à 1ª divisão após equipe montada em 1990; Alexandre, Macedo e Mazinho; Décio Vitta 'eterno presidente' que dá nome ao estádio",
+    "fonte": "https://www.al.sp.gov.br/noticia/?id=336927",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rio Branco consta na lista da Série A3 de 2027 (16 clubes)",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Rio Branco de Americana está em recuperação judicial e tem parceria com o Sertãozinho em análise que pode mudar a vaga de 2027 (decisão de 23/11 suspendeu cláusulas)",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/11/337870-parceria-entre-rio-branco-e-sertaozinho-aguarda-aval.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O clube, que disputa a Série A3 de 2027, comemorou 100 anos em 4 de agosto de 2013, data de centenário apontada em texto na Assembleia Legislativa de São Paulo.",
+    "certo": "O clube, que consta na lista da Série A3 de 2027, completou 100 anos em 4 de agosto de 2013, segundo texto publicado pela Assembleia Legislativa de São Paulo.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   },
+   {
+    "trecho": "Segundo o Palmeiras, o Rio Branco foi uma das poucas equipes a tirar pontos do time reforçado pela Parmalat no Palestra Itália, no Campeonato Paulista de 1993. Foi nessa partida que o jovem Flávio Conceição chamou a atenção da diretoria, que o contratou ainda naquele ano.",
+    "certo": "Segundo o Palmeiras, o Rio Branco foi uma das poucas equipes a conquistar pontos do time poderoso montado pela Parmalat, em pleno Palestra Itália, no Campeonato Paulista de 1993. Ainda segundo o clube, a atuação consistente de Flávio Conceição pelo Rio Branco chamou a atenção da diretoria, que o contratou naquele mesmo ano.",
+    "fonte": "https://www.palmeiras.com.br/craques/flavio-conceicao"
+   },
+   {
+    "trecho": "lembra o acesso à primeira divisão do Campeonato Paulista com a equipe de 1990",
+    "certo": "lembra o acesso à primeira divisão do Campeonato Paulista, conquistado com a equipe montada em 1990",
+    "fonte": "https://www.al.sp.gov.br/noticia/?id=336927"
+   },
+   {
+    "trecho": "O Rio Branco está na Série A3 de 2027 e joga no Décio Vitta, a casa onde esses jogadores apareceram para o futebol. Em um torneio em que o clube precisa valorizar a base e o elenco jovem, lembrar de quem saiu dali mostra o caminho que a torcida espera ver de novo.",
+    "certo": "O Rio Branco consta na lista da Série A3 de 2027 e tem o Décio Vitta como estádio. Lembrar de jogadores revelados pelo clube, como Flávio Conceição e Marcos Assunção, mostra o peso da história do Alvinegro de Americana.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   },
+   {
+    "trecho": "a Série A3 de 2027 é a nova chance de formar craques",
+    "certo": "a Série A3 de 2027 é o próximo desafio do clube",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   },
+   {
+    "trecho": "Flávio Conceição chamou a atenção do Palmeiras num jogo contra o Rio Branco em 1993 e foi contratado no mesmo ano.",
+    "certo": "Flávio Conceição, do Rio Branco, chamou a atenção do Palmeiras em 1993 e foi contratado no mesmo ano.",
+    "fonte": "https://www.palmeiras.com.br/craques/flavio-conceicao"
+   },
+   {
+    "trecho": "O clube disputa a Série A3 de 2027 e joga no Décio Vitta.",
+    "certo": "O clube consta na lista da Série A3 de 2027 e tem o Décio Vitta como estádio.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   },
+   {
+    "trecho": "contratado em 1993 depois de um jogo no Palestra Itália, segundo o Palmeiras.",
+    "certo": "contratado em 1993 depois de atuar pelo Rio Branco no Campeonato Paulista, segundo o Palmeiras.",
+    "fonte": "https://www.palmeiras.com.br/craques/flavio-conceicao"
+   }
+  ],
+  "motivo": "Dados dos dois jogadores e o centenário conferem (4/8/2013 está no texto da Alesp, não é inferência). Corrigido: 'reforçado pela Parmalat' (a página diz 'time poderoso montado'), 'nessa partida' (a página fala em atuação consistente, não num jogo), 'acesso em 1990' (o texto não dá o ano), 'casa onde esses jogadores apareceram' e 'precisa valorizar a base' (sem fonte). ATENÇÃO para o Thiago: o Rio Branco de Americana está em recuperação judicial e tinha parceria com o Sertãozinho sob análise da Justiça (decisão de 23/11/2026) que pode mudar a divisão do clube em 2027; a lista da A3 do ACidade ON o inclui. Por isso o texto só diz 'consta na lista'. Adicionar ACidade ON (lista da A3) às fontes. Posição 'volante' dos dois jogadores não foi conferida em página alguma que li; título mantido, confirmar antes de publicar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Clube em recuperação judicial e parceria com o Sertãozinho em análise na Justiça (tema 9-A): divisão de 2027 pode mudar",
+    "Posição 'volante' dos dois atletas não confirmada nas fontes",
+    "Foto pendente: escudo/estádio"
+   ],
+   "motivo": "Tema Justiça/recuperação judicial do clube pode invalidar 'Série A3 2027'; decisão do Thiago."
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "01/03/2026, 10ª rodada: Rio Claro 1x0 EC São Bernardo, gol de Andrey aos 49 do 2º tempo (chute no ângulo), Augusto Schmidt Filho; 21 pontos, seis vitórias, 3º lugar",
+    "fonte": "https://abcdoabc.com.br/ec-sao-bernardo-perde-rio-claro-paulistao-a3/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "21/03/2026 (sábado): Rio Claro 3x1 União Suzano (já rebaixado), estádio Augusto Schmidt; Rio Claro 5º na 1ª fase e nas quartas",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio Claro consta na lista da Série A3 de 2027",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Resultado das quartas de 2026 não localizado em fonte aceita: corretamente fora do texto",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Rio Claro em 2026: gol aos 49 do 2º tempo contra o EC São Bernardo e vaga nas quartas da Série A3",
+    "certo": "Rio Claro em 2026: gol aos 49 do 2º tempo contra o EC São Bernardo e 5º lugar na 1ª fase da Série A3",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas"
+   },
+   {
+    "trecho": "goleou o já rebaixado União Suzano no Schmidtão e agora prepara a volta à A3 em 2027",
+    "certo": "venceu por 3 a 1 o já rebaixado União Suzano e está na Série A3 de 2027",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas"
+   },
+   {
+    "trecho": "uma goleada no encerramento da classificação.",
+    "certo": "uma vitória por 3 a 1 no encerramento da 1ª fase.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4291240/ec-sao-bernardo-paulista-e-rio-claro-garantem-as-ultimas-vagas-nas-quartas"
+   },
+   {
+    "trecho": "O clube volta à Série A3 de 2027 com uma tabela em que abre a competição fora de casa, em Penapolense, e estreia no Schmidtão diante do Catanduva, como o TSP mostrou.",
+    "certo": "O clube está na lista da Série A3 de 2027 divulgada pelo ACidade ON.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   },
+   {
+    "trecho": "Os dois resultados citados saíram dentro de casa, e o Rio Claro tem nessa vantagem de jogar em casa um ponto de apoio natural para a próxima fase. O Schmidtão é o principal trunfo do Galo Azul quando a bola rola.",
+    "certo": "Os dois resultados citados saíram no estádio Augusto Schmidt Filho, o Schmidtão, casa do Rio Claro.",
+    "fonte": "https://abcdoabc.com.br/ec-sao-bernardo-perde-rio-claro-paulistao-a3/"
+   },
+   {
+    "trecho": "O clube volta à Série A3 em 2027 e estreia no Schmidtão contra o Catanduva.",
+    "certo": "O clube está na lista da Série A3 de 2027.",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/amp/"
+   }
+  ],
+  "motivo": "Os dois jogos de 2026 conferem (gol de Andrey aos 49, 1x0 em 1/3; 3x1 no União Suzano em 21/3; 5º lugar e quartas). Corrigidos: 'goleada' para 3x1; título que ligava a vaga nas quartas ao jogo do gol aos 49; 'volta à A3' (o clube já estava na A3 de 2026); estreia de 2027 (fora em Penápolis, em casa contra o Catanduva) sem fonte na lista e 'como o TSP mostrou' sem referência; trecho de vantagem de jogar em casa (opinião). Resultado das quartas não confirmado: manter fora. Adicionar ACidade ON (lista da A3) às fontes. Nickname 'Schmidtão' não aparece nas fontes, mas o estádio é o mesmo (Augusto Schmidt Filho).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Resultado das quartas de 2026 não confirmado (texto já avisa)",
+    "Foto pendente"
+   ],
+   "motivo": ""
+  }
+ }
+}

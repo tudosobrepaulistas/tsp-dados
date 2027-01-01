@@ -1,0 +1,221 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Oito jogos do Noroeste na 1ª fase com datas, horários, mandos e adversários, dias da semana e intervalos entre jogos",
+    "fonte": "dados/jogos/paulistao_a1.json (tabela detalhada da FPF, 22/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário divulgado pela FPF em 22/12/2026",
+    "fonte": "dados/jogos/paulistao_a1.json (tabela detalhada da FPF, 22/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário da 1ª fase (CNN Brasil/Itatiaia, links não abertos nesta revisão; conferido pela base oficial)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os dados batem com a base (tabela FPF). Evergreen de calendário, sem aposta, texto com voz própria, estádio/canal corretamente deixados como a definir.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes CNN/Itatiaia não abertas (bloqueio de acesso); dados conferidos na base FPF",
+    "Foto pendente: usar só foto oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Oito jogos do Primavera na 1ª fase com datas, horários, mandos e adversários, dias da semana e intervalos entre jogos",
+    "fonte": "dados/jogos/paulistao_a1.json (tabela detalhada da FPF, 22/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário divulgado pela FPF em 22/12/2026",
+    "fonte": "dados/jogos/paulistao_a1.json (tabela detalhada da FPF, 22/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário da 1ª fase (CNN Brasil/Itatiaia, links não abertos nesta revisão; conferido pela base oficial)",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Todos os dados batem com a base (tabela FPF). Evergreen de calendário, sem aposta, texto com voz própria, estádio/canal corretamente deixados como a definir.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fontes CNN/Itatiaia não abertas (bloqueio de acesso); dados conferidos na base FPF",
+    "Foto pendente: usar só foto oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Semi ida 9/12 Bragantino 0x1 Ferroviária, Thayslane 31'",
+    "fonte": "dados/jogos/fem_paulistao.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semi volta 12/12 Fonte Luminosa 2x0 (Luana 61', Júlia Beatriz 81')",
+    "fonte": "dados/jogos/fem_paulistao.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final ida 16/12 Arena Barueri 1x1 (Brena contra 58', Melanie Chirinos 78')",
+    "fonte": "dados/jogos/fem_paulistao.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final volta 20/12 Ferroviária 1x3 Palmeiras, Fonte Luminosa; quinto título do Palmeiras (2001, 2022, 2024, 2025, 2026)",
+    "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras assumiu liderança isolada no ranking de campeões",
+    "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o quinto troféu estadual da equipe paulistana, que assumiu a liderança isolada no ranking de campeões",
+    "certo": "o quinto troféu estadual da equipe paulistana",
+    "fonte": "https://www.lance.com.br/futebol-feminino/palmeiras-vence-a-ferroviaria-de-virada-e-conquista-o-pentacampeonato-do-paulistao-feminino.html"
+   }
+  ],
+  "motivo": "Placares, datas, minutos e autores batem com a base. 'Liderança isolada no ranking' não é confirmado pela fonte: removido. Recorte dos 4 jogos explícito.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente: print FPF ou foto oficial do clube"
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Quartas 28/11 Taubaté 0x0 São José, 5x4 nos pênaltis",
+    "fonte": "dados/jogos/fem_copa_paulista.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semi 2/12 Corinthians 1x0 Taubaté",
+    "fonte": "dados/jogos/fem_copa_paulista.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos venceu o Corinthians na final e foi campeão",
+    "fonte": "https://boainformacao.com.br/2026/12/santos-vence-corinthians-e-sagra-se-campeao-da-copa-paulista-feminina/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ranking de clubes femininos da CBF / dado já publicado pelo TSP",
+    "fonte": "",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", e a campanha combina com o lugar que o clube ocupa no ranking de clubes femininos da CBF, dado que o TSP já publicou.",
+    "certo": ".",
+    "fonte": "sem fonte nos links da matéria"
+   },
+   {
+    "trecho": "O Corinthians depois perdeu a final para o Santos, que se tornou tricampeão da Copa Paulista.",
+    "certo": "O Corinthians depois perdeu a final para o Santos, campeão da Copa Paulista Feminina 2026.",
+    "fonte": "https://boainformacao.com.br/2026/12/santos-vence-corinthians-e-sagra-se-campeao-da-copa-paulista-feminina/"
+   }
+  ],
+  "motivo": "Placares e datas batem com a base. Removida afirmação sobre ranking da CBF, sem fonte. 'Tricampeão' só apareceu em veículo fora da lista; mantido apenas 'campeão', confirmado pela FPF/Gazeta e outros. Links da FPF/Gazeta não abertos nesta revisão; resultado final do campeonato fora da base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Final da Copa Paulista F ainda não está na base",
+    "Foto pendente: oficial do clube/FPF"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Palmeiras 0x0 Bragantino (5/12, Bragança) e Palmeiras 5x1 Bragantino (13/12, Barueri); campanha 68 pts, 24 j, 22V 2E 0D, 83 GP 10 GC; Corinthians 59 pts em 22 j; Santos e Bragantino 52; Cosmopolitano 49; 79 equipes, 608 jogos, 1.599 gols",
+    "fonte": "dados/fpf_base/resumo_2026.json (base FPF, recorte do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Números batem com a base FPF e estão identificados como recorte. Sem nome de atleta menor; clubes e categoria apenas. Fonte oficial única (FPF) aceita pela regra de fonte única confiável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base (menores): sem nome ou foto identificando criança; foto só oficial do clube"
+   ],
+   "motivo": "Menores não identificados; tema base sem nome não aciona a regra de menor identificado."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "São Paulo 2x1 Santos (28/11, Cotia) e Santos 0x2 São Paulo (6/12, Santos); campanha 65 pts, 24 j, 21V 2E 1D, 113 GP 9 GC; Santos 59 pts 67 gols; Mirassol 55 em 22 j; Guarani 54; 87 equipes, 664 jogos, 1.983 gols",
+    "fonte": "dados/fpf_base/resumo_2026.json (base FPF, recorte do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Números batem com a base FPF e estão identificados como recorte. Sem nome de atleta menor; clubes e categoria apenas. Fonte oficial única (FPF) aceita pela regra de fonte única confiável.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria de base (menores): sem nome ou foto identificando criança; foto só oficial do clube"
+   ],
+   "motivo": "Menores não identificados; tema base sem nome não aciona a regra de menor identificado."
+  }
+ }
+}

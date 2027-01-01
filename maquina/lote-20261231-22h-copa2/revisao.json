@@ -1,0 +1,174 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 29 (Nacional-SP, Patriotas, São Bernardo, Sport), Nicolau Alayon, jogos 4/1 11h, 7/1 15h, 10/1 15h, YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico 2022-2026 do Sport (3ª fase, quartas, 2ª, 3ª, 2ª)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento 1º G29 x 2º G30; mata-mata jogo único, pênaltis; ingressos",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Bate com api/copinha.json. Clube 'sport' não está em maquina/clubes.json: precisa de pedido:true.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 Votuporanga, jogos 3/1 18h15, 6/1 21h, 9/1 18h15, YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Fortaleza 2022-2026 e Mirassol/Votuporanguense",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave da 2ª fase: 1º do Grupo 1 x 2º do Grupo 2 e 2º do Grupo 1 x 1º do Grupo 2, em 12 ou 13/1 (api/copinha.json, chave)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "mas ainda procura o passo seguinte: as oitavas de final.",
+    "certo": "mas ainda procura repetir as quartas de final de 2023.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Texto dizia que faltava alcançar as oitavas, mas o Fortaleza chegou às quartas em 2023 (contradiz o parágrafo). Clube 'fortaleza' fora de clubes.json: precisa de pedido:true.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 19 Guarulhos: XV de Piracicaba 4/1 15h, Campo Grande-MS 7/1 12h45, Flamengo-SP 10/1 15h",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Ceará (quartas 2026) e XV (fora só em 2026); Flamengo-SP 3ª fase 2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave da 2ª fase: 1º do Grupo 19 x 2º do Grupo 20 e 2º do Grupo 19 x 1º do Grupo 20, em 12 ou 13/1 (api/copinha.json, chave)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Bate com api/copinha.json. Clube 'ceara' fora de clubes.json: precisa de pedido:true.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 5 Assis: CSA 3/1 16h, Fluminense-PI 6/1 18h45, Vocem 9/1 18h15",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Vitória 2022-2026; cruzamento com Grupo 6",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave da 2ª fase: 1º do Grupo 5 x 2º do Grupo 6 e 2º do Grupo 5 x 1º do Grupo 6, em 12 ou 13/1 (api/copinha.json, chave)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Bate com api/copinha.json. Clube 'vitoria' fora de clubes.json: precisa de pedido:true.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 31 Santo André: Treze 5/1 15h, Amadense 8/1 19h, Santo André 11/1 21h; TV R7/RecordPlus e YouTube Paulistão/CazéTV",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão 2026 2x1 São Paulo; vice 2024 0x1 Corinthians; histórico 2023-2026",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Foto: print da final 2026 (oEmbed do vídeo 'CRUZEIRO 2 X 1 SÃO PAULO | MELHORES MOMENTOS | FINAL | COPINHA SIL 2026', canal Paulistão); crédito e fonte coerentes, já no banco de imagens",
+    "fonte": "https://www.youtube.com/watch?v=TxMCpizCnZs",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "campeão defende o título na Record contra o Treze",
+    "certo": "campeão defende o título no R7 contra o Treze",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "A base lista Cruzeiro x Treze como R7 e RecordPlus (internet), não TV aberta Record; título corrigido para bater com o corpo. Clube 'cruzeiro' fora de clubes.json: precisa de pedido:true. Foto ok.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

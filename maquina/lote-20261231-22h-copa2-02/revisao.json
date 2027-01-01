@@ -1,0 +1,40 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 Votuporanga, jogos 3/1 18h15, 6/1 21h, 9/1 18h15, YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Fortaleza 2022-2026 e Mirassol/Votuporanguense",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave da 2ª fase: 1º do Grupo 1 x 2º do Grupo 2 e 2º do Grupo 1 x 1º do Grupo 2, em 12 ou 13/1 (api/copinha.json, chave)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "mas ainda procura o passo seguinte: as oitavas de final.",
+    "certo": "mas ainda procura repetir as quartas de final de 2023.",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Texto dizia que faltava alcançar as oitavas, mas o Fortaleza chegou às quartas em 2023 (contradiz o parágrafo). Clube 'fortaleza' fora de clubes.json: precisa de pedido:true.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

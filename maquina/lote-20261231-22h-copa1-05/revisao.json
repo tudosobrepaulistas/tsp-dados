@@ -1,0 +1,44 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 17 em Cosmópolis (Estádio Thelmo de Almeida): Água Santa, Madureira, Remo, Sports",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 4/1 15h (Remo), 7/1 12h45 (Sports), 10/1 8h45 (Madureira)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico do Água Santa (nunca na 1ª fase em 2022-2026), Remo, Madureira, Sports (só 2026)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase contra Grupo 18 (Araras: Santos, União São João, Olímpica de Itabaiana, Porto Vitória)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV, ingressos; Água Santa de Diadema (guia de clubes do TSP)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Conferido contra api/copinha.json (grupo, adversários, datas, horários, sede, estádio, TV, histórico, chave da 2ª fase, regulamento, ingressos), derivado da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Dados da tabela oficial da FPF; foto_pendente com fonte livre/oficial."
+  }
+ }
+}

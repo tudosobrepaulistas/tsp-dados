@@ -1,0 +1,44 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Grupo 30 na Mooca (Estádio Conde Rodolfo Crespi): Canaã, Criciúma, EC São Bernardo, Juventus",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos 3/1 12h45, 6/1 11h, 9/1 15h",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico do Juventus (avançou em 4 de 5 edições), Criciúma, Canaã, EC São Bernardo",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase contra Grupo 29 (Estádio Nicolau Alayon: Nacional, Patriotas, São Bernardo, Sport)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "TV, ingressos",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Conferido contra api/copinha.json (grupo, adversários, datas, horários, sede, estádio, TV, histórico, chave da 2ª fase, regulamento, ingressos), derivado da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Dados da tabela oficial da FPF; foto_pendente com fonte livre/oficial."
+  }
+ }
+}
