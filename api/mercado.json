@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T07:00:00-03:00",
+ "gerado": "2027-01-01T06:55:00-03:00",
  "temporada": 2027,
  "tipos": {
   "contratacao": "Contratação",
@@ -292,6 +292,84 @@
    "dono": "paulista-jundiai"
   },
   {
+   "id": "2026-12-24-guedes-portuguesa-santista",
+   "data": "2026-12-24",
+   "jogador": "Guedes",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "",
+   "de": {
+    "nome": "Maguary-PE",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa Santista",
+    "slug": "portuguesasantista",
+    "id": 900099,
+    "escudo": ""
+   },
+   "blocos": [
+    "d2"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://abcdoabc.com.br/portuguesa-santista-anuncia-tres-reforcos/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesasantista"
+  },
+  {
+   "id": "2026-12-24-arthur-melo-santos",
+   "data": "2026-12-24",
+   "jogador": "Arthur Melo",
+   "posicao": "Volante",
+   "tipo": "renovacao",
+   "tipo_nome": "Renovação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "contrato até o final de 2028",
+   "de": {
+    "nome": "Santos",
+    "slug": "santos",
+    "id": 900008,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Santos",
+    "slug": "santos",
+    "id": 900008,
+    "escudo": ""
+   },
+   "blocos": [
+    "a",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/santos/santos-acerta-a-renovacao-de-arthur-melo-ate-o-fim-de-2028/",
+    "https://www.band.com.br/esportes/futebol/times/santos/santos-anuncia-renovacao-de-arthur-ate-o-final-de-2028"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "santos"
+  },
+  {
    "id": "2026-12-23-echapora-portuguesa",
    "data": "2026-12-23",
    "jogador": "Echaporã",
@@ -339,6 +417,56 @@
    "ficha": {},
    "comissao": false,
    "dono": "portuguesa"
+  },
+  {
+   "id": "2026-12-22-neto-moura-novorizontino",
+   "data": "2026-12-22",
+   "jogador": "Neto Moura",
+   "posicao": "Volante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "deixou o Mirassol sem acordo salarial para renovar",
+   "de": {
+    "nome": "Mirassol",
+    "slug": "mirassol",
+    "id": 900015,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Novorizontino",
+    "slug": "novorizontino",
+    "id": 900021,
+    "escudo": ""
+   },
+   "blocos": [
+    "b",
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.nsctotal.com.br/esportes/ex-cruzeiro-e-mirassol-volante-neto-moura-e-anunciado-em-novo-clube-da-serie-a"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 15,
+    "gols": 0,
+    "minutos": 1084,
+    "minutos_estimados": true,
+    "clube": "Mirassol",
+    "clubes": [
+     "Mirassol"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "novorizontino"
   },
   {
    "id": "2026-12-22-antonio-falcao-portuguesa-santista",
@@ -416,6 +544,55 @@
    "ficha": {},
    "comissao": false,
    "dono": "guarani"
+  },
+  {
+   "id": "2026-12-21-eduardo-person-portuguesa",
+   "data": "2026-12-21",
+   "jogador": "Eduardo Person",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "camisa 30; anunciado na segunda-feira (21)",
+   "de": {
+    "nome": "América-MG",
+    "slug": "",
+    "id": 900039,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Portuguesa",
+    "slug": "portuguesa",
+    "id": 900111,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://abcdoabc.com.br/portuguesa-anuncia-eduardo-person-reforco-2027/"
+   ],
+   "nascimento": "",
+   "numeros": {
+    "jogos": 5,
+    "gols": 0,
+    "minutos": 202,
+    "minutos_estimados": true,
+    "clube": "América-MG",
+    "clubes": [
+     "América-MG"
+    ],
+    "fonte": "Base TSP (fichas técnicas conferidas)",
+    "escudos": {}
+   },
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "portuguesa"
   },
   {
    "id": "2026-12-17-guedes-portuguesa-santista",
@@ -907,6 +1084,196 @@
    "dono": "saocaetano"
   },
   {
+   "id": "2026-12-10-ze-marcos-juventus",
+   "data": "2026-12-10",
+   "jogador": "Zé Marcos",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
+   "id": "2026-12-10-wanderson-juventus",
+   "data": "2026-12-10",
+   "jogador": "Wanderson",
+   "posicao": "Zagueiro",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
+   "id": "2026-12-10-pedrinho-juventus",
+   "data": "2026-12-10",
+   "jogador": "Pedrinho",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
+   "id": "2026-12-10-max-juventus",
+   "data": "2026-12-10",
+   "jogador": "Max",
+   "posicao": "Atacante",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
+   "id": "2026-12-10-mario-sergio-juventus",
+   "data": "2026-12-10",
+   "jogador": "Mário Sérgio",
+   "posicao": "Lateral",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
+  },
+  {
    "id": "2026-12-10-marcos-papa-portuguesa-santista",
    "data": "2026-12-10",
    "jogador": "Marcos Papa",
@@ -1019,6 +1386,44 @@
    "ficha": {},
    "comissao": false,
    "dono": "aguasanta"
+  },
+  {
+   "id": "2026-12-10-gabriel-silva-juventus",
+   "data": "2026-12-10",
+   "jogador": "Gabriel Silva",
+   "posicao": "Meia",
+   "tipo": "contratacao",
+   "tipo_nome": "Contratação",
+   "situacao": "oficial",
+   "feminino": false,
+   "obs": "um dos sete reforços anunciados pelo clube para o Paulistão A1 2027",
+   "de": {
+    "nome": "",
+    "slug": "",
+    "id": 0,
+    "escudo": ""
+   },
+   "para": {
+    "nome": "Juventus",
+    "slug": "juventus",
+    "id": 900108,
+    "escudo": ""
+   },
+   "blocos": [
+    "d1"
+   ],
+   "foto": {},
+   "fontes": [
+    "https://www.gazetaesportiva.com/times/juventus-mooca/juventus-anuncia-sete-reforcos-para-retorno-a-serie-a1-do-paulistao/"
+   ],
+   "nascimento": "",
+   "numeros": {},
+   "selos": [],
+   "carreira": [],
+   "carreira_fonte": "",
+   "ficha": {},
+   "comissao": false,
+   "dono": "juventus"
   },
   {
    "id": "2026-12-10-gabriel-henrique-portuguesa-santista",

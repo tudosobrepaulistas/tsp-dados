@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T07:00:00-03:00",
+ "gerado": "2027-01-01T06:55:00-03:00",
  "temporada": 2027,
  "clubes": {
   "botafogosp": {
@@ -3628,7 +3628,7 @@
    ]
   },
   "novorizontino": {
-   "atualizado": "2026-11-30",
+   "atualizado": "2026-12-22",
    "fonte": "https://www.gremionovorizontino.com.br/elenco/",
    "jogadores": [
     {
@@ -4083,9 +4083,39 @@
      ],
      "ficha": {},
      "comissao": true
+    },
+    {
+     "nome": "Neto Moura",
+     "posicao": "Volante",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 15,
+      "gols": 0,
+      "minutos": 1084,
+      "minutos_estimados": true,
+      "clube": "Mirassol",
+      "clubes": [
+       "Mirassol"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "Mirassol",
+     "ficha": {},
+     "comissao": false
     }
    ],
-   "chegaram": [],
+   "chegaram": [
+    {
+     "nome": "Neto Moura",
+     "de": "Mirassol",
+     "tipo": "Contratação",
+     "data": "2026-12-22"
+    }
+   ],
    "sairam": [
     {
      "nome": "Nicolas Careca",
@@ -16127,6 +16157,29 @@
      "comissao": false
     },
     {
+     "nome": "Eduardo Person",
+     "posicao": "Meia",
+     "foto": null,
+     "novo": true,
+     "numeros": {
+      "jogos": 5,
+      "gols": 0,
+      "minutos": 202,
+      "minutos_estimados": true,
+      "clube": "América-MG",
+      "clubes": [
+       "América-MG"
+      ],
+      "fonte": "Base TSP (fichas técnicas conferidas)",
+      "escudos": {}
+     },
+     "selos": [],
+     "nascimento": "",
+     "de": "América-MG",
+     "ficha": {},
+     "comissao": false
+    },
+    {
      "nome": "Echaporã",
      "posicao": "Atacante",
      "foto": null,
@@ -16186,6 +16239,12 @@
      "de": "",
      "tipo": "Contratação",
      "data": "2026-12-02"
+    },
+    {
+     "nome": "Eduardo Person",
+     "de": "América-MG",
+     "tipo": "Contratação",
+     "data": "2026-12-21"
     },
     {
      "nome": "Echaporã",
@@ -18869,7 +18928,7 @@
    "sairam": []
   },
   "juventus": {
-   "atualizado": "2026-12-05",
+   "atualizado": "2026-12-10",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -18918,6 +18977,78 @@
       ]
      },
      "comissao": false
+    },
+    {
+     "nome": "Zé Marcos",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Wanderson",
+     "posicao": "Zagueiro",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Pedrinho",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Max",
+     "posicao": "Atacante",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Mário Sérgio",
+     "posicao": "Lateral",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
+    },
+    {
+     "nome": "Gabriel Silva",
+     "posicao": "Meia",
+     "foto": null,
+     "novo": true,
+     "numeros": {},
+     "selos": [],
+     "nascimento": "",
+     "de": "",
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [
@@ -18926,6 +19057,42 @@
      "de": "Operário-PR",
      "tipo": "Empréstimo",
      "data": "2026-12-05"
+    },
+    {
+     "nome": "Zé Marcos",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
+    },
+    {
+     "nome": "Wanderson",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
+    },
+    {
+     "nome": "Pedrinho",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
+    },
+    {
+     "nome": "Max",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
+    },
+    {
+     "nome": "Mário Sérgio",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
+    },
+    {
+     "nome": "Gabriel Silva",
+     "de": "",
+     "tipo": "Contratação",
+     "data": "2026-12-10"
     }
    ],
    "sairam": []
@@ -19252,6 +19419,12 @@
      "de": "Joinville",
      "tipo": "Contratação",
      "data": "2026-12-24"
+    },
+    {
+     "nome": "Guedes",
+     "de": "Maguary-PE",
+     "tipo": "Contratação",
+     "data": "2026-12-24"
     }
    ],
    "sairam": []
@@ -19333,7 +19506,7 @@
    "sairam": []
   },
   "santos": {
-   "atualizado": "2026-12-14",
+   "atualizado": "2026-12-24",
    "fonte": "",
    "em_montagem": true,
    "jogadores": [
@@ -19347,6 +19520,17 @@
      "selos": [],
      "ficha": {},
      "comissao": true
+    },
+    {
+     "nome": "Arthur Melo",
+     "posicao": "Volante",
+     "renovou": true,
+     "segue": false,
+     "foto": null,
+     "numeros": null,
+     "selos": [],
+     "ficha": {},
+     "comissao": false
     }
    ],
    "chegaram": [],
