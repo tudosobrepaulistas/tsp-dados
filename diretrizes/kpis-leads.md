@@ -3,6 +3,33 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2027-01-01 (dados de ontem, 31/12; hoje até 8h55: 0 cliques de grupo)
+Cliques lidos por curl (o WebFetch pediu permissão sem resposta). Semana 25–31/12 contra 18–24/12. "Cliques nos grupos" = grupos de clube, sem o botão fixo (hub), sem TSP STATS.
+**Atenção:** `whatsapp_grupos.json` parou em 30/12 (a medição das 23h37 de 31/12 não gravou). Entradas e membros abaixo valem até 30/12.
+
+| KPI | 30/12 | Ontem (31/12) | Semana 25–31/12 (vs 18–24/12) |
+|---|---|---|---|
+| Cliques nos grupos de clube | 12 | 8 (-33%) | 74 (vs 49, +51%) |
+| Cliques no TSP STATS | 0 | 0 | 4 (vs 3) |
+| Compartilhamentos das estatísticas | 1 | 0 | 5 (vs 6) |
+| Botão fixo "Grupos dos times" (hub) | 2 | 1 | 19 (vs 29, -34%) |
+| Cliques em outros links (cta) | 7 | 2 | 34 (vs 45, -24%) |
+| Membros nos 33 grupos | 336 | sem dado | +3 em 30/12 |
+| Entradas / saídas | 3 / 1 | sem dado | 9 / 1 até 30/12 (vs 9 / 5) |
+| Conversão (entradas ÷ cliques) | 3 ÷ 12 = 25% | sem dado | 9 ÷ 66 = 14% (25–30/12) |
+| Links quebrados | 0 | 0 (33 de 33 ok, checagem de hoje 8h10) | 0 |
+
+Cliques por grupo (semana): São Paulo 16 (vs 7), Santos 13 (vs 12), Corinthians 8 (vs 4), Palmeiras 5 (vs 10, **-50%**), Mirassol 5, Novorizontino 3, Noroeste 3, Linense 3. Ontem: Noroeste 2, São Paulo 2, Novorizontino, Santos, São José e Taubaté 1 cada.
+Grupo que mais cresceu (30/12): Corinthians, Mirassol e Linense (+1 cada; Corinthians 16, Mirassol 5, Linense 5). Pior: Osasco Sporting (-1, ficou com 4). Maiores: Santos 121, São Paulo 53, Palmeiras 21 (parado).
+Cliques por lugar do link (semana): barra 19 (vs 8, **+138%**), fórum 17 (vs 20), botão hub 15 (vs 8), pílula 6 (vs 3), topo 5. Ontem: barra 2, fórum 2, home, hub, pílula e fim 1 cada.
+**Sem nenhum clique de grupo em 7 dias (10 grupos):** Bragantino, Ferroviária, Guarani, Inter de Limeira, Ituano, Monte Azul, Ponte Preta, Portuguesa, Primavera, Velo Clube. (São José e Taubaté saíram da lista ontem.)
+Top matérias (14 dias): Achadinhos do Peixe/Santos (12), Givigi/Inter de Bebedouro (6), elenco do São Bernardo 2027 (4), obras na Vila Belmiro (4), Home Blocos (4), Simulador do Paulistão (4), Simulador A3 (3), Achadinhos do Tricolor (3).
+
+### 3 melhorias para hoje
+1. **Medição de entradas parou em 30/12 (0 dado de 31/12)**: pedir ao Rodrigo para conferir a tarefa das 23h37 (`whatsapp_grupos.py registrar`) e rodar a de ontem à mão; sem isso a conversão (14% na semana) fica cega justo no começo do ano.
+2. **A barra subiu 138% (19 vs 8) e lidera; o botão fixo caiu 34% (19 vs 29)**: pôr a barra depois do 3º parágrafo em todas as matérias dos turnos de 10h, 14h e 18h e testar A/B o texto do botão fixo ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp"). Meta de amanhã: barra com 5 ou mais.
+3. **Palmeiras caiu de 10 para 5 cliques (-50%), 0 ontem, e 10 grupos estão com 0 cliques em 7 dias (5 prioritários: Guarani, Ponte Preta, Portuguesa, Bragantino, Ituano)**: 1 "Achadinhos do Palmeiras" (o formato do Santos rendeu 12 cliques) com a chamada do grupo, e 1 matéria de cada clube prioritário no turno das 10h ou 14h com a chamada do grupo do clube.
+
 ## 2026-12-31 (dados de ontem, 30/12; hoje até 8h55: 3 cliques)
 Cliques lidos por curl (o WebFetch pediu permissão sem resposta). Semana 24–30/12 contra 17–23/12. "Cliques nos grupos" = grupos de clube, sem o botão fixo (hub), sem TSP STATS.
 
