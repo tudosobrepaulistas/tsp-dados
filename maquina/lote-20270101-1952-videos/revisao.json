@@ -1,0 +1,68 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "revisor": "Conferência própria da Máquina",
+  "correcoes": [],
+  "motivo": "Matéria só com o que o vídeo oficial e as matérias citadas confirmam; sem aspas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  },
+  "conferidos": [
+   {
+    "fato": "Vídeo 'Bate-papo com Cícero Souza' publicado em 01/01 às 14h08 no canal São Paulo FC",
+    "fonte": "https://www.youtube.com/watch?v=M3fCJEEFo7I",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cícero Souza contratado como executivo de futebol, notícia de 09/12/2026; ex-CBF e ex-Palmeiras",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafael Guanaes é o novo técnico, ex-Mirassol",
+    "fonte": "https://www.metropoles.com/esportes/sao-paulo-acerta-com-rafael-guanaes-como-novo-treinador-a-partir-de-2027",
+    "status": "CONFIRMADO"
+   }
+  ]
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "revisor": "Conferência própria da Máquina",
+  "correcoes": [],
+  "motivo": "Matéria só com o que o vídeo oficial e as matérias citadas confirmam; sem aspas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  },
+  "conferidos": [
+   {
+    "fato": "Vídeo 'Bate-papo com Rafael Guanaes' publicado em 01/01 às 14h43 no canal São Paulo FC",
+    "fonte": "https://www.youtube.com/watch?v=VFFh8rh_R18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guanaes novo técnico do São Paulo, ex-Mirassol",
+    "fonte": "https://www.metropoles.com/esportes/sao-paulo-acerta-com-rafael-guanaes-como-novo-treinador-a-partir-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Contrato até o fim de 2028",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-assina-com-o-sao-paulo-ate-o-fim-de-2028/",
+    "status": "CONFIRMADO"
+   }
+  ]
+ }
+}
