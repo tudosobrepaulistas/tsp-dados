@@ -1,0 +1,85 @@
+{
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final Sub-15: ida 2x0 (Bragança) e volta 5x0 na Vila Belmiro em 6/12; gols de Dereck (2), Carlinhos, Iarley e gol contra; técnico Rafael Monzem",
+    "fonte": "https://www.terra.com.br/esportes/bragantino/red-bull-bragantino-conquista-o-titulo-do-paulista-sub-15,3f79845a9217c6f02eca4e8193476b1cq2k0wl7y.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida em 28/11; campanha: Bragantino 70 pts/27 jogos/99 GP/10 GC, Santos 73 pts; 93 clubes, 780 jogos de 25/4 a 6/12",
+    "fonte": "dados/fpf_base/resumo_2026.json (recorte da base TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-17 do Bragantino perdeu a final estadual para o Palmeiras (7x0 no agregado)",
+    "fonte": "https://palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Fonte regional (Boa Informação) trocada pelo site oficial do Palmeiras; Terra é fonte aceita e basta para o placar (regra de 30/11)",
+    "certo": "Fonte regional (Boa Informação) trocada pelo site oficial do Palmeiras; Terra é fonte aceita e basta para o placar (regra de 30/11)",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Removido 'do meio para o fim do jogo' (minutos divergem entre as fontes)",
+    "certo": "Removido 'do meio para o fim do jogo' (minutos divergem entre as fontes)",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Recorte da base deixou explícito o período (25/4 a 6/12)",
+    "certo": "Recorte da base deixou explícito o período (25/4 a 6/12)",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Placar e gols confirmados pelo Terra e pela base; Sub-17 confirmado pelo site do Palmeiras. Somente fatos esportivos.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Atletas menores de idade: só fatos esportivos, sem dados pessoais"
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "São Paulo 4x2 Ferroviária, final do Paulista Feminino Sub-17 em Jaú, 22/11/2026, gols e 8 títulos em 10 edições",
+    "fonte": "https://www.acessa.com/esporte/2026/11/344691-futebol-feminino-sao-paulo-e-campeao-do-paulistao-f-petrobras-sub-17.html; https://acritica.net/noticias/sao-paulo-vira-sobre-ferroviaria-por-4-a-2-e-conquista-o-paulista-feminino-sub-17/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Semifinal 1x1 x2 e pênaltis 5x4 contra o Centro Olímpico; Ferroviária passou pelo Corinthians; minutos dos gols",
+    "fonte": "(nenhuma fonte lida confirma)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Só há fontes regionais (Portal R3, Futebol Interior, Acessa, A Crítica), nenhuma da regra 3, e o Lance! não abriu. Semifinal e minutos sem confirmação. Categoria de base feminina com atletas menores. Refazer com o site oficial do São Paulo FC, da Ferroviária ou da FPF.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fonte fora da regra 3",
+    "Base feminina com menores",
+    "Semifinal sem fonte"
+   ],
+   "motivo": "Sem base segura"
+  }
+ }
+}

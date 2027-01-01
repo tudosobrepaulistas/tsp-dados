@@ -1,0 +1,180 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "6/1 Paulinense x Noroeste 8h45 e 9/1 Noroeste x São José-RS 8h45 (não 12h45)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://www.ocuriosodofutebol.com.br/2026/12/fpf-altera-horarios-jogos-copinha-2027-onda-calor.html ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Avaí x Noroeste 3/1 às 15h: NÃO confirmado (não consta nas tabelas atualizadas; base FPF pode estar defasada)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "RETIRADO (horário em confirmação)"
+   },
+   {
+    "fato": "Histórico: Noroeste 1ª fase 2026 (única registrada); Avaí 1ª fase 2025 e 2ª fase 2024; São José-RS 2ª fase 2025 e 3ª fase 2024; Paulinense sem registro",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio Luiz Perissinotto, Paulínia; cruzamento G16 x G15; ingresso e portões",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Horários de 6/1 e 9/1 estavam desatualizados; horário e canal da estreia não confirmados, agora 'em confirmação'. Retirado trecho opinativo sobre o Paulinense.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Estreia Avaí x Noroeste sem horário confirmado em fonte aceita.",
+    "Foto ainda pendente."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Coritiba x Botafogo-SP 3/1 16h45; I9 x Botafogo-SP 6/1 18h45; Botafogo-SP x União ABC 9/1 16h45; Cravinhos; Paulistão YouTube",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/ ; api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Botafogo-SP, Coritiba, I9 e União ABC",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Melhor campanha recente do grupo' (Coritiba tem quartas em 2024): afirmação subjetiva",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "RETIRADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Horários conferem. Corrigido o slug do clube (botafogosp) e retirada a frase opinativa sobre melhor campanha.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Náutico x Ituano 3/1 às 17h15 (base dizia 15h); Comercial de Tietê x Ituano 6/1 15h; Ituano x Macapá 9/1 15h",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal da estreia: Tribuna indica 'Ulisses TV', base indica Paulistão: divergente",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "EM CONFIRMAÇÃO (texto)"
+   },
+   {
+    "fato": "Histórico Ituano, Comercial de Tietê, Náutico, Macapá; cruzamento G12 x G11; Estádio José Ferreira Alves, Tietê",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Em casa, ou quase' (Ituano em Tietê): sem base",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "RETIRADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Horários estavam todos desatualizados (15h/12h45); corrigidos para 17h15, 15h e 15h. Canal da estreia em confirmação. Retirado 'em casa, ou quase'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente.",
+    "Canal da estreia a confirmar."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Santo André x Treze 8/1 16h45 e Santo André x Cruzeiro 11/1 21h (Paulistão; CazéTV também segundo FPF/oficinadanet)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/ ; api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santo André x Amadense 5/1 17h15 (só na tabela FPF da base; mesma sequência 15h+17h15 dos demais jogos confirmados do dia)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "ATRIBUIDO (fonte única oficial)"
+   },
+   {
+    "fato": "Histórico Santo André (3ª fase 2026, 2ª 2025, 1ª 2024, 2ª 2023, 1ª 2022), Cruzeiro campeão 2026, Amadense e Treze sem registro; G31 x G32; Estádio Bruno José Daniel",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Confere; 5/1 17h15 só na tabela oficial, sem conflito encontrado. Aprovada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Horário da estreia (5/1 17h15) só na tabela da FPF: rechecar antes de publicar.",
+    "Foto ainda pendente."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Datas e horários de Fluminense (4/1 21h, 7/1 19h, 10/1 11h Record)",
+    "fonte": "Vavel; oficinadanet; api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Duplicata da matéria a/05 (mesmo assunto: Fluminense no Grupo 27, mesmas datas/rivais/campanhas), o que canibaliza SEO; além disso o campo clube 'fluminense' não existe em maquina/clubes.json. Fatos estão corretos; use a/05.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Duplicata de a/05"
+   ],
+   "motivo": ""
+  }
+ }
+}

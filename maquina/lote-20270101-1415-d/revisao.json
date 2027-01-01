@@ -1,0 +1,108 @@
+{
+ "01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Fausto Dias apresentado em 9/11 (Band, 10/11) e Neto Berola renovado (Band, 12/11)",
+    "fonte": "https://www.band.com.br/esportes/ituano-apresenta-tecnico-fausto-dias-e-aposta-em-reformulacao-no-elenco",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Luketa 9 gols na A2 de 2026; reforços Isaque e Eduardo Henrique; 3º lugar na 1ª fase e semifinal de 2026",
+    "fonte": "(não confirmado: a Band não traz esses dados)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos de novembro apresentados como novidade; fontes são a Band (fora da lista) e uma página do Futebol Interior que não foi lida; números de Luketa, reforços e campanha de 2026 sem confirmação. Refazer só com fatos novos e fonte aceita (site oficial do Ituano).",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato antigo como notícia",
+    "Números sem fonte"
+   ],
+   "motivo": "Sem base segura"
+  }
+ },
+ "02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Taubaté x Sertãozinho 17/1, Ponte Preta 24/1, Água Santa 27/1",
+    "fonte": "dados/jogos/paulistao_a2.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Alberto Félix (2014, 2018, 2025; 25 jogos; 1988 como jogador; acesso do Bragantino em 2017) e reforços",
+    "fonte": "(não confirmado: Band e Futebol Interior não foram verificados/abriram)",
+    "status": "NAO_CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "A volta de Alberto Félix e os reforços são fatos de novembro apresentados como notícia nova, com estatísticas de carreira e lista de reforços sem fonte aceita conferida (Futebol Interior não abriu). Só o calendário está confirmado. Refazer como pré-jogo da estreia ou com fonte oficial do Taubaté.",
+  "compliance": {
+   "status": "BLOQUEADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Fato antigo como notícia",
+    "Estatísticas sem fonte"
+   ],
+   "motivo": "Sem base segura"
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Atlético Joseense virou Jacareí FC em 20/1/2026; slogan 'O Jacaré do Vale'; sem ligação com o JAC (desativado, sem competir desde 2014); 2025 em Taubaté; 2026 Du Cambusano; estreia 31/1/2026 contra o Penapolense",
+    "fonte": "https://www.band.com.br/band-vale/noticias/atletico-joseense-muda-de-nome-para-jacarei-futebol-clube-202601200857",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quartas da A4 2026: 0x0 na ida e São Caetano 1x0 na volta, 18/4, Anacleto Campanella, gol de Índio (2 fontes independentes; minuto diverge e não é citado)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4315293/sao-caetano-vence-jacarei-avanca-a-semifinal-e-fica-a-um-passo-do-acesso; https://abcdoabc.com.br/sao-caetano-jacarei-semifinal-serie-a4/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2027: Grupo 2 da A4; Independente 14/2, Desportivo Brasil 17/2 (fora), São Caetano 21/2",
+    "fonte": "dados/jogos/paulistao_a4.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) 'novo ciclo e identidade ligada ao território' trocado pelo que o comunicado diz ('novo capítulo', representante oficial da cidade); 'apelido da torcida' virou lema do comunicado",
+    "certo": "'novo ciclo e identidade ligada ao território' trocado pelo que o comunicado diz ('novo capítulo', representante oficial da cidade); 'apelido da torcida' virou lema do comunicado",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Segunda fonte do placar (Diário do Grande ABC) acrescentada",
+    "certo": "Segunda fonte do placar (Diário do Grande ABC) acrescentada",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Conteúdo de história do clube; fatos batem. Placar com 2 fontes. Ajustado o que o comunicado realmente diz.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}

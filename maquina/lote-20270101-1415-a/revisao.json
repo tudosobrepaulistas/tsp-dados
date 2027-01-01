@@ -1,0 +1,205 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "2/1: América-RP x Athletic-MG 8h45 (antecipado de 12h45 por causa do calor), Grêmio x Araucária 15h, Atlético-MG x Ponte Preta 19h, Francana x União-TO 21h15",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://www.ocuriosodofutebol.com.br/2026/12/fpf-altera-horarios-jogos-copinha-2027-onda-calor.html ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Locais (Benedito Teixeira, Rio Preto; José Lancha Filho, Franca), Grupos 3 e 9, CazéTV em Atlético x Ponte",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "44 jogos alterados; sem jogos entre 12h e 13h; 128 clubes, 32 grupos, 2ª fase 12 e 13/1, 1ª fase até 11/1; ingresso na plataforma da FPF",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/fpf-altera-horarios-jogos-copinha-2027-onda-calor.html ; https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Domingo tem cerca de 30 jogos (FPF: 30; Tribuna lista 29)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Horários de sábado conferidos nas tabelas atualizadas (Tribuna, ABC, Curioso). Ajustada a contagem de domingo para 'cerca de 30'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Clube Ponte Preta é o destaque do jogo das 19h; matéria cobre a rodada inteira."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Horários novos de 3/1 (8h45 Real Soccer x Tirol, Meia Noite x CSE, Juventus x Canaã, José Bonifácio x Olímpico; 11h Corinthians x Cerrado; 15h, 16h, 16h45, 17h15, 17h45, 18h15, 18h45, 19h, 20h, 21h, 21h15)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/ ; maisgoias (Goiás 20h, Cerrado 11h)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Locais (Sorocaba, Cravinhos, Araras, Olímpia, Ribeirão Preto)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians x Cerrado na Record com R7 e RecordPlus; Santos x Olímpica com CazéTV",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; oficinadanet",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-RJ x Capivariano com CazéTV: fontes divergem (Tribuna só Paulistão)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "RETIRADO"
+   },
+   {
+    "fato": "Vasco x Camaçariense, Paulinense x São José, Avaí x Noroeste, Mogi x Barra, Criciúma x São Bernardo, Náutico x Ituano e Ibrachina x Paysandu: horário/canal divergem entre FPF/base e imprensa (Ulisses TV, 15h etc.)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ ; https://www.ocuriosodofutebol.com.br/2026/12/fpf-altera-horarios-jogos-copinha-2027-onda-calor.html",
+    "status": "EM CONFIRMAÇÃO (mantido como tal no texto)"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Lista de 3/1 confere com a tabela atualizada; retirada a CazéTV de Botafogo-RJ x Capivariano (divergência) e a frase 'por mais de uma publicação'. Jogos divergentes seguem como 'horário em confirmação'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Horários de 8h45 confirmados por uma fonte regional (Tribuna de Jundiaí); base antiga mostra 12h45.",
+    "Foto ainda pendente.",
+    "Matéria de rodada marcada no clube Botafogo-SP (um dos jogos)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "128 clubes, 32 grupos, 192 jogos na 1ª fase, 255 no total, 28 cidades, 57ª edição, 2 a 25/1, final no Pacaembu",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "53 clubes de SP, 7 do RJ, 5 de MG",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) (contagem por UF dos 128 times)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chaveamento (1º de um grupo x 2º do vizinho), datas 12/13, 14/15, 16/17, 18/19, 21/22 e 25/1; desempate; 30 atletas, 7 estrangeiros, 6 substituições; pênaltis direto",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Abertura América-RP x Athletic-MG em 2/1 (horário não citado no texto)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Regulamento e números batem com a tabela da FPF na base. Nenhuma correção.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente.",
+    "Campo clube=saopaulo em matéria de regulamento (assunto de vários clubes): redator pode trocar para 'vários'."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Campeões 2022-2026 e placares das finais (Cruzeiro 2x1 SP; SP 3x2 Corinthians; Corinthians 1x0 Cruzeiro; Palmeiras 2x1 América-MG; Palmeiras 4x0 Santos)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians maior campeão com 11 títulos; Cruzeiro no Grupo 31 (Santo André); final 25/1 no Pacaembu",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vídeo Paulistão 'CRUZEIRO 2 X 1 SÃO PAULO | MELHORES MOMENTOS | FINAL | COPINHA SIL 2026' (oEmbed), canal @paulistao; miniatura i.ytimg.com existe",
+    "fonte": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=TxMCpizCnZs&format=json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem. Título prometia 'maiores campeões' (plural) mas o texto traz só o recordista e os 5 últimos: título ajustado. Retirado 'não tem rival à vista'. Foto: miniatura do vídeo oficial da FPF, crédito correto, vídeo verificado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Fluminense x Nacional Fast 4/1 21h; Batalhão x Fluminense 7/1 19h; Osasco Sporting x Fluminense 10/1 11h; Estádio Liberatti, Osasco",
+    "fonte": "Vavel (30/12); Lance; oficinadanet; https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ (4/1 e 7/1)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Transmissão: CazéTV + Paulistão (4/1, 7/1); Record, R7 e RecordPlus (10/1)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; oficinadanet",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas: Fluminense 3ª fase 2026, oitavas 2025, 2ª fase 2024, 3ª fase 2023, oitavas 2022; Osasco Sporting 2ª fase 2023-26 e quartas 2022; Nacional Fast 1ª fase 2022-25; Batalhão 1ª fase 2026",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cruzamento G27 x G28 e desempate",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere. Observação: a Record pode transmitir só em parte da rede no 10/1 (oficinadanet); o texto não promete cobertura nacional.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Clube marcado: osasco-sporting (sede/rival paulista); o assunto é o Fluminense, que não tem página no site.",
+    "Foto ainda pendente."
+   ],
+   "motivo": ""
+  }
+ }
+}

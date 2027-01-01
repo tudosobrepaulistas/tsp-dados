@@ -1,0 +1,151 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação em 2/1 (sábado) no CT Joaquim Grava; posse de Janikian em 4/1 (triênio 2027-2029); Seedorf mantido; Fernando Alba, Ricardinho e Julio Cesar",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia Corinthians x Novorizontino, sábado 9/1, 16h, Neo Química Arena (não há 10/1)",
+    "fonte": "api/tsp.json / dados/jogos/paulistao_a1.json (tabela detalhada da FPF de 22/12/2026); https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Conselho Deliberativo: 200 conselheiros eleitos, posse no fim de janeiro, eleição do presidente do Conselho",
+    "fonte": "https://www.folhape.com.br/esportes/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian/531420/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Removida a frase da eleição em novembro e da posse suspensa e liberada pela Justiça (tema sensível; não é o foco da matéria)",
+    "certo": "Removida a frase da eleição em novembro e da posse suspensa e liberada pela Justiça (tema sensível; não é o foco da matéria)",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Removidos 'nove jogadores com contrato perto do fim e três emprestados' (nenhuma fonte confirma) e a especulação sobre pré-temporada e comissão técnica",
+    "certo": "Removidos 'nove jogadores com contrato perto do fim e três emprestados' (nenhuma fonte confirma) e a especulação sobre pré-temporada e comissão técnica",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Fonte renomeada para Folha de Pernambuco (Estadão Conteúdo)",
+    "certo": "Fonte renomeada para Folha de Pernambuco (Estadão Conteúdo)",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Datas e cargos batem. Horário da estreia é 9/1 às 16h na base e na Gazeta. Tirados números sem fonte e o trecho sobre a Justiça.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Posse de Janikian teve contestação judicial recente; o texto não trata do assunto"
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Abel disse que não estará nos primeiros jogos do Paulistão; férias estendidas, volta ao Brasil na 2ª semana de janeiro; comissão técnica comanda (Lance!, 28/12/2026)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Reapresentação parcial em 28/12 e do restante em 6/1 (exames em 7/1)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-divide-elenco-e-inicia-preparacao-para-o-paulistao.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capivariano x Palmeiras, 9/1, 20h30; Palmeiras x Santos, 13/1, 19h30",
+    "fonte": "api/tsp.json / dados/jogos/paulistao_a1.json (tabela detalhada da FPF de 22/12/2026); https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Brasileirão 2026: Palmeiras 2º, 75 pontos, atrás do Flamengo",
+    "fonte": "api/tsp.json (classificação serie_a)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Eliminação nos pênaltis (5x4) para o Mamelodi Sundowns na Intercontinental, 12/12",
+    "fonte": "dados/jogos/intercontinental.json; https://www.terra.com.br/esportes/palmeiras/gustavo-gomez-e-felipe-anderson-perdem-penaltis-e-palmeiras-cai-no-mundial,69ace6d1aaee90843d0925fcbd9a36aeyjawf15c.html",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Fontes regionais (Tribuna de Jundiaí, Bahia Notícias) trocadas por Lance! (28/12), Gazeta Esportiva e Terra; a declaração de 13/12 foi confirmada e atualizada pelo Lance!",
+    "certo": "Fontes regionais (Tribuna de Jundiaí, Bahia Notícias) trocadas por Lance! (28/12), Gazeta Esportiva e Terra; a declaração de 13/12 foi confirmada e atualizada pelo Lance!",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Removidos: 'expectativa baixa' (só em fonte fora da regra 3), '74 partidas', estádio Carlos Colnaghi (não confirmado), 'clube não informou quem comanda' (o Lance diz que é a comissão técnica) e 'data de volta não marcada'; aspas trocadas por discurso indireto",
+    "certo": "Removidos: 'expectativa baixa' (só em fonte fora da regra 3), '74 partidas', estádio Carlos Colnaghi (não confirmado), 'clube não informou quem comanda' (o Lance diz que é a comissão técnica) e 'data de volta não marcada'; aspas trocadas por discurso indireto",
+    "fonte": ""
+   },
+   {
+    "trecho": "(fontes) Enquadramento: fala de dezembro apresentada como aviso já feito, com a atualização de 28/12",
+    "certo": "Enquadramento: fala de dezembro apresentada como aviso já feito, com a atualização de 28/12",
+    "fonte": ""
+   }
+  ],
+  "motivo": "A declaração era de 13/12 e estava só em fontes regionais. O Lance! de 28/12 (regra 3) confirma a ausência e traz a atualização; o resto foi cortado ou reescrito com a fonte aceita.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Os 8 jogos do Novorizontino na 1ª fase com datas, horários e mando (Corinthians 9/1 16h; Capivariano 12/1 19h; Bragantino 16/1 17h; São Bernardo 20/1 19h; Botafogo-SP 23/1 18h30; Portuguesa 30/1 16h; Juventus 7/2 15h; São Paulo 14/2 20h30)",
+    "fonte": "api/tsp.json / dados/jogos/paulistao_a1.json (tabela detalhada da FPF de 22/12/2026); https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Pré-temporada no CT Gino de Biasi; reforços Jefferson Maciel, Lucas Ribeiro, Marcelo Hermes, Carlos Eduardo e Pedro Perotti; Enderson Moreira mantido; Montemor projeta 11 a 12 contratações",
+    "fonte": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-inicia-pre-temporada-com-cinco-reforcos-e-projeta-novas-contratacoes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novorizontino tem 8 jogos na 1ª fase do Paulistão 2027, estreia 9/1 contra o Corinthians e fecha contra o São Paulo em 14/2",
+    "fonte": "api/tsp.json (base TSP, tabela FPF); CNN Brasil",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "(fontes) Removida a oficialização de Vinicius em 30/12 (a fonte citada não menciona) e a frase sobre 'luta pela permanência' e 'torcida do Corinthians no estádio' (especulação)",
+    "certo": "Removida a oficialização de Vinicius em 30/12 (a fonte citada não menciona) e a frase sobre 'luta pela permanência' e 'torcida do Corinthians no estádio' (especulação)",
+    "fonte": ""
+   }
+  ],
+  "motivo": "Horários batem (9/1 às 16h). Tirado o que não tem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ }
+}
