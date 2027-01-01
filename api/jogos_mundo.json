@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por ferramentas/pelo_mundo.py. Horário de Brasília.",
- "gerado": "2026-12-30T22:58-03:00",
+ "gerado": "2026-12-31T22:53-03:00",
  "dias": {
   "2026-12-01": [
    {
@@ -7358,6 +7358,13 @@
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "destaque": true,
     "home": true,
+    "placar": [
+     0,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.cpfc.co.uk/match/2645367/men/premier-league/2026-27/crystal-palace-vs-bournemouth-2026-12-30/"
+    ],
     "paulistas": [],
     "slug_casa": "crystal-palace",
     "slug_fora": "bournemouth",
@@ -7396,6 +7403,14 @@
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "destaque": true,
     "home": true,
+    "placar": [
+     2,
+     0
+    ],
+    "fontes_resultado": [
+     "https://www.terra.com.br/esportes/futebol/internacional/equipes/manchester-united/rashford-brilha-manchester-united-bate-o-sunderland-e-se-afasta-do-z3,1f9b3b02ce904c46f82679cf584ac689bpaik67k.html",
+     "https://www.manutd.com/en/news/report-manchester-united-2-sunderland-0"
+    ],
     "paulistas": [],
     "slug_casa": "manchester-united",
     "slug_fora": "sunderland",
@@ -7411,6 +7426,13 @@
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "destaque": true,
     "home": true,
+    "placar": [
+     2,
+     2
+    ],
+    "fontes_resultado": [
+     "https://www.newcastleunited.com/en/matches/mens-team/newcastle-united-v-nottingham-forest-english-premier-league-20261230"
+    ],
     "paulistas": [],
     "slug_casa": "newcastle",
     "slug_fora": "nottingham-forest",
@@ -7428,6 +7450,13 @@
     "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "destaque": true,
     "home": true,
+    "placar": [
+     2,
+     5
+    ],
+    "fontes_resultado": [
+     "https://www.terra.com.br/esportes/futebol/internacional/equipes/liverpool/liverpool-aproveita-expulsao-e-vira-sobre-aston-villa-pela-premier-league,999fad16635d03773916036023b7970fztb8k9sc.html"
+    ],
     "paulistas": [],
     "slug_casa": "aston-villa",
     "slug_fora": "liverpool",
@@ -7608,6 +7637,19 @@
     "slug_fora": "nice",
     "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/AS_Monaco_FC_logo.svg?width=400",
     "escudo_fora": "https://pt.wikipedia.org/wiki/Special:FilePath/OGC_Nice.svg?width=400"
+   },
+   {
+    "liga": "campeonato-frances",
+    "hora": "17:00",
+    "casa": "Troyes",
+    "fora": "Rennes",
+    "tv": "CazéTV",
+    "fonte": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "paulistas": [],
+    "slug_casa": "troyes",
+    "slug_fora": "rennes",
+    "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/ES_Troyes_AC.svg?width=400",
+    "escudo_fora": "https://pt.wikipedia.org/wiki/Special:FilePath/Stade_Rennais_FC.png?width=400"
    }
   ],
   "2027-01-03": [
@@ -7669,6 +7711,32 @@
     "wiki_fora": "U.S. Lecce"
    },
    {
+    "liga": "campeonato-frances",
+    "hora": "11:00",
+    "casa": "Le Mans",
+    "fora": "Lyon",
+    "tv": "CazéTV",
+    "fonte": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "paulistas": [],
+    "slug_casa": "le-mans",
+    "slug_fora": "lyon",
+    "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/Le_Mans_FC_logo.png?width=400",
+    "escudo_fora": "https://pt.wikipedia.org/wiki/Special:FilePath/Olympique_lyonnais.png?width=400"
+   },
+   {
+    "liga": "campeonato-frances",
+    "hora": "13:15",
+    "casa": "Lille",
+    "fora": "Strasbourg",
+    "tv": "CazéTV",
+    "fonte": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "paulistas": [],
+    "slug_casa": "lille",
+    "slug_fora": "strasbourg",
+    "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/Lille_osc.png?width=400",
+    "escudo_fora": "https://pt.wikipedia.org/wiki/Special:FilePath/RCStrasbourg.png?width=400"
+   },
+   {
     "liga": "campeonato-ingles",
     "hora": "13:30",
     "casa": "Manchester City",
@@ -7710,6 +7778,19 @@
     "slug_fora": "juventus",
     "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/Bologna_F.C._1909_logo.svg?width=400",
     "escudo_fora": "https://en.wikipedia.org/wiki/Special:FilePath/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg?width=400"
+   },
+   {
+    "liga": "campeonato-frances",
+    "hora": "16:45",
+    "casa": "Lens",
+    "fora": "Paris Saint-Germain",
+    "tv": "CazéTV",
+    "fonte": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "paulistas": [],
+    "slug_casa": "lens",
+    "slug_fora": "paris-saint-germain",
+    "escudo_casa": "https://pt.wikipedia.org/wiki/Special:FilePath/RC_Lens.png?width=400",
+    "escudo_fora": "https://pt.wikipedia.org/wiki/Special:FilePath/Paris_Saint-Germain_F.C.svg?width=400"
    }
   ]
  }
