@@ -1,0 +1,275 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Bournemouth x Aston Villa: data (sábado 02/01/2027), hora de Brasília (14h30) e mandante/visitante (19ª rodada)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 19) / https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos da Premier League 2026/27 no Brasil; transmissão informada: Disney+; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP. Na 01.json, o 1º tempo aparece \"Em atualização\" para os dois times (só o Bournemouth em casa tem jogo sem intervalo registrado): conservador, aceito pela regra 40.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Nottingham Forest x Fulham: data (sábado 02/01/2027), hora de Brasília (12h) e mandante/visitante (19ª rodada)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 19) / https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos da Premier League 2026/27 no Brasil; transmissão informada: Disney+; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Sunderland x Hull City: data (sábado 02/01/2027), hora de Brasília (12h) e mandante/visitante (19ª rodada)",
+    "fonte": "api/ligas.json (campeonato-ingles, rodada 19) / https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Disney+ tem os 380 jogos da Premier League 2026/27 no Brasil; transmissão informada: Disney+; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "04.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Cagliari x Genoa: data (sábado 02/01/2027), hora de Brasília (8h30) e mandante/visitante (17ª rodada)",
+    "fonte": "api/ligas.json (campeonato-italiano, rodada 17) / https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giorn",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "ESPN e Disney+ transmitem a Serie A; dois jogos por rodada com emissora parceira (SportyNet); jogo específico não confirmado; transmissão informada: ESPN e Disney+; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://trivela.com.br/italia/serie-a/guia-rapido-serie-a-2026-27-favoritos-quem-pode-surpreender-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Toulouse x Angers: data (sábado 02/01/2027), hora de Brasília (17h) e mandante/visitante (15ª rodada)",
+    "fonte": "api/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado; transmissão informada: CazéTV; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "06.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Paris FC x Le Havre: data (sábado 02/01/2027), hora de Brasília (17h) e mandante/visitante (15ª rodada)",
+    "fonte": "api/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado; transmissão informada: CazéTV; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ },
+ "07.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Lorient x Auxerre: data (sábado 02/01/2027), hora de Brasília (17h) e mandante/visitante (15ª rodada)",
+    "fonte": "api/ligas.json (campeonato-frances, rodada 15) / https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CazéTV exibe a Ligue 1 no YouTube; X Sports tem licença para três jogos por rodada na TV aberta; jogo específico não confirmado; transmissão informada: CazéTV; igual aos lotes aprovados de 30/12 e 31/12",
+    "fonte": "https://trivela.com.br/franca/guia-rapido-ligue-1-2026-27-favoritos-quem-surpreender-decepcionar/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bloco de probabilidades idêntico à saída de probabilidades.py jogo --html (números, placares, tabela das 5 leituras e texto do modelo); indicadores de 1º tempo, escanteios e cartões retirados do destaque por falta de 100% dos dados (regra 40)",
+    "fonte": "ferramentas/probabilidades.py",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela 'Quais são os números' recalculada com script (campanha, ambos marcam, over 1,5/2,5/3,5, médias, sem sofrer gol, nº e datas dos jogos) e recorte explícito (regra 16)",
+    "fonte": "api/ligas.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Data, hora, mandante, transmissão, probabilidades e tabela conferidos sem divergência; recorte explícito; sem palavra de aposta; foto é o card do TSP com crédito Arte: TSP.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto é o card do jogo do TSP (Arte: TSP); confirmar que o card existe com os dois escudos conferidos (regra 45)."
+   ],
+   "motivo": "Fato público sem crédito no texto, só estatística e probabilidade, transmissão de fonte confiável e calendário oficial."
+  }
+ }
+}
