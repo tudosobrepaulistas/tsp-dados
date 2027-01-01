@@ -82,3 +82,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 ## Rotina de 31/12/2026
 - Nada gravado. Premier League r18 (29 e 30/12): as buscas só trouxeram 3news, Ahram, OneFootball e Express Gazette (fora da lista da regra 3); premierleague.com e Sky não abriram com placar (páginas dinâmicas). Sem fonte aceita, não registrado. Próxima rotina: r18 em BBC/Sky/Guardian/ge/ESPN/premierleague.com e r19 (01/01).
 - Outras 5 ligas em recesso; Portugal e as demais seguem 100% das rodadas jogadas.
+
+## Rotina de 01/01/2027
+- Premier League r18 completa (10 jogos, 29 e 30/12): Hull 0x5 Leeds, Tottenham 1x1 Brighton, Everton 0x0 Man City (escanteios 4x4 na página da ESPN), Coventry 1x3 Brentford, Palace 0x2 Bournemouth, Fulham 1x2 Arsenal, Man United 2x0 Sunderland, Newcastle 2x2 Forest, Villa 2x5 Liverpool (intervalo 2x1 pelo avfc.co.uk), Ipswich 0x4 Chelsea. Fontes: Sky, ESPN, sites dos clubes, Terra. Tottenham, Fulham, Palace e Newcastle com 1 fonte aceita só.
+- Intervalo/cartões dos demais não gravados: as páginas não trazem o número direto (não deduzido). r19 começa hoje (17h Leeds x Everton) e só entra amanhã. Outras 5 ligas em recesso e 100% das rodadas jogadas.
