@@ -1,0 +1,301 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final da volta 11/10/2025, XV 2x0 Primavera, Barão da Serra Negra lotado, 18h, 14.620 pagantes, renda R$ 318.505",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Paulo Marcelo 13' do 2º tempo (rebote); Almir Luan 49' de cabeça em escanteio cobrado por Michel",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida: Primavera 1x0 (Fantasma); agregado 2x1 XV",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnicos Moisés Egert (XV) e Fernando Marchiori (Primavera); Primavera buscava troféu inédito e ficou com o vice",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos anteriores 2016 e 2022; 2025 é o terceiro",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV na Série A2 2027 e 8 jogos em casa",
+    "fonte": "dados/jogos/paulistao_a2.json (tabela FPF na base TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Citação '12º jogador' de Moisés Egert",
+    "fonte": "não consta nas duas fontes",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A decisão começou com desvantagem. Na ida, o Primavera venceu por 1 a 0 e levou a vantagem para Piracicaba. Restava ao XV vencer por dois gols de diferença para ficar com a taça, e a missão dependia de um estádio cheio e de paciência.",
+    "certo": "A decisão começou com desvantagem. Na ida, o Primavera venceu por 1 a 0 e levou a vantagem para Piracicaba. Restava ao XV reverter o placar em casa, diante de um Barão da Serra Negra lotado.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/"
+   },
+   {
+    "trecho": "A decisão começou com desvantagem. Na ida, o Primavera venceu por 1 a 0 e levou a vantagem para Piracicaba. Restava ao XV vencer por dois gols de diferença para ficar com a taça, já que o confronto não tinha gol qualificado nos critérios que a torcida esperava: era ganhar e ponto.",
+    "certo": "No agregado, o XV fez 2 a 1 e ficou com a taça, a terceira da sua história na Copa Paulista.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/"
+   },
+   {
+    "trecho": "O XV foi dirigido por Moisés Egert, que no fim do jogo atribuiu parte da conquista à presença da torcida, chamada por ele de “12º jogador”. Do outro lado",
+    "certo": "O XV foi dirigido por Moisés Egert. Do outro lado",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/"
+   },
+   {
+    "trecho": "o que coloca o XV entre os times que mais se identificam com um torneio que, para muita gente, é apenas uma vitrine de segunda metade do ano.",
+    "certo": "o que mostra a regularidade do clube na competição.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/"
+   },
+   {
+    "trecho": "É um título ganho em casa, com estádio cheio e virada de agregado, num ano em que o clube ainda sonhava em voltar a ser visto como um protagonista do interior.",
+    "certo": "É um título ganho em casa, com estádio cheio e virada de agregado.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-paulista/xv-de-piracicaba-bate-primavera-gol-nos-acrescimos-e-ganha-a-copa-paulista/"
+   },
+   {
+    "trecho": "o clube terá oito rodadas em casa para tentar repeti-lo.",
+    "certo": "o clube terá oito jogos em casa na competição para tentar repeti-lo.",
+    "fonte": "dados/jogos/paulistao_a2.json"
+   }
+  ],
+  "motivo": "Fatos do jogo conferidos na Gazeta Esportiva. Removidos: parágrafo duplicado com 'gol qualificado' inventado, citação '12º jogador' que não está nas fontes e opiniões sem fonte. Pendência: foto (pré-autorizada só Divulgação/XV, Commons ou banco); a galeria da Gazeta não vale.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente: só Divulgação/XV, Commons ou banco de imagens; nunca a galeria da Gazeta."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final: ida 1x1 em Araras (11/10), volta 0x0 no Martins Pereira (17/10/2026), pênaltis 4x3 para o São José",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista ; https://www.band.com.br/esportes/sao-jose-empata-e-decide-titulo-da-copa-paulista-no-martins-pereira",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Micael fez o gol que definiu a disputa de pênaltis",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão escolhe entre Copa do Brasil e Série D; vice fica com a vaga deixada; São José indicou preferência pela Série D",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Semifinal: São José 1x0 Noroeste no Martins Pereira",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-vence-noroeste-e-avanca-a-final-da-copa-paulista",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "A2 2027: estreia contra o Monte Azul (17/1, fora) e 8 jogos em casa",
+    "fonte": "dados/jogos/paulistao_a2.json (tabela FPF na base TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Escolha final do clube pela Série D",
+    "fonte": "nenhuma fonte confirma",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Amistosos e contratações de fim de ano; apelido 'Águia'",
+    "fonte": "não constam na fonte",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "deu ao Águia o direito de escolher",
+    "certo": "deu ao clube o direito de escolher",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   },
+   {
+    "trecho": "depois do 0 a 0 no sábado, 17 de outubro, no Martins Pereira, o clube",
+    "certo": "depois do 0 a 0 na volta, no sábado, 17 de outubro, no Martins Pereira (a ida, em Araras, terminou 1 a 1), o clube",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-empata-e-decide-titulo-da-copa-paulista-no-martins-pereira"
+   },
+   {
+    "trecho": "Na ocasião, o próprio São José indicou preferência pela Série D. A lógica é conhecida entre os clubes do interior: uma competição nacional com mais jogos ao longo do ano sustenta o elenco e mantém a torcida com compromisso marcado, enquanto a Copa do Brasil costuma ser um mata-mata curto, ainda que com premiação maior.",
+    "certo": "Na ocasião, o próprio São José indicou preferência pela Série D, por causa do calendário mais longo e da chance de chegar à Série C em 2028. A decisão final do clube ainda não foi confirmada pelas fontes do TSP.",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   },
+   {
+    "trecho": "A final foi resolvida na disputa de pênaltis. Depois do empate sem gols no tempo normal,",
+    "certo": "A final, em dois jogos, foi resolvida na disputa de pênaltis. Depois do 1 a 1 na ida e do empate sem gols na volta,",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-empata-e-decide-titulo-da-copa-paulista-no-martins-pereira"
+   },
+   {
+    "trecho": "estreia diante do Monte Azul e joga oito vezes no Martins Pereira. Fora do estadual, terá a competição nacional que escolheu como recompensa pela Copa Paulista.",
+    "certo": "estreia diante do Monte Azul, em 17 de janeiro, e tem oito jogos em casa. Fora do estadual, terá uma competição nacional como recompensa pela Copa Paulista: a escolha entre Copa do Brasil e Série D é do clube.",
+    "fonte": "dados/jogos/paulistao_a2.json"
+   },
+   {
+    "trecho": "Isso exige elenco com fôlego, e é aí que a taça de 2026 ajuda. Uma campanha vitoriosa atrai reforços, dá segurança a quem renova contrato e cria um clima melhor para a pré-temporada, que já teve amistosos e contratações no fim do ano.",
+    "certo": "Isso exige elenco com fôlego, e é aí que a taça de 2026 pode ajudar: um título costuma dar segurança ao grupo na preparação da temporada.",
+    "fonte": "https://www.band.com.br/esportes/futebol/nos-penaltis-sao-jose-ec-e-campeao-da-copa-paulista"
+   }
+  ],
+  "motivo": "Fato conferido: título, pênaltis e direito de escolha (Band, fonte aceita). Removidos o apelido não confirmado, o pressuposto de que o clube já escolheu a competição e os amistosos/contratações sem fonte. Escolha final entre Série D e Copa do Brasil fica fora do texto (fonte única só de preferência).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Escolha final (Série D ou Copa do Brasil) não confirmada: conferir no site do clube antes de afirmar.",
+    "Foto pendente: Divulgação/São José EC."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 24 em Guaratinguetá: Atlético Guaratinguetá, Vila Nova-GO, São José, Rio Grande-RN",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-os-grupos-e-sedes",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: 4/1 15h Vila Nova x São José; 7/1 15h Atlético Guaratinguetá x São José; 10/1 8h45 São José x Rio Grande-RN; Estádio Prof. Dario Rodrigues Leite; YouTube Paulistão",
+    "fonte": "dados/jogos/base_copinha.json (tabela oficial FPF na base TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha 2026: invicto na 1ª fase com 7 pontos (0x0 Juventude, 2x1 Atlético Guaratinguetá, 1x0 Nacional-AM), 0x3 Botafogo-RJ na 2ª fase, melhor desde 2007 (oitavas), volta após 4 anos, média de idade 16,8",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Renato Santiago destacou a importância do torneio para a formação",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e o coordenador das categorias de base, Renato Santiago, já havia destacado a importância do torneio para a formação dos jovens atletas.",
+    "certo": "e o coordenador das categorias de base, Renato Santiago, comentou a participação do clube na competição.",
+    "fonte": "https://www.band.com.br/esportes/sao-jose-confirma-participacao-na-copa-sao-paulo-de-futebol-junior-de-2027"
+   },
+   {
+    "trecho": "A Copinha é decidida em mata-mata depois da fase de grupos, e cada chave distribui as vagas entre seus quatro integrantes conforme o regulamento da FPF. Em um grupo com dois times paulistas,",
+    "certo": "A Copinha tem mata-mata depois da fase de grupos, e os classificados seguem conforme o regulamento da FPF. Em um grupo com dois times paulistas,",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx"
+   }
+  ],
+  "motivo": "Datas, horários, local e campanha de 2026 batem com a tabela FPF na base e com a Band. Só números de campanha (sem dado pessoal de menor). Pendência obrigatória (regra 18): o link do vídeo da transmissão no YouTube (canal Paulistão) ainda não existe; rodar youtube_fpf.py achar 'Vila Nova' 'São José' e pôr no lide e em 'Onde assistir' antes de publicar.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Regra 18: falta o link da transmissão do jogo de 4/1 (ainda não publicado no canal Paulistão).",
+    "Base com menores: só resultado e campanha, sem dado pessoal (média de idade do grupo é agregada).",
+    "Foto pendente: print de lance FPF ou Divulgação/São José."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Final 12/12/2026, Canindé: Ferroviária 4x0 Fluminense; gols de Tainá, Lara (2) e contra de Adrielly; Ferroviária com uma a menos no 2º tempo",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/ ; https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "17h, TV Brasil, Fluminense campeão 2024, Bárbara Saar primeira técnica em final, só clubes do Rio tinham vencido, Anderson Clayton técnico",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha invicta: 5 vitórias, 1 empate, 16 gols e 1 sofrido; grupo C 3x0 Aliança-GO, 2x0 Grêmio, 4x1 Centro Olímpico; 3x0 São Paulo; 5x4 nos pênaltis no Flamengo após 0x0 (fase não esclarecida)",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/ ; https://www.opovo.com.br/esportes/2026/12/12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Títulos 2026: Copinha F, paulista Sub-13 e Sub-20, brasileiro Sub-17 sobre o Internacional; vice nos paulistas Sub-15 e Sub-17",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-20: 105 gols em 32 jogos, 17 sofridos, derrota para o São Paulo em 20/5 e 22 jogos invicta (20V, 2E)",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/ ; https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "16 atletas do profissional vieram da base (48%); seis jogadoras da Ferroviária na Copa do Mundo Sub-17 (Marrocos)",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/ ; https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro clube paulista campeão da Copinha F",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " e manteve o controle do jogo.",
+    "certo": " e ainda assim venceu por 4 a 0.",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/"
+   },
+   {
+    "trecho": "Depois passou pelo São Paulo por 3 a 0 nas quartas e eliminou o Flamengo nos pênaltis, por 5 a 4, depois do 0 a 0.",
+    "certo": "Depois passou pelo São Paulo por 3 a 0 nas quartas e também eliminou o Flamengo nos pênaltis, por 5 a 4, depois do 0 a 0.",
+    "fonte": "https://www.opovo.com.br/esportes/2026/12/12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras.html"
+   },
+   {
+    "trecho": "Segundo a imprensa de Araraquara, 16 atletas do elenco profissional vieram das categorias de formação, o equivalente a 48% do grupo, e seis jogadoras formadas na Ferroviária foram à Copa do Mundo Feminina Sub-17, no Marrocos.",
+    "certo": "Segundo a cobertura do título, 16 atletas do elenco profissional vieram das categorias de formação, o equivalente a 48% do grupo, e seis jogadoras da Ferroviária foram convocadas para a Copa do Mundo Feminina Sub-17, no Marrocos.",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html"
+   }
+  ],
+  "motivo": "Placar, gols, campanha e números da temporada batem nas três fontes. Ajustes: tirado 'controle do jogo' (sem fonte), fase do Flamengo deixada neutra (O Povo se contradiz), 'formadas na Ferroviária' e 'imprensa de Araraquara' (fontes são de Campo Grande e Agência Brasil). Pendência: o fato é de 12/12 (resumo de fim de ano), sem 'hoje/amanhã', data explícita no texto.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Base feminina com menores: só resultado, campanha e números; nenhum dado pessoal. Vai para 'Categorias de base', não para o feminino profissional.",
+    "Fato de 20 dias atrás (12/12): confirmar com o Thiago se ainda vale como notícia.",
+    "Foto pendente: site oficial da Ferroviária, Flickr da FPF ou print de lance da transmissão (Reprodução/Paulistão)."
+   ],
+   "motivo": ""
+  }
+ }
+}

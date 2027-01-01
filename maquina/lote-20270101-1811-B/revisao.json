@@ -1,0 +1,246 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Atlético-MG x Ponte Preta 2/1, 19h, Lanchão (Franca), CazéTV + Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "União-TO x Atlético-MG 5/1 18h45; Francana x Atlético-MG 8/1 20h15; Grupo 9 e cruzamento com Grupo 10",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2022-2026 de Atlético-MG, Ponte Preta, Francana, União-TO; Franca 2025 (Atlético 2º, 6 pts, 3ª fase)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Desempate, ingressos, 1h30-2h, 5 pessoas",
+    "fonte": "api/copinha.json regulamento/ingressos",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fontes externas (Tribuna, Curioso, Revista Oeste, Bahia Notícias, Diário do Nordeste) bloqueadas para leitura; conferido pela base TSP/tabela FPF. Tudo confere com a base; 2/1 19h também confirmado em lote anterior pela tabela atualizada do calor.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Clube marcado Ponte Preta é o paulista do grupo; matéria é do Atlético-MG (confere com regra 30 por ser o único paulista envolvido no jogo de estreia)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Bahia x Novorizontino 4/1 21h, Jaú, Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ji-Paraná x Bahia 7/1 16h45; XV de Jaú x Bahia 10/1 17h15",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de Bahia, Novorizontino, XV de Jaú, Ji-Paraná (só 2024)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 11 x Grupo 12 no cruzamento; regulamento",
+    "fonte": "api/copinha.json chave/regulamento",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fontes externas (Tribuna, Curioso, Revista Oeste, Bahia Notícias, Diário do Nordeste) bloqueadas para leitura; conferido pela base TSP/tabela FPF. Tudo confere com a base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Vitória x CSA 3/1 16h, Tonicão, Assis",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Fluminense-PI x Vitória 6/1 18h45; Vocem x Vitória 9/1 18h15",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de Vitória, CSA, Fluminense-PI, Vocem; Assis 2026 (Athletic-MG 9 pts, Guarani 2º, 3ª fase)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vocem é clube da cidade (A4 paulista)",
+    "fonte": "dados/jogos/paulistao_a4.json e base_copinha.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fontes externas (Tribuna, Curioso, Revista Oeste, Bahia Notícias, Diário do Nordeste) bloqueadas para leitura; conferido pela base TSP/tabela FPF. Tudo confere com a base.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ceará x XV de Piracicaba 4/1 15h, Guarulhos; Flamengo-SP x Ceará 10/1 15h",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de Ceará, XV de Piracicaba, Flamengo-SP; Campo Grande-MS sem histórico",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campo Grande x Ceará 7/1 em Guarulhos; horário 12h45 da base não confirmado (FPF tirou jogos das 12h às 13h por calor em lote anterior)",
+    "fonte": "ATRIBUIDO",
+    "status": "api/copinha.json; lote-20270101-1415-a"
+   },
+   {
+    "fato": "Jogo de abertura do Grupo 19 é Flamengo-SP x Campo Grande 4/1 12h45, não Ceará x XV",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A partida abre o Grupo 19 e passa",
+    "certo": "É a estreia do Vozão no Grupo 19, e a partida passa",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "na quinta-feira, 7 de janeiro, às 12h45, e fecha",
+    "certo": "na quinta-feira, 7 de janeiro, e fecha",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "O jogo das 12h45 é cedo, e vale o aviso para quem vai ao estádio.",
+    "certo": "Os horários podem mudar por decisão da FPF, então vale conferir a tabela antes de ir ao estádio.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "Jogar em Guarulhos contra dois paulistas e com Ceará e Flamengo-SP entre os melhores retrospectos recentes do grupo, isso torna a última rodada um possível jogo de definição.",
+    "certo": "O Ceará enfrenta dois paulistas em Guarulhos, e a última rodada, contra o Flamengo-SP, que tem um dos melhores retrospectos recentes do grupo, pode ser de definição.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "Campo Grande-MS (7/1, 12h45)",
+    "certo": "Campo Grande-MS (7/1)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "em 7/1, às 12h45, e Flamengo-SP",
+    "certo": "em 7/1 e Flamengo-SP",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   }
+  ],
+  "motivo": "Fontes externas (Tribuna, Curioso, Revista Oeste, Bahia Notícias, Diário do Nordeste) bloqueadas para leitura; conferido pela base TSP/tabela FPF. Erro: Ceará x XV não abre o Grupo 19 (abre Flamengo-SP x Campo Grande). Hora 12h45 do jogo de 7/1 retirada (não confirmada; FPF tirou jogos entre 12h e 13h por calor). Frase truncada reescrita.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Horário de 7/1 sem confirmação: retirado."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Fortaleza x Mirassol 3/1 18h15, Arena Plínio Marin, Votuporanga",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Paulistano-MT x Fortaleza 6/1 21h; Votuporanguense x Fortaleza 9/1 18h15",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de Fortaleza, Mirassol, Votuporanguense; Votuporanga 2022 (Bahia, oitavas) e 2026 (Grêmio, semifinal)",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo de abertura do Grupo 1 é Votuporanguense x Paulistano-MT 3/1 16h, não Fortaleza x Mirassol",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É a estreia do Grupo 1,",
+    "certo": "É a estreia do Fortaleza no Grupo 1,",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   },
+   {
+    "trecho": "A estreia é contra o adversário mais forte do histórico recente.",
+    "certo": "A estreia é contra um adversário de retrospecto recente parecido com o do Fortaleza.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF)"
+   }
+  ],
+  "motivo": "Fontes externas (Tribuna, Curioso, Revista Oeste, Bahia Notícias, Diário do Nordeste) bloqueadas para leitura; conferido pela base TSP/tabela FPF. Erro: Fortaleza x Mirassol é o 2º jogo do Grupo 1 no dia. 'Adversário mais forte' não sustentado (Fortaleza tem 3 terceiras fases seguidas, Mirassol 2).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ }
+}
