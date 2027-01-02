@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02T15:23:00-03:00",
+ "gerado": "2027-01-02T16:15:00-03:00",
  "versao": 1,
  "simulador": {
   "paulistao_a1": {
@@ -79169,7 +79169,7 @@
     "fora": 25,
     "placar": "1x1",
     "gols_esperados": [
-     1.58,
+     1.59,
      1.04
     ],
     "base": [
@@ -80797,7 +80797,7 @@
     "placar": "1x0",
     "gols_esperados": [
      1.8,
-     0.6
+     0.61
     ],
     "base": [
      48,
@@ -81506,7 +81506,7 @@
     "fora": 32,
     "placar": "1x1",
     "gols_esperados": [
-     1.43,
+     1.44,
      1.21
     ],
     "base": [
@@ -81562,7 +81562,7 @@
     "fora": 13,
     "placar": "1x0",
     "gols_esperados": [
-     1.9,
+     1.91,
      0.69
     ],
     "base": [
@@ -104173,15 +104173,17 @@
    "liga": "base_copinha",
    "temporada": 2027,
    "obs": "Jogo 5 da tabela oficial. Transmissão: YouTube Paulistão.",
-   "fontes": [],
+   "fontes": [
+    "https://www.lance.com.br/futebol-nacional/enzo-conti-marca-primeiro-gol-da-copinha-2027-veja-como-foi.html"
+   ],
    "sem_hora": false,
    "fonte_calendario": "Tabela oficial da FPF (futebolpaulista.com.br/Competicoes/Tabela.aspx, conferida em 19/12/2026; tabela inicial de 15/12/2026: https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717)",
    "fixture": {
     "id": 91001169,
     "timestamp": 1798904700,
     "status": {
-     "short": "LIVE",
-     "elapsed": null
+     "short": "FT",
+     "elapsed": 90
     },
     "venue": {
      "name": "Estádio Benedito Teixeira",
@@ -104203,8 +104205,8 @@
     }
    },
    "goals": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "penaltis": "",
    "prejogo": {
@@ -104278,7 +104280,7 @@
     "id": 91001170,
     "timestamp": 1798912800,
     "status": {
-     "short": "NS",
+     "short": "LIVE",
      "elapsed": null
     },
     "venue": {
@@ -106890,7 +106892,7 @@
     "placar": "1x0",
     "gols_esperados": [
      1.22,
-     0.66
+     0.67
     ],
     "base": [
      39,
@@ -110243,11 +110245,11 @@
     "fora": 29,
     "placar": "1x1",
     "gols_esperados": [
-     1.38,
-     1.06
+     1.35,
+     1.05
     ],
     "base": [
-     44,
+     45,
      48
     ]
    },
@@ -117934,6 +117936,40 @@
       "",
       21,
       81
+     ]
+    ]
+   ]
+  },
+  "base_copinha": {
+   "grupos": [
+    [
+     [
+      1,
+      900136,
+      "América de Rio Preto",
+      3,
+      1,
+      1,
+      0,
+      0,
+      1,
+      "3",
+      1,
+      0
+     ],
+     [
+      2,
+      900034,
+      "Athletic",
+      0,
+      1,
+      0,
+      0,
+      1,
+      -1,
+      "3",
+      0,
+      1
      ]
     ]
    ]
