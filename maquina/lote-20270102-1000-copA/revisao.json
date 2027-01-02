@@ -1,0 +1,162 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Inter x Independência-AC, seg 04/01, 17h15, Joaquinzão (Taubaté), YouTube Paulistão",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ (31/12); https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "GAS-RR x Inter qui 07/01 21h; Taubaté x Inter dom 10/01 19h",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 23: Inter, Taubaté, Independência-AC, GAS-RR",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/internacional/1285521-tradicao-gaucha-forca-da-sede-e-retornos-do-norte-conheca-o-grupo-23-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter 5 títulos (1974, 1978, 1980, 1998, 2020)",
+    "fonte": "Vavel (mesma URL)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter 2022 oitavas, 2023 oitavas, 2024 2ª fase, 2025 1ª fase, 2026 oitavas",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Inter 0x1 Barra-SC em 2025, eliminado na 1ª fase",
+    "fonte": "https://www.lance.com.br/copinha/copinha-chega-a-27-times-classificados-a-segunda-fase.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Taubaté 3ª fase em 2022 e 2024; 1ª fase em 2025 e 2026 (0x5 Botafogo em 2026)",
+    "fonte": "Vavel; dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Independência-AC: hiato de 19 anos, 22 jogadores por acordo com clubes, 19 do Atlético Assisense",
+    "fonte": "Vavel (a fonte não diz 'emprestados')",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "GAS-RR só em 2011; campeão roraimense sub-20 2026",
+    "fonte": "Vavel",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FPF não marcou jogos entre 12h e 13h; tabela atualizada em 31/12",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ingresso gratuito com reserva no App Copinha e biometria facial",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase em 12 e 13/01, jogo único",
+    "fonte": "FPF (PDF) não abriu; confere com api/copinha.json (tabela FPF do repositório)",
+    "status": "NAO_VERIFICADO"
+   },
+   {
+    "fato": "Parêntese 'tabela original da FPF também cita CazéTV' (7/1 e 10/1)",
+    "fonte": "Tabela FPF do repositório (dados/copinha/fpf_servico_2027.txt e api/copinha.json) diz CazéTV; Tribuna de 31/12 lista só Paulistão (YouTube). Fica atribuído à tabela original.",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "conta com 22 jogadores emprestados, 19 deles do Atlético Assisense",
+    "certo": "recebeu 22 jogadores por acordo com clubes, 19 deles do Atlético Assisense",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/internacional/1285521-tradicao-gaucha-forca-da-sede-e-retornos-do-norte-conheca-o-grupo-23-da-copinha-2027.html"
+   }
+  ],
+  "motivo": "Horários e datas batem com a tabela atualizada de 31/12 (grupo 23 não mudou). Só o termo 'emprestados' não está na fonte. Falta o link oficial da transmissão e o aviso da regra 18 (02/01/2027).",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Regra 18 (02/01/2027): matéria de onde assistir com transmissão da FPF não tem o link do jogo (Inter x Independência-AC: https://www.youtube.com/watch?v=V-In-hFhEho, título com os dois clubes, achado por youtube_fpf.py) nem o aviso 'A transmissão é oficial da Federação Paulista...'; o redator deve incluir parágrafo só com o link logo após o lide e o aviso.",
+    "O PDF da FPF não abriu (WebFetch bloqueado); datas conferidas pela Tribuna de Jundiaí de 31/12, Revista Oeste e Vavel.",
+    "Parêntese sobre CazéTV vem da tabela original da FPF, que a Tribuna de 31/12 não repete: confira o canal final."
+   ],
+   "motivo": "Falta link/aviso da FPF (regra 18) e o PDF oficial não foi aberto."
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Ingresso gratuito até a final (25/01); App Copinha (iOS/Android), biometria facial, reserva jogo a jogo, 'Meus Ingressos', QR Code, portão/setor/assento",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-saiba-como-conseguir-ingresso/ e Tribuna (ingressos), 31/12",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final normalmente cobrada, valores não informados; quem tinha conta em plataforma anterior faz primeiro acesso",
+    "fonte": "abcdoabc e Tribuna de Jundiaí (ingressos)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Canal Paulistão (maioria dos jogos), CazéTV 18 jogos, Record 10 jogos da 1ª fase e final, R7 e RecordPlus",
+    "fonte": "https://revistaoeste.com/esporte/onde-assistir-copinha-2027-ao-vivo-tv-youtube/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Record: dos 10 jogos, 4 com plataforma ainda a confirmar",
+    "fonte": "Revista Oeste (onde assistir)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ulisses TV listada na tabela atualizada da FPF",
+    "fonte": "Tribuna/Oeste não citam Ulisses TV; FPF PDF não abriu",
+    "status": "NAO_VERIFICADO"
+   },
+   {
+    "fato": "FPF não marcou jogos entre 12h e 13h; tabela atualizada em 31/12",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "255 jogos, 128 clubes em 32 grupos, 1ª fase 2 a 11/01, 2ª fase 12-13, 3ª 14-15, oitavas 16-17, quartas 18-19, semis 21-22, final 25/01 no Pacaembu",
+    "fonte": "api/copinha.json (tabela FPF do repositório) e Gazeta Esportiva/Tribuna para a final; PDF da FPF não abriu",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A tabela atualizada da FPF, divulgada em 31 de dezembro, também lista alguns jogos de clubes de fora do estado com a Ulisses TV.",
+    "certo": "A tabela atualizada da FPF foi divulgada em 31 de dezembro.",
+    "fonte": "https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/"
+   },
+   {
+    "trecho": "dez jogos da 1ª fase, além da final",
+    "certo": "dez jogos da 1ª fase, alguns com a plataforma ainda a confirmar, além da final",
+    "fonte": "https://revistaoeste.com/esporte/onde-assistir-copinha-2027-ao-vivo-tv-youtube/"
+   }
+  ],
+  "motivo": "Retirada a menção à Ulisses TV, que nenhuma fonte aberta confirma; Record ajustada.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Categoria (regra 30): matéria geral sobre ingresso e transmissão da Copinha está marcada só no clube 'francana', que nem é citado no texto; reavaliar a marcação.",
+    "PDF oficial da FPF não abriu (WebFetch bloqueado); números de jogos por canal divergem entre fontes (Oeste: Paulistão 164; base do TSP: 182), por isso o texto não cita o número do Paulistão."
+   ],
+   "motivo": "Marcação de clube fora da regra 30."
+  }
+ }
+}

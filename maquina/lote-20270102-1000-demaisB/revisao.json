@@ -1,0 +1,279 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Primeiras contratações em 6/3/2026: Ágatha Basílio (goleira, 22, ex-Santos 2025) e Emelli Andrea (campeã Copa Paulista F 2025, ex-Bragantino, vinha do futebol russo)",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-primeiras-contratacoes-time-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rafaela Esteves (ex-Corinthians e Ferroviária), 'uma página em branco', modelo de gestão; clube aguardava a FPF definir as 8 vagas",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-anuncia-primeiras-contratacoes-time-feminino.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Carine Bosetti, primeira treinadora; 'um projeto em construção'; identidade 'muito semelhante ao masculino'",
+    "fonte": "https://www.lance.com.br/futebol-feminino/treinadora-mirassol-feminino-quer-identidade-forte.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "18/3/2026: FPF confirma 8 clubes da 29ª edição; Realidade Jovem, Mauense e São José fora por licenciamento; mandos no Maião e em Bálsamo",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-disputara-paulistao-feminino-pela-primeira-vez.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Copa Paulista F, quartas, 28/11: Mirassol 2x3 Realidade Jovem (base do TSP com fonte FPF; página do Futebol Interior não abriu para mim)",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33641",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Em março o clube dizia construir CT para o feminino profissional e de base: a matéria do Lance! indicada NÃO traz isso",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-disputara-paulistao-feminino-pela-primeira-vez.html",
+    "status": "NAO_VERIFICADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " Em março, o clube dizia estar construindo um Centro de Treinamento voltado ao futebol feminino profissional e de base, peça que pode ajudar nessa evolução.",
+    "certo": "",
+    "fonte": "https://www.lance.com.br/futebol-feminino/mirassol-disputara-paulistao-feminino-pela-primeira-vez.html"
+   }
+  ],
+  "motivo": "Única correção: a frase do CT não está na fonte listada e sai. O resto confere. Aspas de Rafaela e Carine conferem. Sem 'aposta'. Assunto não repetido. Feminino profissional (não é base). Foto pendente provisória.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Final volta 13/12/2026, Arena Crefisa Barueri, Palmeiras 5x1 Bragantino; gols de Joaquim, Bernardo, Thiago e Arthur Vicente (2)",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 5/12, 0x0, em Bragança Paulista",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanha: 24 jogos, 22V 2E, 83 gols, 9 sofridos (o clube diz 9; a base do TSP registra 10), artilheiro Bernardo com 10",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Quartas São José (2x0 fora, 8x1 em casa) e semi Santos (1x0 fora, 2x1 em casa)",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis torneios antes do Paulista; 7 títulos (2008, 2015, 2016, 2017, 2023, 2025, 2026); 2º seguido",
+    "fonte": "https://palmeiras.com.br/noticias/verdao-goleia-red-bull-bragantino-e-e-campeao-invicto-do-paulista-sub-11/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte TSP: 79 equipes, 608 jogos, de 28/03 a 13/12; Palmeiras 68, Corinthians 59, Santos 52 (Bragantino também 52)",
+    "fonte": "dados/fpf_base/resumo_2026.json (base do TSP, FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Corinthians, com 59 pontos, e Santos, com 52, foram os outros clubes com mais pontos na classificação geral, atrás dos 68 do Palmeiras.",
+    "certo": "Corinthians, com 59 pontos, e Santos e Red Bull Bragantino, com 52 cada, vieram logo atrás dos 68 do Palmeiras na classificação geral.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Gols sofridos: usado só o do clube (9), com a atribuição 'segundo o clube' (a base do TSP tem 10). Única correção: o Bragantino também tem 52 pontos, igual ao Santos. Fonte única oficial do clube aceita. Menores (crianças de 10/11 anos) citados só pelo primeiro nome, a partir do site do clube: a regra 9-A manda ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menores de idade identificados (atletas Sub-11, só o primeiro nome, da fonte oficial do clube)",
+    "Gols sofridos 9 (clube) x 10 (base TSP): texto usa só o do clube"
+   ],
+   "motivo": "Tema 9-A: menor de idade identificado."
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Final 12/12/2026 no Canindé, Ferroviária 4x0 Fluminense; primeiro título do clube na Copinha F",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html ; https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Gols: Tainá abriu; Lara (17 anos, entrou aos 12' do 2º tempo) marcou duas, a 2ª aos 33'; gol contra de Adrielly (só A Crítica cita; fonte regional confiável, aceita)",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Minuto 15' do 1º gol de Lara: não aparece nas fontes",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "NAO_VERIFICADO"
+   },
+   {
+    "fato": "Campanha 6 jogos, 5V 1E, 16 gols, 1 sofrido, invicta",
+    "fonte": "https://acritica.net/noticias/ferroviaria-conquista-copinha-feminina-e-encerra-temporada-da-base-com-quatro-titulos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro títulos (Copinha F, Paulista Sub-13, Paulista Sub-20, Brasileiro Sub-17 contra o Inter, 4x4 e 2x1)",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Anderson Clayton; capitã Ana Elisa; Gabi Pusch 17, Lívia 13, Nogueira 12; 105 gols em 32 jogos, 17 sofridos; derrota 4x2 para o São Paulo em 20/5 e 22 jogos com 20V 2E",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis jogadoras no profissional: a fonte nomeia Tainá, Isa Faichel e Sarah; Diana Benítez, Rhaissa e Dudinha não aparecem",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html",
+    "status": "NAO_VERIFICADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "marcou duas vezes, aos 15 e aos 33",
+    "certo": "marcou duas vezes, a segunda aos 33",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html"
+   },
+   {
+    "trecho": "Seis jogadoras da campanha da Copinha já atuam no profissional: Isa Faichel, Sarah, Diana Benítez, Rhaissa, Dudinha e Tainá.",
+    "certo": "Seis jogadoras da campanha da Copinha já atuam no profissional, entre elas Tainá, Isa Faichel e Sarah.",
+    "fonte": "https://www.acessa.com/esporte/2026/12/346061-titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina.html"
+   }
+  ],
+  "motivo": "Gol contra de Adrielly: só A Crítica (jornal regional de Araraquara) traz; pela regra de fonte única confiável fica, atribuído à cobertura. Removidos o minuto 15' e os nomes de 3 jogadoras que as fontes não confirmam. Base feminina (vai para 'Categorias de base'). Lara tem 17 anos: menor identificado, a regra 9-A manda ao Thiago.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Menor de idade identificado (Lara, 17 anos) e atletas de base",
+    "Gol contra de Adrielly só em A Crítica"
+   ],
+   "motivo": "Tema 9-A: menor de idade identificado."
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Grupo 1 (América, Barretos, Taquaritinga, Grêmio São-Carlense, Lemense, Tanabi, VOCEM, Comercial) e Grupo 2 (Colorado Caieiras, Desportivo Brasil, ECUS, Independente, Jabaquara, Jacareí, São Caetano, União Suzano)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Os 14 jogos do Comercial, datas e mandos (estreia 14/2 contra o Lemense fora; 1º jogo em casa 17/2 contra o Barretos; fecha 10/4 fora, contra o Taquaritinga)",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Formato: 14 rodadas, 4 primeiros de cada grupo, quartas 18 e 25/4, semis 2 e 9/5, finais 16 e 23/5, 2 finalistas sobem à A3 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Horários padrão (dom 16h com luz/15h; qua 20h com luz/15h) e prazo de 5/1 para sugestões dos mandantes; programação pode mudar por TV/PM",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'Os clubes podiam enviar até 5 de janeiro': hoje é 02/01, o prazo ainda corre",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO (tempo verbal errado)"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Os clubes podiam enviar à FPF até 5 de janeiro",
+    "certo": "Os clubes podem enviar à FPF até 5 de janeiro",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Fonte única (ACidade ON Ribeirão Preto, jornal regional), aceita pela regra de fonte única; tudo confere. Horário e estádio de cada jogo realmente indefinidos e o texto diz isso (só o padrão da FPF). Única correção: tempo verbal do prazo de 5/1 (ainda vale hoje). Série A4 nomeada corretamente. Sem 'aposta'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tabela e horários de uma só fonte regional; programação pode mudar"
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Série A3 2027: 16 clubes, início em 24/1, final em 2/5, 2 vagas de acesso à A2",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/regiao-de-sorocaba/2026/11/amp/337332-com-idolos-e-apostas-sao-bento-chega-a-20-reforcos-para-a-serie-a3.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio Claro está na A3 2027",
+    "fonte": "https://www.acidadeon.com/campinas/esportes/paulistao-2027-veja-os-times-de-todas-as-divisoes-do-campeonato/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela dos 15 jogos do Rio Claro (datas, adversários, mandos, 27/3 15h do Itapirense): a página da FPF (Noticia=33692) não abriu (bloqueada) e não achei outra fonte; as contas internas (8 em casa/7 fora, dias da semana, 3 dias entre 31/1 e 3/2) batem",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "NAO_VERIFICADO"
+   },
+   {
+    "fato": "Horários e estádios ainda indefinidos (só a 15ª rodada com horário): não verificado",
+    "fonte": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33692",
+    "status": "NAO_VERIFICADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Duas vagas dão acesso à Série A2, segundo o Correio da Manhã.",
+    "certo": "Duas vagas dão acesso à Série A2.",
+    "fonte": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/regiao-de-sorocaba/2026/11/amp/337332-com-idolos-e-apostas-sao-bento-chega-a-20-reforcos-para-a-serie-a3.html"
+   }
+  ],
+  "motivo": "O fato central (tabela dos 15 jogos) vem da FPF, que não consegui abrir; não marco como confirmado. Vai como REVISAO_HUMANA para o Thiago conferir a tabela oficial antes de publicar. Fato público sem crédito de veículo no texto (corrigido). A URL do Correio da Manhã tem a palavra 'apostas' no endereço (slug da outra matéria): não aparece no texto; se a regra 39 valer para o link, troque por fonte sem a palavra. Assunto não repetido.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Tabela dos 15 jogos não verificada (FPF bloqueada para o revisor)",
+    "Horários e estádios indefinidos",
+    "URL de fonte com 'apostas' no endereço"
+   ],
+   "motivo": "Fato central não verificado."
+  }
+ }
+}

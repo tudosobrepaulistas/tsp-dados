@@ -1,0 +1,376 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Grupo 4 em Olímpia (Estádio Maria Tereza Breda): Olímpia, Juventude Samas-MA, Goiás, Red Bull Bragantino",
+    "fonte": "Revista Oeste; iMirante; +Goiás",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos e horários: 3/1 17h45 Olímpia x Samas e 20h Goiás x Bragantino; 6/1 16h45 Samas x Goiás e 19h Olímpia x Bragantino; 9/1 18h45 Bragantino x Samas e 21h Olímpia x Goiás",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ (31/12, inalterados); Revista Oeste",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bragantino: oitavas 2023, 2025, 2026; 2ª fase 2022 e 2024",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Goiás: semifinal 2023; 1ª fase 2022 e 2024; 3ª fase 2025; 2ª fase 2026",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Olímpia sem participação 2022-2026 no registro",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Juventude Samas campeão maranhense sub-20 2026 (2x1 no LS Valen)",
+    "fonte": "https://m.imirante.com/esporte/maranhao/2026/11/24/juventude-samas-pinheiro-conhecem-rivais-copinha-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Link FPF FibEDfaZQYM = 'AO VIVO E COM IMAGENS: GOIÁS (GO) X RED BULL BRAGANTINO | RODADA 1 | COPINHA SIL 2027'",
+    "fonte": "ferramentas/youtube_fpf.py achar (lista do canal @paulistao); WebFetch e oEmbed sem título",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aviso da regra 18 presente e o link em parágrafo próprio logo após o lide",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e o duelo de abertura entre Goiás e Bragantino, às 20h, já pode dar o tom da chave",
+    "certo": "e o jogo das 20h entre Goiás e Bragantino, o segundo da rodada de abertura, já pode dar o tom da chave",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   }
+  ],
+  "motivo": "A abertura do grupo é Olímpia x Juventude Samas (17h45); Goiás x Bragantino é o segundo jogo do dia. Horários conferidos contra a tabela de 31/12.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Texto usa 'neste domingo (3)': publicar até 03/01.",
+    "Título do vídeo FPF confirmado só pela ferramenta do repositório (oEmbed/WebFetch bloqueados)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "aprovado",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Grupo 14 em Cravinhos, Estádio José Vessi: Botafogo-SP, Coritiba, I9, União ABC-MS",
+    "fonte": "Revista Oeste; A Cidade ON (16/12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: 3/1 16h45 Coritiba x Botafogo-SP e 19h I9 x União ABC; 6/1 18h45 I9 x Botafogo-SP e 21h União ABC x Coritiba; 9/1 16h45 Botafogo-SP x União ABC e 19h I9 x Coritiba",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ (31/12, inalterados); Revista Oeste; A Cidade ON",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-SP: 3ª fase 2026, 2ª fase 2025, oitavas 2024",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Coritiba: quartas 2024, 3ª fase 2025, 1ª fase 2026",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "I9 só em 2026, 1ª fase; União ABC-MS 1ª fase em 2022, 2023 e 2024, ausente 2025 e 2026",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Link FPF rE22o9KahLc = 'AO VIVO E COM IMAGENS: CORITIBA (PR) X BOTAFOGO | RODADA 1 | COPINHA SIL 2027'",
+    "fonte": "ferramentas/youtube_fpf.py achar",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aviso da regra 18 presente",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Texto usa 'neste domingo (3)': publicar até 03/01.",
+    "Título do vídeo FPF confirmado só pela ferramenta do repositório."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Bahia x Novorizontino: segunda 04/01 às 19h (antes 21h)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ e https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/ (31/12)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV de Jaú x Novorizontino: quarta 06/01 às 18h45 (antes qui 07/01 19h)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ e https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "XV de Jaú x Ji-Paraná 4/1 18h45; Novorizontino x Ji-Paraná 10/1 15h",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ e https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ji-Paraná x Bahia 7/1 às 8h45 (antes 16h45)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ (fonte única, 31/12)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "XV de Jaú x Bahia 10/1 17h15",
+    "fonte": "Revista Oeste/Bahia Notícias/Vavel (anteriores a 31/12); a lista da Tribuna de 31/12 não traz o jogo",
+    "status": "NAO_VERIFICADO"
+   },
+   {
+    "fato": "Grupo 11 em Jaú, Estádio Zézinho Magalhães",
+    "fonte": "Revista Oeste; Bahia Notícias; Vavel",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Novorizontino: oitavas 2022 e 2023, semifinal 2024, 2ª fase 2025 e 2026",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bahia: 1ª fase 2024, oitavas 2025, 2ª fase 2026; XV de Jaú oitavas 2026; Ji-Paraná 1ª fase 2024",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Link FPF NnGAACrwRGc = 'AO VIVO E COM IMAGENS: BAHIA (BA) X GRÊMIO NOVORIZONTINO | RODADA 1 | COPINHA SIL 2027'",
+    "fonte": "ferramentas/youtube_fpf.py achar",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aviso da regra 18 presente",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "19h00",
+    "certo": "18h45",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "Qui, 07/01",
+    "certo": "Qua, 06/01",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "21h00",
+    "certo": "19h00",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "às 21h",
+    "certo": "às 19h",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "em 4/1, 21h.",
+    "certo": "em 4/1, 19h.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "Ji-Paraná-RO x Bahia (7/1, 16h45)",
+    "certo": "Ji-Paraná-RO x Bahia (7/1, 8h45)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "na quinta (7)",
+    "certo": "na quarta (6)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   }
+  ],
+  "motivo": "A FPF mudou o grupo 11 em 31/12: Bahia x Novorizontino foi para 19h e XV de Jaú x Novorizontino para quarta (6), 18h45. A ordem das correções importa (19h00 vira 18h45 antes de 21h00 virar 19h00).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Horário de XV de Jaú x Bahia (10/1, 17h15) não aparece na lista de 31/12: conferir no site da FPF.",
+    "Ji-Paraná x Bahia 8h45 vem de uma só matéria (Tribuna de Jundiaí).",
+    "Título do vídeo FPF confirmado só pela ferramenta do repositório."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Remo x Água Santa 4/1 15h; Madureira x Remo 7/1 15h; Água Santa x Madureira 10/1 8h45",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/; https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cosmopolitano x Madureira 4/1 8h45 (antes 12h45) e Cosmopolitano x Água Santa 7/1 8h45 (antes 12h45)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/ e https://abcdoabc.com.br/copinha-2027-fpf-reorganiza-tabela-para-evita/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cosmopolitano x Remo 10/1 11h",
+    "fonte": "Revista Oeste e Diário Online; a Tribuna de 31/12 só diz que alguns jogos ficaram às 11h",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Grupo 17 em Cosmópolis, Estádio Thelmo de Almeida; Remo-PA, Madureira-RJ, Cosmopolitano-SP",
+    "fonte": "https://dol.com.br/esporte/remo/971163/remo-conhece-adversarios-e-datas-dos-jogos-na-copinha-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Água Santa: 2ª fase 2022 e 2026, oitavas 2023, 3ª fase 2024 e 2025",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Água Santa 2x1 Brasiliense (11/01/2026), 2 gols de Filipe Dahora, 2º do grupo com 4 pontos",
+    "fonte": "https://www.dgabc.com.br/Noticia/4278843/agua-santa-vence-brasiliense-por-2-a-1-em-partida-da-copinha",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Remo 0x3 Água Santa em 2024, 1ª fase, Arena Inamar (Diadema)",
+    "fonte": "https://dol.com.br/esporte/esporte-para/843271/copinha-clube-do-remo-0-x-3-agua-santa",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Remo: 12 participações anteriores, 3ª fase em 2023 (melhor campanha), 1ª fase em 2026",
+    "fonte": "Diário Online; dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Madureira 2023, 2024, 2025, 2ª fase em 2024",
+    "fonte": "dados/copinha/historico_sedes_2022_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Link FPF 6CkfJzEenjY = 'AO VIVO E COM IMAGENS: REMO (PA) X ÁGUA SANTA | RODADA 1 | COPINHA SIL 2027'",
+    "fonte": "ferramentas/youtube_fpf.py achar",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Aviso da regra 18 presente",
+    "fonte": "texto da matéria",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "12h45",
+    "certo": "8h45",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/"
+   },
+   {
+    "trecho": "que disputou a competição 12 vezes",
+    "certo": "que tinha 12 participações antes desta edição",
+    "fonte": "https://dol.com.br/esporte/remo/971163/remo-conhece-adversarios-e-datas-dos-jogos-na-copinha-2027"
+   }
+  ],
+  "motivo": "Dois jogos do Cosmopolitano foram de 12h45 para 8h45 em 31/12; '12h45' aparece na tabela e no texto e ambos estão certos com a troca.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Cosmopolitano x Remo (10/1, 11h) não aparece na lista de 31/12 aberta: conferir.",
+    "Título do vídeo FPF confirmado só pela ferramenta do repositório."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "aprovado",
+  "revisor": "Chefe de Redação (subagente)",
+  "conferidos": [
+   {
+    "fato": "Final 2026: Cruzeiro 2x1 São Paulo, 25/01/2026, Pacaembu, 2º título do Cruzeiro",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/sao-paulo-x-cruzeiro-copinha-2026/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2025: São Paulo 3x2 Corinthians, virada, 5º título",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo-bate-o-corinthians-de-virada-e-conquista-o-penta-da-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2024: Corinthians 1x0 Cruzeiro, 11º título",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/com-gol-no-fim-corinthians-vence-cruzeiro-e-e-campeao-da-copinha-pela-11a-vez/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2023: Palmeiras 2x1 América-MG, gol nos acréscimos, bi",
+    "fonte": "Manchetes de Gazeta Esportiva, Lance!, Correio Braziliense e Jovem Pan (busca) e placar na base FPF; página do Lance não abriu",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Final 2022: Palmeiras 4x0 Santos, 25/01/2022",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/palmeiras-atropela-o-santos-e-conquista-a-copinha/ e placar na base FPF",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ranking de títulos (Corinthians 11; SP, Flu e Inter 5; Fla 4; Santos e Atlético 3; Palmeiras, Ponte, Portuguesa, Cruzeiro, Nacional 2; Guarani, Juventus, Santo André, América-SP, Marília, Paulista, Roma 1)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/copa-sp-de-futebol-junior/com-titulo-do-cruzeiro-veja-ranking-atualizado-de-maiores-campeoes-da-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final 2027 em 25/01 no Pacaembu; 128 clubes, 32 grupos; início neste sábado (2)",
+    "fonte": "api/copinha.json (tabela FPF do repositório); Tribuna de Jundiaí 31/12",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Texto usa 'neste sábado (2)': publicar hoje, 02/01.",
+    "Página do Lance! (final de 2023) não abriu; fato conferido por manchetes de outros veículos."
+   ],
+   "motivo": ""
+  }
+ }
+}
