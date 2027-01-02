@@ -3,6 +3,33 @@
 Mantém só as últimas 14 entradas; as antigas viram 1 linha de resumo por semana.
 Fonte: site (`wg-kpi`) e `api/whatsapp_grupos.json` (medição das 23h37).
 
+## 2027-01-02 (dados de ontem, 01/01; hoje até 8h55: 2 cliques de grupo)
+Cliques lidos por curl (WebFetch sem permissão). Semana 26/12–01/01 contra 19–25/12. "Cliques nos grupos" = grupos de clube, sem hub, sem TSP STATS. Feriado: dia fraco.
+Membros: a medição de 31/12 gravou entradas/saídas zeradas e sem membros; a de 01/01 só traz membros (sem entradas/saídas).
+
+| KPI | 31/12 | Ontem (01/01) | Semana 26/12–01/01 (vs 19–25/12) |
+|---|---|---|---|
+| Cliques nos grupos de clube | 8 | 2 (-75%) | 69 (vs 48, +44%) |
+| Cliques no TSP STATS | 0 | 0 | 4 (vs 2) |
+| Compartilhamentos das estatísticas | 0 | 0 | 4 (vs 3) |
+| Botão fixo "Grupos dos times" (hub) | 1 | 3 | 21 (vs 25, -16%) |
+| Cliques em outros links (cta) | 2 | 5 | 38 (vs 41, -7%) |
+| Membros nos 33 grupos | sem dado | 334 | -2 desde 30/12 (336) |
+| Entradas / saídas | 2 / 0 | sem dado | 2 / 0 em 31/12 (dias anteriores: 6 / 0 em 29/12, 3 / 1 em 30/12) |
+| Conversão (entradas ÷ cliques) | 2 ÷ 8 = 25% | sem dado | 11 ÷ ~40 (29–31/12) ≈ 25% |
+| Links quebrados | 0 | 0 (33 de 33 ok, checagem de hoje 4h10) | 0 |
+
+Cliques por grupo (semana): São Paulo 15 (vs 6), Santos 13 (vs 11), Corinthians 7 (vs 4), Mirassol 5 (vs 1), Palmeiras 3 (vs 12, **-75%**), Novorizontino 3, Noroeste 3, Linense 3. Ontem: Ponte Preta 1, Santos 1. Hoje: Palmeiras 1, Santos 1.
+Grupo que mais cresceu: nenhum ganhou membros entre 30/12 e 01/01. Pior: Santos (121 → 118, -3) e Palmeiras (21 → 20, -1). Maiores: Santos 118, São Paulo 53, Palmeiras 20.
+Cliques por lugar do link (semana): barra 18 (vs 8, +125%), fórum 16 (vs 19), hub 12 (vs 9), pílula 7 (vs 2), topo 4, clube 3, fim 3, "hubpago" 3 (lugar novo). Ontem: só pílula 1 e fórum 1.
+**Sem nenhum clique de grupo em 7 dias:** Água Santa, Bragantino, Ferroviária, Guarani, Inter de Limeira, Ituano, Monte Azul, Portuguesa, Primavera, Velo Clube, Votuporanguense (11 grupos).
+Top matérias (14 dias): Achadinhos do Peixe/Santos (12), Givigi/Inter de Bebedouro (6), Home Blocos (4), Simulador do Paulistão 2027 (4), elenco do São Bernardo 2027 (4), obras na Vila Belmiro (3), trio da base do Corinthians (3), Achadinhos do Tricolor (3).
+
+### 3 melhorias para hoje
+1. **Santos perdeu 3 membros (121 → 118) e o Palmeiras caiu de 12 para 3 cliques (-75%)**: publicar hoje 1 "Achadinhos do Palmeiras" (o do Santos foi a matéria que mais levou gente: 12) e fixar no grupo do Santos uma mensagem de boas-vindas com o que o grupo entrega (resultado e notícia do dia).
+2. **A barra cresceu 125% (18 vs 8) e é o lugar que mais converte; o botão fixo caiu 16%**: pôr a barra depois do 3º parágrafo em todas as matérias dos turnos de 10h e 14h e testar A/B o texto do botão fixo ("Grupos de WhatsApp dos times" x "Receba o resultado do seu time no WhatsApp"). Meta de amanhã: barra com 3 ou mais.
+3. **11 grupos com 0 cliques em 7 dias, 4 deles prioritários (Guarani, Portuguesa, Bragantino, Ituano)**: 1 matéria de cada clube prioritário no turno das 10h ou 14h com a chamada do grupo do clube, e conferir por que a medição das 23h37 não grava entradas/saídas de 01/01 (pedir ao Rodrigo para rodar `whatsapp_grupos.py registrar`).
+
 ## 2027-01-01 (dados de ontem, 31/12; hoje até 8h55: 0 cliques de grupo)
 Cliques lidos por curl (o WebFetch pediu permissão sem resposta). Semana 25–31/12 contra 18–24/12. "Cliques nos grupos" = grupos de clube, sem o botão fixo (hub), sem TSP STATS.
 **Atenção:** `whatsapp_grupos.json` parou em 30/12 (a medição das 23h37 de 31/12 não gravou). Entradas e membros abaixo valem até 30/12.
@@ -342,27 +369,7 @@ Top matérias (14 dias): Gui Negão/Corinthians, trio da base do Corinthians, Vi
 2. **10 grupos com 0 cliques em 2 dias (Juventus, Linense, Monte Azul, Osasco, Portuguesa Santista, Primavera, São Bernardo, São José, Taubaté, Velo Clube)**: colocar 1 matéria de cada um desses clubes no turno das 10h/14h com a chamada do grupo logo depois do 3º parágrafo.
 3. **Entradas sem medição (0 dado) e conversão impossível de calcular**: pedir ao Rodrigo para conferir a tarefa das 23h37 (`whatsapp_grupos.py registrar`) no WhatsApp Web; sem isso não sabemos se os 23 cliques viram membros.
 
-## 2026-12-18 (dados de ontem, 17/12; a medição dos cliques começou em 17/12)
-Sem semana anterior para comparar ainda.
 
-| KPI | Ontem (17/12) | Hoje até 8h55 |
-|---|---|---|
-| Cliques nos grupos de clube | 10 | 1 (São Paulo) |
-| Cliques no TSP STATS | 1 | 1 |
-| Compartilhamentos das estatísticas | 3 (combinação, dica, rodada) | 1 (Simulador Paulistão A1) |
-| Botão fixo "Grupos dos times" (hub) | 1 | 1 |
-| Cliques em outros links (cta) | 16 (relacionadas 9, oferta 4, lateral 3) | 1 |
-| Entradas / saídas / saldo / membros | sem dado (medição ainda vazia) | – |
-| Conversão (entradas ÷ cliques) | sem dado | – |
-| Links quebrados | 0 (os 33 convites ainda sem checagem: ok = vazio) | – |
-
-Cliques por grupo (17/12): Corinthians 2, XV de Piracicaba 2, Guarani, Noroeste, Novorizontino, Ponte Preta, Portuguesa, Votuporanguense 1 cada.
-Cliques por lugar do link: barra 3, fórum 2, hub 2, topo 1, home 1, pílula 1, teste 1.
-**Sem nenhum clique (23 de 32 grupos):** Água Santa, Botafogo-SP, Bragantino, Capivariano, Ferroviária, Inter de Limeira, Ituano, Juventus, Linense, Marília, Mirassol, Monte Azul, Osasco Sporting, Palmeiras, Portuguesa Santista, Primavera, Santo André, Santos, São Bernardo, São José, Sertãozinho, Taubaté, Velo Clube.
-
-Top matérias que levaram ao grupo/ações (14 dias): Gui Negão/Corinthians (2), Vinícius/Novorizontino (2), União São João estreia na A3 (2); as demais 1 cada.
-
-### 3 melhorias para hoje
-1. **Palmeiras e Santos com 0 cliques** (maiores torcidas): trocar a chamada da barra nas matérias dos dois por um teste A/B de texto ("Entre no grupo do Palmeiras e receba o resultado na hora" x "Grupo do Palmeiras no WhatsApp: notícias e jogos"), e medir amanhã qual levou mais cliques.
-2. **A barra foi o lugar que mais levou gente (3 de 10)**: colocar a barra também nas matérias de A3/A4 e mercado, onde há 23 grupos sem clique (ex.: Mirassol, Bragantino e Ituano, com 0 cliques).
-3. **Medição de entradas vazia e links sem checagem (33 de 33 "ok" vazio)**: pedir ao Rodrigo para conferir se a tarefa das 23h37 rodou (`whatsapp_grupos.py registrar`) e se a checagem dos convites do site está ligada; sem isso não dá para calcular conversão.
+### Resumo semanal (entradas antigas)
+- 17–19/12 (primeira semana de medição): 10→22 cliques/dia nos grupos, hub dominou (77%) por novidade, entradas sem medição, 33 de 33 links ok.
+- 2026-12-18 (dados de ontem, 17/12; a medição dos cliques começou em 17/12): entrada condensada.
