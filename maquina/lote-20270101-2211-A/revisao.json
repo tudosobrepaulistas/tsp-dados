@@ -1,0 +1,235 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ibrachina x Paysandu 4/1 10h; Paysandu x Atlético-GO 7/1 10h; Brasiliense x Paysandu 10/1 8h45; Ibrachina Arena, São Paulo; canal Paulistão",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Ibrachina (semi 2026, 3ª fase 2025, oitavas 2024 e 2023), Atlético-GO, Brasiliense; Paysandu sem edição 2022-2026 na base",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G32 x 2º G31 e 2º G32 x 1º G31, 12 ou 13/1; pênaltis no empate; ingressos na plataforma FPF, preços não divulgados",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para o torcedor paraense, são horários de manhã, em dias de semana, o que pesa para quem quer acompanhar ao vivo.",
+    "certo": "Os três jogos são de manhã, o que pesa para quem quer acompanhar ao vivo.",
+    "fonte": "dia 10/1 é domingo: 'dias de semana' errado"
+   },
+   {
+    "trecho": " Sem histórico recente para servir de régua, o Grupo 32 vira um teste de cara nova, num torneio em que o primeiro jogo costuma definir o clima da chave.",
+    "certo": " Sem histórico recente para servir de régua, o Grupo 32 é um teste novo para o clube.",
+    "fonte": "opinião sem fonte"
+   },
+   {
+    "trecho": "O Ibrachina é o dono da casa e o grupo mais experiente:",
+    "certo": "O Ibrachina é o dono da casa e o mais experiente do grupo:",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Fatos conferidos na base. Corrigido 'dias de semana' (10/1 é domingo) e trecho de opinião. WebFetch da Revista Oeste/FPF bloqueado por permissão; conferência feita na base (api/copinha.json, gerada da tabela da FPF).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Clube marcado é o anfitrião (Ibrachina); personagem é o Paysandu (regra 30), que não tem página no site: manter anfitrião ou avaliar."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Chapecoense x Bangu 3/1 15h; Grêmio Prudente x Bangu 6/1 18h45; Bangu x Rio Branco-ES 9/1 15h; Paulo Constantino, Presidente Prudente",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bangu 1ª fase em 2026 (Grupo 30, 2 pts, 2E 1D, 2 GP 3 GC) e 2024; Grêmio Prudente líder do G6 em 2026 com 9 pts e 3ª fase; Chapecoense 3ª fase 2026/2023, 2ª 2024; Rio Branco-ES 1ª fase 2026/2025",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G6 x 2º G5, 2º G6 x 1º G5, 12 ou 13/1",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "É um retrospecto curto, mas que mostra um time que costuma competir e ainda não conseguiu passar do primeiro obstáculo.",
+    "certo": "É um retrospecto curto: nas duas edições registradas, o Bangu não passou da 1ª fase.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)"
+   },
+   {
+    "trecho": "O grupo tem um favorito claro em casa: o Grêmio Prudente foi líder",
+    "certo": "O Grêmio Prudente, dono da casa, foi líder",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)"
+   },
+   {
+    "trecho": ", o que faz do último jogo do Bangu, no dia 9, o mais parecido com um confronto de igual para igual",
+    "certo": "",
+    "fonte": "opinião sem fonte"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortadas opiniões ('favorito claro', 'igual para igual'). WebFetch da Revista Oeste/FPF bloqueado por permissão; conferência feita na base (api/copinha.json, gerada da tabela da FPF).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Clube marcado é o anfitrião (Grêmio Prudente); personagem é o Bangu (regra 30), sem página no site."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "América-RJ x Guarani 3/1 15h; Olímpico-SE x América-RJ 6/1 11h; José Bonifácio x América-RJ 9/1 15h; Antônio Pereira Braga, José Bonifácio",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "América-RJ 1ª fase 2026 e 2ª fase 2025; Guarani 3ª fase 2026, oitavas 2025, 2ª fase 2024/23/22; Olímpico-SE 1ª fase 2026; José Bonifácio sem edição",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G2 x 2º G1, 2º G2 x 1º G1, 12 ou 13/1",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", mas joga em casa, com o apoio da torcida da cidade.",
+    "certo": ", mas joga na própria cidade.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)"
+   },
+   {
+    "trecho": ", e que deixa a estreia contra o Guarani como o jogo que pode indicar para que lado a balança vai.",
+    "certo": ".",
+    "fonte": "especulação sem fonte"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortados trechos de especulação. WebFetch da Revista Oeste/FPF bloqueado por permissão; conferência feita na base (api/copinha.json, gerada da tabela da FPF).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Clube marcado é o anfitrião (José Bonifácio); personagem é o América-RJ (regra 30), sem página no site."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Juventus x Canaã 3/1 12h45; Criciúma x EC São Bernardo 3/1 15h; rodadas 2 e 3 (6/1 e 9/1) com horários corretos; Conde Rodolfo Crespi, São Paulo",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Históricos de Criciúma, Canaã, Juventus e EC São Bernardo; Grupo 31 em 2026 no mesmo estádio (Retrô-PE 1º, Juventus 2ª)",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G30 x 2º G29, 2º G30 x 1º G29, 12 ou 13/1",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "na Rua Javari.",
+    "certo": "no Conde Rodolfo Crespi.",
+    "fonte": "endereço não consta nas fontes"
+   }
+  ],
+  "motivo": "Fatos conferidos. Único ajuste: meta_desc com endereço sem fonte (campo meta_desc). WebFetch da Revista Oeste/FPF bloqueado por permissão; conferência feita na base (api/copinha.json, gerada da tabela da FPF).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Meia-Noite x CSE 3/1 12h45; Cuiabá x Coimbra 3/1 15h; rodadas 2 e 3 corretas; Galileu de Andrade Lopes, Patrocínio Paulista",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Históricos de Cuiabá, Meia-Noite, Coimbra e CSE; Grupo 14 em 2026 no mesmo estádio (Ponte Preta 9 pts, Meia-Noite 2º com 4 pts); Grupo 9 tem Ponte Preta",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G10 x 2º G9, 2º G10 x 1º G9, 12 ou 13/1",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "com uma chave equilibrada e dois clubes, Cuiabá e Coimbra, que já foram além da 2ª fase nos últimos cinco anos. É um grupo aberto, em que o primeiro jogo, contra o CSE, pesa.",
+    "certo": "com dois clubes, Cuiabá e Coimbra, que já chegaram à 3ª fase nos últimos cinco anos registrados pelo TSP.",
+    "fonte": "api/copinha.json (base TSP, tabela oficial da FPF)"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortada opinião ('chave equilibrada', 'grupo aberto'). WebFetch da Revista Oeste/FPF bloqueado por permissão; conferência feita na base (api/copinha.json, gerada da tabela da FPF).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ }
+}

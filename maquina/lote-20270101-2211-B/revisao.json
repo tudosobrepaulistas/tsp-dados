@@ -1,0 +1,286 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grêmio Prudente x Rio Branco-ES, dom 3/1 17h15, Paulo Constantino, Presidente Prudente, YouTube Paulistão; último jogo da rodada 1 do Grupo 6",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grêmio Prudente x Bangu 6/1 18h45; x Chapecoense 9/1 17h15",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: Prudente 3ª fase 2026 (única edição); Bangu 1ª fase 2026/2024; Rio Branco-ES 1ª fase 2026/2025; Chapecoense 3ª fase 2026/2023, 2ª 2024",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave: 1º G6 x 2º G5 e 2º G6 x 1º G5, 12 ou 13/1; ingressos na plataforma FPF, preços 2027 não divulgados",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", a melhor campanha da sua participação recente no torneio",
+    "certo": ", a única edição registrada pelo TSP",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "A sequência tem um detalhe que pesa: o time joga sempre no fim da tarde ou à noite, com horários que facilitam a presença do torcedor da cidade.",
+    "certo": "Os três jogos do time são no fim da tarde ou no início da noite.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "Agora volta com a vantagem de jogar na própria casa, o que muda o peso de cada rodada para quem quer repetir, ou superar, aquele desempenho.",
+    "certo": "Agora volta jogando na própria cidade, nas três rodadas.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "A Chapecoense é a referência do grupo: chegou",
+    "certo": "A Chapecoense chegou",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": " Para o torcedor, a última rodada, contra os catarinenses, tende a ser a mais decisiva.",
+    "certo": "",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Datas, horários, local, canal e histórico batem com a base (tabela FPF). Cortados: 'melhor campanha' (só há uma edição registrada) e trechos de opinião/previsão.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Regra 30: clube marcado é o anfitrião (Grêmio Prudente é o assunto do texto; ok)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Rio Branco-ES x Grêmio Prudente 3/1 17h15, Paulo Constantino",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Rio Branco-ES x Chapecoense 6/1 21h (último jogo do dia); x Bangu 9/1 15h",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: Rio Branco-ES 1ª fase 2025/2026; Prudente 3ª fase 2026; Chapecoense 3ª fase 2026/2023; Bangu 1ª fase 2026/2024",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave e ingressos conforme a base",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " É um retrospecto que deixa o time longe de ser favorito, mas o grupo dá espaço: dois dos quatro clubes avançam.",
+    "certo": " No Grupo 6, dois dos quatro clubes avançam.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "Para o torcedor capixaba, o confronto com o Bangu, na última rodada, pode ser o jogo que decide se a campanha deste ano será diferente.",
+    "certo": "",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": ", o que torna o duelo direto com o Rio Branco-ES equilibrado no papel.",
+    "certo": ", e o Rio Branco-ES encara o time fluminense na última rodada.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Fatos conferidos na base. Cortadas opinião negativa sobre o clube ('longe de ser favorito') e previsões.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Regra 30: o personagem é o Rio Branco-ES (clube de fora, sem slug); o campo 'clube' está no anfitrião 'prudente', que existe em clubes.json e times.json. Thiago pode trocar."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Nacional-SP x Patriotas, seg 4/1 8h45, Nicolau Alayon, primeiro jogo do Grupo 29",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nacional x São Bernardo 7/1 12h45; x Sport 10/1 15h",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico Nacional: 3ª fase 2026, 2ª 2023, 1ª 2025/2024/2022; Patriotas 1ª fase 2024; São Bernardo 2ª fase 2022; Sport 2ª 2026, 3ª 2025, 2ª 2024, quartas 2023, 3ª 2022",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nicolau Alayon sede de grupo nas 5 edições registradas; 8h45 é o horário mais cedo da tabela",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G29 x 2º G30, 12 ou 13/1",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " O resultado de 2026 é a melhor referência e mostra que a Barra Funda pode render mais do que o histórico geral sugere.",
+    "certo": " O resultado de 2026 é o mais recente do clube no torneio.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "O Nicolau Alayon também foi sede de um grupo nas cinco edições, o que dá ao time a familiaridade de quem conhece o gramado.",
+    "certo": "O Nicolau Alayon foi sede de grupo nas cinco edições registradas pelo TSP.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": "é o favorito natural: foi à 2ª fase em 2026",
+    "certo": "participou das cinco edições registradas: foi à 2ª fase em 2026",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortados 'favorito natural' e inferências de opinião.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Patriotas x Nacional-SP 4/1 8h45, Nicolau Alayon",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Patriotas x Sport 7/1 15h; x São Bernardo 10/1 12h45, todos no Alayon",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: Patriotas só 2024 (1ª fase); Nacional 3ª fase 2026; Sport quartas 2023, 3ª 2025/2022; São Bernardo 2ª 2022",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave e ingressos conforme a base",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Ou seja, o Patriotas chega com pouca bagagem no torneio e a tarefa de fazer um grupo difícil render, com o Sport e o dono da casa pela frente.",
+    "certo": "Ou seja, o Patriotas tem pouco histórico registrado no torneio e encara, no grupo, o Sport e o dono da casa.",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   },
+   {
+    "trecho": " Para o torcedor paranaense, a última rodada, contra os paulistas do ABC, é a que mais se aproxima de um duelo de igual para igual.",
+    "certo": "",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortada opinião sobre dificuldade do grupo e 'igual para igual'.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Regra 30: personagem é o Patriotas (sem slug); 'clube' = anfitrião 'nacional', que existe."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Meia-Noite x CSE 3/1 12h45, Galileu de Andrade Lopes, Patrocínio Paulista, primeiro jogo do Grupo 10",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "CSE x Cuiabá 6/1 15h; Coimbra x CSE 9/1 12h45",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico: CSE 1ª fase 2026/2022; Meia-Noite 2ª fase 2026; Cuiabá 3ª 2023, 2ª 2024/2026, 1ª 2025; Coimbra 3ª 2024, 1ª 2025",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Chave 1º G10 x 2º G9, 12 ou 13/1; ingressos",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para o torcedor do CSE, a estreia vale mais do que os números: um resultado positivo logo na primeira rodada muda o peso dos outros dois jogos.",
+    "certo": "",
+    "fonte": "api/copinha.json (base TSP, tabela FPF) ; https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33717"
+   }
+  ],
+  "motivo": "Todos os fatos batem com a base. Cortado parágrafo de opinião sem informação.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (print de lance da FPF ou card provisório).",
+    "Regra 30: personagem é o CSE (sem slug); 'clube' = anfitrião 'ec-meia-noite', que existe."
+   ],
+   "motivo": ""
+  }
+ }
+}

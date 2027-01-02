@@ -1,0 +1,244 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1, 14 rodadas, datas e mando de todos os jogos do Comercial (estreia 14/2 fora no Lemense; Barretos em casa 17/2; final 10/4 no Taquaritinga); 7 em casa e 7 fora; duas idas seguidas só na 5ª e 6ª",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/ ; dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro melhores de cada grupo às quartas; horários padrão domingo 16h/15h e quarta 20h/15h; mudança por TV ou PM; finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Leão do Norte é o apelido do Comercial",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Para um clube que passa por reconstrução dentro e fora de campo, é um começo com uma estreia a visitar e logo uma reação em casa, diante de um adversário do mesmo grupo.",
+    "certo": "É um começo com uma estreia fora e, logo em seguida, o primeiro jogo diante da própria torcida.",
+    "fonte": "reconstrução do clube não consta nas fontes"
+   },
+   {
+    "trecho": "com o Barretos, vizinho na região, em",
+    "certo": "com o Barretos em",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": " Quem fizer bem esses dois jogos ganha fôlego antes do mata-mata.",
+    "certo": "",
+    "fonte": "opinião sem fonte"
+   },
+   {
+    "trecho": "Pelo regulamento da FPF, os quatro melhores de cada grupo passam às quartas de final, e o último colocado de cada grupo é rebaixado.",
+    "certo": "Os quatro melhores de cada grupo passam às quartas de final, e os dois finalistas garantem o acesso à Série A3 de 2028.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Tabela confere com a base e a matéria de ribeirão. Cortados reconstrução do clube, vizinhança e opinião. Rebaixamento do último de cada grupo não consta na fonte acessível (página da FPF bloqueada) nem na base; removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto oficial do clube ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1; estreia em casa x VOCEM 14/2; Comercial fora 17/2 e em casa 21/3; Grêmio São-Carlense casa 21/2; Taquaritinga 28/2 fora; Lemense 3/3 fora; América casa 7/3; Tanabi fora 14/3; VOCEM fora 17/3; Grêmio fora 24/3; Taquaritinga casa 28/3; Lemense casa 31/3; América fora 4/4; Tanabi casa 10/4; 7 em casa e 7 fora",
+    "fonte": "dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro melhores de cada grupo às quartas; horários padrão domingo 16h/15h e quarta 20h/15h; mudança por TV ou PM; finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Touro (Touro do Vale) como apelido",
+    "fonte": "uso do site (times/matérias do repositório)",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Começar em casa pode dar o ritmo que o clube busca depois de uma pré-temporada com reforços, e terminar em casa deixa para a torcida uma decisão de classificação, caso o Barretos dependa do último jogo para entrar entre os quatro primeiros.",
+    "certo": "Começar em casa dá ao clube a chance de ganhar ritmo diante da torcida, e terminar em casa pode deixar a classificação para o último jogo, caso o Barretos dependa dele para entrar entre os quatro primeiros.",
+    "fonte": "pré-temporada com reforços não consta nas fontes"
+   },
+   {
+    "trecho": "é o teste mais claro de quanto o Barretos cresceu. Quem vencer as duas partidas abre vantagem na briga por vaga.",
+    "certo": "é um confronto direto dentro do Grupo 1: o Barretos visita o rival em fevereiro e o recebe em março.",
+    "fonte": "dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026)"
+   },
+   {
+    "trecho": "e o último de cada grupo é rebaixado, conforme o regulamento.",
+    "certo": "e os dois finalistas garantem o acesso à Série A3 de 2028.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Tabela confere. Cortados reforços e opinião sem base. Rebaixamento do último de cada grupo não consta na fonte acessível (página da FPF bloqueada) nem na base; removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto oficial do clube ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 2, 14 rodadas, datas e mando: estreia em casa x Desportivo Brasil 14/2; ECUS fora 17/2; Jacareí fora 21/2 e em casa 24/3; União Suzano casa 28/2 e fora 28/3; Jabaquara fora 3/3 e casa 31/3; Colorado Caieiras casa 7/3 e fora 4/4; Independente fora 14/3 e casa 10/4; 7 e 7",
+    "fonte": "dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "São Caetano disputou as semifinais da Série A4 em 2026 (contra a Penapolense)",
+    "fonte": "https://www.dgabc.com.br/Noticia/4315502/sao-caetano-conhece-datas-das-semifinais-do-paulista-a-4",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro melhores de cada grupo às quartas; horários padrão domingo 16h/15h e quarta 20h/15h; mudança por TV ou PM; finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "chega a 2027 com a obrigação de repetir a classificação e, se possível, ir além, num grupo em que o duelo com Jacareí e União Suzano, em ida e volta, pesa para quem quer terminar entre os quatro primeiros.",
+    "certo": "chega a 2027 com a meta natural de voltar ao mata-mata, num grupo em que os jogos de ida e volta contra Jacareí e União Suzano vão pesar na briga pelos quatro primeiros lugares.",
+    "fonte": "obrigação é opinião; o clube não declarou meta"
+   },
+   {
+    "trecho": "o último colocado de cada grupo cai, segundo o regulamento da FPF.",
+    "certo": "os dois finalistas sobem à Série A3 de 2028, segundo o regulamento da FPF.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   }
+  ],
+  "motivo": "Tabela confere. Corrigida a opinião e cortado o rebaixamento sem fonte. Rebaixamento do último de cada grupo não consta na fonte acessível (página da FPF bloqueada) nem na base; removido. Fonte do 2026 é do DGABC (20/04/2026).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto oficial do clube ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 1; estreia em casa x Grêmio São-Carlense 14/2; América fora 17/2; Lemense fora 21/2; Barretos casa 28/2; Tanabi fora 3/3; VOCEM casa 7/3; Comercial fora 14/3; Grêmio fora 17/3; América casa 21/3; Lemense casa 24/3; Barretos fora 28/3; Tanabi casa 31/3; VOCEM fora 4/4; Comercial casa 10/4; quartas 24 e 31/3 em casa; 5 rodadas de quarta no grupo; 7 e 7",
+    "fonte": "dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Quatro melhores de cada grupo às quartas; horários padrão domingo 16h/15h e quarta 20h/15h; mudança por TV ou PM; finalistas sobem à A3 de 2028",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O returno começa com a visita do Comercial, em 14 de março, e a ida ao Grêmio São-Carlense, em 17 de março.",
+    "certo": "O returno começa com a ida ao Comercial, em 14 de março, e a visita ao Grêmio São-Carlense, em 17 de março.",
+    "fonte": "dados/jogos/paulistao_a4.json (base TSP, tabela básica FPF 21/12/2026): Comercial x Taquaritinga em 14/3 (mando do Comercial)"
+   },
+   {
+    "trecho": "o último de cada grupo cai, segundo o regulamento.",
+    "certo": "os dois finalistas garantem o acesso à Série A3 de 2028.",
+    "fonte": "https://www.acidadeon.com/ribeiraopreto/esportes/comercial-conhece-tabela-do-paulista-a4-veja-as-datas/"
+   },
+   {
+    "trecho": "quando a briga pelas quatro vagas do mata-mata costuma esquentar.",
+    "certo": "quando as quatro vagas do mata-mata estão em jogo.",
+    "fonte": "opinião genérica"
+   }
+  ],
+  "motivo": "Erro factual: 14/3 é jogo fora no Comercial (o texto dizia visita do Comercial). Demais datas conferem. Rebaixamento do último de cada grupo não consta na fonte acessível (página da FPF bloqueada) nem na base; removido.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto oficial do clube ou card provisório)."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Corinthians Sub-17: 23 pts, 10 jogos, 7V 2E 1D, 37 GP, 6 GC, SG 31; São Paulo 24 pts e 34 GP; AD Centro Olímpico 23; Ferroviária 22; final Ferroviária 2x4 São Paulo em Jaú em 22/11; 8x0 no Flamengo em 17/5; 14 clubes e 55 jogos",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Feminino Sub-17, tabela FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sub-15: 4º, 21 pts em 11 jogos; Sub-20: 34 pts em 16 jogos",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o número mostra uma categoria que forma atletas prontas para subir ao Sub-20 e, depois, ao profissional.",
+    "certo": "o número mostra uma categoria competitiva dentro da base feminina do clube.",
+    "fonte": "afirmação sobre formação de atletas sem fonte"
+   },
+   {
+    "trecho": " Nomes de atletas e comissão técnica da categoria não foram incluídos por falta de confirmação em fonte oficial.",
+    "certo": "",
+    "fonte": "nota interna sem função para o leitor"
+   }
+  ],
+  "motivo": "Números conferem com a base da FPF. Cortados afirmação sem fonte e nota interna. Fonte Portal R3 não aberta; o placar da final consta na base da FPF.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_pendente_sem_agencia": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto oficial do clube ou print da FPF).",
+    "Categoria de menores (Sub-17): só números do time, sem nomes de atletas.",
+    "Base feminina: vai para Categorias de base (regra 19)."
+   ],
+   "motivo": ""
+  }
+ }
+}

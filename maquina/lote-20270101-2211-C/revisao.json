@@ -1,0 +1,301 @@
+{
+ "01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Bertinato, Larson, Luis Pacheco, Fabiano e Heittor treinam na Academia de Futebol desde segunda, 28/12",
+    "fonte": "https://palmeiras.com.br/noticias/grupo-do-inicio-do-paulista-se-reapresenta-e-bertinato-celebra-renovacao-comprovacao-do-meu-trabalho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo completo se reapresenta quarta, 6/1/2027",
+    "fonte": "https://palmeiras.com.br/noticias/grupo-do-inicio-do-paulista-se-reapresenta-e-bertinato-celebra-renovacao-comprovacao-do-meu-trabalho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bertinato renovou até o fim de junho de 2027; 'A renovação de contrato é a comprovação do meu trabalho'",
+    "fonte": "https://palmeiras.com.br/noticias/grupo-do-inicio-do-paulista-se-reapresenta-e-bertinato-celebra-renovacao-comprovacao-do-meu-trabalho/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Capivariano x Palmeiras, sábado 9/1, 20h30, Capivari (Estádio Carlos Colnaghi)",
+    "fonte": "https://www.gazetaesportiva.com/times/palmeiras/reapresentacao-palmeiras-paulistao-2027/ ; dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Cinco jogadores e o goleiro Bertinato já treinam na Academia de Futebol",
+    "certo": "Cinco jogadores, entre eles o goleiro Bertinato, já treinam na Academia de Futebol",
+    "fonte": "https://palmeiras.com.br/noticias/grupo-do-inicio-do-paulista-se-reapresenta-e-bertinato-celebra-renovacao-comprovacao-do-meu-trabalho/"
+   },
+   {
+    "trecho": ", mesmo sem ter somado minutos em campo",
+    "certo": "",
+    "fonte": "não consta nas fontes conferidas"
+   },
+   {
+    "trecho": " Por isso a reapresentação de parte do grupo antes do fim do ano faz diferença: quem já está na Academia chega à estreia com algumas semanas de trabalho a mais.",
+    "certo": "",
+    "fonte": "especulação sem fonte"
+   },
+   {
+    "trecho": "em horário nobre de sábado. O time que entrar em campo deve ter a presença de jogadores que iniciam a temporada em processo de readaptação, o que torna a estreia mais um teste de ritmo do que uma vitrine de entrosamento.",
+    "certo": "no sábado à noite.",
+    "fonte": "especulação sem fonte; Gazeta diz que os cinco são jovens da base e reservas"
+   }
+  ],
+  "motivo": "Fatos e datas conferidos. Corrigida a contagem do subtítulo (eram cinco no total, não seis) e cortados trechos de especulação e um dado não confirmado.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente honesta: arquivo do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação sábado 2/1 no CT Joaquim Grava",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians x Novorizontino sábado 9/1, 16h, Neo Química Arena, 1ª rodada",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/ ; dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Programação montada pela diretoria executiva de futebol com a comissão técnica",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Sem confronto entre os dois no Paulistão 2026",
+    "fonte": "dados/jogos/paulistao_a1_2026.json (recorte da base TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": ", um intervalo curto para um time que recomeça do zero o trabalho físico e tático",
+    "certo": "",
+    "fonte": "opinião sem fonte"
+   },
+   {
+    "trecho": "Esse tipo de calendário costuma transformar as primeiras rodadas do estadual em parte da pré-temporada. Para o torcedor, vale olhar mais a evolução do time ao longo de janeiro do que o resultado isolado de uma partida.",
+    "certo": "Para o torcedor, o início de janeiro será de acompanhar a preparação do time de perto.",
+    "fonte": "generalização sem fonte"
+   },
+   {
+    "trecho": "As duas equipes não se enfrentaram no Paulistão de 2026, segundo a base do TSP, então não há retrospecto recente no estadual para servir de referência.",
+    "certo": "Pela base do TSP, as duas equipes não se enfrentaram no Paulistão de 2026.",
+    "fonte": "dados/jogos/paulistao_a1_2026.json"
+   }
+  ],
+  "motivo": "Fatos conferidos. Cortadas generalizações sem fonte; texto da base mantido como recorte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente honesta: arquivo do clube ou Commons)."
+   ],
+   "motivo": ""
+  }
+ },
+ "03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Apresentação presencial do elenco em 4/1 em Atibaia; pré-temporada lá",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras nos gramados da Vila Belmiro e do CT Rei Pelé; Vila Belmiro volta na 2ª quinzena de fevereiro",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Guarani domingo 10/1, 16h, Martins Pereira, São José dos Campos",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/ ; dados/jogos/paulistao_a1.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Primeiro de Maio descartado: não atendia exigências da FPF (certificados dos bombeiros pendentes)",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia de 2026: Santos 2x1 Novorizontino, 10/1/2026, 16h, Vila Belmiro",
+    "fonte": "dados/jogos/paulistao_a1_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "onde o clube fará a pré-temporada porque a Vila Belmiro e o CT Rei Pelé estão em obras.",
+    "certo": "onde o clube fará a pré-temporada. A Vila Belmiro e o CT Rei Pelé estão em obras nos gramados.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "Com as obras na Vila Belmiro e no CT Rei Pelé, o clube precisou procurar outro endereço para reunir o grupo. Atibaia foi a escolha, e é ali que o elenco se reúne pela primeira vez de forma presencial, depois de um período de trabalho remoto e individualizado nas últimas semanas.",
+    "certo": "A Vila Belmiro e o CT Rei Pelé estão com obras nos gramados, e a Vila só deve voltar a receber jogos na segunda quinzena de fevereiro. Em Atibaia, o elenco se reúne pela primeira vez de forma presencial.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/"
+   },
+   {
+    "trecho": "Desta vez, o mando de campo será em território alheio.",
+    "certo": "Desta vez, o jogo será fora da Vila Belmiro.",
+    "fonte": "dados/jogos/paulistao_a1_2026.json"
+   }
+  ],
+  "motivo": "Fatos conferidos. Removido 'trabalho remoto' (não consta na fonte) e o nexo causal Atibaia/obras, que a fonte não afirma.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente honesta: arquivo do clube ou Commons).",
+    "Fonte única (Gazeta Esportiva), confiável."
+   ],
+   "motivo": ""
+  }
+ },
+ "04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "217 votos a favor, 2 abstenções, 219 conselheiros",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Receita R$ 789,3 mi; despesa R$ 867,4 mi; déficit R$ 78,1 mi; futebol R$ 545 mi; venda de jogadores R$ 123 mi",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Metas: semifinal do Paulistão, quartas da Sul-Americana e Copa do Brasil, top 8 no Brasileirão",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Naming rights Mondelez termina em janeiro sem renovação; fim do patrocínio master Superbet; 3 empréstimos (Bradesco, Daycoval, BMG) somando R$ 106,8 mi; dívida projetada R$ 1,165 bi; aprovado com ressalvas",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Marcelo Portugal Gouvêa presidente eleito; Rafael Guanaes técnico",
+    "fonte": "https://www.gazetaesportiva.com/times/sao-paulo/conselho-sao-paulo-aprova-orcamento-2027/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": " e servem para ajustar o fluxo de caixa de fim de ano",
+    "certo": "",
+    "fonte": "finalidade não consta na fonte"
+   },
+   {
+    "trecho": "É um recado de expectativa moderada, coerente com um ano de reajuste financeiro.",
+    "certo": "",
+    "fonte": "opinião sem fonte"
+   }
+  ],
+  "motivo": "Números e nomes conferidos. Cortados a finalidade dos empréstimos e uma opinião sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente honesta: arquivo do clube ou Commons).",
+    "Tema financeiro (déficit e dívida): texto só com números da fonte, sem adjetivo.",
+    "Fonte única (Gazeta Esportiva), confiável."
+   ],
+   "motivo": ""
+  }
+ },
+ "05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Guarani Sub-17: 58 pts, 24 jogos, 19V 1E 4D, 58 GP, 15 GC",
+    "fonte": "dados/fpf_base/resumo_2026.json (Paulista Sub-17, FPF)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeonato com 93 times e 780 jogos; 25/04 a 05/12/2026",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras 77/27, Bragantino 69/27, Ibrachina 60/26, São Paulo 56, Corinthians 51, Sfera 51, Mirassol 49 (22 jogos)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Palmeiras x Bragantino na final (jogos 29/11 e 05/12)",
+    "fonte": "dados/fpf_base/resumo_2026.json",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "e terminou entre as quatro melhores campanhas da categoria.",
+    "certo": "e ficou em 4º lugar no ranking de pontos da fase registrada pela FPF.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "A defesa é o dado que mais chama atenção: uma média de menos de um gol sofrido por jogo (0,6) em um campeonato de grande volume de partidas.",
+    "certo": "A defesa sofreu em média 0,6 gol por jogo.",
+    "fonte": "15/24 = 0,625 (dados/fpf_base/resumo_2026.json)"
+   },
+   {
+    "trecho": "Em um estado em que os grandes clubes dominam as categorias de base, ficar entre os quatro primeiros do ranking de pontos mostra que o trabalho de formação em Campinas tem competitividade. Para o torcedor, é um indicativo de que a próxima geração de jogadores do clube chega ao profissional com rodagem em campeonato forte.",
+    "certo": "Para o torcedor, é um retrato da base do Bugre em 2026: quarta melhor pontuação do ranking, à frente de São Paulo e Corinthians, com menos jogos disputados do que eles. Os números são um recorte da base do TSP, com dados da Federação Paulista.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "O Guarani teve menos jogos na conta, 24, o que explica parte da diferença na pontuação.",
+    "certo": "O Guarani somou 24 jogos nesse ranking, contra 27 de Palmeiras e Bragantino.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   },
+   {
+    "trecho": "todos com mais partidas disputadas.",
+    "certo": "com 26, 24, 24 e 22 jogos, respectivamente.",
+    "fonte": "dados/fpf_base/resumo_2026.json"
+   }
+  ],
+  "motivo": "Números batem com a base FPF. Corrigidos: 'ficou atrás ... Ibrachina' ok, mas 'todos com mais partidas' era falso (Corinthians e Sfera 24, Mirassol 22), 'entre abril e dezembro' ok; cortada opinião; ranking apresentado como recorte da base (regra 16). Atenção: Guarani não aparece como finalista.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto ainda pendente (foto_pendente honesta: arquivo do clube ou Commons).",
+    "Número da base FPF (recorte, regra 16); fonte única é a tabela da FPF."
+   ],
+   "motivo": ""
+  }
+ }
+}
