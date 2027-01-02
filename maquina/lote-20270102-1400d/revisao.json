@@ -1,0 +1,36 @@
+{
+ "D3-01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Volta 1x0, gol de João Marcelo, 11' do 2º tempo, de fora da área; agregado 5x2; 5º título (2011, 2012, 2013, 2017)",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo 0x0, pênalti de Igor Ferreira aos 17' do 2º tempo defendido pelo goleiro Miguel, I9 precisava de 3 gols (ou 2 para pênaltis)",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/corinthians-i9-final-paulista-sub13-2026.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 4x2 em 28/11; recorte TSP: 24 jogos, 70 pts, 23V 1E, 103x7, 87 times, 664 jogos, de 04/04 a 05/12",
+    "fonte": "dados/fpf_base/resumo_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem; recorte da base está explícito (regra 16); texto natural; só futebol; foto provisória autorizada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "categoria de base (sub-13): só nomes de atletas por primeiro nome/sobrenome conforme fonte; sem dados pessoais"
+   ],
+   "motivo": ""
+  }
+ }
+}

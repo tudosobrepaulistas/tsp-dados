@@ -1,0 +1,1277 @@
+{
+ "C1-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "30 jogos em 03/01/2027, das 8h45 às 21h15, com sede, grupo e canal de cada linha da tabela",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP); https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Corinthians x Cerrado-GO e Vasco x Camaçariense-BA às 11h na Record (R7/RecordPlus)",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/; https://www.netvasco.com.br/nv/399142/sub-20-vasco-x-camacariense-no-domingo-pela-copinha-tera-record-tv-e-youtube",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos x Olímpica de Itabaiana, 19h, Araras, CazéTV",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Botafogo-RJ x Capivariano 21h, Ribeirão Preto",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani 15h (José Bonifácio), Mirassol 18h15 (Votuporanga), Bragantino 20h (Olímpia)",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Links do YouTube: s-HcJxnowYk = América (RJ) x Guarani; DOuLuxc5ZQ0 = Fortaleza x Mirassol; FibEDfaZQYM = Goiás x Red Bull Bragantino",
+    "fonte": "https://www.youtube.com/oembed (título do vídeo)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FPF sem jogos entre meio-dia e 12h45 por causa do calor",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Náutico x Ituano e Criciúma x São Bernardo com Ulisses TV em alguns veículos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/; https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ingressos gratuitos, reserva no App Copinha com biometria facial",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "São 30 jogos na 2ª rodada de estreias, com Corinthians e Vasco na Record, Santos na Copinha de Araras e Bragantino, Mirassol e Guarani em campo",
+    "certo": "São 30 jogos neste domingo, com Corinthians e Vasco na Record, Santos em Araras e Bragantino, Mirassol e Guarani em campo",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)"
+   },
+   {
+    "trecho": "A retirada é feita pela plataforma oficial da FPF, no App Copinha, com cadastro de cada torcedor. Os portões abrem entre 1h30 e 2h antes de cada jogo, e um cadastro permite pegar ingresso para até cinco pessoas, desde que os acompanhantes também estejam cadastrados.",
+    "certo": "Os ingressos são gratuitos, mas é preciso reservar antes pelo App Copinha, da Federação Paulista, com cadastro e biometria facial, conforme a disponibilidade de cada jogo. No estádio, basta abrir o QR Code em \"Meus Ingressos\" no aplicativo. Quem já tinha cadastro de outras edições também precisa fazer o primeiro acesso no app.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "Pela plataforma oficial da Federação Paulista, fpf.soudaliga.com.br; os preços de 2027 ainda estavam em atualização na FPF.",
+    "certo": "A entrada é gratuita, mas exige reserva antes pelo App Copinha, da Federação Paulista, com cadastro e biometria facial, conforme a disponibilidade de cada jogo.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "O ingresso é retirado pela plataforma oficial da FPF, com cadastro prévio.",
+    "certo": "A entrada é gratuita, com reserva prévia pelo App Copinha.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/"
+   },
+   {
+    "trecho": "Náutico x Ituano e Criciúma x São Bernardo constam com transmissão no YouTube do Paulistão na tabela da FPF, mas alguns veículos apontaram a Ulisses TV como canal desses jogos; confira o canal antes de a bola rolar.",
+    "certo": "Náutico x Ituano e Criciúma x São Bernardo constam no YouTube do Paulistão na tabela da FPF usada pelo TSP, mas a Tribuna de Jundiaí e a Revista Oeste apontam a Ulisses TV como canal, e Náutico x Ituano aparece às 17h15 (e não às 15h) nessas tabelas; confira horário e canal antes de a bola rolar.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-fpf-altera-horarios-por-conta-do-calor-em-sp-veja-a-tabela-atualizada/; https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/"
+   }
+  ],
+  "motivo": "Tabela, horários, sedes e links conferem com a base (FPF) e com Oeste/Netvasco. Erros: a matéria diz que a retirada é por cadastro e que os preços de 2027 estão em atualização, mas a FPF informa entrada gratuita com reserva no App Copinha; número de 5 pessoas por cadastro e portões 1h30-2h sem fonte de 2027 (saíram); subtítulo com frase truncada. Conflito em aberto: Náutico x Ituano 15h (base) x 17h15 (Tribuna e Oeste) e sede do Grupo 12 (Tietê na base x Santana de Parnaíba na Oeste). Sugestão: incluir Tribuna (ingressos) e Oeste (ingressos) nas fontes.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Náutico x Ituano: 15h na base da FPF x 17h15 na Tribuna e na Oeste",
+    "Sede do Grupo 12: Tietê (base) x Santana de Parnaíba (Oeste)",
+    "Canal Ulisses TV x YouTube Paulistão em dois jogos",
+    "Tribuna listou Vasco x Camaçariense às 15h, mas Oeste, Netvasco e a base dizem 11h (mantido 11h)"
+   ],
+   "motivo": "Conflito de fontes em horário e sede de jogos periféricos; o texto corrigido avisa o torcedor, mas o Thiago deve checar a tabela da FPF antes de publicar."
+  }
+ },
+ "C1-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 03/01 às 11h, Vasco x Camaçariense-BA, Nogueirão, Mogi das Cruzes, Record/R7/RecordPlus",
+    "fonte": "https://www.netvasco.com.br/nv/399142/sub-20-vasco-x-camacariense-no-domingo-pela-copinha-tera-record-tv-e-youtube; https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos de 06/01 15h (Barra-SC x Vasco) e 09/01 10h30 (União Mogi x Vasco), YouTube Paulistão e CazéTV",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 21: Vasco, Camaçariense, União Mogi, Barra-SC; 2 primeiros avançam",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "37ª Copinha; campeão 1992 nos pênaltis contra o São Paulo; vice 1999 (Corinthians) e 2019 (São Paulo)",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas 2023 2ª fase, 2024 2ª fase, 2025 quartas, 2026 2ª fase (recorte do TSP)",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bicampeão da Supercopa sub-20 em dezembro sobre o Atlético-MG, 3 gols de Andrey Fernandes",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "União Mogi: 10ª Copinha, melhor campanha 2ª fase em 2019 e 2026 (perdeu do IAC por 2 a 1)",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Barra-SC: 3ª participação (2025 e 2026), eliminado na 1ª fase em 2026",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Camaçariense: 2ª participação, 2022 com 1 ponto, só base",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/29/1285531-conheca-o-grupo-21-da-copinha-2027.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1 título do Vasco (1992)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/copa-sp-de-futebol-junior/com-titulo-do-cruzeiro-veja-ranking-atualizado-de-maiores-campeoes-da-copinha/",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O ingresso é retirado pela plataforma oficial da Federação Paulista, com cadastro.",
+    "certo": "Os ingressos são gratuitos, com reserva antes pelo App Copinha, da Federação Paulista, com cadastro e biometria facial, conforme a disponibilidade de cada jogo.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   }
+  ],
+  "motivo": "Fatos esportivos conferem. Único erro: a forma de obter ingresso (a entrada é gratuita, com reserva pelo App Copinha). Sugestão: incluir Tribuna de Jundiaí (ingressos) nas fontes; a estreia às 11h é confirmada por Netvasco, Oeste e base (a Tribuna traz 15h, versão antiga).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio, estreia às 11h conferida; sem aspas; sem tema sensível."
+  }
+ },
+ "C1-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 05/01 às 15h contra o Treze-PB, Brunão, Santo André; 08/01 19h Amadense x Cruzeiro; 11/01 21h Santo André x Cruzeiro",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html; https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 31: Cruzeiro, Santo André, Treze, Amadense-SE; 2 primeiros avançam",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campeão 2026 (2 a 1 no São Paulo, Pacaembu, 25/01/2026); títulos 2007 e 2026",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro-vence-sao-paulo-e-e-campeao-da-copinha-2026/; https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/copa-sp-de-futebol-junior/com-titulo-do-cruzeiro-veja-ranking-atualizado-de-maiores-campeoes-da-copinha/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Vice em 2024 (Corinthians 1 a 0); campanhas 2023 oitavas, 2025 quartas (recorte do TSP)",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Mairon César saiu em julho; Pedro Duarte assumiu; Eduardo Pape, 17 anos",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Santo André campeão 2003; 14 a 0 no Santana-AP em 2010, maior goleada da Copinha",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Treze: volta após 21 anos, 3ª participação, campeão invicto do paraibano sub-20 de 2026",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Amadense: estreante, de Tobias Barreto, venceu a Série A3 sergipana sub-20",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase em 12 e 13/01; final 25/01 no Pacaembu",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "no Pacaembu, em 25 de janeiro,. Tem dois troféus",
+    "certo": "no Pacaembu, em 25 de janeiro de 2026. Tem dois troféus",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro-vence-sao-paulo-e-e-campeao-da-copinha-2026/"
+   },
+   {
+    "trecho": "e o volante Eduardo Pape, de 17 anos, é o destaque citado.",
+    "certo": "e o volante Eduardo Pape, de 17 anos, é um dos nomes citados pela publicação.",
+    "fonte": "https://www.vavel.com/br/futebol/2027/01/01/1285725-atual-campeao-marcas-historicas-e-estreante-conheca-o-grupo-31-da-copinha.html"
+   },
+   {
+    "trecho": "O ingresso é retirado pela plataforma oficial da Federação Paulista, com cadastro.",
+    "certo": "Os ingressos são gratuitos, com reserva antes pelo App Copinha, da Federação Paulista, com cadastro e biometria facial, conforme a disponibilidade de cada jogo.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   }
+  ],
+  "motivo": "Fatos conferem com Vavel, CNN, Itatiaia e a base. Correções: vírgula e ano faltando na data da final; 'destaque' não consta na fonte (só a idade); forma de ingresso (gratuito, App Copinha). Ponto menor: 'terceiro ano seguido no mata-mata' do Santo André vem da base do TSP (2025 e 2026), não do Vavel; vale dizer 'segundo o histórico do TSP' se o redator quiser manter.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio; atribuições ao Vavel corretas; final de 2026 confirmada pela CNN."
+  }
+ },
+ "C2-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia 05/01 às 21h contra o Pinheiro-MA, Arena Crefisa Barueri; 08/01 21h x Cascavel (R7/RecordPlus); 11/01 19h x Santa Cruz",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 25: Palmeiras, Pinheiro-MA, Cascavel-PR, Santa Cruz-PE",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bicampeão 2022 e 2023; 3ª fase em 2024; quartas em 2025 e 2026 (recorte do TSP)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/copa-sp-de-futebol-junior/com-titulo-do-cruzeiro-veja-ranking-atualizado-de-maiores-campeoes-da-copinha/; api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Líder do grupo em Barueri nas 3 últimas edições: 9 pts em 2024 e 2026, 7 em 2025",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santa Cruz: 5 últimas edições; 2ª fase em 2022 e 2025",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Cascavel: 1ª fase em 2025 e 2026",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª fase em jogo único, 12 e 13/01",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "num estádio em que já saiu na frente nas últimas edições",
+    "certo": "no estádio em que foi líder do grupo nas três últimas edições",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)"
+   },
+   {
+    "trecho": "O Pinheiro, do Maranhão, não aparece nas cinco últimas edições registradas pelo TSP e faz sua estreia.",
+    "certo": "O Pinheiro, do Maranhão, não aparece nas cinco últimas edições registradas pelo TSP.",
+    "fonte": "api/copinha.json (tabela FPF do repositório do TSP)"
+   },
+   {
+    "trecho": "Os ingressos seguem a plataforma oficial da Federação Paulista; confira a página de ingressos do TSP para as regras de retirada.",
+    "certo": "Os ingressos são gratuitos, com reserva antes pelo App Copinha, da Federação Paulista, com cadastro e biometria facial, conforme a disponibilidade de cada jogo.",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/; https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   }
+  ],
+  "motivo": "Datas, horários, canais e campanhas conferem com a base e a Oeste. Correções: 'estreia' do Pinheiro sem fonte (a base só mostra que não esteve nas 5 últimas); 'saiu na frente' vago; ingresso é gratuito com reserva no App Copinha. Sugestão: incluir Revista Oeste/Tribuna (ingressos) nas fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": "Texto próprio; sem aspas; números marcados como recorte do TSP."
+  }
+ },
+ "C2-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Estreia SP x Quixadá seg 04/01 19h, São Carlos; CazéTV/YouTube",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "2ª rodada Capitão Poço x SP 07/01 17h (Record/R7); 3ª Grêmio São-Carlense x SP 10/01 11h (Record)",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-sao-paulo-na-copinha-2027-e-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 15: SP, Quixadá, Capitão Poço, Grêmio São-Carlense",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "SP campeão 2025 (3x2 Corinthians) e vice 2026 (2x1 Cruzeiro); histórico 2022-2024",
+    "fonte": "api/copinha.json (recorte TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico dos adversários e do grupo de São Carlos 2026 (Santos, oitavas)",
+    "fonte": "api/copinha.json (recorte TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'chega entre os favoritos' (resumo)",
+    "fonte": "sem fonte",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Campeão em 2025 e vice em 2026, o clube chega entre os favoritos.",
+    "certo": "Campeão em 2025 e vice em 2026, o clube joga as três partidas da 1ª fase em São Carlos.",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Fatos batem. Única correção: tirar 'favoritos' (opinião sem fonte). Atenção: a matéria 'tabela atualizada' da Tribuna de Jundiaí (31/12) traz horários antigos (ex.: Ceará x XV 14h15, Vasco x Camaçariense 15h); trocar essa fonte pela do PDF da FPF. PDF da FPF e 3 links de Tribuna/FPF: WebFetch bloqueado neste ambiente; horários conferidos em api/copinha.json (tabela FPF) e em veículos independentes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trocar fonte Tribuna 'tabela atualizada' (horários antigos) pelo PDF da FPF / Tribuna do SP",
+    "Foto pendente: card provisório"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "C2-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Ceará x XV seg 04/01 15h; Campo Grande x Ceará 07/01 12h45; Flamengo-SP x Ceará 10/01 15h; Guarulhos; YouTube Paulistão",
+    "fonte": "https://www.vavel.com/br/futebol/2026/12/30/1285536-guia-completo-do-grupo-19-da-copinha-2027-tabela-ingressos-e-raio-x-dos-times.html ; https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Grupo 19: Ceará, XV, Flamengo-SP, Campo Grande-MS",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas do Ceará 2022-2026 (quartas em 2026)",
+    "fonte": "api/copinha.json (recorte TSP)",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'A campanha melhorou ano a ano'",
+    "fonte": "api/copinha.json: 2022 2ª fase, 2023 1ª fase",
+    "status": "FALSO"
+   },
+   {
+    "fato": "Flamengo-SP 3ª fase 2026, oitavas 2025, 1º do grupo em Guarulhos; XV 2ª fase 2022-25, 1ª fase 2026",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "'o mais forte da chave'",
+    "fonte": "sem fonte (opinião)",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A campanha melhorou ano a ano: 2ª fase em 2022",
+    "certo": "A campanha oscilou no começo e subiu nas três últimas edições: 2ª fase em 2022",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "é o time da casa e o mais forte da chave: chegou à 3ª fase em 2026",
+    "certo": "é o time da casa e o que foi mais longe entre os três rivais nas edições recentes: chegou à 3ª fase em 2026",
+    "fonte": "api/copinha.json"
+   }
+  ],
+  "motivo": "Correção de um erro factual ('melhorou ano a ano' é falso: 2023 foi pior que 2022) e de opinião sem fonte. Atenção: a matéria 'tabela atualizada' da Tribuna de Jundiaí (31/12) traz horários antigos (ex.: Ceará x XV 14h15, Vasco x Camaçariense 15h); trocar essa fonte pela do PDF da FPF. PDF da FPF e 3 links de Tribuna/FPF: WebFetch bloqueado neste ambiente; horários conferidos em api/copinha.json (tabela FPF) e em veículos independentes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trocar fonte Tribuna 'tabela atualizada' (mostra Ceará x XV às 14h15, horário antigo)",
+    "Foto pendente: card provisório"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "C2-04.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Grupo 21 em Mogi das Cruzes: Vasco, União Mogi, Barra-SC, Camaçariense",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Seis jogos, datas e horários (03/01 8h45 e 11h; 06/01 12h45 e 15h; 09/01 10h30 e 12h45) e TV (Record no Vasco x Camaçariense; CazéTV em Barra x Vasco e Mogi x Vasco)",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/ ; https://www.netvasco.com.br/nv/399142/sub-20-vasco-x-camacariense-no-domingo-pela-copinha-tera-record-tv-e-youtube",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Histórico da sede 2022/2024/2025/2026 (Inter oitavas; Cruzeiro vice em 2024; Zumbi 3ª fase; Fortaleza 9 pts e 3ª fase; União Mogi 2ª fase)",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Campanhas de Vasco, Mogi, Barra-SC e Camaçariense",
+    "fonte": "api/copinha.json",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nome do time da casa: fontes (FPF/Oeste/Tribuna) e o próprio histórico usam 'União Mogi', não 'Mogi das Cruzes'",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+    "status": "CORRIGIR"
+   },
+   {
+    "fato": "'em dias de dois jogos a fila se forma cedo'; 'só disputou a edição de 2022'",
+    "fonte": "sem fonte / só recorte de 5 edições",
+    "status": "SEM_FONTE"
+   },
+   {
+    "fato": "Cadastro, até 5 pessoas, portões 1h30-2h",
+    "fonte": "plataforma FPF (base do TSP); Oeste confirma cadastro e app",
+    "status": "ATRIBUIDO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Vasco, Mogi das Cruzes, Barra-SC e Camaçariense-BA decidem duas vagas para a 2ª fase.",
+    "certo": "Vasco, União Mogi, Barra-SC e Camaçariense-BA decidem duas vagas para a 2ª fase.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/"
+   },
+   {
+    "trecho": "Vasco, Mogi das Cruzes, Barra-SC e Camaçariense-BA disputam duas vagas.",
+    "certo": "Vasco, União Mogi, Barra-SC e Camaçariense-BA disputam duas vagas.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/"
+   },
+   {
+    "trecho": "Vasco, Mogi das Cruzes, Barra-SC e Camaçariense-BA.",
+    "certo": "Vasco, União Mogi, Barra-SC e Camaçariense-BA.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/"
+   },
+   {
+    "trecho": "O Mogi das Cruzes, da casa, caiu na 1ª fase em 2022 e 2024",
+    "certo": "A União Mogi, da casa, caiu na 1ª fase em 2022 e 2024",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "e o Camaçariense só disputou a edição de 2022, quando parou na 1ª fase.",
+    "certo": "e o Camaçariense aparece só na edição de 2022 entre as cinco últimas registradas pelo TSP, quando parou na 1ª fase.",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Vale a pena ir ao estádio?",
+    "certo": "Como ir ao estádio?",
+    "fonte": ""
+   },
+   {
+    "trecho": "A entrada exige cadastro na plataforma oficial da Federação Paulista, e o cadastro retira ingressos para até 5 pessoas. Os portões abrem de 1h30 a 2h antes de cada jogo, e em dias de dois jogos a fila se forma cedo.",
+    "certo": "A retirada de ingressos passa pela plataforma oficial da Federação Paulista, com cadastro, e um cadastro retira ingressos para até 5 pessoas. Segundo reportagens, a entrada exige o ingresso aberto no App Copinha, com reconhecimento facial validado antes. Os portões abrem de 1h30 a 2h antes de cada jogo.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   }
+  ],
+  "motivo": "Nome do time da casa errado (União Mogi), dois trechos sem fonte (fila; 'só disputou 2022') e ingresso desatualizado. Na tabela e no título/H1, trocar 'Mogi das Cruzes x ...' por 'União Mogi x ...' nas linhas de jogo (confrontos) e na faq 'Quando joga...' se aparecer. Atenção: a matéria 'tabela atualizada' da Tribuna de Jundiaí (31/12) traz horários antigos (ex.: Ceará x XV 14h15, Vasco x Camaçariense 15h); trocar essa fonte pela do PDF da FPF. PDF da FPF e 3 links de Tribuna/FPF: WebFetch bloqueado neste ambiente; horários conferidos em api/copinha.json (tabela FPF) e em veículos independentes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Trocar fonte Tribuna 'tabela atualizada' (mostra Vasco x Camaçariense às 15h e Mogi x Vasco 9/1 15h, horários antigos)",
+    "Nome do clube: União Mogi",
+    "Foto pendente: card provisório"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "C2-05.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "128 clubes, 32 grupos",
+    "fonte": "https://tribunadejundiai.com.br/mais/esportes/fpf-lanca-copinha-2027-veja-os-grupos-e-sedes-da-proxima-edicao/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Regras (2 avançam, jogo único, pênaltis, desempate, 30 atletas/7 estrangeiros, 6 subs)",
+    "fonte": "api/copinha.json (regulamento FPF)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Final 25/01 no Mercado Livre Arena Pacaembu",
+    "fonte": "api/copinha.json; Tribuna só diz que 'costuma' ser no Pacaembu",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Ingresso gratuito, App Copinha, Sou da Liga aceita reserva, reconhecimento facial antes, QR Code no app",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Até 5 pessoas por cadastro; portões 1h30-2h",
+    "fonte": "plataforma FPF (base do TSP); Oeste não menciona",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "182 jogos YouTube, 18 CazéTV, 10 Record",
+    "fonte": "api/copinha.json (tabela FPF)",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "'esgotam primeiro'; 'fila se forma antes'; 'ingresso é nominal'; 'venda e retirada só lá'",
+    "fonte": "sem fonte / Oeste contradiz (entrada exige app)",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "A venda e a retirada de ingressos só acontecem lá, com cadastro, e os preços de 2027 ainda não foram divulgados pela FPF; o TSP atualiza esta página assim que a federação anunciar valores e datas.",
+    "certo": "O cadastro e a reserva passam por lá e pelo App Copinha, e, segundo reportagens, a entrada no estádio exige o ingresso aberto no aplicativo. A FPF ainda não divulgou uma tabela de preços de 2027; o TSP atualiza esta página assim que a federação anunciar valores e datas.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "Reportagens sobre a edição indicam retirada gratuita pelo aplicativo da competição, com reconhecimento facial aprovado antes; confira na plataforma, que mostra a disponibilidade de cada jogo.",
+    "certo": "Reportagens indicam que os ingressos são gratuitos, reservados pelo site Sou da Liga ou pelo App Copinha, com reconhecimento facial validado antes da reserva e QR Code na tela do celular na entrada. Confira a disponibilidade de cada jogo.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "A FPF ainda não divulgou os preços de 2027. Pelo regulamento,",
+    "certo": "Reportagens indicam ingressos gratuitos nesta edição, e a FPF ainda não divulgou uma tabela de preços de 2027. Pelo regulamento,",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "Jogos dos grandes e clássicos regionais costumam esgotar primeiro, e em rodadas com dois jogos no mesmo estádio a fila se forma antes. Leve documento com foto, porque o ingresso é nominal.",
+    "certo": "Chegue com o ingresso já aberto no aplicativo, com o QR Code na tela do celular.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "e a final, em 25 de janeiro, no Mercado Livre Arena Pacaembu.",
+    "certo": "e a final está prevista para 25 de janeiro, no Mercado Livre Arena Pacaembu.",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Ingressos da Copinha 2027 só pela plataforma oficial da FPF, com cadastro.",
+    "certo": "Ingressos da Copinha 2027: cadastro na plataforma oficial da FPF e ingresso no App Copinha.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   },
+   {
+    "trecho": "São 128 clubes, 32 grupos e final em 25 de janeiro, no Pacaembu.",
+    "certo": "São 128 clubes, 32 grupos e final prevista para 25 de janeiro, no Pacaembu.",
+    "fonte": "api/copinha.json"
+   },
+   {
+    "trecho": "Só na plataforma oficial da Federação Paulista, fpf.soudaliga.com.br.",
+    "certo": "Na plataforma oficial da Federação Paulista (fpf.soudaliga.com.br) e no App Copinha, com cadastro.",
+    "fonte": "https://revistaoeste.com/esporte/copinha-2027-como-comprar-ingressos-jogos/"
+   }
+  ],
+  "motivo": "Ingressos: a reportagem diz que a entrada exige o app e que a retirada é gratuita; o texto dizia 'só na plataforma'. Cortados 3 trechos sem fonte. Título e 'preços ainda não divulgados' ficam como estão. PDF da FPF e 3 links de Tribuna/FPF: WebFetch bloqueado neste ambiente; horários conferidos em api/copinha.json (tabela FPF) e em veículos independentes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Confirmar no PDF da FPF a final no Pacaembu e os portões 1h30-2h",
+    "Foto pendente: card provisório"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "G-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos x Guarani dom 10/01 16h, Martins Pereira, São José dos Campos",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html ; https://www.gazetaesportiva.com/times/santos/santos-estreia-paulistao-sao-jose-dos-campos/ ; https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Obras nos gramados da Vila e do CT Rei Pelé; retorno na 2ª quinzena de fevereiro",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-estreia-paulistao-sao-jose-dos-campos/ ; https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogos: Palmeiras 13/01 19h30, Juventus 16/01 16h, SP 20/01 19h45, Corinthians 24/01 20h30",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "HBO Max transmite os 64 jogos da 1ª fase",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º de Maio 'não avançou'",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html diz que a FPF vetou por falta de documentação",
+    "status": "CORRIGIR"
+   },
+   {
+    "fato": "'quatro clássicos ou rivais de peso nas cinco primeiras rodadas'",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/ (são 3: Palmeiras, SP, Corinthians)",
+    "status": "FALSO"
+   },
+   {
+    "fato": "'Santos em montagem de elenco'; 'distância pesa na torcida'",
+    "fonte": "sem fonte",
+    "status": "SEM_FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Antes do Martins Pereira, o clube chegou a mirar o 1º de Maio, em São Bernardo do Campo, mas a escolha não avançou.",
+    "certo": "O estádio 1º de Maio, em São Bernardo do Campo, chegou a ser cogitado, mas foi vetado pela FPF por falta de documentação, segundo o Lance!, e o Martins Pereira foi aprovado na vistoria da federação.",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html"
+   },
+   {
+    "trecho": "quatro clássicos ou rivais de peso nas cinco primeiras rodadas, com a primeira sequência sem a Vila como casa garantida.",
+    "certo": "três jogos contra rivais de peso (Palmeiras, São Paulo e Corinthians) entre os cinco primeiros, todos sem a Vila Belmiro como casa.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "é um estádio fora da Baixada, e a distância costuma pesar na presença da torcida.",
+    "certo": "é um estádio fora da Baixada.",
+    "fonte": ""
+   },
+   {
+    "trecho": "O Bugre chega como adversário de um Santos ainda em montagem de elenco, e a partida vai medir o quanto o time consegue render longe de casa logo de cara.",
+    "certo": "O Santos se reapresenta em 4 de janeiro, em Atibaia, e o técnico Cuca terá menos de uma semana de trabalho antes da estreia, segundo a Gazeta Esportiva. A partida vai medir o quanto o time consegue render longe de casa logo de cara.",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-estreia-paulistao-sao-jose-dos-campos/"
+   }
+  ],
+  "motivo": "Fato principal confirmado por 3 fontes. Corrigidos: 1º de Maio (foi vetado pela FPF), contagem de rivais (3, não 4) e dois trechos sem fonte. Grafia 'Palmeiras (13/1)' ok; o jogo é fora de casa.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto pendente (Commons/Divulgação Santos)",
+    "Conferir antes do publish: jogo 10/01 ainda no futuro (ok)"
+   ],
+   "motivo": "Sem tema sensível."
+  }
+ },
+ "G-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Capivariano x Palmeiras, sáb 9/1, 20h30, 1ª rodada, fora",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Santos 13/1 19h30; Primavera 16/1 20h30; Guarani 21/1 19h30; Corinthians 31/1 16h (6ª rodada); São Paulo 6/2 16h",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "HBO Max transmite os 64 jogos da 1ª fase",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estádio não confirmado (Lance não cita locais)",
+    "fonte": "https://www.lance.com.br/palmeiras/palmeiras-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Clube fala em usar jovens da base nas primeiras rodadas",
+    "fonte": "Lance e CNN não mencionam",
+    "status": "SEM FONTE"
+   },
+   {
+    "fato": "'quatro jogos em 13 dias' (9 a 21/1 = 12 dias de intervalo)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "IMPRECISO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Alviverde começa fora de casa e depois encara Santos, Primavera e Guarani em uma sequência de quatro jogos em 13 dias",
+    "certo": "Alviverde começa fora de casa e depois encara Santos, Primavera e Guarani em quatro jogos entre 9 e 21 de janeiro",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "e vai a Campinas enfrentar o Guarani na quinta, dia 21, às 19h30. São quatro jogos em 13 dias, com um clássico logo na 2ª rodada.",
+    "certo": "e visita o Guarani na quinta, dia 21, às 19h30. São quatro jogos entre 9 e 21 de janeiro, com um clássico logo na 2ª rodada.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "O primeiro teste grande de verdade chega em 31 de janeiro, contra o Corinthians, às 16h, e em 6 de fevereiro, contra o São Paulo, também às 16h. O calendário cheio explica por que o clube vem falando em usar jovens da base nas primeiras rodadas, uma forma de administrar o elenco antes da maratona.",
+    "certo": "Depois dessa sequência vêm mais dois clássicos, contra o Corinthians, em 31 de janeiro, às 16h, e contra o São Paulo, em 6 de fevereiro, também às 16h.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Quem é o Capivariano na estreia do Palmeiras?",
+    "certo": "O que se sabe do local da estreia do Palmeiras?",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "O time de Capivari faz o jogo de abertura em casa diante de um dos favoritos ao título e tenta transformar a noite em vantagem logo de cara.",
+    "certo": "O Capivariano é o mandante na 1ª rodada e recebe um dos grandes do Estado.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "ou por determinação da Polícia Militar, e por isso",
+    "certo": "ou das emissoras, e por isso",
+    "fonte": ""
+   },
+   {
+    "trecho": "O Palmeiras abre o Paulistão 2027 no sábado, 9 de janeiro",
+    "certo": "O Palmeiras estreia no Paulistão 2027 no sábado, 9 de janeiro",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   }
+  ],
+  "motivo": "Datas, horários e TV conferem. Saiu a frase sobre jovens da base (sem fonte), 'Campinas' (local não confirmado), contagem de 13 dias e Polícia Militar (sem fonte). Foto ainda não definida (foto_pendente).",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definida: trocar por foto oficial Divulgação Palmeiras"
+   ],
+   "motivo": "Só calendário; fontes Lance e CNN."
+  }
+ },
+ "G-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Reapresentação sáb 2/1 no CT Joaquim Grava, definida pela diretoria de futebol com a comissão",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Data adiada de 26/12 para 2/1 para mais descanso; clube aceitou menos tempo de preparação",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
+    "status": "ATRIBUIDO"
+   },
+   {
+    "fato": "Estreia 9/1 16h Corinthians x Novorizontino, Neo Química Arena (Gazeta); Noroeste 14/1 19h30; São Paulo 17/1 20h30; Capivariano 21/1 21h30; Santos 24/1 20h30; Palmeiras 31/1 16h",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Três clássicos nas 6 primeiras rodadas, intervalos de 3 a 7 dias",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO (cálculo correto)"
+   },
+   {
+    "fato": "Reformulação interna e mercado restrito",
+    "fonte": "Gazeta cita só mudanças no futebol (posse de Janikian prevista para 4/1); nada de mercado restrito",
+    "status": "SEM FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Pouco. A volta dos trabalhos acontece sete dias antes da bola rolar, e a reapresentação cumpre o cronograma definido pela diretoria executiva de futebol com a comissão técnica. Em uma pré-temporada tão curta, a primeira semana costuma servir mais para avaliações físicas e entrosamento do que para mexer no desenho tático.",
+    "certo": "Pouco. A volta dos trabalhos acontece sete dias antes da estreia. O clube adiou a reapresentação de 26 de dezembro para 2 de janeiro para dar mais descanso ao elenco depois do desgaste de 2026 e aceitou ter menos tempo de preparação, segundo a CNN Brasil. A data foi definida pela diretoria de futebol com a comissão técnica.",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/"
+   },
+   {
+    "trecho": "O clube chega a 2027 em um momento de reformulação interna e de mercado restrito, temas que o TSP acompanha à parte.",
+    "certo": "O clube chega a 2027 com mudanças no departamento de futebol, e a posse de Sergio Janikian como presidente está prevista para 4 de janeiro, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/"
+   }
+  ],
+  "motivo": "Calendário e reapresentação conferem. Removidos 'mercado restrito' e a especulação sobre o conteúdo do treino, sem fonte.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definida: trocar por foto oficial Divulgação Corinthians",
+    "Posse de Janikian é 'prevista', conferir no dia 4"
+   ],
+   "motivo": "Fontes Gazeta, CNN."
+  }
+ },
+ "D1-01.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Santos x Guarani, dom 10/1, 16h, Martins Pereira, São José dos Campos",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "FPF não liberou o 1º de Maio por falta de documentação; confirmou o Martins Pereira em quinta 24/12",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html",
+    "status": "CONFIRMADO (Lance)"
+   },
+   {
+    "fato": "Vila Belmiro fora por obras nos gramados",
+    "fonte": "https://www.gazetaesportiva.com/times/santos/santos-estreia-paulistao-sao-jose-dos-campos/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Calendário do Guarani: Bragantino 13/1 19h (casa), Botafogo 17/1 18h30 (fora), Palmeiras 21/1 19h30 (casa), Noroeste 24/1 17h, Ferroviária 31/1 15h, Mirassol 6/2 19h30, Primavera 14/2 20h30",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Tabela única de 8 jogos, 8 melhores às quartas em jogo único",
+    "fonte": "https://www.dgabc.com.br/Noticia/4368032/paulistao-2027-tem-duelos-da-1-fase-definidos-e-vive-incerteza-sobre-final-em-jogo-unico",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Jogo-treino com Inter de Limeira em 23/12 e reforços (zagueiro, atacante, volante)",
+    "fonte": "Band: jogo-treino em 22/12 (não 23); sem fonte listada na matéria",
+    "status": "DIVERGENTE"
+   },
+   {
+    "fato": "Lista de relacionados ainda não divulgada",
+    "fonte": "sem fonte",
+    "status": "SEM FONTE"
+   },
+   {
+    "fato": "Texto e resumo pulam o Botafogo-SP (3ª rodada) na sequência do Guarani",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "ERRO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Santos e Guarani chegaram a ter a partida encaminhada para o Estádio 1º de Maio, em São Bernardo do Campo. A Federação Paulista de Futebol vetou o local por falta de documentação e, na quinta-feira (24), oficializou o Martins Pereira.",
+    "certo": "O Estádio 1º de Maio, em São Bernardo do Campo, chegou a ser cogitado para o jogo, mas a Federação Paulista de Futebol não o liberou por falta de documentação e, na quinta-feira (24), confirmou o Martins Pereira.",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html"
+   },
+   {
+    "trecho": "Depois da visita ao Santos, o Guarani recebe o Bragantino na quarta-feira (13), às 19h, e o Palmeiras na quinta (21), às 19h30. Em seguida vêm Noroeste (24/1, 17h), Ferroviária (31/1, 15h), Mirassol (6/2, 19h30) e Primavera (14/2, 20h30).",
+    "certo": "Depois da visita ao Santos, o Guarani recebe o Bragantino na quarta-feira (13), às 19h, visita o Botafogo-SP no domingo (17), às 18h30, e recebe o Palmeiras na quinta (21), às 19h30. Em seguida vêm Noroeste (24/1, 17h), Ferroviária (31/1, 15h), Mirassol (6/2, 19h30) e Primavera (14/2, 20h30).",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Com tão poucas rodadas, começar fora de casa contra o Santos e receber Bragantino e Palmeiras na sequência faz das três primeiras datas um bloco decisivo para o Bugre.",
+    "certo": "Com tão poucas rodadas, cada ponto pesa desde o começo para o Bugre.",
+    "fonte": "https://www.dgabc.com.br/Noticia/4368032/paulistao-2027-tem-duelos-da-1-fase-definidos-e-vive-incerteza-sobre-final-em-jogo-unico"
+   },
+   {
+    "trecho": "Como o Guarani chega à estreia?",
+    "certo": "Quantos jogos o Guarani faz em casa?",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "O clube faz a pré-temporada com reforços anunciados em dezembro, entre eles zagueiro, atacante e volante, e teve jogo-treino contra a Inter de Limeira em 23 de dezembro. O Guarani ainda não divulgou a lista de relacionados para o jogo de 10 de janeiro.",
+    "certo": "Pela tabela da FPF, o Guarani é mandante em quatro das oito rodadas: Bragantino (13/1), Palmeiras (21/1), Noroeste (24/1) e Mirassol (6/2). Santos, Botafogo-SP, Ferroviária e Primavera são fora.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Depois do Santos, o Bugre pega Bragantino (13/1) e Palmeiras (21/1), ambos em casa.",
+    "certo": "Depois do Santos, o Bugre pega Bragantino (13/1) em casa, Botafogo-SP (17/1) fora e Palmeiras (21/1) em casa.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "A FPF vetou o estádio de São Bernardo do Campo por falta de documentação e oficializou o Martins Pereira em 24/12.",
+    "certo": "A FPF não liberou o estádio de São Bernardo do Campo por falta de documentação e confirmou o Martins Pereira em 24/12.",
+    "fonte": "https://www.lance.com.br/santos/agora-e-oficial-fpf-confirma-estreia-do-santos-no-paulistao-em-sao-jose-dos-campos.html"
+   },
+   {
+    "trecho": "Bragantino em 13/1 (19h) e Palmeiras em 21/1 (19h30), ambos no mando do Guarani.",
+    "certo": "Bragantino em 13/1 (19h, em casa), Botafogo-SP em 17/1 (18h30, fora) e Palmeiras em 21/1 (19h30, em casa).",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   }
+  ],
+  "motivo": "Jogo, local e tabela conferem, mas a matéria pulava o Botafogo-SP na sequência (texto, resumo e FAQ) e trazia pré-temporada sem fonte listada (data do jogo-treino diverge: Band diz 22/12). Corrigido. Regulamento confirmado pelo DGABC, incluir na lista de fontes.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definida: card provisório, trocar",
+    "Adicionar DGABC às fontes (regulamento)"
+   ],
+   "motivo": "Sem aspas; fontes Lance, Gazeta, Itatiaia."
+  }
+ },
+ "D1-02.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Tabela de 8 jogos (datas, horários e mando) do Botafogo (SP)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO (fontes dizem só 'Botafogo')"
+   },
+   {
+    "fato": "Quatro jogos em casa: Juventus, Guarani, Novorizontino, Corinthians",
+    "fonte": "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Juventus volta à elite após 19 anos",
+    "fonte": "https://www.band.com.br/esportes/juventus-elimina-votuporanguense-e-voltara-para-o-paulistao-apos-19-anos-202604282219",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "8 melhores às quartas, tabela única",
+    "fonte": "https://www.dgabc.com.br/Noticia/4368032/paulistao-2027-tem-duelos-da-1-fase-definidos-e-vive-incerteza-sobre-final-em-jogo-unico",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Guarani com reforços anunciados em dezembro",
+    "fonte": "sem fonte listada",
+    "status": "SEM FONTE"
+   },
+   {
+    "fato": "Jogos-treino com Sertãozinho (24/12) e Noroeste (30/12), vitórias, reforço Derek",
+    "fonte": "não achado",
+    "status": "SEM FONTE"
+   },
+   {
+    "fato": "'reta final concentra adversários mais pesados'",
+    "fonte": "",
+    "status": "OPINIAO"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "Entre uma data e outra são oito jogos, quatro como mandante, e uma reta final que concentra os adversários mais pesados.",
+    "certo": "Entre uma data e outra são oito jogos, quatro como mandante.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "O Juventus volta à elite do Paulistão depois de 19 anos, e o Guarani chega com reforços anunciados em dezembro.",
+    "certo": "O Juventus volta à elite do Paulistão depois de 19 anos.",
+    "fonte": "https://www.band.com.br/esportes/juventus-elimina-votuporanguense-e-voltara-para-o-paulistao-apos-19-anos-202604282219"
+   },
+   {
+    "trecho": "A partir da 4ª rodada a tabela aperta: visita ao Mirassol",
+    "certo": "A partir da 4ª rodada vêm a visita ao Mirassol",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Como o Botafogo-SP chega à estreia?",
+    "certo": "O que esperar da estreia do Botafogo-SP?",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "A preparação incluiu jogos-treino contra Sertãozinho (24/12) e Noroeste (30/12), ambos com vitória do Botafogo-SP, e a chegada de reforços como Derek. O jogo contra o Primavera é o primeiro compromisso oficial da temporada.",
+    "certo": "O jogo contra o Primavera abre a 1ª fase, em 10 de janeiro, às 17h. O estádio não consta na tabela da FPF, e o TSP só informa o local quando houver confirmação.",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   }
+  ],
+  "motivo": "Tabela confere. Saíram jogos-treino, reforço e 'reforços do Guarani' (sem fonte) e a opinião sobre adversários pesados. Fontes citam 'Botafogo' sem '-SP'; ok pelo contexto da tabela.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Sem foto definida: card provisório, trocar",
+    "Fontes dizem 'Botafogo' (sem -SP)",
+    "Adicionar DGABC às fontes (regulamento)"
+   ],
+   "motivo": "Calendário apenas."
+  }
+ },
+ "D1-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Citações de Eduardo Souza ('Vamos enfrentar dois times da Série A...' e 'Temos aproveitado cada dia...')",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/tecnico-do-noroeste-projeta-estreia-no-paulistao-e-destaca-jogos-contra-grandes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Bragantino e Corinthians na Série A; Ferroviária na Série B em 2027",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/tecnico-do-noroeste-projeta-estreia-no-paulistao-e-destaca-jogos-contra-grandes/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Estreia Bragantino x Noroeste 9/1 18h45; tabela completa de 8 jogos",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "9 de janeiro de 2027 é SÁBADO (matéria diz sexta-feira)",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "status": "ERRO"
+   },
+   {
+    "fato": "Jogo-treino perdido para o Botafogo-SP e reforços Gustavo Almeida e Emerson Urso",
+    "fonte": "não está na Gazeta; sem fonte listada",
+    "status": "SEM FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "O Noroeste estreia no Paulistão 2027 na sexta-feira, 9 de janeiro",
+    "certo": "O Noroeste estreia no Paulistão 2027 no sábado, 9 de janeiro",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "O técnico Eduardo Souza já trata o começo como um teste de encaixe.",
+    "certo": "O técnico Eduardo Souza já olha com atenção para o começo do campeonato.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/tecnico-do-noroeste-projeta-estreia-no-paulistao-e-destaca-jogos-contra-grandes/"
+   },
+   {
+    "trecho": "Sex, 09/01",
+    "certo": "Sáb, 09/01",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "Na sexta-feira, 9 de janeiro, às 18h45",
+    "certo": "No sábado, 9 de janeiro, às 18h45",
+    "fonte": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-paulista/campeonato-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase/"
+   },
+   {
+    "trecho": "A preparação incluiu um jogo-treino em que o Noroeste perdeu para o Botafogo-SP, no fim de dezembro, e a chegada de reforços como o goleiro Gustavo Almeida e o atacante Emerson Urso.",
+    "certo": "Eduardo Souza chegou ao Noroeste depois de dois anos no Barra, de Santa Catarina, segundo a Gazeta Esportiva.",
+    "fonte": "https://www.gazetaesportiva.com/campeonatos/paulista/tecnico-do-noroeste-projeta-estreia-no-paulistao-e-destaca-jogos-contra-grandes/"
+   }
+  ],
+  "motivo": "Erro de dia da semana (sexta x sábado) na abertura, tabela e FAQ. Removidos jogo-treino e reforços sem fonte. Aspas conferidas.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "Foto provisória: miniatura de vídeo oficial da TV Norusca (lançamento de uniformes), trocar por foto coerente",
+    "Adicionar DGABC às fontes se citar regulamento"
+   ],
+   "motivo": "Aspas idênticas à Gazeta Esportiva, atribuídas ao técnico."
+  }
+ },
+ "D2-01.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Portuguesa 2x1 Santo André, 30/12, CT do Parque Ecológico, gols Cadorini e Person, técnicos Zanardi e Douglas Leite, estreias 17/1 e 9/1",
+    "fonte": "https://www.futebolinterior.com.br/portuguesa-vence-santo-andre-amistoso/",
+    "status": "CONFIRMADO (só nesta fonte)"
+   },
+   {
+    "fato": "2ª fonte independente",
+    "fonte": "buscas na web",
+    "status": "NAO ENCONTRADA (resultados achados são de jogos-treino de anos anteriores)"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Uma única fonte, o Futebol Interior, que é portal/agência especializado e não está na lista da regra 3 (nem é grande jornal regional nem site oficial de clube). Pela regra 2 (30/11) só 1 fonte da lista ou oficial basta; agregador/portal fora da lista não vale sozinho. Procurei 2ª fonte (ge, Gazeta Esportiva, DGABC, sites dos clubes) e não achei. Barrar; se a Lusa ou o Santo André publicarem nota oficial do jogo-treino, reavaliar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "fonte única fora da lista da regra 3"
+   ],
+   "motivo": "Fato conferido na fonte, mas sem fonte que valha pela regra 2/3."
+  }
+ },
+ "D2-02.json": {
+  "veredito": "barrar",
+  "conferidos": [
+   {
+    "fato": "Marília 2x1 Bandeirante, 30/12, Pedro Marin Berbel (Birigui), gols João Lucas e Alan Leite, técnicos Marelli e Schardong, estreias 15/1 e 24/1",
+    "fonte": "https://www.futebolinterior.com.br/marilia-supera-bandeirante-amistoso/",
+    "status": "CONFIRMADO (só nesta fonte)"
+   },
+   {
+    "fato": "2ª fonte independente",
+    "fonte": "buscas na web",
+    "status": "NAO ENCONTRADA (só jogos da Copa Paulista 2026)"
+   },
+   {
+    "fato": "11º lugar do Bandeirante na A3 2026; pré-temporada iniciada em dezembro; Marília vice da A3 e 3V1E na pré",
+    "fonte": "nenhuma aberta",
+    "status": "SEM FONTE"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Mesma situação do D2-01: só o Futebol Interior, fora da lista da regra 3. Além disso há fatos sem fonte aberta (11º lugar, pré iniciada em dezembro, campanha de pré do Marília). Barrar.",
+  "compliance": {
+   "status": "REVISAO_HUMANA",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "fonte única fora da lista",
+    "fatos de contexto sem fonte"
+   ],
+   "motivo": "Sem fonte que valha pela regra 2/3."
+  }
+ },
+ "D3-01.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "Volta 1x0, gol de João Marcelo, 11' do 2º tempo, de fora da área; agregado 5x2; 5º título (2011, 2012, 2013, 2017)",
+    "fonte": "https://www.portalr3.com.br/2026/12/06/paulista-sub-13-corinthians-supera-o-i9-novamente-e-e-campeao-apos-nove-anos",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "1º tempo 0x0, pênalti de Igor Ferreira aos 17' do 2º tempo defendido pelo goleiro Miguel, I9 precisava de 3 gols (ou 2 para pênaltis)",
+    "fonte": "https://www.ocuriosodofutebol.com.br/2026/12/corinthians-i9-final-paulista-sub13-2026.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Ida 4x2 em 28/11; recorte TSP: 24 jogos, 70 pts, 23V 1E, 103x7, 87 times, 664 jogos, de 04/04 a 05/12",
+    "fonte": "dados/fpf_base/resumo_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Fatos batem; recorte da base está explícito (regra 16); texto natural; só futebol; foto provisória autorizada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "categoria de base (sub-13): só nomes de atletas por primeiro nome/sobrenome conforme fonte; sem dados pessoais"
+   ],
+   "motivo": ""
+  }
+ },
+ "D3-02.json": {
+  "veredito": "aprovado",
+  "conferidos": [
+   {
+    "fato": "São Paulo 4x2 Ferroviária, 22/11 (domingo), Zezinho Magalhães, Jaú; Ferroviária 2x0 no 1º tempo (Greise, Pozzer); gols Cecília, Sofia Gamonal (2), Gigi Pires; técnico Vinas Santos; 8º título em 10 edições; camisas de treino numeradas à mão por problema logístico",
+    "fonte": "https://acritica.net/noticias/sao-paulo-vira-sobre-ferroviaria-por-4-a-2-e-conquista-o-paulista-feminino-sub-17/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Semifinais: São Paulo x Centro Olímpico 1x1 e 1x1, pênaltis 5x4, Yasmin Loren; Ferroviária x Corinthians 1x1 e 2x1",
+    "fonte": "https://www.portalr3.com.br/2026/11/22/sao-paulo-campeao-paulista-feminino-sub-17-2026",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Recorte TSP: 11 jogos, 24 pts, 7V 3E 1D, 34x8, 14 times, de 18/04 a 22/11",
+    "fonte": "dados/fpf_base/resumo_2026.json (FPF, base do TSP)",
+    "status": "CONFIRMADO"
+   }
+  ],
+  "correcoes": [],
+  "motivo": "Tudo confere; recorte explícito; texto natural; só futebol (base feminina, vai para base e não para o feminino profissional, regra 19); foto provisória autorizada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "categoria de base feminina: conferir que fica em Categorias de base"
+   ],
+   "motivo": ""
+  }
+ },
+ "D3-03.json": {
+  "veredito": "corrigir",
+  "conferidos": [
+   {
+    "fato": "Saem Andressa, Kédima (zagueiras), Brenda Pinheiro, Ana Hansen (meias), Naná, Mariana Santos (atacantes); anúncio em 30/12 à noite",
+    "fonte": "https://www.agenciarazao.com.br/noticia/8068/esporte/ferroviaria-anuncia-saida-de-seis-jogadoras-veja-lista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Nota do clube agradecendo; vice-campeã paulista (final com o Palmeiras); quartas no Brasileirão e na Copa do Brasil; 2027: Paulistão, Copa do Brasil e Brasileirão",
+    "fonte": "https://portalmorada.com.br/ferroviaria-anuncia-saida-de-seis-atletas-do-elenco-feminino-para-a-temporada-2027",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Final disputada em Araraquara",
+    "fonte": "https://www.agenciarazao.com.br/noticia/8068/esporte/ferroviaria-anuncia-saida-de-seis-jogadoras-veja-lista.html",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Técnico chamado Léo Mendes",
+    "fonte": "Portal Morada traz 'Leonardo Mendes'; Agência Razão não cita técnico",
+    "status": "DIVERGENTE do texto"
+   },
+   {
+    "fato": "Reforços e renovações ainda não foram anunciados",
+    "fonte": "nenhuma",
+    "status": "SEM FONTE"
+   }
+  ],
+  "correcoes": [
+   {
+    "trecho": "o técnico é Léo Mendes",
+    "certo": "o técnico é Leonardo Mendes (subtítulo, corpo, resumo e tags: trocar 'Léo Mendes' por 'Leonardo Mendes')",
+    "fonte": "https://portalmorada.com.br/ferroviaria-anuncia-saida-de-seis-atletas-do-elenco-feminino-para-a-temporada-2027"
+   },
+   {
+    "trecho": "Reforços e renovações ainda não foram anunciados, e o TSP acompanha as próximas movimentações do elenco.",
+    "certo": "O grupo está sendo montado sob o comando de Leonardo Mendes, e o TSP acompanha as próximas movimentações do elenco.",
+    "fonte": "https://portalmorada.com.br/ferroviaria-anuncia-saida-de-seis-atletas-do-elenco-feminino-para-a-temporada-2027"
+   }
+  ],
+  "motivo": "Nome do técnico diverge da fonte (Leonardo) e uma frase afirma ausência de reforços sem fonte. Com as duas correções aprova. Contratos encerrados, segundo o Morada.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [
+    "fontes são portais locais; aviso: o anúncio é nota oficial do clube, confira o site da Ferroviária se possível"
+   ],
+   "motivo": ""
+  }
+ }
+}
