@@ -20,8 +20,8 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def videos():
-    req = urllib.request.Request(CANAL, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "pt-BR",
+def videos(url=None, paginas=None):
+    req = urllib.request.Request(url or CANAL, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "pt-BR",
                                                  "Cookie": "CONSENT=YES+1; SOCS=CAI"})
     h = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
     m = re.search(r"var ytInitialData = (\{.*?\});</script>", h)
@@ -53,7 +53,7 @@ def videos():
     ver = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', h)
     tok = _token(dados)
     pag = 0
-    while tok and chave and ver and pag < PAGINAS_MAX:
+    while tok and chave and ver and pag < (PAGINAS_MAX if paginas is None else paginas):
         pag += 1
         corpo = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": ver.group(1), "hl": "pt", "gl": "BR"}},
                             "continuation": tok}).encode()
