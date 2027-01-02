@@ -964,6 +964,9 @@ def cmd_adicionar(a):
         if AGENCIA.search(" ".join(str(foto.get(k, "")) for k in ("url", "credito", "alt", "mostra"))):
             erros.append(MSG_AGENCIA)
         card = "tudosobrepaulista.com.br/tsp-card/" in foto.get("url", "")
+        # 01/01/2027 (Thiago): pré-jogo da Copinha com a montagem dos escudos feita pelo TSP (como no card do Inglês)
+        if foto.get("arte_autorizada") == "Thiago Barbalho" and (it.get("intencao") or it.get("tipo") == "prejogo"):
+            card = True
         if card and not (it.get("jogo_mundo") or it.get("noticia_mundo")):
             # 08/12/2026 (Thiago): nos jogos paulistas o card é PROVISÓRIO até entrar o print do lance da FPF ou a foto do clube
             it["foto_provisoria"] = True
