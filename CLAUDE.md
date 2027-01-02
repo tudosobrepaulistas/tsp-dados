@@ -75,6 +75,9 @@ O dono é jornalista e leigo em programação: qualquer resumo para ele é curto
     canais (Globo, SporTV, Premiere, ESPN, Disney+, CazéTV, Prime etc.) vão só pelo nome, sem link.
     Achar o link: `python3 ferramentas/youtube_fpf.py achar "Clube A" "Clube B"` (lê a página de transmissões do
     canal @paulistao; jogo já disputado = vídeo "JOGO COMPLETO").
+    **02/01/2027 (Thiago):** TODO pré-jogo/onde assistir com transmissão da FPF leva o link oficial do jogo DENTRO da matéria (parágrafo só
+    com o link = player do YouTube, logo depois do lide) e o aviso: "A transmissão é oficial da Federação Paulista de Futebol (FPF) e acontece
+    direto no canal Paulistão, no YouTube. O Tudo Sobre Paulista não tem nenhum envolvimento com a transmissão." O `achar` lê a lista inteira do canal.
 
 19. **Feminino (29/11/2026, regra do Thiago):** todo jogo de time feminino paulista tem resultado na base, painel e pós-jogo no mesmo
     dia (05/12/2026: o pós-jogo e o painel `dados/painel_feminino.json` são atualizados JUNTOS; matéria publicada sem painel atualizado é falha), e o feminino profissional tem no mínimo 8 matérias por dia. **Base feminina (Copinha F, Sub-20 F) é base:** vai para

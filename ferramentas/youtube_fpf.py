@@ -45,8 +45,47 @@ def videos():
             for x in o:
                 walk(x)
 
-    walk(json.loads(m.group(1)))
+    dados = json.loads(m.group(1))
+    walk(dados)
+    # 02/01/2027 (Thiago: "todos os pré-jogos com o link oficial da transmissão"): a página mostra só 30 transmissões;
+    # as demais vêm quando se rola a página (mesma lista pública do canal). Até PAGINAS_MAX páginas.
+    chave = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', h)
+    ver = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', h)
+    tok = _token(dados)
+    pag = 0
+    while tok and chave and ver and pag < PAGINAS_MAX:
+        pag += 1
+        corpo = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": ver.group(1), "hl": "pt", "gl": "BR"}},
+                            "continuation": tok}).encode()
+        r = urllib.request.Request("https://www.youtube.com/youtubei/v1/browse?key=" + chave.group(1), data=corpo,
+                                   headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"})
+        try:
+            d = json.loads(urllib.request.urlopen(r, timeout=25).read().decode("utf-8", "ignore"))
+        except Exception:  # noqa: BLE001
+            break
+        walk(d)
+        tok = _token(d)
     return out
+
+
+PAGINAS_MAX = 25
+
+
+def _token(o):
+    if isinstance(o, dict):
+        c = o.get("continuationCommand")
+        if isinstance(c, dict) and c.get("token"):
+            return c["token"]
+        for x in o.values():
+            t = _token(x)
+            if t:
+                return t
+    elif isinstance(o, list):
+        for x in o:
+            t = _token(x)
+            if t:
+                return t
+    return None
 
 
 def achar(a, b):
