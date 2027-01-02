@@ -86,3 +86,7 @@ placar do Google ou APIs. Sem fonte, o jogo fica de fora e é anotado.
 ## Rotina de 01/01/2027
 - Premier League r18 completa (10 jogos, 29 e 30/12): Hull 0x5 Leeds, Tottenham 1x1 Brighton, Everton 0x0 Man City (escanteios 4x4 na página da ESPN), Coventry 1x3 Brentford, Palace 0x2 Bournemouth, Fulham 1x2 Arsenal, Man United 2x0 Sunderland, Newcastle 2x2 Forest, Villa 2x5 Liverpool (intervalo 2x1 pelo avfc.co.uk), Ipswich 0x4 Chelsea. Fontes: Sky, ESPN, sites dos clubes, Terra. Tottenham, Fulham, Palace e Newcastle com 1 fonte aceita só.
 - Intervalo/cartões dos demais não gravados: as páginas não trazem o número direto (não deduzido). r19 começa hoje (17h Leeds x Everton) e só entra amanhã. Outras 5 ligas em recesso e 100% das rodadas jogadas.
+
+## Rotina de 02/01/2027
+- Premier League r19: gravado Leeds 3x1 Everton (01/01, Elland Road, intervalo 3x0 pelo leedsunited.com, escanteios 9x1 pela ESPN). Cartões de fora: o site do Leeds (1 amarelo Leeds, 3 Everton) e a ESPN (0 e 2) discordam. Demais jogos da r19 (02 e 03/01) só entram amanhã.
+- Todas as 6 ligas seguem 100% das rodadas jogadas (Portugal só aguarda Estoril x Marítimo, 04/01). `conferir` não feito: tabela oficial completa não confirmada nesta rotina.
