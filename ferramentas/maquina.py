@@ -117,6 +117,9 @@ def e_direto(it):
     """13/12/2026 (Thiago): exceções que publicam direto: coletiva/vídeo do clube e pré-jogo (página pilar, melhorada até o jogo)."""
     if it.get("desdobramento"):
         return False  # 13/12/2026: desdobramento de coletiva = rascunho com revisão humana, agendado ao aprovar
+    # 01/01/2027 (Thiago): entrevista/fala que o Thiago autoriza publicar direto, mesmo sem vídeo do YouTube (ex.: reel oficial do clube)
+    if it.get("tipo") == "coletiva" and (it.get("direto_autorizado") or {}).get("por") == "Thiago Barbalho":
+        return True
     return bool((it.get("tipo") in ("coletiva", "video") and (it.get("video") or {}).get("id"))
                 or it.get("intencao") or it.get("jm_tipo") == "pre" or it.get("tipo") == "prejogo")
 

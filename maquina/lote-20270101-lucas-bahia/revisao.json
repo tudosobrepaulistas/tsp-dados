@@ -1,0 +1,35 @@
+{
+ "01.json": {
+  "veredito": "aprovado",
+  "revisor": "Conferência própria da Máquina",
+  "correcoes": [],
+  "motivo": "Aspas da transcrição enviada pelo Thiago; jogos da tabela da FPF (api/copinha.json). Publicação direta autorizada pelo Thiago.",
+  "compliance": {
+   "status": "APROVADO",
+   "originalidade": true,
+   "atribuicoes": true,
+   "aspas_conferidas": true,
+   "foto_direitos": true,
+   "data_correta": true,
+   "riscos": [],
+   "motivo": ""
+  },
+  "conferidos": [
+   {
+    "fato": "Aspas de Lucas Bahia (apoio na estreia, objetivo final)",
+    "fonte": "https://www.instagram.com/reel/DhrM6NPBUzz/",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Francana x União-TO 02/01 21h15 Lancha Filho; Ponte 05/01 21h; Atlético-MG 08/01 20h15; Grupo 9 sede Franca; YouTube Paulistão",
+    "fonte": "https://futebolpaulista.com.br/Repositorio/Noticia/33717/33717_1.pdf",
+    "status": "CONFIRMADO"
+   },
+   {
+    "fato": "Francana 2ª fase em 2026",
+    "fonte": "https://futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "status": "CONFIRMADO"
+   }
+  ]
+ }
+}
